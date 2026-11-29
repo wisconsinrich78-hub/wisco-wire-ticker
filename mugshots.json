@@ -1,6 +1,39 @@
 {
- "updated": "2026-11-29T19:38:47+00:00",
+ "updated": "2026-11-29T20:38:49+00:00",
  "items": [
+  {
+   "key": "MAR_COPPERSMITH_AIDAN_2026-11-29",
+   "name": "Aidan John Coppersmith",
+   "age": "29",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1795983568,
+   "photo": "photos/MAR_COPPERSMITH_AIDAN_2026-11-29.jpg"
+  },
+  {
+   "key": "RC_SCAIFEHARRIS_TYUS_120011076697060",
+   "name": "Tyus Maleek Scaife Harris",
+   "age": "30",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1795982677,
+   "photo": "photos/RC_SCAIFEHARRIS_TYUS_120011076697060.jpg"
+  },
+  {
+   "key": "MKE_SANCHEZ_CARLOS_648563",
+   "name": "Carlos Manuel Sanchez",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1795982257,
+   "photo": null
+  },
   {
    "key": "WASHINGTON_LENNELL_2026-11-29",
    "name": "Lennell L Washington",
@@ -95,7 +128,7 @@
    "age": "33",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Battery",
+   "charge": "Domestic Abuse-Inflict Pain/Injury/Illness",
    "more": 1,
    "ts": 1795973255,
    "photo": null
@@ -198,28 +231,6 @@
    "more": 0,
    "ts": 1795972574,
    "photo": "photos/FDL_JOHNSON_MARQUEETA_2026-11-29.jpg"
-  },
-  {
-   "key": "KEN_MAYFIELD_PAMELA_2026-00006538",
-   "name": "Pamela L Mayfield",
-   "age": "56",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Warrant Other Agency - Out of County",
-   "more": 0,
-   "ts": 1795972547,
-   "photo": "photos/KEN_MAYFIELD_PAMELA_2026-00006538.jpg"
-  },
-  {
-   "key": "KEN_ALGIERS_BRIAN_2026-00006552",
-   "name": "Brian Richard Algiers",
-   "age": "38",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Resisting or Obstructing an Officer",
-   "more": 1,
-   "ts": 1795972447,
-   "photo": "photos/KEN_ALGIERS_BRIAN_2026-00006552.jpg"
   },
   {
    "key": "MAR_JOHNSON_RACHAEL_2026-11-29",
@@ -517,20 +528,42 @@
    "more": 0,
    "ts": 1795896988,
    "photo": null
-  },
-  {
-   "key": "MAR_IMHOFF_JENNIFER_2026-11-28",
-   "name": "Jennifer Imhoff",
-   "age": "39",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Battery - Simple Assault",
-   "more": 1,
-   "ts": 1795895622,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MAR_COPPERSMITH_AIDAN_2026-11-29",
+   "name": "Aidan John Coppersmith",
+   "age": "29",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1795983568,
+   "photo": "photos/MAR_COPPERSMITH_AIDAN_2026-11-29.jpg"
+  },
+  {
+   "key": "RC_SCAIFEHARRIS_TYUS_120011076697060",
+   "name": "Tyus Maleek Scaife Harris",
+   "age": "30",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1795982677,
+   "photo": "photos/RC_SCAIFEHARRIS_TYUS_120011076697060.jpg"
+  },
+  {
+   "key": "MKE_SANCHEZ_CARLOS_648563",
+   "name": "Carlos Manuel Sanchez",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1795982257,
+   "photo": null
+  },
   {
    "key": "WASHINGTON_LENNELL_2026-11-29",
    "name": "Lennell L Washington",
@@ -625,7 +658,7 @@
    "age": "33",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Battery",
+   "charge": "Domestic Abuse-Inflict Pain/Injury/Illness",
    "more": 1,
    "ts": 1795973255,
    "photo": null
