@@ -1,6 +1,50 @@
 {
- "updated": "2026-11-29T18:38:45+00:00",
+ "updated": "2026-11-29T19:38:47+00:00",
  "items": [
+  {
+   "key": "WASHINGTON_LENNELL_2026-11-29",
+   "name": "Lennell L Washington",
+   "age": "53",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1795980206,
+   "photo": null
+  },
+  {
+   "key": "KEN_GARDEN_CHRISTOPHER_2026-00006553",
+   "name": "Christopher Dontae Garden",
+   "age": "29",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Probation and Parole - Felony",
+   "more": 0,
+   "ts": 1795979448,
+   "photo": "photos/KEN_GARDEN_CHRISTOPHER_2026-00006553.jpg"
+  },
+  {
+   "key": "MKE_ANDRADECARMONA_DANIEL_648561",
+   "name": "Daniel F Andrade Carmona",
+   "age": "54",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1795978657,
+   "photo": null
+  },
+  {
+   "key": "MKE_GAMBOAQUEVEDO_YOHANA_648562",
+   "name": "Yohana Gamboa Quevedo",
+   "age": "38",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1795978655,
+   "photo": null
+  },
   {
    "key": "MKE_HAMELIN_ADRIAN_362227",
    "name": "Adrian T Hamelin",
@@ -21,7 +65,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1795976857,
-   "photo": null
+   "photo": "photos/MKE_LOTTS_LYDIA_648560.jpg"
   },
   {
    "key": "FDL_MCCLOUDHUTCHINSON_JUSTICE_2026-11-29",
@@ -51,7 +95,7 @@
    "age": "33",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Domestic Abuse-Inflict Pain/Injury/Illness",
+   "charge": "Battery",
    "more": 1,
    "ts": 1795973255,
    "photo": null
@@ -176,39 +220,6 @@
    "more": 1,
    "ts": 1795972447,
    "photo": "photos/KEN_ALGIERS_BRIAN_2026-00006552.jpg"
-  },
-  {
-   "key": "MKE_BRUMFIELD_KANTRALL_642133",
-   "name": "Kantrall Brumfield",
-   "age": "39",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1795971454,
-   "photo": null
-  },
-  {
-   "key": "MKE_GREENLEAF_ALONDO_421451",
-   "name": "Alondo Donnell Greenleaf",
-   "age": "37",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 9,
-   "ts": 1795969672,
-   "photo": "photos/MKE_GREENLEAF_ALONDO_421451.jpg"
-  },
-  {
-   "key": "MKE_SHOWERS_DEVON_513871",
-   "name": "Devon Montreal Showers",
-   "age": "35",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Theft-Movable Property <=$2500",
-   "more": 0,
-   "ts": 1795969671,
-   "photo": null
   },
   {
    "key": "MAR_JOHNSON_RACHAEL_2026-11-29",
@@ -517,20 +528,53 @@
    "more": 1,
    "ts": 1795895622,
    "photo": null
-  },
-  {
-   "key": "MAR_PEDERSEN_MATTHEW_2026-11-28",
-   "name": "Matthew Scott Pedersen",
-   "age": "37",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1795895601,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "WASHINGTON_LENNELL_2026-11-29",
+   "name": "Lennell L Washington",
+   "age": "53",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1795980206,
+   "photo": null
+  },
+  {
+   "key": "KEN_GARDEN_CHRISTOPHER_2026-00006553",
+   "name": "Christopher Dontae Garden",
+   "age": "29",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Probation and Parole - Felony",
+   "more": 0,
+   "ts": 1795979448,
+   "photo": "photos/KEN_GARDEN_CHRISTOPHER_2026-00006553.jpg"
+  },
+  {
+   "key": "MKE_ANDRADECARMONA_DANIEL_648561",
+   "name": "Daniel F Andrade Carmona",
+   "age": "54",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1795978657,
+   "photo": null
+  },
+  {
+   "key": "MKE_GAMBOAQUEVEDO_YOHANA_648562",
+   "name": "Yohana Gamboa Quevedo",
+   "age": "38",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1795978655,
+   "photo": null
+  },
   {
    "key": "MKE_HAMELIN_ADRIAN_362227",
    "name": "Adrian T Hamelin",
@@ -551,7 +595,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1795976857,
-   "photo": null
+   "photo": "photos/MKE_LOTTS_LYDIA_648560.jpg"
   },
   {
    "key": "FDL_MCCLOUDHUTCHINSON_JUSTICE_2026-11-29",
@@ -581,7 +625,7 @@
    "age": "33",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Domestic Abuse-Inflict Pain/Injury/Illness",
+   "charge": "Battery",
    "more": 1,
    "ts": 1795973255,
    "photo": null
@@ -2572,8 +2616,8 @@
    "age": "56",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
+   "charge": "Use Dangerous Weapon (Misdemeanor)",
+   "more": 1,
    "ts": 1795836520,
    "photo": "photos/MKE_BASLEY_DONNELL_206969.jpg"
   },
@@ -3942,17 +3986,6 @@
    "photo": null
   },
   {
-   "key": "FDL_WOODS_ANTWAN_2026-11-26",
-   "name": "Antwan Lorentae Woods",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Transport - Revocation Order",
-   "more": 0,
-   "ts": 1795720626,
-   "photo": "photos/FDL_WOODS_ANTWAN_2026-11-26.jpg"
-  },
-  {
    "key": "YANG_MOUA_2026-11-26",
    "name": "Moua C Yang",
    "age": "30",
@@ -4162,6 +4195,17 @@
    "photo": "photos/RC_LITTLETON_MICHAEL_120011076623651.jpg"
   },
   {
+   "key": "DEWESTER_ISABELL_2026-11-26",
+   "name": "Isabell A Dewester",
+   "age": "20",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Battery",
+   "more": 1,
+   "ts": 1795677802,
+   "photo": null
+  },
+  {
    "key": "MKE_HORTON_BREYIA_648504",
    "name": "Breyia C Horton",
    "age": "23",
@@ -4226,6 +4270,17 @@
    "more": 3,
    "ts": 1795668842,
    "photo": "photos/MAR_GARINGER_DARCIA_2026-11-25_3999605.jpg"
+  },
+  {
+   "key": "STEERS_RYAN_2026-11-25",
+   "name": "Ryan G Steers",
+   "age": "40",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1795667001,
+   "photo": null
   },
   {
    "key": "MKE_SOTO_FRANCISCO_607286",
@@ -4336,6 +4391,17 @@
    "more": 0,
    "ts": 1795647198,
    "photo": "photos/MAR_VUE_NENG_2026-11-25.jpg"
+  },
+  {
+   "key": "BANKSTON_SHYANNA_2026-11-25",
+   "name": "Shyanna R Bankston",
+   "age": "28",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 2,
+   "ts": 1795646824,
+   "photo": null
   },
   {
    "key": "MKE_LASSITERSCHNECK_TREVAUGHN_614308",
