@@ -1,6 +1,50 @@
 {
- "updated": "2026-11-30T07:38:47+00:00",
+ "updated": "2026-11-30T08:38:46+00:00",
  "items": [
+  {
+   "key": "DOU_CAMPBELL_ROCKMOND_2026-11-30",
+   "name": "Rockmond A Campbell",
+   "age": "25",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Assault No Weapon, Agg Injury",
+   "more": 1,
+   "ts": 1796026608,
+   "photo": "photos/DOU_CAMPBELL_ROCKMOND_2026-11-30.jpg"
+  },
+  {
+   "key": "RC_BURNETTE_CHAMPAYN_120011076711965",
+   "name": "Champayn Deshauna Burnette",
+   "age": "38",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796025887,
+   "photo": "photos/RC_BURNETTE_CHAMPAYN_120011076711965.jpg"
+  },
+  {
+   "key": "RC_BOOTH_CHRISTOPHER_120011076713092",
+   "name": "Christopher Marshon Booth",
+   "age": "31",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796025885,
+   "photo": "photos/RC_BOOTH_CHRISTOPHER_120011076713092.jpg"
+  },
+  {
+   "key": "MKE_WILDER_DESTINY_648567",
+   "name": "Destiny A Wilder",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796025453,
+   "photo": null
+  },
   {
    "key": "FDL_BAUMAN_JEFFERY_2026-11-30",
    "name": "Jeffery Jay Bauman",
@@ -29,8 +73,8 @@
    "age": "25",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Carrying a Concealed Weapon-Aggravated Unlawful Use",
+   "more": 2,
    "ts": 1796022276,
    "photo": null
   },
@@ -41,7 +85,7 @@
    "county": "Milwaukee County",
    "region": "southeast",
    "charge": "Charges Pending",
-   "more": 7,
+   "more": 9,
    "ts": 1796021849,
    "photo": null
   },
@@ -54,7 +98,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796021848,
-   "photo": null
+   "photo": "photos/MKE_CARR_KYESHIA_627144.jpg"
   },
   {
    "key": "MKE_TOLLIVER_DIARRE_300226",
@@ -131,7 +175,7 @@
    "charge": "Domestic Abuse Surcharges",
    "more": 8,
    "ts": 1796016451,
-   "photo": null
+   "photo": "photos/MKE_KING_DEVONTE_618711.jpg"
   },
   {
    "key": "BROWN_MARCUS_2026-11-29",
@@ -187,39 +231,6 @@
    "more": 1,
    "ts": 1796011055,
    "photo": "photos/MKE_BURKS_CHERNETTE_349432.jpg"
-  },
-  {
-   "key": "MKE_MILEWSKI_CRYSTAL_626385",
-   "name": "Crystal L Milewski",
-   "age": "47",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1796011053,
-   "photo": "photos/MKE_MILEWSKI_CRYSTAL_626385.jpg"
-  },
-  {
-   "key": "MKE_ALVA_EDUARDO_401311",
-   "name": "Eduardo L Alva",
-   "age": "35",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796009262,
-   "photo": "photos/MKE_ALVA_EDUARDO_401311.jpg"
-  },
-  {
-   "key": "MKE_GLOVER_BREEL_625944",
-   "name": "Breel Renee Glover",
-   "age": "22",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796009261,
-   "photo": "photos/MKE_GLOVER_BREEL_625944.jpg"
   },
   {
    "key": "MAR_ROZMARYNOWSKI_SABRINA_2026-11-29_9481003",
@@ -517,20 +528,53 @@
    "more": 0,
    "ts": 1795933169,
    "photo": null
-  },
-  {
-   "key": "FDL_LOPEZCANTU_JUAN_2026-11-28",
-   "name": "Juan Jose Lopez Cantu",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Misdemeanor Bail Jumping",
-   "more": 0,
-   "ts": 1795932981,
-   "photo": "photos/FDL_LOPEZCANTU_JUAN_2026-11-28.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "DOU_CAMPBELL_ROCKMOND_2026-11-30",
+   "name": "Rockmond A Campbell",
+   "age": "25",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Assault No Weapon, Agg Injury",
+   "more": 1,
+   "ts": 1796026608,
+   "photo": "photos/DOU_CAMPBELL_ROCKMOND_2026-11-30.jpg"
+  },
+  {
+   "key": "RC_BURNETTE_CHAMPAYN_120011076711965",
+   "name": "Champayn Deshauna Burnette",
+   "age": "38",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796025887,
+   "photo": "photos/RC_BURNETTE_CHAMPAYN_120011076711965.jpg"
+  },
+  {
+   "key": "RC_BOOTH_CHRISTOPHER_120011076713092",
+   "name": "Christopher Marshon Booth",
+   "age": "31",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796025885,
+   "photo": "photos/RC_BOOTH_CHRISTOPHER_120011076713092.jpg"
+  },
+  {
+   "key": "MKE_WILDER_DESTINY_648567",
+   "name": "Destiny A Wilder",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796025453,
+   "photo": null
+  },
   {
    "key": "FDL_BAUMAN_JEFFERY_2026-11-30",
    "name": "Jeffery Jay Bauman",
@@ -559,8 +603,8 @@
    "age": "25",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Carrying a Concealed Weapon-Aggravated Unlawful Use",
+   "more": 2,
    "ts": 1796022276,
    "photo": null
   },
@@ -571,7 +615,7 @@
    "county": "Milwaukee County",
    "region": "southeast",
    "charge": "Charges Pending",
-   "more": 7,
+   "more": 9,
    "ts": 1796021849,
    "photo": null
   },
@@ -584,7 +628,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796021848,
-   "photo": null
+   "photo": "photos/MKE_CARR_KYESHIA_627144.jpg"
   },
   {
    "key": "MKE_TOLLIVER_DIARRE_300226",
@@ -661,7 +705,7 @@
    "charge": "Domestic Abuse Surcharges",
    "more": 8,
    "ts": 1796016451,
-   "photo": null
+   "photo": "photos/MKE_KING_DEVONTE_618711.jpg"
   },
   {
    "key": "BROWN_MARCUS_2026-11-29",
