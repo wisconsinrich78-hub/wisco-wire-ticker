@@ -1,14 +1,69 @@
 {
- "updated": "2026-11-29T23:38:48+00:00",
+ "updated": "2026-11-30T00:38:47+00:00",
  "items": [
+  {
+   "key": "MKE_GREEN_TAMARA_636593",
+   "name": "Tamara K Green",
+   "age": "61",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1795998454,
+   "photo": null
+  },
+  {
+   "key": "FDL_PENNINGTON_CHRISTOPHER_2026-11-29",
+   "name": "Christopher Lee Pennington",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Warrant",
+   "more": 0,
+   "ts": 1795997792,
+   "photo": "photos/FDL_PENNINGTON_CHRISTOPHER_2026-11-29.jpg"
+  },
+  {
+   "key": "KEN_GEORGE_SHEMIAH_2026-00006556",
+   "name": "Shemiah George",
+   "age": "24",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1795997446,
+   "photo": null
+  },
+  {
+   "key": "KEN_DWAYNE_BRANTLEY_2026-00006557",
+   "name": "Brantley Dwayne",
+   "age": "34",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1795997410,
+   "photo": null
+  },
+  {
+   "key": "RC_WILLIAMS_STEPHAN_120011076702748",
+   "name": "Stephan Lamont Williams",
+   "age": "54",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1795997084,
+   "photo": "photos/RC_WILLIAMS_STEPHAN_120011076702748.jpg"
+  },
   {
    "key": "MKE_CARMICHAEL_CHRISTOPHER_527558",
    "name": "Christopher James Carmichael",
    "age": "30",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 1,
    "ts": 1795994855,
    "photo": null
   },
@@ -21,7 +76,7 @@
    "charge": "Charges Pending",
    "more": 7,
    "ts": 1795994853,
-   "photo": null
+   "photo": "photos/MKE_HRONEK_JACOB_648565.jpg"
   },
   {
    "key": "VANG_CHRISTOPHER_2026-11-29",
@@ -189,39 +244,6 @@
    "photo": "photos/FDL_MCCLOUDHUTCHINSON_JUSTICE_2026-11-29.jpg"
   },
   {
-   "key": "MKE_TILLMAN_DENNIS_206867",
-   "name": "Dennis Darnell Tillman",
-   "age": "59",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1795973256,
-   "photo": "photos/MKE_TILLMAN_DENNIS_206867.jpg"
-  },
-  {
-   "key": "MKE_CARTER_JULIUS_399154",
-   "name": "Julius Donte Carter",
-   "age": "33",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Battery",
-   "more": 1,
-   "ts": 1795973255,
-   "photo": "photos/MKE_CARTER_JULIUS_399154.jpg"
-  },
-  {
-   "key": "MKE_HARRIS_JAMERE_648559",
-   "name": "Jamere Carnail Harris",
-   "age": "21",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1795973253,
-   "photo": "photos/MKE_HARRIS_JAMERE_648559.jpg"
-  },
-  {
    "key": "BURZINSKI_DAVID_2026-11-29",
    "name": "David E Burzinski",
    "age": "61",
@@ -231,17 +253,6 @@
    "more": 0,
    "ts": 1795972999,
    "photo": null
-  },
-  {
-   "key": "KEN_WITTLIFF_HERBERT_2026-00006545",
-   "name": "Herbert Lawrence Wittliff",
-   "age": "53",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1795972963,
-   "photo": "photos/KEN_WITTLIFF_HERBERT_2026-00006545.jpg"
   },
   {
    "key": "FDL_JOHNSON_MARQUEETA_2026-11-29",
@@ -517,28 +528,72 @@
    "more": 0,
    "ts": 1795904379,
    "photo": null
-  },
-  {
-   "key": "MAR_IMHOFF_JENNIFER_2026-11-28_17159501",
-   "name": "Jennifer Marie Imhoff",
-   "age": "39",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Battery - Simple Assault",
-   "more": 1,
-   "ts": 1795900757,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_GREEN_TAMARA_636593",
+   "name": "Tamara K Green",
+   "age": "61",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1795998454,
+   "photo": null
+  },
+  {
+   "key": "FDL_PENNINGTON_CHRISTOPHER_2026-11-29",
+   "name": "Christopher Lee Pennington",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Warrant",
+   "more": 0,
+   "ts": 1795997792,
+   "photo": "photos/FDL_PENNINGTON_CHRISTOPHER_2026-11-29.jpg"
+  },
+  {
+   "key": "KEN_GEORGE_SHEMIAH_2026-00006556",
+   "name": "Shemiah George",
+   "age": "24",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1795997446,
+   "photo": null
+  },
+  {
+   "key": "KEN_DWAYNE_BRANTLEY_2026-00006557",
+   "name": "Brantley Dwayne",
+   "age": "34",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1795997410,
+   "photo": null
+  },
+  {
+   "key": "RC_WILLIAMS_STEPHAN_120011076702748",
+   "name": "Stephan Lamont Williams",
+   "age": "54",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1795997084,
+   "photo": "photos/RC_WILLIAMS_STEPHAN_120011076702748.jpg"
+  },
   {
    "key": "MKE_CARMICHAEL_CHRISTOPHER_527558",
    "name": "Christopher James Carmichael",
    "age": "30",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 1,
    "ts": 1795994855,
    "photo": null
   },
@@ -551,7 +606,7 @@
    "charge": "Charges Pending",
    "more": 7,
    "ts": 1795994853,
-   "photo": null
+   "photo": "photos/MKE_HRONEK_JACOB_648565.jpg"
   },
   {
    "key": "VANG_CHRISTOPHER_2026-11-29",
@@ -2924,8 +2979,8 @@
    "age": "21",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 5,
+   "charge": "Habitual Criminality",
+   "more": 8,
    "ts": 1795825705,
    "photo": "photos/MKE_VIVERETTE_CURTIS_631783.jpg"
   },
@@ -3755,50 +3810,6 @@
    "photo": "photos/MKE_WILLIAMS_ODELL_245634.jpg"
   },
   {
-   "key": "MKE_LEE_KEVIN_389564",
-   "name": "Kevin L Lee",
-   "age": "37",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1795757250,
-   "photo": "photos/MKE_LEE_KEVIN_389564.jpg"
-  },
-  {
-   "key": "DOU_KASENO_LEO_2026-11-26",
-   "name": "Leo G Kaseno",
-   "age": "46",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Bail Jumping",
-   "more": 0,
-   "ts": 1795756585,
-   "photo": "photos/DOU_KASENO_LEO_2026-11-26.jpg"
-  },
-  {
-   "key": "FDL_BALDERAS_MARTINA_2026-11-26",
-   "name": "Martina Marie Balderas",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1795756561,
-   "photo": "photos/FDL_BALDERAS_MARTINA_2026-11-26.jpg"
-  },
-  {
-   "key": "MKE_WALLS_AMAREON_621904",
-   "name": "Amareon Terrell Walls",
-   "age": "23",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1795755449,
-   "photo": "photos/MKE_WALLS_AMAREON_621904.jpg"
-  },
-  {
    "key": "RC_PRICE_SHANTELL_120011076641650",
    "name": "Shantell Vondae Price",
    "age": "40",
@@ -3808,39 +3819,6 @@
    "more": 0,
    "ts": 1795754896,
    "photo": "photos/RC_PRICE_SHANTELL_120011076641650.jpg"
-  },
-  {
-   "key": "DOU_MURPHY_MICHAEL_2026-11-26",
-   "name": "Michael J Murphy",
-   "age": "61",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "OWI Alcohol or Drugs",
-   "more": 0,
-   "ts": 1795753291,
-   "photo": "photos/DOU_MURPHY_MICHAEL_2026-11-26.jpg"
-  },
-  {
-   "key": "RC_MOORE_DEMARKUS_120011076640708",
-   "name": "Demarkus Daniel Moore",
-   "age": "35",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1795751322,
-   "photo": "photos/RC_MOORE_DEMARKUS_120011076640708.jpg"
-  },
-  {
-   "key": "RC_ELAYAN_MAHMOUD_120011076640761",
-   "name": "Mahmoud T Elayan",
-   "age": "32",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Possession Of Cocaine",
-   "more": 2,
-   "ts": 1795751317,
-   "photo": null
   },
   {
    "key": "SNYDER_JOSHUA_2026-11-26",
@@ -3876,17 +3854,6 @@
    "photo": "photos/OLSEN_ANDREW_2026-11-26.jpg"
   },
   {
-   "key": "RC_PHILLIPS_PASHAWN_120011076639406",
-   "name": "Pashawn U Phillips",
-   "age": "19",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Substantial Battery",
-   "more": 3,
-   "ts": 1795747696,
-   "photo": null
-  },
-  {
    "key": "RC_PHILLIPS_TARRIAH_120011076639449",
    "name": "Tarriah Artamiece Phillips",
    "age": "18",
@@ -3907,28 +3874,6 @@
    "more": 8,
    "ts": 1795746455,
    "photo": "photos/MKE_EDWARDS_OLIVER_2018642.jpg"
-  },
-  {
-   "key": "DOU_CROWE_WENDELL_2026-11-26",
-   "name": "Wendell J Crowe",
-   "age": "60",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Bail Jumping",
-   "more": 0,
-   "ts": 1795745774,
-   "photo": "photos/DOU_CROWE_WENDELL_2026-11-26.jpg"
-  },
-  {
-   "key": "FDL_FRANK_SHALYNN_2026-11-26",
-   "name": "Shalynn Marie Frank",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Disorderly Conduct",
-   "more": 2,
-   "ts": 1795745771,
-   "photo": null
   },
   {
    "key": "MAR_STREGE_TIMOTHY_2026-11-26_17159001",
@@ -3964,28 +3909,6 @@
    "photo": "photos/MAR_STREGE_TIMOTHY_2026-11-26.jpg"
   },
   {
-   "key": "MKE_SMITH_JACQUES_635750",
-   "name": "Jacques Lamar Smith",
-   "age": "23",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1795739259,
-   "photo": "photos/MKE_SMITH_JACQUES_635750.jpg"
-  },
-  {
-   "key": "MKE_PARKER_APRIL_644525",
-   "name": "April Parker",
-   "age": "20",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1795739256,
-   "photo": "photos/MKE_PARKER_APRIL_644525.jpg"
-  },
-  {
    "key": "MKE_LANE_TYSON_645915",
    "name": "Tyson Edward Lane",
    "age": "28",
@@ -3995,17 +3918,6 @@
    "more": 8,
    "ts": 1795739255,
    "photo": "photos/MKE_LANE_TYSON_645915.jpg"
-  },
-  {
-   "key": "MKE_POWELL_FORLANDO_648518",
-   "name": "Forlando Ernest Powell",
-   "age": "32",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1795739253,
-   "photo": "photos/MKE_POWELL_FORLANDO_648518.jpg"
   },
   {
    "key": "RC_ROUSE_DWIGHT_120011076637125",
