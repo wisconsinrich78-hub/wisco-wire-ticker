@@ -1,6 +1,50 @@
 {
- "updated": "2026-11-30T01:03:44+00:00",
+ "updated": "2026-11-30T01:38:46+00:00",
  "items": [
+  {
+   "key": "MAR_MENDOZARODRIQUEZ_ROBERTO_2026-11-29",
+   "name": "Roberto Rodriquez Mendoza Rodriquez",
+   "age": "44",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Failure to Appear Warrant - Misdemeanor",
+   "more": 0,
+   "ts": 1796001561,
+   "photo": null
+  },
+  {
+   "key": "FDL_WILLIAMS_SAMUEL_2026-11-29",
+   "name": "Samuel Richard Williams",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Warrant",
+   "more": 0,
+   "ts": 1796001400,
+   "photo": null
+  },
+  {
+   "key": "KEN_BRANTLEY_DWAYNE_2026-00006558",
+   "name": "Dwayne Kevon Brantley",
+   "age": "34",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Possession of Marijuana (THC) 2nd+",
+   "more": 0,
+   "ts": 1796001132,
+   "photo": "photos/KEN_BRANTLEY_DWAYNE_2026-00006558.jpg"
+  },
+  {
+   "key": "RC_KRATOCHVILL_MICHAEL_120011076704769",
+   "name": "Michael John Kratochvill",
+   "age": "43",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796000673,
+   "photo": "photos/RC_KRATOCHVILL_MICHAEL_120011076704769.jpg"
+  },
   {
    "key": "MKE_GREEN_TAMARA_636593",
    "name": "Tamara K Green",
@@ -29,10 +73,10 @@
    "age": "24",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Disorderly Conduct",
+   "more": 2,
    "ts": 1795997446,
-   "photo": null
+   "photo": "photos/KEN_GEORGE_SHEMIAH_2026-00006556.jpg"
   },
   {
    "key": "KEN_DWAYNE_BRANTLEY_2026-00006557",
@@ -51,7 +95,7 @@
    "age": "54",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
    "more": 0,
    "ts": 1795997084,
    "photo": "photos/RC_WILLIAMS_STEPHAN_120011076702748.jpg"
@@ -209,28 +253,6 @@
    "more": 1,
    "ts": 1795978655,
    "photo": "photos/MKE_GAMBOAQUEVEDO_YOHANA_648562.jpg"
-  },
-  {
-   "key": "MKE_HAMELIN_ADRIAN_362227",
-   "name": "Adrian T Hamelin",
-   "age": "51",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1795976859,
-   "photo": "photos/MKE_HAMELIN_ADRIAN_362227.jpg"
-  },
-  {
-   "key": "MKE_LOTTS_LYDIA_648560",
-   "name": "Lydia Skylar Lotts",
-   "age": "41",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1795976857,
-   "photo": "photos/MKE_LOTTS_LYDIA_648560.jpg"
   },
   {
    "key": "FDL_MCCLOUDHUTCHINSON_JUSTICE_2026-11-29",
@@ -506,31 +528,53 @@
    "more": 0,
    "ts": 1795907778,
    "photo": "photos/FDL_HOLMBERG_SARAH_2026-11-28.jpg"
-  },
-  {
-   "key": "HENDERSON_JESSE_2026-11-28",
-   "name": "Jesse A Henderson",
-   "age": "62",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1795904607,
-   "photo": null
-  },
-  {
-   "key": "MAR_DAVIDSONYOUNG_JOSEPH_2026-11-28_305117",
-   "name": "Joseph Allen Davidson-Young",
-   "age": "25",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1795904379,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MAR_MENDOZARODRIQUEZ_ROBERTO_2026-11-29",
+   "name": "Roberto Rodriquez Mendoza Rodriquez",
+   "age": "44",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Failure to Appear Warrant - Misdemeanor",
+   "more": 0,
+   "ts": 1796001561,
+   "photo": null
+  },
+  {
+   "key": "FDL_WILLIAMS_SAMUEL_2026-11-29",
+   "name": "Samuel Richard Williams",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Warrant",
+   "more": 0,
+   "ts": 1796001400,
+   "photo": null
+  },
+  {
+   "key": "KEN_BRANTLEY_DWAYNE_2026-00006558",
+   "name": "Dwayne Kevon Brantley",
+   "age": "34",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Possession of Marijuana (THC) 2nd+",
+   "more": 0,
+   "ts": 1796001132,
+   "photo": "photos/KEN_BRANTLEY_DWAYNE_2026-00006558.jpg"
+  },
+  {
+   "key": "RC_KRATOCHVILL_MICHAEL_120011076704769",
+   "name": "Michael John Kratochvill",
+   "age": "43",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796000673,
+   "photo": "photos/RC_KRATOCHVILL_MICHAEL_120011076704769.jpg"
+  },
   {
    "key": "MKE_GREEN_TAMARA_636593",
    "name": "Tamara K Green",
@@ -559,10 +603,10 @@
    "age": "24",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Disorderly Conduct",
+   "more": 2,
    "ts": 1795997446,
-   "photo": null
+   "photo": "photos/KEN_GEORGE_SHEMIAH_2026-00006556.jpg"
   },
   {
    "key": "KEN_DWAYNE_BRANTLEY_2026-00006557",
@@ -581,7 +625,7 @@
    "age": "54",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
    "more": 0,
    "ts": 1795997084,
    "photo": "photos/RC_WILLIAMS_STEPHAN_120011076702748.jpg"
