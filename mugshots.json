@@ -1,6 +1,61 @@
 {
- "updated": "2026-11-30T21:38:44+00:00",
+ "updated": "2026-11-30T22:38:47+00:00",
  "items": [
+  {
+   "key": "FDL_GRAINER_JAMES_2026-11-30",
+   "name": "James Joseph Grainer",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796076974,
+   "photo": "photos/FDL_GRAINER_JAMES_2026-11-30.jpg"
+  },
+  {
+   "key": "FDL_DIENER_JIMMIE_2026-11-30",
+   "name": "Jimmie Lee Diener",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "TRANSPORT - WARRANT (x0)",
+   "more": 0,
+   "ts": 1796076968,
+   "photo": "photos/FDL_DIENER_JIMMIE_2026-11-30.jpg"
+  },
+  {
+   "key": "HENRY_KAHLA_2026-11-30",
+   "name": "Kahla A Henry",
+   "age": "40",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1796076233,
+   "photo": null
+  },
+  {
+   "key": "MKE_LEWIS_ROBERT_394794",
+   "name": "Robert Lee Lewis",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
+   "more": 3,
+   "ts": 1796075865,
+   "photo": null
+  },
+  {
+   "key": "MKE_SWIFTJOHNSON_SHACARRIA_644855",
+   "name": "Shacarria D Swift-Johnson",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796075863,
+   "photo": null
+  },
   {
    "key": "BINGHAM_DYLAN_2026-11-30",
    "name": "Dylan J Bingham",
@@ -62,8 +117,8 @@
    "age": "19",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Adjudicated Delinquent for a Felony in Possession of a Firearm",
+   "more": 1,
    "ts": 1796072685,
    "photo": "photos/RC_ROGERS_JADEN_120011076734571.jpg"
   },
@@ -84,8 +139,8 @@
    "age": "33",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Resisting or Obstructing an Officer",
+   "more": 9,
    "ts": 1796072679,
    "photo": "photos/RC_MELVILLE_COLLIN_120011076734786.jpg"
   },
@@ -120,7 +175,7 @@
    "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
    "more": 5,
    "ts": 1796070457,
-   "photo": null
+   "photo": "photos/MKE_COHILL_DARMEQUAYE_505809.jpg"
   },
   {
    "key": "MKE_STEPHENS_JERMAINE_614828",
@@ -131,7 +186,7 @@
    "charge": "Habitual Criminality",
    "more": 3,
    "ts": 1796070455,
-   "photo": null
+   "photo": "photos/MKE_STEPHENS_JERMAINE_614828.jpg"
   },
   {
    "key": "FDL_FURNAS_DAVID_2026-11-30",
@@ -186,7 +241,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796068660,
-   "photo": null
+   "photo": "photos/MKE_HERRERAOSEGUEDA_LESTER_638486.jpg"
   },
   {
    "key": "KEN_ROBERTS_MATTHEW_2026-00006566",
@@ -242,28 +297,6 @@
    "more": 0,
    "ts": 1796066197,
    "photo": "photos/FDL_TURNER_GRAHAM_2026-11-30.jpg"
-  },
-  {
-   "key": "MKE_BASS_ANTHONY_294988",
-   "name": "Anthony Oneal Bass",
-   "age": "44",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1796065073,
-   "photo": null
-  },
-  {
-   "key": "MKE_MANUEL_SHELBY_328265",
-   "name": "Shelby Lorenzo Manuel",
-   "age": "66",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796065070,
-   "photo": null
   },
   {
    "key": "MAR_CALHOUN_JOSHEBA_2026-11-30_2611207",
@@ -495,42 +528,64 @@
    "more": 0,
    "ts": 1796001561,
    "photo": null
-  },
-  {
-   "key": "FDL_WILLIAMS_SAMUEL_2026-11-29",
-   "name": "Samuel Richard Williams",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Transport - Warrant",
-   "more": 0,
-   "ts": 1796001400,
-   "photo": null
-  },
-  {
-   "key": "FDL_PENNINGTON_CHRISTOPHER_2026-11-29",
-   "name": "Christopher Lee Pennington",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Transport - Warrant",
-   "more": 0,
-   "ts": 1795997792,
-   "photo": "photos/FDL_PENNINGTON_CHRISTOPHER_2026-11-29.jpg"
-  },
-  {
-   "key": "VANG_CHRISTOPHER_2026-11-29",
-   "name": "Christopher Vang",
-   "age": "28",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 0,
-   "ts": 1795993433,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "FDL_GRAINER_JAMES_2026-11-30",
+   "name": "James Joseph Grainer",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796076974,
+   "photo": "photos/FDL_GRAINER_JAMES_2026-11-30.jpg"
+  },
+  {
+   "key": "FDL_DIENER_JIMMIE_2026-11-30",
+   "name": "Jimmie Lee Diener",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "TRANSPORT - WARRANT (x0)",
+   "more": 0,
+   "ts": 1796076968,
+   "photo": "photos/FDL_DIENER_JIMMIE_2026-11-30.jpg"
+  },
+  {
+   "key": "HENRY_KAHLA_2026-11-30",
+   "name": "Kahla A Henry",
+   "age": "40",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1796076233,
+   "photo": null
+  },
+  {
+   "key": "MKE_LEWIS_ROBERT_394794",
+   "name": "Robert Lee Lewis",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
+   "more": 3,
+   "ts": 1796075865,
+   "photo": null
+  },
+  {
+   "key": "MKE_SWIFTJOHNSON_SHACARRIA_644855",
+   "name": "Shacarria D Swift-Johnson",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796075863,
+   "photo": null
+  },
   {
    "key": "BINGHAM_DYLAN_2026-11-30",
    "name": "Dylan J Bingham",
@@ -592,8 +647,8 @@
    "age": "19",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Adjudicated Delinquent for a Felony in Possession of a Firearm",
+   "more": 1,
    "ts": 1796072685,
    "photo": "photos/RC_ROGERS_JADEN_120011076734571.jpg"
   },
@@ -614,8 +669,8 @@
    "age": "33",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Resisting or Obstructing an Officer",
+   "more": 9,
    "ts": 1796072679,
    "photo": "photos/RC_MELVILLE_COLLIN_120011076734786.jpg"
   },
@@ -650,7 +705,7 @@
    "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
    "more": 5,
    "ts": 1796070457,
-   "photo": null
+   "photo": "photos/MKE_COHILL_DARMEQUAYE_505809.jpg"
   },
   {
    "key": "MKE_STEPHENS_JERMAINE_614828",
@@ -661,7 +716,7 @@
    "charge": "Habitual Criminality",
    "more": 3,
    "ts": 1796070455,
-   "photo": null
+   "photo": "photos/MKE_STEPHENS_JERMAINE_614828.jpg"
   },
   {
    "key": "FDL_FURNAS_DAVID_2026-11-30",
@@ -716,7 +771,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796068660,
-   "photo": null
+   "photo": "photos/MKE_HERRERAOSEGUEDA_LESTER_638486.jpg"
   },
   {
    "key": "KEN_ROBERTS_MATTHEW_2026-00006566",
@@ -823,7 +878,7 @@
    "age": "56",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Criminal Damage to Property",
+   "charge": "Disorderly Conduct",
    "more": 3,
    "ts": 1796065065,
    "photo": null
@@ -2495,8 +2550,8 @@
    "age": "29",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
+   "charge": "Battery",
+   "more": 8,
    "ts": 1795946258,
    "photo": "photos/MKE_SANTOSMARTINEZ_WILSON_645138.jpg"
   },
@@ -4305,50 +4360,6 @@
    "photo": "photos/RC_PATTERSON_TYRONE_120011076657221.jpg"
   },
   {
-   "key": "MKE_WARD_KAMARI_518674",
-   "name": "Kamari Montel Ward",
-   "age": "30",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Party to a Crime",
-   "more": 6,
-   "ts": 1795816714,
-   "photo": "photos/MKE_WARD_KAMARI_518674.jpg"
-  },
-  {
-   "key": "MKE_SEABERRY_EDDIE_613730",
-   "name": "Eddie Seaberry",
-   "age": "27",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1795816710,
-   "photo": "photos/MKE_SEABERRY_EDDIE_613730.jpg"
-  },
-  {
-   "key": "MKE_NEWMAN_KENNETH_623980",
-   "name": "Kenneth Wayne Newman",
-   "age": "34",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1795816702,
-   "photo": "photos/MKE_NEWMAN_KENNETH_623980.jpg"
-  },
-  {
-   "key": "MKE_WALL_PAIGE_631955",
-   "name": "Paige A Wall",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1795816698,
-   "photo": "photos/MKE_WALL_PAIGE_631955.jpg"
-  },
-  {
    "key": "KEN_SOBIN_ERIC_2026-00006523",
    "name": "Eric Richard Sobin",
    "age": "42",
@@ -4369,17 +4380,6 @@
    "more": 2,
    "ts": 1795816424,
    "photo": "photos/MAR_VAUGHN_DEVLIN_2026-11-27_17083601.jpg"
-  },
-  {
-   "key": "RC_JENNINGS_JAVON_120011076656543",
-   "name": "Javon Jennings",
-   "age": "29",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1795816171,
-   "photo": "photos/RC_JENNINGS_JAVON_120011076656543.jpg"
   },
   {
    "key": "HEMKER_JESSICA_2026-11-27",
