@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-01T04:38:46+00:00",
+ "updated": "2026-12-01T05:38:46+00:00",
  "items": [
+  {
+   "key": "MKE_OSUAGWU_DONALD_631040",
+   "name": "Donald Udochukwu Osuagwu",
+   "age": "34",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796102856,
+   "photo": null
+  },
+  {
+   "key": "MKE_EDWARDS_REMINGTON_648578",
+   "name": "Remington W Edwards",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796102855,
+   "photo": null
+  },
+  {
+   "key": "MAR_ADAMS_OLUFEMI_2026-11-30",
+   "name": "Olufemi Afeshait Adams",
+   "age": "29",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Forgery",
+   "more": 1,
+   "ts": 1796102425,
+   "photo": null
+  },
+  {
+   "key": "MAR_ABUHAMDA_MOHAMMED_2026-11-30_17176001",
+   "name": "Mohammed Abuhamda",
+   "age": "26",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Forgery",
+   "more": 3,
+   "ts": 1796102391,
+   "photo": "photos/MAR_ABUHAMDA_MOHAMMED_2026-11-30_17176001.jpg"
+  },
+  {
+   "key": "MAR_SANTIAGO_NICOLE_2026-11-30",
+   "name": "Nicole Lynn Santiago",
+   "age": "41",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possession of Cocaine/Coca - 1st",
+   "more": 2,
+   "ts": 1796102357,
+   "photo": null
+  },
+  {
+   "key": "RC_WEDDLE_DONNELL_120011076749835",
+   "name": "Donnell Weddle",
+   "age": "39",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796101477,
+   "photo": "photos/RC_WEDDLE_DONNELL_120011076749835.jpg"
+  },
   {
    "key": "MAR_SZAFRANEK_MICHAEL_2026-11-30_16261502",
    "name": "Michael Lawrence Szafranek",
@@ -62,7 +128,7 @@
    "age": "28",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Operating While Suspended",
    "more": 0,
    "ts": 1796097456,
    "photo": null
@@ -175,39 +241,6 @@
    "charge": "Domestic Abuse Repeater - Dom Abuse Surcharge/10 Years",
    "more": 5,
    "ts": 1796088944,
-   "photo": null
-  },
-  {
-   "key": "MKE_JONES_KIARA_613214",
-   "name": "Kiara Arriana Jones",
-   "age": "32",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Battery",
-   "more": 2,
-   "ts": 1796088942,
-   "photo": null
-  },
-  {
-   "key": "MKE_TAYLOR_ASHLEY_640080",
-   "name": "Ashley Germaine Taylor",
-   "age": "37",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Reckless Driving-Endanger Safety (2nd+)",
-   "more": 1,
-   "ts": 1796088940,
-   "photo": "photos/MKE_TAYLOR_ASHLEY_640080.jpg"
-  },
-  {
-   "key": "MKE_BOLTON_OCTAVIOUS_648577",
-   "name": "Octavious Demonte Bolton",
-   "age": "34",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796088939,
    "photo": null
   },
   {
@@ -475,28 +508,6 @@
    "photo": "photos/MAR_NGUYEN_UYEN_2026-11-29.jpg"
   },
   {
-   "key": "MAR_GONZALEZSANCHEZ_ROSSMERY_2026-11-29_14880701",
-   "name": "Rossmery J Gonzalez Sanchez",
-   "age": "27",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Criminal Damage to Property",
-   "more": 2,
-   "ts": 1796055595,
-   "photo": "photos/MAR_GONZALEZSANCHEZ_ROSSMERY_2026-11-29_14880701.jpg"
-  },
-  {
-   "key": "MAR_WELKE_ALEX_2026-11-30",
-   "name": "Alex Michael Welke",
-   "age": "32",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Writ Ad Prosequendum",
-   "more": 0,
-   "ts": 1796055559,
-   "photo": "photos/MAR_WELKE_ALEX_2026-11-30.jpg"
-  },
-  {
    "key": "FDL_PATTERSON_MICHAEL_2026-11-30",
    "name": "Michael Lee Patterson",
    "age": "",
@@ -517,20 +528,75 @@
    "more": 0,
    "ts": 1796054656,
    "photo": "photos/TREM_MENDOZA_WILLIAM_6073.jpg"
-  },
-  {
-   "key": "TREM_WHITEEAGLE_VERN_6224",
-   "name": "Vern Elliot Whiteeagle",
-   "age": "50",
-   "county": "Trempealeau County",
-   "region": "southwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1796054654,
-   "photo": "photos/TREM_WHITEEAGLE_VERN_6224.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_OSUAGWU_DONALD_631040",
+   "name": "Donald Udochukwu Osuagwu",
+   "age": "34",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796102856,
+   "photo": null
+  },
+  {
+   "key": "MKE_EDWARDS_REMINGTON_648578",
+   "name": "Remington W Edwards",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796102855,
+   "photo": null
+  },
+  {
+   "key": "MAR_ADAMS_OLUFEMI_2026-11-30",
+   "name": "Olufemi Afeshait Adams",
+   "age": "29",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Forgery",
+   "more": 1,
+   "ts": 1796102425,
+   "photo": null
+  },
+  {
+   "key": "MAR_ABUHAMDA_MOHAMMED_2026-11-30_17176001",
+   "name": "Mohammed Abuhamda",
+   "age": "26",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Forgery",
+   "more": 3,
+   "ts": 1796102391,
+   "photo": "photos/MAR_ABUHAMDA_MOHAMMED_2026-11-30_17176001.jpg"
+  },
+  {
+   "key": "MAR_SANTIAGO_NICOLE_2026-11-30",
+   "name": "Nicole Lynn Santiago",
+   "age": "41",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possession of Cocaine/Coca - 1st",
+   "more": 2,
+   "ts": 1796102357,
+   "photo": null
+  },
+  {
+   "key": "RC_WEDDLE_DONNELL_120011076749835",
+   "name": "Donnell Weddle",
+   "age": "39",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796101477,
+   "photo": "photos/RC_WEDDLE_DONNELL_120011076749835.jpg"
+  },
   {
    "key": "MAR_SZAFRANEK_MICHAEL_2026-11-30_16261502",
    "name": "Michael Lawrence Szafranek",
@@ -592,7 +658,7 @@
    "age": "28",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Operating While Suspended",
    "more": 0,
    "ts": 1796097456,
    "photo": null
@@ -713,7 +779,7 @@
    "age": "32",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Battery",
+   "charge": "Disorderly Conduct",
    "more": 2,
    "ts": 1796088942,
    "photo": null
@@ -848,7 +914,7 @@
    "charge": "1st Degree Reckless Injury",
    "more": 0,
    "ts": 1796086662,
-   "photo": null
+   "photo": "photos/MKE_SCOTT_RASHAD_644209.jpg"
   },
   {
    "key": "MKE_GILLIAM_LASHAUNDA_648574",
