@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-01T03:38:47+00:00",
+ "updated": "2026-12-01T04:38:46+00:00",
  "items": [
+  {
+   "key": "MAR_SZAFRANEK_MICHAEL_2026-11-30_16261502",
+   "name": "Michael Lawrence Szafranek",
+   "age": "45",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796098786,
+   "photo": "photos/MAR_SZAFRANEK_MICHAEL_2026-11-30_16261502.jpg"
+  },
+  {
+   "key": "MAR_RUTZEN_DYLAN_2026-11-30",
+   "name": "Dylan R Rutzen",
+   "age": "26",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1796098753,
+   "photo": "photos/MAR_RUTZEN_DYLAN_2026-11-30.jpg"
+  },
+  {
+   "key": "RC_CANTWELL_JANEL_120011076748431",
+   "name": "Janel Cantwell",
+   "age": "59",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796097880,
+   "photo": null
+  },
+  {
+   "key": "RC_CANTWELL_JANEL_120011076748510",
+   "name": "Janel Marie Cantwell",
+   "age": "59",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796097878,
+   "photo": "photos/RC_CANTWELL_JANEL_120011076748510.jpg"
+  },
+  {
+   "key": "MKE_DUNBAR_ARIEN_387711",
+   "name": "Arien J Dunbar",
+   "age": "38",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796097458,
+   "photo": null
+  },
+  {
+   "key": "MKE_ADAME_RICKY_613016",
+   "name": "Ricky Adame",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796097456,
+   "photo": null
+  },
   {
    "key": "MKE_MARKS_ELLIOT_641707",
    "name": "Elliot Robert Marks",
@@ -18,8 +84,8 @@
    "age": "38",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 1,
    "ts": 1796094733,
    "photo": "photos/KEN_BURNETTE_CHAMPAYN_2026-00006574.jpg"
   },
@@ -65,7 +131,7 @@
    "charge": "Fraud Against a Financial Institution (<$500)",
    "more": 2,
    "ts": 1796092059,
-   "photo": null
+   "photo": "photos/MKE_JOSEPH_MICHAEL_645942.jpg"
   },
   {
    "key": "FDL_SANCHEZ_ASURI_2026-11-30",
@@ -95,8 +161,8 @@
    "age": "41",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Retail Theft - Intentionally Take - (>$500-$5,000)",
+   "more": 2,
    "ts": 1796090681,
    "photo": "photos/RC_KUNASCHK_AMY_120011076745969.jpg"
   },
@@ -117,7 +183,7 @@
    "age": "32",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Disorderly Conduct",
+   "charge": "Battery",
    "more": 2,
    "ts": 1796088942,
    "photo": null
@@ -154,50 +220,6 @@
    "more": 0,
    "ts": 1796087783,
    "photo": "photos/FDL_KREBSBACH_CLINT_2026-11-30.jpg"
-  },
-  {
-   "key": "KEN_MCCRAY_KENYON_2026-00006570",
-   "name": "KENYON SHAWNTRELL Junior MCCRAY",
-   "age": "21",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Manufacture/Deliver THC <200 Grams or Less Than 4 Plants",
-   "more": 0,
-   "ts": 1796087555,
-   "photo": null
-  },
-  {
-   "key": "KEN_HAMP_NOAH_2026-00006569",
-   "name": "Noah Kei Hamp",
-   "age": "22",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Manufacture/Deliver THC <200 Grams or Less Than 4 Plants",
-   "more": 0,
-   "ts": 1796087517,
-   "photo": "photos/KEN_HAMP_NOAH_2026-00006569.jpg"
-  },
-  {
-   "key": "KEN_EHLERT_AARON_2026-00006571",
-   "name": "Aaron Lee Ehlert",
-   "age": "37",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1796087446,
-   "photo": "photos/KEN_EHLERT_AARON_2026-00006571.jpg"
-  },
-  {
-   "key": "RC_MATTISON_DALE_120011076742985",
-   "name": "Dale Mattison",
-   "age": "52",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Possession Of Cocaine",
-   "more": 1,
-   "ts": 1796087083,
-   "photo": "photos/RC_MATTISON_DALE_120011076742985.jpg"
   },
   {
    "key": "FEYEN_ADAM_2026-11-30",
@@ -506,31 +528,75 @@
    "more": 0,
    "ts": 1796054654,
    "photo": "photos/TREM_WHITEEAGLE_VERN_6224.jpg"
-  },
-  {
-   "key": "TREM_LEE_JERMAINE_6225",
-   "name": "Jermaine Lasha Lee",
-   "age": "49",
-   "county": "Trempealeau County",
-   "region": "southwest",
-   "charge": "Possession of a Firearm by a Felon",
-   "more": 1,
-   "ts": 1796054652,
-   "photo": "photos/TREM_LEE_JERMAINE_6225.jpg"
-  },
-  {
-   "key": "DOU_CAMPBELL_ROCKMOND_2026-11-30",
-   "name": "Rockmond A Campbell",
-   "age": "25",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Assault No Weapon, Agg Injury",
-   "more": 1,
-   "ts": 1796026608,
-   "photo": "photos/DOU_CAMPBELL_ROCKMOND_2026-11-30.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAR_SZAFRANEK_MICHAEL_2026-11-30_16261502",
+   "name": "Michael Lawrence Szafranek",
+   "age": "45",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796098786,
+   "photo": "photos/MAR_SZAFRANEK_MICHAEL_2026-11-30_16261502.jpg"
+  },
+  {
+   "key": "MAR_RUTZEN_DYLAN_2026-11-30",
+   "name": "Dylan R Rutzen",
+   "age": "26",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1796098753,
+   "photo": "photos/MAR_RUTZEN_DYLAN_2026-11-30.jpg"
+  },
+  {
+   "key": "RC_CANTWELL_JANEL_120011076748431",
+   "name": "Janel Cantwell",
+   "age": "59",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796097880,
+   "photo": null
+  },
+  {
+   "key": "RC_CANTWELL_JANEL_120011076748510",
+   "name": "Janel Marie Cantwell",
+   "age": "59",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796097878,
+   "photo": "photos/RC_CANTWELL_JANEL_120011076748510.jpg"
+  },
+  {
+   "key": "MKE_DUNBAR_ARIEN_387711",
+   "name": "Arien J Dunbar",
+   "age": "38",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796097458,
+   "photo": null
+  },
+  {
+   "key": "MKE_ADAME_RICKY_613016",
+   "name": "Ricky Adame",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796097456,
+   "photo": null
+  },
   {
    "key": "MKE_MARKS_ELLIOT_641707",
    "name": "Elliot Robert Marks",
@@ -548,8 +614,8 @@
    "age": "38",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 1,
    "ts": 1796094733,
    "photo": "photos/KEN_BURNETTE_CHAMPAYN_2026-00006574.jpg"
   },
@@ -595,7 +661,7 @@
    "charge": "Fraud Against a Financial Institution (<$500)",
    "more": 2,
    "ts": 1796092059,
-   "photo": null
+   "photo": "photos/MKE_JOSEPH_MICHAEL_645942.jpg"
   },
   {
    "key": "FDL_SANCHEZ_ASURI_2026-11-30",
@@ -625,8 +691,8 @@
    "age": "41",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Retail Theft - Intentionally Take - (>$500-$5,000)",
+   "more": 2,
    "ts": 1796090681,
    "photo": "photos/RC_KUNASCHK_AMY_120011076745969.jpg"
   },
@@ -647,7 +713,7 @@
    "age": "32",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Disorderly Conduct",
+   "charge": "Battery",
    "more": 2,
    "ts": 1796088942,
    "photo": null
