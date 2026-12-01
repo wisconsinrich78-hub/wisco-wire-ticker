@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-01T20:38:48+00:00",
+ "updated": "2026-12-01T21:38:46+00:00",
  "items": [
+  {
+   "key": "STENBERG_WADE_2026-12-01",
+   "name": "Wade C Stenberg",
+   "age": "41",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Misdemeanor Retail Theft - Intentionally Take (<=$500)",
+   "more": 0,
+   "ts": 1796160200,
+   "photo": null
+  },
+  {
+   "key": "FDL_MYERS_JOHN_2026-12-01",
+   "name": "John D Myers",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "OWI - 3rd Offense",
+   "more": 2,
+   "ts": 1796159782,
+   "photo": "photos/FDL_MYERS_JOHN_2026-12-01.jpg"
+  },
+  {
+   "key": "RC_ORTIZPINA_BERNALDO_120011076772874",
+   "name": "Bernaldo Ortiz-Pina",
+   "age": "39",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796159078,
+   "photo": null
+  },
+  {
+   "key": "RC_FILIPOVIC_ZIVORAD_120011076772887",
+   "name": "Zivorad Filipovic",
+   "age": "50",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796159076,
+   "photo": "photos/RC_FILIPOVIC_ZIVORAD_120011076772887.jpg"
+  },
+  {
+   "key": "RC_AST_LEANNE_120011076772904",
+   "name": "Leanne M Ast",
+   "age": "46",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796159074,
+   "photo": null
+  },
+  {
+   "key": "KAMPMEIER_DALE_2026-12-01",
+   "name": "Dale W Kampmeier",
+   "age": "42",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796159033,
+   "photo": null
+  },
   {
    "key": "MKE_JONESBYNUM_BROOKLYNN_640014",
    "name": "Brooklynn Renee Jones-Bynum",
@@ -120,7 +186,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796155057,
-   "photo": null
+   "photo": "photos/MKE_LOPEZLOVERA_PEDRO_648587.jpg"
   },
   {
    "key": "MKE_GARCIA_ANTHONY_648588",
@@ -139,7 +205,7 @@
    "age": "23",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Department Of Corrections Hold",
    "more": 0,
    "ts": 1796151887,
    "photo": null
@@ -154,39 +220,6 @@
    "more": 0,
    "ts": 1796151885,
    "photo": "photos/RC_DELACRUZ_JOHNNIE_120011076768003.jpg"
-  },
-  {
-   "key": "RC_TOMPKINS_CORTEZ_120011076768161",
-   "name": "Cortez Tompkins",
-   "age": "42",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796151882,
-   "photo": null
-  },
-  {
-   "key": "RC_MILLS_OCTAVIUS_120011076768270",
-   "name": "Octavius J Mills",
-   "age": "31",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Department Of Corrections Hold",
-   "more": 0,
-   "ts": 1796151880,
-   "photo": null
-  },
-  {
-   "key": "RC_MINERPINKSTON_DEMIKO_120011076768378",
-   "name": "Demiko M Miner-Pinkston",
-   "age": "28",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Department Of Corrections Hold",
-   "more": 0,
-   "ts": 1796151878,
-   "photo": null
   },
   {
    "key": "KELLY_BROOKLYN_2026-12-01",
@@ -495,42 +528,75 @@
    "more": 0,
    "ts": 1796087038,
    "photo": null
-  },
-  {
-   "key": "MAR_ADAMS_KAVISA_2026-11-30",
-   "name": "Kavisa Adams",
-   "age": "37",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Forgery",
-   "more": 1,
-   "ts": 1796080913,
-   "photo": null
-  },
-  {
-   "key": "FDL_RUFF_MARK_2026-11-30",
-   "name": "Mark Andrew Ruff",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Transport - Warrant",
-   "more": 0,
-   "ts": 1796080591,
-   "photo": "photos/FDL_RUFF_MARK_2026-11-30.jpg"
-  },
-  {
-   "key": "FDL_GRAINER_JAMES_2026-11-30",
-   "name": "James Joseph Grainer",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796076974,
-   "photo": "photos/FDL_GRAINER_JAMES_2026-11-30.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "STENBERG_WADE_2026-12-01",
+   "name": "Wade C Stenberg",
+   "age": "41",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Misdemeanor Retail Theft - Intentionally Take (<=$500)",
+   "more": 0,
+   "ts": 1796160200,
+   "photo": null
+  },
+  {
+   "key": "FDL_MYERS_JOHN_2026-12-01",
+   "name": "John D Myers",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "OWI - 3rd Offense",
+   "more": 2,
+   "ts": 1796159782,
+   "photo": "photos/FDL_MYERS_JOHN_2026-12-01.jpg"
+  },
+  {
+   "key": "RC_ORTIZPINA_BERNALDO_120011076772874",
+   "name": "Bernaldo Ortiz-Pina",
+   "age": "39",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796159078,
+   "photo": null
+  },
+  {
+   "key": "RC_FILIPOVIC_ZIVORAD_120011076772887",
+   "name": "Zivorad Filipovic",
+   "age": "50",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796159076,
+   "photo": "photos/RC_FILIPOVIC_ZIVORAD_120011076772887.jpg"
+  },
+  {
+   "key": "RC_AST_LEANNE_120011076772904",
+   "name": "Leanne M Ast",
+   "age": "46",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796159074,
+   "photo": null
+  },
+  {
+   "key": "KAMPMEIER_DALE_2026-12-01",
+   "name": "Dale W Kampmeier",
+   "age": "42",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796159033,
+   "photo": null
+  },
   {
    "key": "MKE_JONESBYNUM_BROOKLYNN_640014",
    "name": "Brooklynn Renee Jones-Bynum",
@@ -650,7 +716,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796155057,
-   "photo": null
+   "photo": "photos/MKE_LOPEZLOVERA_PEDRO_648587.jpg"
   },
   {
    "key": "MKE_GARCIA_ANTHONY_648588",
@@ -669,7 +735,7 @@
    "age": "23",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Department Of Corrections Hold",
    "more": 0,
    "ts": 1796151887,
    "photo": null
@@ -691,7 +757,7 @@
    "age": "42",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Department Of Corrections Hold",
    "more": 0,
    "ts": 1796151882,
    "photo": null
@@ -823,7 +889,7 @@
    "age": "32",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Department Of Corrections Hold",
    "more": 0,
    "ts": 1796148285,
    "photo": null
