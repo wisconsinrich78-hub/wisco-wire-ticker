@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-01T16:38:45+00:00",
+ "updated": "2026-12-01T17:38:47+00:00",
  "items": [
+  {
+   "key": "MKE_JEFFERSON_KEYANA_501080",
+   "name": "Keyana Lakeisha Jefferson",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796146063,
+   "photo": null
+  },
+  {
+   "key": "MKE_GREEN_JAMARION_633891",
+   "name": "Jamarion Sincere Green",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796146060,
+   "photo": null
+  },
+  {
+   "key": "MKE_DOUGLAS_JALEEL_639684",
+   "name": "Jaleel M Douglas",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796146058,
+   "photo": null
+  },
+  {
+   "key": "MKE_TAYLOR_AQUAN_648585",
+   "name": "Aquan Dearion Taylor",
+   "age": "17",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1796146055,
+   "photo": null
+  },
+  {
+   "key": "MKE_HAMPTON_MONICA_2044917",
+   "name": "Monica Hampton",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796146053,
+   "photo": null
+  },
+  {
+   "key": "RC_WILLIAMS_BRANDON_120011076763875",
+   "name": "Brandon C Williams",
+   "age": "29",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796144682,
+   "photo": "photos/RC_WILLIAMS_BRANDON_120011076763875.jpg"
+  },
+  {
+   "key": "KELLY_BROOKLYN_2026-12-01",
+   "name": "Brooklyn E Kelly",
+   "age": "17",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Fin.Transaction Card-Fraudulent Use <=$2,500",
+   "more": 0,
+   "ts": 1796144641,
+   "photo": null
+  },
+  {
+   "key": "MKE_LASLIE_ANTHONY_383848",
+   "name": "Anthony C Laslie",
+   "age": "38",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796144262,
+   "photo": null
+  },
   {
    "key": "MKE_RASH_VERNON_152686",
    "name": "Vernon Louis Rash",
@@ -10,7 +98,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1796142478,
-   "photo": null
+   "photo": "photos/MKE_RASH_VERNON_152686.jpg"
   },
   {
    "key": "MKE_FURDEK_DAVID_305964",
@@ -101,50 +189,6 @@
    "photo": "photos/MKE_ROBINSON_PAMELA_648580.jpg"
   },
   {
-   "key": "MKE_CAMPBELL_KENYA_648581",
-   "name": "Kenya Carlton-Lee Campbell",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796142460,
-   "photo": "photos/MKE_CAMPBELL_KENYA_648581.jpg"
-  },
-  {
-   "key": "MKE_WILLIAMS_JADA_648582",
-   "name": "Jada Z Williams",
-   "age": "22",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796142458,
-   "photo": "photos/MKE_WILLIAMS_JADA_648582.jpg"
-  },
-  {
-   "key": "MKE_MARTINSON_JAYMION_648583",
-   "name": "Jaymion Breyshawn Martinson",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796142456,
-   "photo": null
-  },
-  {
-   "key": "MKE_CRUZRIVERA_ERICK_648584",
-   "name": "Erick Cruz Rivera",
-   "age": "42",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "County/Muni. Retail Theft-Intentionally Take",
-   "more": 4,
-   "ts": 1796142454,
-   "photo": null
-  },
-  {
    "key": "FDL_BAUMANN_BRANDON_2026-12-01",
    "name": "Brandon Alex Baumann",
    "age": "",
@@ -154,17 +198,6 @@
    "more": 0,
    "ts": 1796141760,
    "photo": "photos/FDL_BAUMANN_BRANDON_2026-12-01.jpg"
-  },
-  {
-   "key": "RC_EVANGELISTA_JORGE_120011076761394",
-   "name": "Jorge Evangelista",
-   "age": "43",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796141084,
-   "photo": "photos/RC_EVANGELISTA_JORGE_120011076761394.jpg"
   },
   {
    "key": "TREM_SIMPLOT_DAVID_5080",
@@ -299,17 +332,6 @@
    "photo": "photos/MAR_ADAMS_KAVISA_2026-11-30_17176201.jpg"
   },
   {
-   "key": "RC_TOWNES_TIHLER_120011076752240",
-   "name": "Tihler Benjamin Townes",
-   "age": "28",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796112287,
-   "photo": "photos/RC_TOWNES_TIHLER_120011076752240.jpg"
-  },
-  {
    "key": "MAR_GLYNN_ORVIL_2026-11-30_17175901",
    "name": "Orvil Adrian Glynn",
    "age": "33",
@@ -352,17 +374,6 @@
    "more": 1,
    "ts": 1796109408,
    "photo": "photos/FDL_POWERS_WILLIAM_2026-12-01.jpg"
-  },
-  {
-   "key": "KEN_CZUPER_CHRISTINE_2026-00006577",
-   "name": "Christine L Czuper",
-   "age": "57",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Contempt of Court - Disobey Order",
-   "more": 0,
-   "ts": 1796108991,
-   "photo": null
   },
   {
    "key": "MAR_ADAMS_OLUFEMI_2026-11-30_17176101",
@@ -517,20 +528,97 @@
    "more": 0,
    "ts": 1796076968,
    "photo": "photos/FDL_DIENER_JIMMIE_2026-11-30.jpg"
-  },
-  {
-   "key": "HENRY_KAHLA_2026-11-30",
-   "name": "Kahla A Henry",
-   "age": "40",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1796076233,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_JEFFERSON_KEYANA_501080",
+   "name": "Keyana Lakeisha Jefferson",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796146063,
+   "photo": null
+  },
+  {
+   "key": "MKE_GREEN_JAMARION_633891",
+   "name": "Jamarion Sincere Green",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796146060,
+   "photo": null
+  },
+  {
+   "key": "MKE_DOUGLAS_JALEEL_639684",
+   "name": "Jaleel M Douglas",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796146058,
+   "photo": null
+  },
+  {
+   "key": "MKE_TAYLOR_AQUAN_648585",
+   "name": "Aquan Dearion Taylor",
+   "age": "17",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1796146055,
+   "photo": null
+  },
+  {
+   "key": "MKE_HAMPTON_MONICA_2044917",
+   "name": "Monica Hampton",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796146053,
+   "photo": null
+  },
+  {
+   "key": "RC_WILLIAMS_BRANDON_120011076763875",
+   "name": "Brandon C Williams",
+   "age": "29",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796144682,
+   "photo": "photos/RC_WILLIAMS_BRANDON_120011076763875.jpg"
+  },
+  {
+   "key": "KELLY_BROOKLYN_2026-12-01",
+   "name": "Brooklyn E Kelly",
+   "age": "17",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Fin.Transaction Card-Fraudulent Use <=$2,500",
+   "more": 0,
+   "ts": 1796144641,
+   "photo": null
+  },
+  {
+   "key": "MKE_LASLIE_ANTHONY_383848",
+   "name": "Anthony C Laslie",
+   "age": "38",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796144262,
+   "photo": null
+  },
   {
    "key": "MKE_RASH_VERNON_152686",
    "name": "Vernon Louis Rash",
@@ -540,7 +628,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1796142478,
-   "photo": null
+   "photo": "photos/MKE_RASH_VERNON_152686.jpg"
   },
   {
    "key": "MKE_FURDEK_DAVID_305964",
@@ -669,10 +757,10 @@
    "age": "42",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "County/Muni. Retail Theft-Intentionally Take",
+   "charge": "Carry Concealed Weapon - Ordinance Violation",
    "more": 4,
    "ts": 1796142454,
-   "photo": null
+   "photo": "photos/MKE_CRUZRIVERA_ERICK_648584.jpg"
   },
   {
    "key": "FDL_BAUMANN_BRANDON_2026-12-01",
@@ -966,8 +1054,8 @@
    "age": "60",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Throwing or Discharging Bodily Fluids at Public Safety Worker or\u2026",
+   "more": 1,
    "ts": 1796105080,
    "photo": "photos/RC_FOX_PAUL_120011076750980.jpg"
   },
@@ -1032,8 +1120,8 @@
    "age": "39",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Criminal Damage To Property",
+   "more": 2,
    "ts": 1796101477,
    "photo": "photos/RC_WEDDLE_DONNELL_120011076749835.jpg"
   },
@@ -4316,39 +4404,6 @@
    "photo": "photos/RC_ROBINSON_AMARIA_120011076672555.jpg"
   },
   {
-   "key": "MKE_HOLMAN_DAWAN_508387",
-   "name": "Dawan Hykeem Holman",
-   "age": "30",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1795886847,
-   "photo": "photos/MKE_HOLMAN_DAWAN_508387.jpg"
-  },
-  {
-   "key": "MKE_TOILOLOSEFO_AUALAMALEFAL_648540",
-   "name": "Aualamalefal Toilolo Sefo",
-   "age": "17",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 4,
-   "ts": 1795886845,
-   "photo": "photos/MKE_TOILOLOSEFO_AUALAMALEFAL_648540.jpg"
-  },
-  {
-   "key": "MKE_JACKSON_CRYSTAL_636711",
-   "name": "Crystal Renee Jackson",
-   "age": "41",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1795885051,
-   "photo": "photos/MKE_JACKSON_CRYSTAL_636711.jpg"
-  },
-  {
    "key": "MAR_PETERSON_DOUGLAS_2026-11-27_NOIMAGE",
    "name": "Douglas Alan Peterson",
    "age": "63",
@@ -4369,39 +4424,6 @@
    "more": 2,
    "ts": 1795884830,
    "photo": "photos/MAR_STEVENS_ROBERT_2026-11-27_5342407.jpg"
-  },
-  {
-   "key": "MAR_DAVIDSONYOUNG_JOSEPH_2026-11-28",
-   "name": "Joseph Allen Davidson-Young",
-   "age": "25",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1795884794,
-   "photo": "photos/MAR_DAVIDSONYOUNG_JOSEPH_2026-11-28.jpg"
-  },
-  {
-   "key": "KEN_ANDERSON_TREVAUN_2026-00006535",
-   "name": "Trevaun Anderson",
-   "age": "32",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Contempt of Court - Disobey Order",
-   "more": 0,
-   "ts": 1795884788,
-   "photo": "photos/KEN_ANDERSON_TREVAUN_2026-00006535.jpg"
-  },
-  {
-   "key": "RC_ZIOMBER_THOMAS_120011076668436",
-   "name": "Thomas Mark Ziomber",
-   "age": "41",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Contempt Of Court - Child Support Commitment & Other Sanctions\u2026",
-   "more": 1,
-   "ts": 1795884506,
-   "photo": "photos/RC_ZIOMBER_THOMAS_120011076668436.jpg"
   },
   {
    "key": "RC_MATTER_SANFORD_120011076670759",
