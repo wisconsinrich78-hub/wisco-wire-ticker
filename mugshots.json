@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-01T21:38:46+00:00",
+ "updated": "2026-12-01T22:38:47+00:00",
  "items": [
+  {
+   "key": "DOU_PETERSON_ERIC_2026-12-01",
+   "name": "Eric J Peterson",
+   "age": "42",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Probation/Parole Violation",
+   "more": 0,
+   "ts": 1796163362,
+   "photo": "photos/DOU_PETERSON_ERIC_2026-12-01.jpg"
+  },
+  {
+   "key": "HOU_GOETZINGER_JOSHUADAVID_6346",
+   "name": "Joshua David Goetzinger",
+   "age": "39",
+   "county": "Houston County, MN",
+   "region": "southwest",
+   "charge": "Drugs - 5th Degree - Possess Schedule 1,2,3,4 (1-Court Pending)",
+   "more": 0,
+   "ts": 1796162653,
+   "photo": "photos/HOU_GOETZINGER_JOSHUADAVID_6346.jpg"
+  },
+  {
+   "key": "WALKER_BRIAN_2026-12-01",
+   "name": "Brian S Walker",
+   "age": "43",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Felony",
+   "more": 0,
+   "ts": 1796162649,
+   "photo": null
+  },
+  {
+   "key": "MKE_WARD_BISHOP_648590",
+   "name": "Bishop Benny A Ward",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 7,
+   "ts": 1796162256,
+   "photo": null
+  },
   {
    "key": "STENBERG_WADE_2026-12-01",
    "name": "Wade C Stenberg",
@@ -73,7 +117,7 @@
    "age": "18",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Child Abuse-Intentionally Cause Harm",
+   "charge": "Habitual Criminality",
    "more": 9,
    "ts": 1796156847,
    "photo": null
@@ -84,7 +128,7 @@
    "age": "30",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Vehicle Operator Flee/Elude Officer",
+   "charge": "Habitual Criminality",
    "more": 18,
    "ts": 1796156846,
    "photo": null
@@ -164,7 +208,7 @@
    "charge": "Vehicle Operator Flee/Elude Officer",
    "more": 6,
    "ts": 1796155062,
-   "photo": null
+   "photo": "photos/MKE_ROGERS_ZACKOREY_622860.jpg"
   },
   {
    "key": "MKE_SMITH_BRENT_640908",
@@ -209,17 +253,6 @@
    "more": 0,
    "ts": 1796151887,
    "photo": null
-  },
-  {
-   "key": "RC_DELACRUZ_JOHNNIE_120011076768003",
-   "name": "Johnnie Delacruz",
-   "age": "30",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Neglecting a Child - Specified Harm Did Not Occur and Child Under 6\u2026",
-   "more": 0,
-   "ts": 1796151885,
-   "photo": "photos/RC_DELACRUZ_JOHNNIE_120011076768003.jpg"
   },
   {
    "key": "KELLY_BROOKLYN_2026-12-01",
@@ -495,42 +528,53 @@
    "more": 1,
    "ts": 1796098753,
    "photo": "photos/MAR_RUTZEN_DYLAN_2026-11-30.jpg"
-  },
-  {
-   "key": "FDL_SANCHEZ_ASURI_2026-11-30",
-   "name": "Asuri Levinston Sanchez",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Disorderly Conduct",
-   "more": 3,
-   "ts": 1796091389,
-   "photo": null
-  },
-  {
-   "key": "FDL_KREBSBACH_CLINT_2026-11-30",
-   "name": "Clint Robert Krebsbach",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796087783,
-   "photo": "photos/FDL_KREBSBACH_CLINT_2026-11-30.jpg"
-  },
-  {
-   "key": "FEYEN_ADAM_2026-11-30",
-   "name": "Adam R Feyen",
-   "age": "45",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1796087038,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "DOU_PETERSON_ERIC_2026-12-01",
+   "name": "Eric J Peterson",
+   "age": "42",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Probation/Parole Violation",
+   "more": 0,
+   "ts": 1796163362,
+   "photo": "photos/DOU_PETERSON_ERIC_2026-12-01.jpg"
+  },
+  {
+   "key": "HOU_GOETZINGER_JOSHUADAVID_6346",
+   "name": "Joshua David Goetzinger",
+   "age": "39",
+   "county": "Houston County, MN",
+   "region": "southwest",
+   "charge": "Drugs - 5th Degree - Possess Schedule 1,2,3,4 (1-Court Pending)",
+   "more": 0,
+   "ts": 1796162653,
+   "photo": "photos/HOU_GOETZINGER_JOSHUADAVID_6346.jpg"
+  },
+  {
+   "key": "WALKER_BRIAN_2026-12-01",
+   "name": "Brian S Walker",
+   "age": "43",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Felony",
+   "more": 0,
+   "ts": 1796162649,
+   "photo": null
+  },
+  {
+   "key": "MKE_WARD_BISHOP_648590",
+   "name": "Bishop Benny A Ward",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 7,
+   "ts": 1796162256,
+   "photo": null
+  },
   {
    "key": "STENBERG_WADE_2026-12-01",
    "name": "Wade C Stenberg",
@@ -603,7 +647,7 @@
    "age": "18",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Child Abuse-Intentionally Cause Harm",
+   "charge": "Habitual Criminality",
    "more": 9,
    "ts": 1796156847,
    "photo": null
@@ -614,7 +658,7 @@
    "age": "30",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Vehicle Operator Flee/Elude Officer",
+   "charge": "Habitual Criminality",
    "more": 18,
    "ts": 1796156846,
    "photo": null
@@ -694,7 +738,7 @@
    "charge": "Vehicle Operator Flee/Elude Officer",
    "more": 6,
    "ts": 1796155062,
-   "photo": null
+   "photo": "photos/MKE_ROGERS_ZACKOREY_622860.jpg"
   },
   {
    "key": "MKE_SMITH_BRENT_640908",
@@ -936,7 +980,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1796146060,
-   "photo": null
+   "photo": "photos/MKE_GREEN_JAMARION_633891.jpg"
   },
   {
    "key": "MKE_DOUGLAS_JALEEL_639684",
@@ -4611,28 +4655,6 @@
    "more": 1,
    "ts": 1795904607,
    "photo": null
-  },
-  {
-   "key": "MAR_DAVIDSONYOUNG_JOSEPH_2026-11-28_305117",
-   "name": "Joseph Allen Davidson-Young",
-   "age": "25",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1795904379,
-   "photo": null
-  },
-  {
-   "key": "MKE_WATSON_DEONTE_643414",
-   "name": "Deonte K Watson",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1795903060,
-   "photo": "photos/MKE_WATSON_DEONTE_643414.jpg"
   },
   {
    "key": "MAR_IMHOFF_JENNIFER_2026-11-28_17159501",
