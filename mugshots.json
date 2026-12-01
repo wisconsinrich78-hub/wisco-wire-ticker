@@ -1,6 +1,17 @@
 {
- "updated": "2026-11-30T23:31:12+00:00",
+ "updated": "2026-12-01T00:26:21+00:00",
  "items": [
+  {
+   "key": "RC_CASTRO_KELLY_120011076742072",
+   "name": "Kelly Lynne Castro",
+   "age": "35",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796083473,
+   "photo": "photos/RC_CASTRO_KELLY_120011076742072.jpg"
+  },
   {
    "key": "MKE_ROUNDTREE_DERRICK_410583",
    "name": "Derrick Lamont Roundtree",
@@ -117,8 +128,8 @@
    "age": "24",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 1,
    "ts": 1796079879,
    "photo": null
   },
@@ -286,17 +297,6 @@
    "more": 9,
    "ts": 1796072679,
    "photo": "photos/RC_MELVILLE_COLLIN_120011076734786.jpg"
-  },
-  {
-   "key": "RC_MIDDENDORP_DARIEN_120011076734856",
-   "name": "Darien K Middendorp",
-   "age": "28",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796072676,
-   "photo": null
   },
   {
    "key": "FDL_FURNAS_DAVID_2026-11-30",
@@ -532,6 +532,17 @@
  ],
  "all_items": [
   {
+   "key": "RC_CASTRO_KELLY_120011076742072",
+   "name": "Kelly Lynne Castro",
+   "age": "35",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796083473,
+   "photo": "photos/RC_CASTRO_KELLY_120011076742072.jpg"
+  },
+  {
    "key": "MKE_ROUNDTREE_DERRICK_410583",
    "name": "Derrick Lamont Roundtree",
    "age": "32",
@@ -647,8 +658,8 @@
    "age": "24",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 1,
    "ts": 1796079879,
    "photo": null
   },
@@ -823,8 +834,8 @@
    "age": "28",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Retail Theft - Alter Price - (<=$500)",
+   "more": 1,
    "ts": 1796072676,
    "photo": null
   },
@@ -3848,8 +3859,8 @@
    "age": "20",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
+   "charge": "Habitual Criminality",
+   "more": 1,
    "ts": 1795858050,
    "photo": "photos/MKE_BOOKER_DERRICK_648531.jpg"
   },
@@ -4041,39 +4052,6 @@
    "photo": null
   },
   {
-   "key": "MKE_FOSTER_TRAVON_648530",
-   "name": "Travon Foster",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1795843685,
-   "photo": "photos/MKE_FOSTER_TRAVON_648530.jpg"
-  },
-  {
-   "key": "DOU_ONEILL_COLTON_2026-11-27",
-   "name": "Colton T Oneill",
-   "age": "35",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Probation/Parole Violation",
-   "more": 0,
-   "ts": 1795843055,
-   "photo": "photos/DOU_ONEILL_COLTON_2026-11-27.jpg"
-  },
-  {
-   "key": "MKE_KILBERT_DENIM_648529",
-   "name": "Denim Kilbert",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1795841871,
-   "photo": "photos/MKE_KILBERT_DENIM_648529.jpg"
-  },
-  {
    "key": "RC_REVELESVARGAS_JACOBO_120011076661499",
    "name": "Jacobo Reveles VARGAS",
    "age": "54",
@@ -4083,17 +4061,6 @@
    "more": 0,
    "ts": 1795841326,
    "photo": null
-  },
-  {
-   "key": "RC_PERSON_DEONTE_120011076662145",
-   "name": "Deonte L Person",
-   "age": "25",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Distribute/Deliver Drugs within 1000 Ft of a Jail",
-   "more": 6,
-   "ts": 1795841323,
-   "photo": "photos/RC_PERSON_DEONTE_120011076662145.jpg"
   },
   {
    "key": "LEVI_VLADIMIR_2026-11-27",
@@ -4107,171 +4074,6 @@
    "photo": null
   },
   {
-   "key": "DOU_UPTHEGROVE_JAMES_2026-11-27",
-   "name": "James M Upthegrove",
-   "age": "44",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Bail Jumping",
-   "more": 0,
-   "ts": 1795839445,
-   "photo": "photos/DOU_UPTHEGROVE_JAMES_2026-11-27.jpg"
-  },
-  {
-   "key": "MKE_SMITH_WALTER_628598",
-   "name": "Walter Louis Smith",
-   "age": "73",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1795838286,
-   "photo": "photos/MKE_SMITH_WALTER_628598.jpg"
-  },
-  {
-   "key": "MKE_HOEFFEL_JACK_641652",
-   "name": "Jack Henry Hoeffel",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Substantial Battery",
-   "more": 0,
-   "ts": 1795838280,
-   "photo": "photos/MKE_HOEFFEL_JACK_641652.jpg"
-  },
-  {
-   "key": "MKE_CASTRORAMIREZ_JOSE_648528",
-   "name": "Jose Castro Ramirez",
-   "age": "48",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1795838276,
-   "photo": "photos/MKE_CASTRORAMIREZ_JOSE_648528.jpg"
-  },
-  {
-   "key": "RC_OLDCOYOTE_MARCOANTONIO_120011076660093",
-   "name": "Marco-Antonio Jose Oldcoyote",
-   "age": "27",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Misdemeanor Battery",
-   "more": 3,
-   "ts": 1795837711,
-   "photo": "photos/RC_OLDCOYOTE_MARCOANTONIO_120011076660093.jpg"
-  },
-  {
-   "key": "RC_WILLIAMS_MARQUAN_120011076660859",
-   "name": "Marquan C Williams",
-   "age": "33",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Failure To Support Child (<120 Days)",
-   "more": 1,
-   "ts": 1795837708,
-   "photo": null
-  },
-  {
-   "key": "NOTH_ZARIA_2026-11-27",
-   "name": "Zaria A Noth",
-   "age": "26",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1795837634,
-   "photo": null
-  },
-  {
-   "key": "MKE_BASLEY_DONNELL_206969",
-   "name": "Donnell Thomas Basley",
-   "age": "56",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Use Dangerous Weapon (Misdemeanor)",
-   "more": 1,
-   "ts": 1795836520,
-   "photo": "photos/MKE_BASLEY_DONNELL_206969.jpg"
-  },
-  {
-   "key": "MKE_ALLEN_TONY_227335",
-   "name": "Tony Ray Allen",
-   "age": "56",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1795836512,
-   "photo": "photos/MKE_ALLEN_TONY_227335.jpg"
-  },
-  {
-   "key": "MKE_LEE_DAVID_648524",
-   "name": "David Benjamin Lee",
-   "age": "37",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1795836509,
-   "photo": "photos/MKE_LEE_DAVID_648524.jpg"
-  },
-  {
-   "key": "MKE_CARTER_JOURNEE_648525",
-   "name": "Journee C Carter",
-   "age": "18",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1795836504,
-   "photo": "photos/MKE_CARTER_JOURNEE_648525.jpg"
-  },
-  {
-   "key": "MKE_THOMASDAVIS_ANAIYJAH_648526",
-   "name": "Anaiyjah AM Thomas-Davis",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1795836499,
-   "photo": "photos/MKE_THOMASDAVIS_ANAIYJAH_648526.jpg"
-  },
-  {
-   "key": "MKE_SCOTT_CHRISTOPHER_648527",
-   "name": "Christopher N Scott",
-   "age": "17",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Party to a Crime",
-   "more": 6,
-   "ts": 1795836495,
-   "photo": "photos/MKE_SCOTT_CHRISTOPHER_648527.jpg"
-  },
-  {
-   "key": "MKE_BOHNERT_MICHAEL_2004058",
-   "name": "Michael Scott Bohnert",
-   "age": "66",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1795836491,
-   "photo": "photos/MKE_BOHNERT_MICHAEL_2004058.jpg"
-  },
-  {
-   "key": "DOU_STAHL_JOSHUA_2026-11-27",
-   "name": "Joshua A Stahl",
-   "age": "42",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Bail Jumping",
-   "more": 0,
-   "ts": 1795835768,
-   "photo": "photos/DOU_STAHL_JOSHUA_2026-11-27.jpg"
-  },
-  {
    "key": "KEN_EDWARDS_JENNIFER_2026-00006525",
    "name": "Jennifer M Edwards",
    "age": "34",
@@ -4281,39 +4083,6 @@
    "more": 2,
    "ts": 1795834473,
    "photo": "photos/KEN_EDWARDS_JENNIFER_2026-00006525.jpg"
-  },
-  {
-   "key": "RC_OLDCOYOTE_MACRO_120011076660093",
-   "name": "Macro Oldcoyote",
-   "age": "27",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Misdemeanor Battery",
-   "more": 3,
-   "ts": 1795834162,
-   "photo": null
-  },
-  {
-   "key": "WOOD_MINDY_2026-11-27",
-   "name": "Mindy A Wood",
-   "age": "51",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1795832613,
-   "photo": null
-  },
-  {
-   "key": "LEE_STEPHAN_2026-11-27",
-   "name": "Stephan N Lee",
-   "age": "41",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1795832611,
-   "photo": null
   },
   {
    "key": "MAR_DAHLGREN_JODI_2026-11-27",
@@ -4327,28 +4096,6 @@
    "photo": null
   },
   {
-   "key": "BARKER_TRINA_2026-11-27",
-   "name": "Trina L Barker",
-   "age": "37",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1795830439,
-   "photo": null
-  },
-  {
-   "key": "MKE_DEACON_JABEZ_2059268",
-   "name": "Jabez Oneil Deacon",
-   "age": "37",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1795829277,
-   "photo": "photos/MKE_DEACON_JABEZ_2059268.jpg"
-  },
-  {
    "key": "FUHRER_JORDAN_2026-11-27",
    "name": "Jordan L Fuhrer",
    "age": "33",
@@ -4360,17 +4107,6 @@
    "photo": null
   },
   {
-   "key": "FDL_KELLIHER_JOSEPH_2026-11-27",
-   "name": "Joseph James Kelliher",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1795828614,
-   "photo": "photos/FDL_KELLIHER_JOSEPH_2026-11-27.jpg"
-  },
-  {
    "key": "MAR_STEVENS_ROBERT_2026-11-27",
    "name": "Robert Edward Dewayne Stevens",
    "age": "46",
@@ -4380,50 +4116,6 @@
    "more": 2,
    "ts": 1795827197,
    "photo": "photos/MAR_STEVENS_ROBERT_2026-11-27.jpg"
-  },
-  {
-   "key": "MKE_VIVERETTE_CURTIS_631783",
-   "name": "Curtis Durraund Viverette",
-   "age": "21",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Habitual Criminality",
-   "more": 8,
-   "ts": 1795825705,
-   "photo": "photos/MKE_VIVERETTE_CURTIS_631783.jpg"
-  },
-  {
-   "key": "MKE_DIGGS_ASHANTEE_648523",
-   "name": "Ashantee Alandria Diggs",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1795825704,
-   "photo": "photos/MKE_DIGGS_ASHANTEE_648523.jpg"
-  },
-  {
-   "key": "FDL_DAVIS_DERRICK_2026-11-27",
-   "name": "Derrick Deonte Davis",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Transport - Warrant",
-   "more": 2,
-   "ts": 1795824980,
-   "photo": "photos/FDL_DAVIS_DERRICK_2026-11-27.jpg"
-  },
-  {
-   "key": "FDL_COOK_TAKARIE_2026-11-27",
-   "name": "Takarie Dion Cook",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1795824978,
-   "photo": "photos/FDL_COOK_TAKARIE_2026-11-27.jpg"
   },
   {
    "key": "KEN_WRIGHT_DOMINIQUE_2026-00006524",
