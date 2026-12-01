@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-01T01:38:46+00:00",
+ "updated": "2026-12-01T02:38:46+00:00",
  "items": [
+  {
+   "key": "MKE_JOSEPH_MICHAEL_645942",
+   "name": "Michael A Joseph",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Fraud Against a Financial Institution (<$500)",
+   "more": 2,
+   "ts": 1796092059,
+   "photo": null
+  },
+  {
+   "key": "FDL_SANCHEZ_ASURI_2026-11-30",
+   "name": "Asuri Levinston Sanchez",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Disorderly Conduct",
+   "more": 3,
+   "ts": 1796091389,
+   "photo": null
+  },
+  {
+   "key": "KEN_FEUKER_JUSTIN_2026-00006573",
+   "name": "Justin Michael Feuker",
+   "age": "34",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796091107,
+   "photo": "photos/KEN_FEUKER_JUSTIN_2026-00006573.jpg"
+  },
+  {
+   "key": "RC_KUNASCHK_AMY_120011076745969",
+   "name": "Amy L Kunaschk",
+   "age": "41",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796090681,
+   "photo": "photos/RC_KUNASCHK_AMY_120011076745969.jpg"
+  },
   {
    "key": "MKE_REEVES_JEROME_336693",
    "name": "Jerome Reeves",
@@ -18,7 +62,7 @@
    "age": "32",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Disorderly Conduct",
+   "charge": "Battery",
    "more": 2,
    "ts": 1796088942,
    "photo": null
@@ -29,10 +73,10 @@
    "age": "37",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Reckless Driving-Endanger Safety (2nd+)",
+   "more": 1,
    "ts": 1796088940,
-   "photo": null
+   "photo": "photos/MKE_TAYLOR_ASHLEY_640080.jpg"
   },
   {
    "key": "MKE_BOLTON_OCTAVIOUS_648577",
@@ -40,7 +84,7 @@
    "age": "34",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Charges Pending",
    "more": 0,
    "ts": 1796088939,
    "photo": null
@@ -62,7 +106,7 @@
    "age": "21",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Manufacture/Deliver THC <200 Grams or Less Than 4 Plants",
    "more": 0,
    "ts": 1796087555,
    "photo": null
@@ -84,8 +128,8 @@
    "age": "37",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Disorderly Conduct",
+   "more": 1,
    "ts": 1796087446,
    "photo": "photos/KEN_EHLERT_AARON_2026-00006571.jpg"
   },
@@ -164,40 +208,7 @@
    "charge": "Operate w/o Valid License (3rd+ w/in 3Yrs)",
    "more": 0,
    "ts": 1796086660,
-   "photo": null
-  },
-  {
-   "key": "MKE_LAGRANT_TYRIE_648575",
-   "name": "Tyrie J Lagrant",
-   "age": "34",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Increased Penalty - Elder Person Victim (1-10 Year (s) Imprisonment)",
-   "more": 1,
-   "ts": 1796086659,
-   "photo": "photos/MKE_LAGRANT_TYRIE_648575.jpg"
-  },
-  {
-   "key": "MKE_GOMEZROJAS_ALFREDO_648576",
-   "name": "Alfredo Gomez Rojas",
-   "age": "44",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "OWI (2nd)",
-   "more": 0,
-   "ts": 1796086657,
-   "photo": "photos/MKE_GOMEZROJAS_ALFREDO_648576.jpg"
-  },
-  {
-   "key": "MKE_AVILAPEREZ_JUAN_648572",
-   "name": "Juan Avila perez",
-   "age": "27",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 14,
-   "ts": 1796084862,
-   "photo": null
+   "photo": "photos/MKE_GILLIAM_LASHAUNDA_648574.jpg"
   },
   {
    "key": "MAR_ADAMS_KAVISA_2026-11-30",
@@ -517,20 +528,53 @@
    "more": 1,
    "ts": 1796026608,
    "photo": "photos/DOU_CAMPBELL_ROCKMOND_2026-11-30.jpg"
-  },
-  {
-   "key": "FDL_BAUMAN_JEFFERY_2026-11-30",
-   "name": "Jeffery Jay Bauman",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "TRANSPORT - WRIT (x0)",
-   "more": 0,
-   "ts": 1796022961,
-   "photo": "photos/FDL_BAUMAN_JEFFERY_2026-11-30.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_JOSEPH_MICHAEL_645942",
+   "name": "Michael A Joseph",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Fraud Against a Financial Institution (<$500)",
+   "more": 2,
+   "ts": 1796092059,
+   "photo": null
+  },
+  {
+   "key": "FDL_SANCHEZ_ASURI_2026-11-30",
+   "name": "Asuri Levinston Sanchez",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Disorderly Conduct",
+   "more": 3,
+   "ts": 1796091389,
+   "photo": null
+  },
+  {
+   "key": "KEN_FEUKER_JUSTIN_2026-00006573",
+   "name": "Justin Michael Feuker",
+   "age": "34",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796091107,
+   "photo": "photos/KEN_FEUKER_JUSTIN_2026-00006573.jpg"
+  },
+  {
+   "key": "RC_KUNASCHK_AMY_120011076745969",
+   "name": "Amy L Kunaschk",
+   "age": "41",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796090681,
+   "photo": "photos/RC_KUNASCHK_AMY_120011076745969.jpg"
+  },
   {
    "key": "MKE_REEVES_JEROME_336693",
    "name": "Jerome Reeves",
@@ -548,7 +592,7 @@
    "age": "32",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Disorderly Conduct",
+   "charge": "Battery",
    "more": 2,
    "ts": 1796088942,
    "photo": null
@@ -559,10 +603,10 @@
    "age": "37",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Reckless Driving-Endanger Safety (2nd+)",
+   "more": 1,
    "ts": 1796088940,
-   "photo": null
+   "photo": "photos/MKE_TAYLOR_ASHLEY_640080.jpg"
   },
   {
    "key": "MKE_BOLTON_OCTAVIOUS_648577",
@@ -570,7 +614,7 @@
    "age": "34",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Charges Pending",
    "more": 0,
    "ts": 1796088939,
    "photo": null
@@ -592,7 +636,7 @@
    "age": "21",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Manufacture/Deliver THC <200 Grams or Less Than 4 Plants",
    "more": 0,
    "ts": 1796087555,
    "photo": null
@@ -614,8 +658,8 @@
    "age": "37",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Disorderly Conduct",
+   "more": 1,
    "ts": 1796087446,
    "photo": "photos/KEN_EHLERT_AARON_2026-00006571.jpg"
   },
@@ -694,7 +738,7 @@
    "charge": "Operate w/o Valid License (3rd+ w/in 3Yrs)",
    "more": 0,
    "ts": 1796086660,
-   "photo": null
+   "photo": "photos/MKE_GILLIAM_LASHAUNDA_648574.jpg"
   },
   {
    "key": "MKE_LAGRANT_TYRIE_648575",
@@ -782,7 +826,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1796081258,
-   "photo": null
+   "photo": "photos/MKE_WILLIAMS_JOSHUA_648571.jpg"
   },
   {
    "key": "MAR_ADAMS_KAVISA_2026-11-30",
@@ -878,8 +922,8 @@
    "age": "36",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 1,
    "ts": 1796079877,
    "photo": null
   },
