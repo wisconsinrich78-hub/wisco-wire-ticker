@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-01T08:38:44+00:00",
+ "updated": "2026-12-01T09:38:45+00:00",
  "items": [
+  {
+   "key": "MAR_RUTZEN_DYLAN_2026-11-30_1540404",
+   "name": "Dylan R Rutzen",
+   "age": "26",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1796116766,
+   "photo": "photos/MAR_RUTZEN_DYLAN_2026-11-30_1540404.jpg"
+  },
+  {
+   "key": "DOU_ZUBER_ALYSSA_2026-12-01",
+   "name": "Alyssa M Zuber",
+   "age": "34",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Cont Subst/Possess Synthetics",
+   "more": 1,
+   "ts": 1796116650,
+   "photo": "photos/DOU_ZUBER_ALYSSA_2026-12-01.jpg"
+  },
   {
    "key": "DOU_ALDINGER_DARREN_2026-12-01",
    "name": "Darren A Aldinger",
@@ -376,28 +398,6 @@
    "photo": null
   },
   {
-   "key": "MAR_ADAMS_OLUFEMR_2026-11-30",
-   "name": "Olufemr Adams",
-   "age": "29",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Forgery",
-   "more": 1,
-   "ts": 1796080878,
-   "photo": null
-  },
-  {
-   "key": "MAR_ABUHAMDA_MOHAMMED_2026-11-30",
-   "name": "Mohammed Abuhamda",
-   "age": "26",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Forgery",
-   "more": 3,
-   "ts": 1796080841,
-   "photo": null
-  },
-  {
    "key": "FDL_RUFF_MARK_2026-11-30",
    "name": "Mark Andrew Ruff",
    "age": "",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "MAR_RUTZEN_DYLAN_2026-11-30_1540404",
+   "name": "Dylan R Rutzen",
+   "age": "26",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1796116766,
+   "photo": "photos/MAR_RUTZEN_DYLAN_2026-11-30_1540404.jpg"
+  },
+  {
+   "key": "DOU_ZUBER_ALYSSA_2026-12-01",
+   "name": "Alyssa M Zuber",
+   "age": "34",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Cont Subst/Possess Synthetics",
+   "more": 1,
+   "ts": 1796116650,
+   "photo": "photos/DOU_ZUBER_ALYSSA_2026-12-01.jpg"
+  },
   {
    "key": "DOU_ALDINGER_DARREN_2026-12-01",
    "name": "Darren A Aldinger",
@@ -4459,39 +4481,6 @@
    "photo": "photos/RC_WIER_JONATHAN_120011076666037.jpg"
   },
   {
-   "key": "MKE_GIEGLER_THOMAS_199446",
-   "name": "Thomas Louie Giegler",
-   "age": "60",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1795858052,
-   "photo": "photos/MKE_GIEGLER_THOMAS_199446.jpg"
-  },
-  {
-   "key": "MKE_BOOKER_DERRICK_648531",
-   "name": "Derrick Q Booker",
-   "age": "20",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Habitual Criminality",
-   "more": 1,
-   "ts": 1795858050,
-   "photo": "photos/MKE_BOOKER_DERRICK_648531.jpg"
-  },
-  {
-   "key": "MAR_LUSIAK_MICHAEL_2026-11-26_17158801",
-   "name": "Michael Kenneth Lusiak",
-   "age": "39",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1795855996,
-   "photo": "photos/MAR_LUSIAK_MICHAEL_2026-11-26_17158801.jpg"
-  },
-  {
    "key": "KEN_KENNEDY_ALEXIS_2026-00006530",
    "name": "Alexis Kennedy",
    "age": "21",
@@ -5062,6 +5051,17 @@
    "more": 11,
    "ts": 1795712018,
    "photo": "photos/KEN_PULIZZANO_DAISY_2026-00006510.jpg"
+  },
+  {
+   "key": "MAR_LUSIAK_MICHAEL_2026-11-26_17158801",
+   "name": "Michael Lusiak",
+   "age": "39",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1795711993,
+   "photo": "photos/MAR_LUSIAK_MICHAEL_2026-11-26_17158801.jpg"
   },
   {
    "key": "TREM_BOLTERMAN_ANDREW_2729",
