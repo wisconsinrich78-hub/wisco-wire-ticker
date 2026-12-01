@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-01T07:38:47+00:00",
+ "updated": "2026-12-01T08:38:44+00:00",
  "items": [
+  {
+   "key": "DOU_ALDINGER_DARREN_2026-12-01",
+   "name": "Darren A Aldinger",
+   "age": "64",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Cont Subst/Possess Synthetics",
+   "more": 1,
+   "ts": 1796113340,
+   "photo": "photos/DOU_ALDINGER_DARREN_2026-12-01.jpg"
+  },
+  {
+   "key": "MAR_PETERSON_DOUGLAS_2026-11-27_17159201",
+   "name": "Douglas Alan Peterson",
+   "age": "63",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Operating While Under the Influence 4th",
+   "more": 0,
+   "ts": 1796113199,
+   "photo": "photos/MAR_PETERSON_DOUGLAS_2026-11-27_17159201.jpg"
+  },
+  {
+   "key": "MAR_ADAMS_KAVISA_2026-11-30_17176201",
+   "name": "Kavisa Adams",
+   "age": "37",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Forgery",
+   "more": 1,
+   "ts": 1796113162,
+   "photo": "photos/MAR_ADAMS_KAVISA_2026-11-30_17176201.jpg"
+  },
+  {
+   "key": "RC_TOWNES_TIHLER_120011076752240",
+   "name": "Tihler Benjamin Townes",
+   "age": "28",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796112287,
+   "photo": "photos/RC_TOWNES_TIHLER_120011076752240.jpg"
+  },
   {
    "key": "MAR_GLYNN_ORVIL_2026-11-30_17175901",
    "name": "Orvil Adrian Glynn",
@@ -76,7 +120,7 @@
    "charge": "Charges Pending",
    "more": 6,
    "ts": 1796106458,
-   "photo": null
+   "photo": "photos/MKE_TILLMAN_WINZO_631761.jpg"
   },
   {
    "key": "MKE_GRILL_ANTHONY_648579",
@@ -106,8 +150,8 @@
    "age": "22",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Substantial Battery",
+   "more": 1,
    "ts": 1796105988,
    "photo": "photos/RC_CRONIN_JAYLA_120011076751352.jpg"
   },
@@ -288,17 +332,6 @@
    "photo": "photos/KEN_BURNETTE_CHAMPAYN_2026-00006574.jpg"
   },
   {
-   "key": "RC_CHAMBLISS_BRIAR_120011076747079",
-   "name": "Briar E Chambliss",
-   "age": "27",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct - Causing a Disturbance",
-   "more": 0,
-   "ts": 1796094283,
-   "photo": null
-  },
-  {
    "key": "FDL_SANCHEZ_ASURI_2026-11-30",
    "name": "Asuri Levinston Sanchez",
    "age": "",
@@ -363,28 +396,6 @@
    "more": 3,
    "ts": 1796080841,
    "photo": null
-  },
-  {
-   "key": "MAR_GLYNN_ORVIL_2026-11-30",
-   "name": "Orvil Glynn",
-   "age": "33",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Retail Theft-Intentionally Take",
-   "more": 2,
-   "ts": 1796080808,
-   "photo": null
-  },
-  {
-   "key": "MAR_SZAFRANEK_MICHAEL_2026-11-30",
-   "name": "Michael Lawrence Szafranek",
-   "age": "45",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796080769,
-   "photo": "photos/MAR_SZAFRANEK_MICHAEL_2026-11-30.jpg"
   },
   {
    "key": "FDL_RUFF_MARK_2026-11-30",
@@ -486,17 +497,6 @@
    "photo": null
   },
   {
-   "key": "MAR_VAUGHN_DEVLIN_2026-11-30",
-   "name": "Devlin James Vaughn",
-   "age": "22",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Bail Jumping-Felony",
-   "more": 6,
-   "ts": 1796066593,
-   "photo": "photos/MAR_VAUGHN_DEVLIN_2026-11-30.jpg"
-  },
-  {
    "key": "FDL_TURNER_GRAHAM_2026-11-30",
    "name": "Graham Michael Turner",
    "age": "",
@@ -531,6 +531,50 @@
   }
  ],
  "all_items": [
+  {
+   "key": "DOU_ALDINGER_DARREN_2026-12-01",
+   "name": "Darren A Aldinger",
+   "age": "64",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Cont Subst/Possess Synthetics",
+   "more": 1,
+   "ts": 1796113340,
+   "photo": "photos/DOU_ALDINGER_DARREN_2026-12-01.jpg"
+  },
+  {
+   "key": "MAR_PETERSON_DOUGLAS_2026-11-27_17159201",
+   "name": "Douglas Alan Peterson",
+   "age": "63",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Operating While Under the Influence 4th",
+   "more": 0,
+   "ts": 1796113199,
+   "photo": "photos/MAR_PETERSON_DOUGLAS_2026-11-27_17159201.jpg"
+  },
+  {
+   "key": "MAR_ADAMS_KAVISA_2026-11-30_17176201",
+   "name": "Kavisa Adams",
+   "age": "37",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Forgery",
+   "more": 1,
+   "ts": 1796113162,
+   "photo": "photos/MAR_ADAMS_KAVISA_2026-11-30_17176201.jpg"
+  },
+  {
+   "key": "RC_TOWNES_TIHLER_120011076752240",
+   "name": "Tihler Benjamin Townes",
+   "age": "28",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796112287,
+   "photo": "photos/RC_TOWNES_TIHLER_120011076752240.jpg"
+  },
   {
    "key": "MAR_GLYNN_ORVIL_2026-11-30_17175901",
    "name": "Orvil Adrian Glynn",
@@ -606,7 +650,7 @@
    "charge": "Charges Pending",
    "more": 6,
    "ts": 1796106458,
-   "photo": null
+   "photo": "photos/MKE_TILLMAN_WINZO_631761.jpg"
   },
   {
    "key": "MKE_GRILL_ANTHONY_648579",
@@ -636,8 +680,8 @@
    "age": "22",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Substantial Battery",
+   "more": 1,
    "ts": 1796105988,
    "photo": "photos/RC_CRONIN_JAYLA_120011076751352.jpg"
   },
@@ -4479,39 +4523,6 @@
    "more": 2,
    "ts": 1795855624,
    "photo": "photos/TABOR_ZACHARY_2026-11-28.jpg"
-  },
-  {
-   "key": "MKE_SEARS_KYLE_613832",
-   "name": "Kyle Anthony Sears",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Operate w/o Valid License (3rd+ w/in 3Yrs)",
-   "more": 0,
-   "ts": 1795854452,
-   "photo": "photos/MKE_SEARS_KYLE_613832.jpg"
-  },
-  {
-   "key": "MKE_TURNER_JAMORIAN_648532",
-   "name": "Jamorian L Turner",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1795854450,
-   "photo": "photos/MKE_TURNER_JAMORIAN_648532.jpg"
-  },
-  {
-   "key": "MKE_JOHNSON_LAURA_355558",
-   "name": "Laura Ruth Johnson",
-   "age": "41",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Party to a Crime",
-   "more": 1,
-   "ts": 1795852667,
-   "photo": "photos/MKE_JOHNSON_LAURA_355558.jpg"
   },
   {
    "key": "RC_LINDSLEY_DANIELLE_120011076664628",
