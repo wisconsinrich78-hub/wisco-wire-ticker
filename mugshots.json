@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-02T20:38:44+00:00",
+ "updated": "2026-12-02T21:38:47+00:00",
  "items": [
+  {
+   "key": "FORDEN_ZACHARY_2026-12-02",
+   "name": "Zachary J Forden",
+   "age": "33",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1796246601,
+   "photo": null
+  },
+  {
+   "key": "RC_CASTILLO_BOBBIE_120011076804142",
+   "name": "Bobbie Joe Castillo",
+   "age": "41",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796245486,
+   "photo": "photos/RC_CASTILLO_BOBBIE_120011076804142.jpg"
+  },
+  {
+   "key": "MCKITTRICK_TIFFANY_2026-12-02",
+   "name": "Tiffany J Mckittrick",
+   "age": "38",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796245432,
+   "photo": null
+  },
   {
    "key": "FDL_BINDERT_LISA_2026-12-02",
    "name": "Lisa Marie Bindert",
@@ -187,17 +220,6 @@
    "more": 0,
    "ts": 1796234676,
    "photo": "photos/RC_OTT_CHAUNTE_120011076800010.jpg"
-  },
-  {
-   "key": "MKE_ALEXANDER_ISAIAH_616773",
-   "name": "Isaiah Teshun Alexander",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796232457,
-   "photo": "photos/MKE_ALEXANDER_ISAIAH_616773.jpg"
   },
   {
    "key": "FDL_TYNAN_JACOB_2026-12-02",
@@ -475,17 +497,6 @@
    "photo": null
   },
   {
-   "key": "KELLY_BROOKLYN_2026-12-01",
-   "name": "Brooklyn E Kelly",
-   "age": "17",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Fin.Transaction Card-Fraudulent Use <=$2,500",
-   "more": 0,
-   "ts": 1796144641,
-   "photo": null
-  },
-  {
    "key": "FDL_BAUMANN_BRANDON_2026-12-01",
    "name": "Brandon Alex Baumann",
    "age": "",
@@ -495,17 +506,6 @@
    "more": 0,
    "ts": 1796141760,
    "photo": "photos/FDL_BAUMANN_BRANDON_2026-12-01.jpg"
-  },
-  {
-   "key": "TREM_SIMPLOT_DAVID_5080",
-   "name": "David Mark Simplot",
-   "age": "67",
-   "county": "Trempealeau County",
-   "region": "southwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1796141044,
-   "photo": "photos/TREM_SIMPLOT_DAVID_5080.jpg"
   },
   {
    "key": "MAR_RUTZEN_DYLAN_2026-11-30_1540404",
@@ -531,6 +531,39 @@
   }
  ],
  "all_items": [
+  {
+   "key": "FORDEN_ZACHARY_2026-12-02",
+   "name": "Zachary J Forden",
+   "age": "33",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1796246601,
+   "photo": null
+  },
+  {
+   "key": "RC_CASTILLO_BOBBIE_120011076804142",
+   "name": "Bobbie Joe Castillo",
+   "age": "41",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796245486,
+   "photo": "photos/RC_CASTILLO_BOBBIE_120011076804142.jpg"
+  },
+  {
+   "key": "MCKITTRICK_TIFFANY_2026-12-02",
+   "name": "Tiffany J Mckittrick",
+   "age": "38",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796245432,
+   "photo": null
+  },
   {
    "key": "FDL_BINDERT_LISA_2026-12-02",
    "name": "Lisa Marie Bindert",
