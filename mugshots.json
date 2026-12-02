@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-02T19:38:46+00:00",
+ "updated": "2026-12-02T20:38:44+00:00",
  "items": [
+  {
+   "key": "FDL_BINDERT_LISA_2026-12-02",
+   "name": "Lisa Marie Bindert",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796242561,
+   "photo": "photos/FDL_BINDERT_LISA_2026-12-02.jpg"
+  },
+  {
+   "key": "RC_ROGERS_ELYAH_120011076802177",
+   "name": "Elyah M Rogers",
+   "age": "23",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Resisting or Obstructing an Officer",
+   "more": 1,
+   "ts": 1796241887,
+   "photo": "photos/RC_ROGERS_ELYAH_120011076802177.jpg"
+  },
+  {
+   "key": "RC_PECORE_SIENNA_120011076802430",
+   "name": "Sienna M Pecore",
+   "age": "19",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796241884,
+   "photo": null
+  },
+  {
+   "key": "RC_LISTLEHICKS_TYLER_120011076802482",
+   "name": "Tyler C Listle-Hicks",
+   "age": "38",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796241881,
+   "photo": null
+  },
+  {
+   "key": "MKE_HAYES_IAN_269310",
+   "name": "Ian Brauntie Hayes",
+   "age": "54",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796241461,
+   "photo": null
+  },
+  {
+   "key": "MKE_OLDCOYOTE_RC_632258",
+   "name": "RC Wayne Old Coyote",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "1st-Degree Reckless Homicide",
+   "more": 2,
+   "ts": 1796241459,
+   "photo": null
+  },
+  {
+   "key": "MKE_RAMIREZHERRERA_JOEL_648611",
+   "name": "Joel Ramirez Herrera",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operate w/o Valid License (2nd w/in 3 Yrs)",
+   "more": 0,
+   "ts": 1796241458,
+   "photo": null
+  },
   {
    "key": "DOU_CHILES_TROY_2026-12-02",
    "name": "Troy J Chiles",
@@ -21,7 +98,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796237866,
-   "photo": null
+   "photo": "photos/MKE_HUBBARD_LAWRENCE_299785.jpg"
   },
   {
    "key": "MKE_JOHNSON_SHANTAVIANNA_605785",
@@ -165,72 +242,6 @@
    "more": 0,
    "ts": 1796231033,
    "photo": null
-  },
-  {
-   "key": "MKE_JOHNSON_JESSE_631010",
-   "name": "Jesse L Johnson",
-   "age": "30",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796230655,
-   "photo": "photos/MKE_JOHNSON_JESSE_631010.jpg"
-  },
-  {
-   "key": "MKE_MICHAEL_CYNTHIA_648609",
-   "name": "Cynthia B Michael",
-   "age": "70",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796230652,
-   "photo": "photos/MKE_MICHAEL_CYNTHIA_648609.jpg"
-  },
-  {
-   "key": "MKE_WASHINGTON_DELLON_178086",
-   "name": "Dellon Valentine Washington",
-   "age": "61",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Possession of Firearm - Convicted Felon in this State",
-   "more": 0,
-   "ts": 1796228866,
-   "photo": "photos/MKE_WASHINGTON_DELLON_178086.jpg"
-  },
-  {
-   "key": "MKE_ORTIZ_CARMEN_359428",
-   "name": "Carmen Ortiz",
-   "age": "42",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1796228863,
-   "photo": "photos/MKE_ORTIZ_CARMEN_359428.jpg"
-  },
-  {
-   "key": "MKE_JOHNSON_JASMINE_360511",
-   "name": "Jasmine Desiree Johnson",
-   "age": "36",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1796228862,
-   "photo": "photos/MKE_JOHNSON_JASMINE_360511.jpg"
-  },
-  {
-   "key": "MKE_LEWIS_JAHMALL_618039",
-   "name": "Jahmall Shakiem Lewis",
-   "age": "34",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 5,
-   "ts": 1796228860,
-   "photo": "photos/MKE_LEWIS_JAHMALL_618039.jpg"
   },
   {
    "key": "TREM_LUCERO_TAMELA_5741",
@@ -517,20 +528,86 @@
    "more": 1,
    "ts": 1796116650,
    "photo": "photos/DOU_ZUBER_ALYSSA_2026-12-01.jpg"
-  },
-  {
-   "key": "DOU_ALDINGER_DARREN_2026-12-01",
-   "name": "Darren A Aldinger",
-   "age": "64",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Cont Subst/Possess Synthetics",
-   "more": 1,
-   "ts": 1796113340,
-   "photo": "photos/DOU_ALDINGER_DARREN_2026-12-01.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "FDL_BINDERT_LISA_2026-12-02",
+   "name": "Lisa Marie Bindert",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796242561,
+   "photo": "photos/FDL_BINDERT_LISA_2026-12-02.jpg"
+  },
+  {
+   "key": "RC_ROGERS_ELYAH_120011076802177",
+   "name": "Elyah M Rogers",
+   "age": "23",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Resisting or Obstructing an Officer",
+   "more": 1,
+   "ts": 1796241887,
+   "photo": "photos/RC_ROGERS_ELYAH_120011076802177.jpg"
+  },
+  {
+   "key": "RC_PECORE_SIENNA_120011076802430",
+   "name": "Sienna M Pecore",
+   "age": "19",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796241884,
+   "photo": null
+  },
+  {
+   "key": "RC_LISTLEHICKS_TYLER_120011076802482",
+   "name": "Tyler C Listle-Hicks",
+   "age": "38",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796241881,
+   "photo": null
+  },
+  {
+   "key": "MKE_HAYES_IAN_269310",
+   "name": "Ian Brauntie Hayes",
+   "age": "54",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796241461,
+   "photo": null
+  },
+  {
+   "key": "MKE_OLDCOYOTE_RC_632258",
+   "name": "RC Wayne Old Coyote",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "1st-Degree Reckless Homicide",
+   "more": 2,
+   "ts": 1796241459,
+   "photo": null
+  },
+  {
+   "key": "MKE_RAMIREZHERRERA_JOEL_648611",
+   "name": "Joel Ramirez Herrera",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operate w/o Valid License (2nd w/in 3 Yrs)",
+   "more": 0,
+   "ts": 1796241458,
+   "photo": null
+  },
   {
    "key": "DOU_CHILES_TROY_2026-12-02",
    "name": "Troy J Chiles",
@@ -551,7 +628,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796237866,
-   "photo": null
+   "photo": "photos/MKE_HUBBARD_LAWRENCE_299785.jpg"
   },
   {
    "key": "MKE_JOHNSON_SHANTAVIANNA_605785",
@@ -1010,8 +1087,8 @@
    "age": "22",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 12,
+   "charge": "Bail Jumping-Felony",
+   "more": 9,
    "ts": 1796192847,
    "photo": "photos/MKE_DENOVA_JESUS_648599.jpg"
   },
