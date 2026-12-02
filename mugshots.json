@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-02T01:27:44+00:00",
+ "updated": "2026-12-02T01:38:47+00:00",
  "items": [
+  {
+   "key": "KEN_HEARTON_TABIEST_2026-00006603",
+   "name": "Tabiest Arontes Hearton",
+   "age": "26",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796175502,
+   "photo": "photos/KEN_HEARTON_TABIEST_2026-00006603.jpg"
+  },
+  {
+   "key": "KEN_HALE_BRIAN_2026-00006600",
+   "name": "Brian Hale",
+   "age": "58",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796175430,
+   "photo": null
+  },
+  {
+   "key": "KEN_FIGUEROAPEREZ_YAKELIN_2026-00006579",
+   "name": "Yakelin Figueroa-Perez",
+   "age": "21",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct - County/Municipality",
+   "more": 1,
+   "ts": 1796175396,
+   "photo": "photos/KEN_FIGUEROAPEREZ_YAKELIN_2026-00006579.jpg"
+  },
+  {
+   "key": "KEN_BILGER_TIMOTHY_2026-00006586",
+   "name": "Timothy Michael Bilger",
+   "age": "47",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Possession of Child Pornography Ptac",
+   "more": 0,
+   "ts": 1796175322,
+   "photo": "photos/KEN_BILGER_TIMOTHY_2026-00006586.jpg"
+  },
+  {
+   "key": "KEN_ALKHATIB_RANA_2026-00006580",
+   "name": "Rana Mohdnajib Alkhatib",
+   "age": "20",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Resist or Obstruct an Officer",
+   "more": 2,
+   "ts": 1796175257,
+   "photo": "photos/KEN_ALKHATIB_RANA_2026-00006580.jpg"
+  },
   {
    "key": "RC_ANDERSON_DAYSHANEK_120011076779563",
    "name": "Dayshanek Lashay Anderson",
@@ -211,28 +266,6 @@
    "photo": null
   },
   {
-   "key": "RC_FILIPOVIC_ZIVORAD_120011076772887",
-   "name": "Zivorad Filipovic",
-   "age": "50",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Stalking",
-   "more": 1,
-   "ts": 1796159076,
-   "photo": "photos/RC_FILIPOVIC_ZIVORAD_120011076772887.jpg"
-  },
-  {
-   "key": "RC_AST_LEANNE_120011076772904",
-   "name": "Leanne M Ast",
-   "age": "46",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796159074,
-   "photo": null
-  },
-  {
    "key": "KAMPMEIER_DALE_2026-12-01",
    "name": "Dale W Kampmeier",
    "age": "42",
@@ -242,39 +275,6 @@
    "more": 0,
    "ts": 1796159033,
    "photo": null
-  },
-  {
-   "key": "MKE_JONESBYNUM_BROOKLYNN_640014",
-   "name": "Brooklynn Renee Jones-Bynum",
-   "age": "18",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Habitual Criminality",
-   "more": 9,
-   "ts": 1796156847,
-   "photo": "photos/MKE_JONESBYNUM_BROOKLYNN_640014.jpg"
-  },
-  {
-   "key": "MKE_STRATTONMEMBERS_ALEXIS_648589",
-   "name": "Alexis Briann Stratton-members",
-   "age": "30",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Habitual Criminality",
-   "more": 18,
-   "ts": 1796156846,
-   "photo": "photos/MKE_STRATTONMEMBERS_ALEXIS_648589.jpg"
-  },
-  {
-   "key": "RC_RUSH_KARAN_120011076770825",
-   "name": "Karan Terrell Rush",
-   "age": "42",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796155497,
-   "photo": "photos/RC_RUSH_KARAN_120011076770825.jpg"
   },
   {
    "key": "HANSON_TROY_2026-12-01",
@@ -531,6 +531,61 @@
   }
  ],
  "all_items": [
+  {
+   "key": "KEN_HEARTON_TABIEST_2026-00006603",
+   "name": "Tabiest Arontes Hearton",
+   "age": "26",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796175502,
+   "photo": "photos/KEN_HEARTON_TABIEST_2026-00006603.jpg"
+  },
+  {
+   "key": "KEN_HALE_BRIAN_2026-00006600",
+   "name": "Brian Hale",
+   "age": "58",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796175430,
+   "photo": null
+  },
+  {
+   "key": "KEN_FIGUEROAPEREZ_YAKELIN_2026-00006579",
+   "name": "Yakelin Figueroa-Perez",
+   "age": "21",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct - County/Municipality",
+   "more": 1,
+   "ts": 1796175396,
+   "photo": "photos/KEN_FIGUEROAPEREZ_YAKELIN_2026-00006579.jpg"
+  },
+  {
+   "key": "KEN_BILGER_TIMOTHY_2026-00006586",
+   "name": "Timothy Michael Bilger",
+   "age": "47",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Possession of Child Pornography Ptac",
+   "more": 0,
+   "ts": 1796175322,
+   "photo": "photos/KEN_BILGER_TIMOTHY_2026-00006586.jpg"
+  },
+  {
+   "key": "KEN_ALKHATIB_RANA_2026-00006580",
+   "name": "Rana Mohdnajib Alkhatib",
+   "age": "20",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Resist or Obstruct an Officer",
+   "more": 2,
+   "ts": 1796175257,
+   "photo": "photos/KEN_ALKHATIB_RANA_2026-00006580.jpg"
+  },
   {
    "key": "RC_ANDERSON_DAYSHANEK_120011076779563",
    "name": "Dayshanek Lashay Anderson",
