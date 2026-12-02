@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-02T00:38:47+00:00",
+ "updated": "2026-12-02T01:27:44+00:00",
  "items": [
+  {
+   "key": "RC_ANDERSON_DAYSHANEK_120011076779563",
+   "name": "Dayshanek Lashay Anderson",
+   "age": "33",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796173479,
+   "photo": "photos/RC_ANDERSON_DAYSHANEK_120011076779563.jpg"
+  },
+  {
+   "key": "PARKES_ASHTON_2026-12-01",
+   "name": "Ashton J Parkes",
+   "age": "19",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Battery to an Elder Person - Intentionally Cause Bodily Harm",
+   "more": 1,
+   "ts": 1796173433,
+   "photo": null
+  },
+  {
+   "key": "MKE_GAO_FENG_648594",
+   "name": "Feng Gao",
+   "age": "60",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1796173056,
+   "photo": null
+  },
   {
    "key": "MKE_SHEAD_JARON_634130",
    "name": "Jaron Kendall Shead",
@@ -18,10 +51,10 @@
    "age": "48",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Theft-Business Setting >$10,000-$100,000",
    "more": 0,
    "ts": 1796171246,
-   "photo": null
+   "photo": "photos/MKE_VAKHARIA_DEV_648593.jpg"
   },
   {
    "key": "FDL_LEON_MICHAEL_2026-12-01",
@@ -172,7 +205,7 @@
    "age": "39",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Violate a Domestic Abuse Temporary Restraining Order",
    "more": 0,
    "ts": 1796159078,
    "photo": null
@@ -183,8 +216,8 @@
    "age": "50",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Stalking",
+   "more": 1,
    "ts": 1796159076,
    "photo": "photos/RC_FILIPOVIC_ZIVORAD_120011076772887.jpg"
   },
@@ -242,28 +275,6 @@
    "more": 0,
    "ts": 1796155497,
    "photo": "photos/RC_RUSH_KARAN_120011076770825.jpg"
-  },
-  {
-   "key": "RC_DICKMAN_JEREMY_120011076771823",
-   "name": "Jeremy Dean Dickman",
-   "age": "37",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796155494,
-   "photo": "photos/RC_DICKMAN_JEREMY_120011076771823.jpg"
-  },
-  {
-   "key": "RC_MARTIN_REBECCA_120011076772078",
-   "name": "Rebecca Lynn Martin",
-   "age": "52",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796155492,
-   "photo": "photos/RC_MARTIN_REBECCA_120011076772078.jpg"
   },
   {
    "key": "HANSON_TROY_2026-12-01",
@@ -373,7 +384,7 @@
    "charge": "Lewd, Lascivious Behavior-Exposure",
    "more": 1,
    "ts": 1796141032,
-   "photo": null
+   "photo": "photos/TABOR_ZACHARY_2026-12-01.jpg"
   },
   {
    "key": "MAR_RUTZEN_DYLAN_2026-11-30_1540404",
@@ -517,20 +528,42 @@
    "more": 3,
    "ts": 1796102391,
    "photo": "photos/MAR_ABUHAMDA_MOHAMMED_2026-11-30_17176001.jpg"
-  },
-  {
-   "key": "MAR_SANTIAGO_NICOLE_2026-11-30",
-   "name": "Nicole Lynn Santiago",
-   "age": "41",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Possession of Cocaine/Coca - 1st",
-   "more": 2,
-   "ts": 1796102357,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "RC_ANDERSON_DAYSHANEK_120011076779563",
+   "name": "Dayshanek Lashay Anderson",
+   "age": "33",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796173479,
+   "photo": "photos/RC_ANDERSON_DAYSHANEK_120011076779563.jpg"
+  },
+  {
+   "key": "PARKES_ASHTON_2026-12-01",
+   "name": "Ashton J Parkes",
+   "age": "19",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Battery to an Elder Person - Intentionally Cause Bodily Harm",
+   "more": 1,
+   "ts": 1796173433,
+   "photo": null
+  },
+  {
+   "key": "MKE_GAO_FENG_648594",
+   "name": "Feng Gao",
+   "age": "60",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1796173056,
+   "photo": null
+  },
   {
    "key": "MKE_SHEAD_JARON_634130",
    "name": "Jaron Kendall Shead",
@@ -548,10 +581,10 @@
    "age": "48",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Theft-Business Setting >$10,000-$100,000",
    "more": 0,
    "ts": 1796171246,
-   "photo": null
+   "photo": "photos/MKE_VAKHARIA_DEV_648593.jpg"
   },
   {
    "key": "FDL_LEON_MICHAEL_2026-12-01",
@@ -702,7 +735,7 @@
    "age": "39",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Violate a Domestic Abuse Temporary Restraining Order",
    "more": 0,
    "ts": 1796159078,
    "photo": null
@@ -713,8 +746,8 @@
    "age": "50",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Stalking",
+   "more": 1,
    "ts": 1796159076,
    "photo": "photos/RC_FILIPOVIC_ZIVORAD_120011076772887.jpg"
   },
@@ -870,7 +903,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1796155055,
-   "photo": null
+   "photo": "photos/MKE_GARCIA_ANTHONY_648588.jpg"
   },
   {
    "key": "RC_JOHNSON_AMARE_120011076767807",
@@ -980,7 +1013,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796151467,
-   "photo": null
+   "photo": "photos/MKE_GODWIN_SHAQUILLE_642096.jpg"
   },
   {
    "key": "MKE_NICHOLS_LYDELL_415515",
@@ -1101,7 +1134,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1796146055,
-   "photo": null
+   "photo": "photos/MKE_TAYLOR_AQUAN_648585.jpg"
   },
   {
    "key": "MKE_HAMPTON_MONICA_2044917",
@@ -1387,7 +1420,7 @@
    "charge": "Lewd, Lascivious Behavior-Exposure",
    "more": 1,
    "ts": 1796141032,
-   "photo": null
+   "photo": "photos/TABOR_ZACHARY_2026-12-01.jpg"
   },
   {
    "key": "MAR_RUTZEN_DYLAN_2026-11-30_1540404",
