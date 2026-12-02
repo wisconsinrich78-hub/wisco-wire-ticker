@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-02T22:38:45+00:00",
+ "updated": "2026-12-02T23:38:46+00:00",
  "items": [
+  {
+   "key": "RC_JABS_JOSHUA_120011076806584",
+   "name": "Joshua T Jabs",
+   "age": "46",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796252672,
+   "photo": "photos/RC_JABS_JOSHUA_120011076806584.jpg"
+  },
+  {
+   "key": "MKE_DONELSON_ANTHANIEL_382533",
+   "name": "Anthaniel Lamont Donelson",
+   "age": "36",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Burglary-Building or Dwelling",
+   "more": 1,
+   "ts": 1796252260,
+   "photo": null
+  },
+  {
+   "key": "MKE_HURST_ULUCHES_407529",
+   "name": "Uluches Hurst",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "more": 0,
+   "ts": 1796252259,
+   "photo": null
+  },
   {
    "key": "DOU_BOETTCHER_AMANDA_2026-12-02",
    "name": "Amanda M Boettcher",
@@ -189,17 +222,6 @@
    "photo": "photos/MKE_OLDCOYOTE_RC_632258.jpg"
   },
   {
-   "key": "MKE_RAMIREZHERRERA_JOEL_648611",
-   "name": "Joel Ramirez Herrera",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Operate w/o Valid License (2nd w/in 3 Yrs)",
-   "more": 0,
-   "ts": 1796241458,
-   "photo": null
-  },
-  {
    "key": "DOU_CHILES_TROY_2026-12-02",
    "name": "Troy J Chiles",
    "age": "52",
@@ -209,28 +231,6 @@
    "more": 0,
    "ts": 1796239000,
    "photo": "photos/DOU_CHILES_TROY_2026-12-02.jpg"
-  },
-  {
-   "key": "MKE_HUBBARD_LAWRENCE_299785",
-   "name": "Lawrence Antonio Hubbard",
-   "age": "42",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Habitual Criminality",
-   "more": 2,
-   "ts": 1796237866,
-   "photo": "photos/MKE_HUBBARD_LAWRENCE_299785.jpg"
-  },
-  {
-   "key": "MKE_JOHNSON_SHANTAVIANNA_605785",
-   "name": "Shantavianna Annette Johnson",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796237864,
-   "photo": "photos/MKE_JOHNSON_SHANTAVIANNA_605785.jpg"
   },
   {
    "key": "FDL_TYNAN_JACOB_2026-12-02",
@@ -532,6 +532,39 @@
  ],
  "all_items": [
   {
+   "key": "RC_JABS_JOSHUA_120011076806584",
+   "name": "Joshua T Jabs",
+   "age": "46",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796252672,
+   "photo": "photos/RC_JABS_JOSHUA_120011076806584.jpg"
+  },
+  {
+   "key": "MKE_DONELSON_ANTHANIEL_382533",
+   "name": "Anthaniel Lamont Donelson",
+   "age": "36",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Burglary-Building or Dwelling",
+   "more": 1,
+   "ts": 1796252260,
+   "photo": null
+  },
+  {
+   "key": "MKE_HURST_ULUCHES_407529",
+   "name": "Uluches Hurst",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "more": 0,
+   "ts": 1796252259,
+   "photo": null
+  },
+  {
    "key": "DOU_BOETTCHER_AMANDA_2026-12-02",
    "name": "Amanda M Boettcher",
    "age": "38",
@@ -727,7 +760,7 @@
    "charge": "Operate w/o Valid License (2nd w/in 3 Yrs)",
    "more": 0,
    "ts": 1796241458,
-   "photo": null
+   "photo": "photos/MKE_RAMIREZHERRERA_JOEL_648611.jpg"
   },
   {
    "key": "DOU_CHILES_TROY_2026-12-02",
@@ -815,7 +848,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1796236046,
-   "photo": null
+   "photo": "photos/MKE_TAYLOR_SHERRAE_610589.jpg"
   },
   {
    "key": "MKE_PRICE_CASINO_646245",
@@ -3760,8 +3793,8 @@
    "age": "38",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
+   "charge": "Throw/Discharge Bodily Fluid at Public Safety Worker or Prosecutor",
+   "more": 5,
    "ts": 1796056063,
    "photo": "photos/MKE_BARRY_IBRAHIM_600482.jpg"
   },
@@ -4523,17 +4556,6 @@
    "more": 7,
    "ts": 1795994853,
    "photo": "photos/MKE_HRONEK_JACOB_648565.jpg"
-  },
-  {
-   "key": "VANG_CHRISTOPHER_2026-11-29",
-   "name": "Christopher Vang",
-   "age": "28",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 0,
-   "ts": 1795993433,
-   "photo": null
   },
   {
    "key": "MAR_COPPERSMITH_AIDAN_2026-11-29_22808",
