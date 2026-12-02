@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-02T03:25:50+00:00",
+ "updated": "2026-12-02T03:38:45+00:00",
  "items": [
+  {
+   "key": "MKE_GADDIS_STEVEN_200141",
+   "name": "Steven Ray Gaddis",
+   "age": "56",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796182055,
+   "photo": null
+  },
+  {
+   "key": "MKE_TYLER_SEMAJ_635304",
+   "name": "Semaj Kendrick Tyler",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796182053,
+   "photo": null
+  },
   {
    "key": "LITTLE_RICHARD_2026-12-01",
    "name": "Richard J Little",
@@ -220,28 +242,6 @@
    "more": 0,
    "ts": 1796167659,
    "photo": "photos/MKE_BAUER_JAMES_648592.jpg"
-  },
-  {
-   "key": "MKE_JACKSON_LAVON_397129",
-   "name": "Lavon Quincy Jackson",
-   "age": "32",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 4,
-   "ts": 1796165863,
-   "photo": "photos/MKE_JACKSON_LAVON_397129.jpg"
-  },
-  {
-   "key": "MKE_SILVESTRE_LUIS_645425",
-   "name": "Luis Enrique Silvestre",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "OWI (2nd)",
-   "more": 0,
-   "ts": 1796165861,
-   "photo": "photos/MKE_SILVESTRE_LUIS_645425.jpg"
   },
   {
    "key": "DOU_PETERSON_ERIC_2026-12-01",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_GADDIS_STEVEN_200141",
+   "name": "Steven Ray Gaddis",
+   "age": "56",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796182055,
+   "photo": null
+  },
+  {
+   "key": "MKE_TYLER_SEMAJ_635304",
+   "name": "Semaj Kendrick Tyler",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796182053,
+   "photo": null
+  },
   {
    "key": "LITTLE_RICHARD_2026-12-01",
    "name": "Richard J Little",
