@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-02T05:38:46+00:00",
+ "updated": "2026-12-02T06:38:44+00:00",
  "items": [
+  {
+   "key": "MKE_EZELLHOLLINS_STEVE_533918",
+   "name": "Steve Allen Ezell-Hollins",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796192851,
+   "photo": null
+  },
+  {
+   "key": "MKE_JOHNSON_LONDON_634709",
+   "name": "London Harris Odell Johnson",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796192849,
+   "photo": null
+  },
+  {
+   "key": "MKE_DENOVA_JESUS_648599",
+   "name": "Jesus Francisco DeNova",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 12,
+   "ts": 1796192847,
+   "photo": null
+  },
+  {
+   "key": "FDL_KUHL_AUSTIN_2026-12-01",
+   "name": "Austin M Kuhl",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Knowingly Violate a Domestic Abuse Injunction",
+   "more": 1,
+   "ts": 1796192177,
+   "photo": "photos/FDL_KUHL_AUSTIN_2026-12-01.jpg"
+  },
+  {
+   "key": "FDL_FEUCHT_THOMAS_2026-12-01",
+   "name": "Thomas Lester Feucht",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "FELONY BAIL JUMPING (x2)",
+   "more": 1,
+   "ts": 1796192167,
+   "photo": "photos/FDL_FEUCHT_THOMAS_2026-12-01.jpg"
+  },
   {
    "key": "MKE_MICHAEL_DONALD_216233",
    "name": "Donald Ray Michael",
@@ -62,7 +117,7 @@
    "age": "27",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Robbery with Use of Force",
    "more": 0,
    "ts": 1796189263,
    "photo": null
@@ -142,7 +197,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796182055,
-   "photo": null
+   "photo": "photos/MKE_GADDIS_STEVEN_200141.jpg"
   },
   {
    "key": "MKE_TYLER_SEMAJ_635304",
@@ -153,7 +208,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1796182053,
-   "photo": null
+   "photo": "photos/MKE_TYLER_SEMAJ_635304.jpg"
   },
   {
    "key": "LITTLE_RICHARD_2026-12-01",
@@ -189,17 +244,6 @@
    "photo": "photos/DOU_PRIEST_TAMMY_2026-12-01.jpg"
   },
   {
-   "key": "RC_BACK_JOHN_120011076781008",
-   "name": "John Lawrence Back",
-   "age": "58",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Fail/Comply-Officer/Person into Custody",
-   "more": 7,
-   "ts": 1796177078,
-   "photo": "photos/RC_BACK_JOHN_120011076781008.jpg"
-  },
-  {
    "key": "LARSEN_MICHAEL_2026-12-01",
    "name": "Michael W Larsen",
    "age": "65",
@@ -208,28 +252,6 @@
    "charge": "Disorderly Conduct",
    "more": 1,
    "ts": 1796177033,
-   "photo": null
-  },
-  {
-   "key": "KEN_HEARTON_TABIEST_2026-00006603",
-   "name": "Tabiest Arontes Hearton",
-   "age": "26",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796175502,
-   "photo": "photos/KEN_HEARTON_TABIEST_2026-00006603.jpg"
-  },
-  {
-   "key": "KEN_HALE_BRIAN_2026-00006600",
-   "name": "Brian Hale",
-   "age": "58",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796175430,
    "photo": null
   },
   {
@@ -506,31 +528,64 @@
    "more": 2,
    "ts": 1796109633,
    "photo": "photos/MAR_GLYNN_ORVIL_2026-11-30_17175901.jpg"
-  },
-  {
-   "key": "MAR_MEYER_ZACHARY_2026-11-30",
-   "name": "Zachary S Meyer",
-   "age": "39",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Possession of Methamphetamine",
-   "more": 1,
-   "ts": 1796109597,
-   "photo": null
-  },
-  {
-   "key": "MAR_MURPH_EARNEST_2026-12-01",
-   "name": "Earnest Gene Murph",
-   "age": "47",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Criminal Damage to Property (Over $2500)",
-   "more": 3,
-   "ts": 1796109561,
-   "photo": "photos/MAR_MURPH_EARNEST_2026-12-01.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_EZELLHOLLINS_STEVE_533918",
+   "name": "Steve Allen Ezell-Hollins",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796192851,
+   "photo": null
+  },
+  {
+   "key": "MKE_JOHNSON_LONDON_634709",
+   "name": "London Harris Odell Johnson",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796192849,
+   "photo": null
+  },
+  {
+   "key": "MKE_DENOVA_JESUS_648599",
+   "name": "Jesus Francisco DeNova",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 12,
+   "ts": 1796192847,
+   "photo": null
+  },
+  {
+   "key": "FDL_KUHL_AUSTIN_2026-12-01",
+   "name": "Austin M Kuhl",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Knowingly Violate a Domestic Abuse Injunction",
+   "more": 1,
+   "ts": 1796192177,
+   "photo": "photos/FDL_KUHL_AUSTIN_2026-12-01.jpg"
+  },
+  {
+   "key": "FDL_FEUCHT_THOMAS_2026-12-01",
+   "name": "Thomas Lester Feucht",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "FELONY BAIL JUMPING (x2)",
+   "more": 1,
+   "ts": 1796192167,
+   "photo": "photos/FDL_FEUCHT_THOMAS_2026-12-01.jpg"
+  },
   {
    "key": "MKE_MICHAEL_DONALD_216233",
    "name": "Donald Ray Michael",
@@ -592,7 +647,7 @@
    "age": "27",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Robbery with Use of Force",
    "more": 0,
    "ts": 1796189263,
    "photo": null
@@ -672,7 +727,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796182055,
-   "photo": null
+   "photo": "photos/MKE_GADDIS_STEVEN_200141.jpg"
   },
   {
    "key": "MKE_TYLER_SEMAJ_635304",
@@ -683,7 +738,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1796182053,
-   "photo": null
+   "photo": "photos/MKE_TYLER_SEMAJ_635304.jpg"
   },
   {
    "key": "LITTLE_RICHARD_2026-12-01",
@@ -4624,17 +4679,6 @@
    "photo": "photos/MKE_HOSSMAN_ANDREW_648549.jpg"
   },
   {
-   "key": "MKE_BRYANT_SHELDON_292966",
-   "name": "Sheldon L Bryant",
-   "age": "45",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Vehicle Operator Flee/Elude Officer",
-   "more": 1,
-   "ts": 1795933661,
-   "photo": "photos/MKE_BRYANT_SHELDON_292966.jpg"
-  },
-  {
    "key": "MAR_NIEMCZYK_MARIA_2026-11-28",
    "name": "Maria Niemczyk",
    "age": "38",
@@ -4644,17 +4688,6 @@
    "more": 0,
    "ts": 1795933169,
    "photo": null
-  },
-  {
-   "key": "FDL_LOPEZCANTU_JUAN_2026-11-28",
-   "name": "Juan Jose Lopez Cantu",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Misdemeanor Bail Jumping",
-   "more": 0,
-   "ts": 1795932981,
-   "photo": "photos/FDL_LOPEZCANTU_JUAN_2026-11-28.jpg"
   },
   {
    "key": "HOU_JADOO_LATEEALIMMIKIEL_6345",
