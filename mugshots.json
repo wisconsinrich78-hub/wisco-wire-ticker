@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-03T01:38:46+00:00",
+ "updated": "2026-12-03T02:15:45+00:00",
  "items": [
+  {
+   "key": "RC_HERRERA_MARCO_120011076812016",
+   "name": "Marco A Herrera",
+   "age": "31",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 0,
+   "ts": 1796263491,
+   "photo": null
+  },
+  {
+   "key": "RC_VONWERDER_DUSTIN_120011076812110",
+   "name": "Dustin Hall Vonwerder",
+   "age": "41",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796263488,
+   "photo": null
+  },
+  {
+   "key": "MKE_SUMMIT_YOLANDA_355206",
+   "name": "Yolanda Camile Summit",
+   "age": "46",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796263066,
+   "photo": null
+  },
+  {
+   "key": "MKE_MOORE_TRAYVION_648613",
+   "name": "Trayvion D Moore",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796263064,
+   "photo": null
+  },
   {
    "key": "BALDWIN_PRESTON_2026-12-02",
    "name": "Preston Paul Baldwin",
@@ -167,28 +211,6 @@
    "photo": "photos/RC_JABS_JOSHUA_120011076806584.jpg"
   },
   {
-   "key": "MKE_DONELSON_ANTHANIEL_382533",
-   "name": "Anthaniel Lamont Donelson",
-   "age": "36",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Burglary-Building or Dwelling",
-   "more": 1,
-   "ts": 1796252260,
-   "photo": null
-  },
-  {
-   "key": "MKE_HURST_ULUCHES_407529",
-   "name": "Uluches Hurst",
-   "age": "32",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Possession of Firearm - Convicted Felon in this State",
-   "more": 0,
-   "ts": 1796252259,
-   "photo": "photos/MKE_HURST_ULUCHES_407529.jpg"
-  },
-  {
    "key": "DOU_BOETTCHER_AMANDA_2026-12-02",
    "name": "Amanda M Boettcher",
    "age": "38",
@@ -198,28 +220,6 @@
    "more": 3,
    "ts": 1796249839,
    "photo": "photos/DOU_BOETTCHER_AMANDA_2026-12-02.jpg"
-  },
-  {
-   "key": "RC_KLOEPFER_SHANNON_120011076805474",
-   "name": "Shannon Kloepfer",
-   "age": "49",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796249081,
-   "photo": "photos/RC_KLOEPFER_SHANNON_120011076805474.jpg"
-  },
-  {
-   "key": "RC_GARCIA_JOSE_120011076806453",
-   "name": "Jose Angel Garcia",
-   "age": "23",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796249079,
-   "photo": "photos/RC_GARCIA_JOSE_120011076806453.jpg"
   },
   {
    "key": "FORDEN_ZACHARY_2026-12-02",
@@ -531,6 +531,50 @@
   }
  ],
  "all_items": [
+  {
+   "key": "RC_HERRERA_MARCO_120011076812016",
+   "name": "Marco A Herrera",
+   "age": "31",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 0,
+   "ts": 1796263491,
+   "photo": null
+  },
+  {
+   "key": "RC_VONWERDER_DUSTIN_120011076812110",
+   "name": "Dustin Hall Vonwerder",
+   "age": "41",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796263488,
+   "photo": null
+  },
+  {
+   "key": "MKE_SUMMIT_YOLANDA_355206",
+   "name": "Yolanda Camile Summit",
+   "age": "46",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796263066,
+   "photo": null
+  },
+  {
+   "key": "MKE_MOORE_TRAYVION_648613",
+   "name": "Trayvion D Moore",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796263064,
+   "photo": null
+  },
   {
    "key": "BALDWIN_PRESTON_2026-12-02",
    "name": "Preston Paul Baldwin",
@@ -980,7 +1024,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796237858,
-   "photo": null
+   "photo": "photos/MKE_BUTLER_TREVEON_648610.jpg"
   },
   {
    "key": "MKE_PHILLIPS_SYMMION_605542",
@@ -1032,7 +1076,7 @@
    "age": "25",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Operate w/o Valid License (2nd w/in 3 Yrs)",
    "more": 0,
    "ts": 1796232457,
    "photo": "photos/MKE_ALEXANDER_ISAIAH_616773.jpg"
