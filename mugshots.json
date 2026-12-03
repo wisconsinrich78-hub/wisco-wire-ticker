@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-03T17:38:47+00:00",
+ "updated": "2026-12-03T18:38:47+00:00",
  "items": [
+  {
+   "key": "MKE_MARSHALL_WILLIAM_286611",
+   "name": "William Marshall",
+   "age": "47",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "more": 0,
+   "ts": 1796322460,
+   "photo": null
+  },
+  {
+   "key": "MKE_VARELA_ANGELICA_421814",
+   "name": "Angelica Elizabella Varela",
+   "age": "31",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796322458,
+   "photo": null
+  },
+  {
+   "key": "MKE_PEREZ_ELIAS_639738",
+   "name": "Elias Jesus Perez",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796322457,
+   "photo": null
+  },
+  {
+   "key": "DOU_HOLSCLAW_BRITTANY_2026-12-03",
+   "name": "Brittany R Holsclaw",
+   "age": "30",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Theft, Property, Other",
+   "more": 0,
+   "ts": 1796321811,
+   "photo": "photos/DOU_HOLSCLAW_BRITTANY_2026-12-03.jpg"
+  },
+  {
+   "key": "RC_MUELLER_MADALYNN_120011076832008",
+   "name": "Madalynn Faith Mueller",
+   "age": "19",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796321426,
+   "photo": null
+  },
+  {
+   "key": "RC_CUCCIA_ELIJAH_120011076832462",
+   "name": "Elijah J Cuccia",
+   "age": "21",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796321423,
+   "photo": null
+  },
   {
    "key": "MKE_VANN_DEANGELO_341606",
    "name": "Deangelo Vann",
@@ -121,61 +187,6 @@
    "more": 0,
    "ts": 1796315294,
    "photo": null
-  },
-  {
-   "key": "MKE_NELSON_CARTER_610686",
-   "name": "Carter A Nelson",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796315292,
-   "photo": null
-  },
-  {
-   "key": "MKE_ANDERSON_SHEVONNE_621327",
-   "name": "Shevonne Hikeem Anderson",
-   "age": "31",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1796315289,
-   "photo": "photos/MKE_ANDERSON_SHEVONNE_621327.jpg"
-  },
-  {
-   "key": "MKE_CLARKE_BRENNA_623407",
-   "name": "Brenna Grace Clarke",
-   "age": "28",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796315287,
-   "photo": null
-  },
-  {
-   "key": "MKE_MARTIN_TAMIA_648620",
-   "name": "Tamia A Martin",
-   "age": "27",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796315285,
-   "photo": "photos/MKE_MARTIN_TAMIA_648620.jpg"
-  },
-  {
-   "key": "MKE_GARNER_JIMMICA_648621",
-   "name": "Jimmica Angila Patrice Garner",
-   "age": "28",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796315281,
-   "photo": "photos/MKE_GARNER_JIMMICA_648621.jpg"
   },
   {
    "key": "TREM_SOTO_JOSEPH_3531",
@@ -517,20 +528,75 @@
    "more": 0,
    "ts": 1796170576,
    "photo": "photos/FDL_KABKE_THOMAS_2026-12-01.jpg"
-  },
-  {
-   "key": "DOU_PETERSON_ERIC_2026-12-01",
-   "name": "Eric J Peterson",
-   "age": "42",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Probation/Parole Violation",
-   "more": 0,
-   "ts": 1796163362,
-   "photo": "photos/DOU_PETERSON_ERIC_2026-12-01.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_MARSHALL_WILLIAM_286611",
+   "name": "William Marshall",
+   "age": "47",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "more": 0,
+   "ts": 1796322460,
+   "photo": null
+  },
+  {
+   "key": "MKE_VARELA_ANGELICA_421814",
+   "name": "Angelica Elizabella Varela",
+   "age": "31",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796322458,
+   "photo": null
+  },
+  {
+   "key": "MKE_PEREZ_ELIAS_639738",
+   "name": "Elias Jesus Perez",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796322457,
+   "photo": null
+  },
+  {
+   "key": "DOU_HOLSCLAW_BRITTANY_2026-12-03",
+   "name": "Brittany R Holsclaw",
+   "age": "30",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Theft, Property, Other",
+   "more": 0,
+   "ts": 1796321811,
+   "photo": "photos/DOU_HOLSCLAW_BRITTANY_2026-12-03.jpg"
+  },
+  {
+   "key": "RC_MUELLER_MADALYNN_120011076832008",
+   "name": "Madalynn Faith Mueller",
+   "age": "19",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796321426,
+   "photo": null
+  },
+  {
+   "key": "RC_CUCCIA_ELIJAH_120011076832462",
+   "name": "Elijah J Cuccia",
+   "age": "21",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796321423,
+   "photo": null
+  },
   {
    "key": "MKE_VANN_DEANGELO_341606",
    "name": "Deangelo Vann",
@@ -716,7 +782,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1796315279,
-   "photo": null
+   "photo": "photos/MKE_PENIGAR_TANYLA_648622.jpg"
   },
   {
    "key": "MKE_GUEVARAPANTOJA_ISAI_648623",
@@ -768,8 +834,8 @@
    "age": "38",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Misdemeanor Battery",
+   "more": 1,
    "ts": 1796313880,
    "photo": "photos/RC_GISSEL_DREW_120011076828661.jpg"
   },
@@ -4481,17 +4547,6 @@
    "photo": "photos/MKE_MAYFIELD_PAMELA_639627.jpg"
   },
   {
-   "key": "MKE_WINTERS_TANZANIA_648570",
-   "name": "Tanzania Winters",
-   "age": "40",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796063252,
-   "photo": "photos/MKE_WINTERS_TANZANIA_648570.jpg"
-  },
-  {
    "key": "MAR_CALHOUN_JOSHEBA_2026-11-30_2611207",
    "name": "Josheba Leeann Calhoun",
    "age": "25",
@@ -4501,39 +4556,6 @@
    "more": 0,
    "ts": 1796062761,
    "photo": "photos/MAR_CALHOUN_JOSHEBA_2026-11-30_2611207.jpg"
-  },
-  {
-   "key": "FDL_ABRAHAMSON_SAMANTHA_2026-11-30",
-   "name": "Samantha Louise Abrahamson",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796062556,
-   "photo": "photos/FDL_ABRAHAMSON_SAMANTHA_2026-11-30.jpg"
-  },
-  {
-   "key": "RC_KRUPP_RYAN_120011076727726",
-   "name": "Ryan Carl Krupp",
-   "age": "45",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Operating with Restricted Controlled Substance in Blood - 4th Offense",
-   "more": 6,
-   "ts": 1796061876,
-   "photo": "photos/RC_KRUPP_RYAN_120011076727726.jpg"
-  },
-  {
-   "key": "RC_BUTLER_SHAWNTEARA_120011076728965",
-   "name": "Shawnteara Marie Butler",
-   "age": "36",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796061874,
-   "photo": "photos/RC_BUTLER_SHAWNTEARA_120011076728965.jpg"
   },
   {
    "key": "KEN_DERBY_JOSHUA_2024-00003776",
