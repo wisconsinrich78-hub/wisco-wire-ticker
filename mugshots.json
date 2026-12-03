@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-03T07:58:40+00:00",
+ "updated": "2026-12-03T08:38:48+00:00",
  "items": [
+  {
+   "key": "MKE_HAMILTON_AMONTE_375524",
+   "name": "Amonte D Hamilton",
+   "age": "34",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796286481,
+   "photo": null
+  },
+  {
+   "key": "MKE_BROWN_ANTHONY_524191",
+   "name": "Anthony Cortez Brown",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796286478,
+   "photo": null
+  },
+  {
+   "key": "RC_SPEARS_JOSEPH_120011076818672",
+   "name": "Joseph Jerell Spears",
+   "age": "45",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796285081,
+   "photo": "photos/RC_SPEARS_JOSEPH_120011076818672.jpg"
+  },
   {
    "key": "MKE_DAVIS_CORDELL_531132",
    "name": "Cordell Quezaire Davis",
@@ -54,7 +87,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1796275654,
-   "photo": null
+   "photo": "photos/MKE_AUTRY_WILLIAM_298258.jpg"
   },
   {
    "key": "MKE_PATTERSON_GLENN_402214",
@@ -84,8 +117,8 @@
    "age": "45",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Use a Computer to Facilitate a Child Sex Crime",
+   "more": 1,
    "ts": 1796274284,
    "photo": "photos/RC_BUTLER_WILLIAM_120011076815720.jpg"
   },
@@ -98,7 +131,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1796273850,
-   "photo": null
+   "photo": "photos/MKE_SMITH_MARKUS_299128.jpg"
   },
   {
    "key": "MKE_TWITTYMONTGOMERY_DAMARIUS_648615",
@@ -128,8 +161,8 @@
    "age": "20",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 1,
    "ts": 1796270683,
    "photo": "photos/RC_JENSEN_KENNETH_120011076814688.jpg"
   },
@@ -164,7 +197,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796268455,
-   "photo": null
+   "photo": "photos/MKE_SPENCER_ROBERT_602938.jpg"
   },
   {
    "key": "MKE_MICHEAL_DONALD_648614",
@@ -175,7 +208,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796268452,
-   "photo": null
+   "photo": "photos/MKE_MICHEAL_DONALD_648614.jpg"
   },
   {
    "key": "FDL_IGNOFFO_VINCENT_2026-12-02",
@@ -187,39 +220,6 @@
    "more": 0,
    "ts": 1796267776,
    "photo": "photos/FDL_IGNOFFO_VINCENT_2026-12-02.jpg"
-  },
-  {
-   "key": "RC_BRENNER_CHRISTIAN_120011076812558",
-   "name": "Christian David Brenner",
-   "age": "25",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796267082,
-   "photo": "photos/RC_BRENNER_CHRISTIAN_120011076812558.jpg"
-  },
-  {
-   "key": "RC_BRIGNONIMOLINA_JOSE_120011076812869",
-   "name": "Jose C Brignoni molina",
-   "age": "35",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796267079,
-   "photo": "photos/RC_BRIGNONIMOLINA_JOSE_120011076812869.jpg"
-  },
-  {
-   "key": "RC_MCKENZIE_MASON_120011076812992",
-   "name": "Mason Mckenzie",
-   "age": "20",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796267077,
-   "photo": null
   },
   {
    "key": "MANTHE_TAYLOR_2026-12-02",
@@ -532,6 +532,39 @@
  ],
  "all_items": [
   {
+   "key": "MKE_HAMILTON_AMONTE_375524",
+   "name": "Amonte D Hamilton",
+   "age": "34",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796286481,
+   "photo": null
+  },
+  {
+   "key": "MKE_BROWN_ANTHONY_524191",
+   "name": "Anthony Cortez Brown",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796286478,
+   "photo": null
+  },
+  {
+   "key": "RC_SPEARS_JOSEPH_120011076818672",
+   "name": "Joseph Jerell Spears",
+   "age": "45",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796285081,
+   "photo": "photos/RC_SPEARS_JOSEPH_120011076818672.jpg"
+  },
+  {
    "key": "MKE_DAVIS_CORDELL_531132",
    "name": "Cordell Quezaire Davis",
    "age": "33",
@@ -584,7 +617,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1796275654,
-   "photo": null
+   "photo": "photos/MKE_AUTRY_WILLIAM_298258.jpg"
   },
   {
    "key": "MKE_PATTERSON_GLENN_402214",
@@ -614,8 +647,8 @@
    "age": "45",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Use a Computer to Facilitate a Child Sex Crime",
+   "more": 1,
    "ts": 1796274284,
    "photo": "photos/RC_BUTLER_WILLIAM_120011076815720.jpg"
   },
@@ -628,7 +661,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1796273850,
-   "photo": null
+   "photo": "photos/MKE_SMITH_MARKUS_299128.jpg"
   },
   {
    "key": "MKE_TWITTYMONTGOMERY_DAMARIUS_648615",
@@ -658,8 +691,8 @@
    "age": "20",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 1,
    "ts": 1796270683,
    "photo": "photos/RC_JENSEN_KENNETH_120011076814688.jpg"
   },
@@ -694,7 +727,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796268455,
-   "photo": null
+   "photo": "photos/MKE_SPENCER_ROBERT_602938.jpg"
   },
   {
    "key": "MKE_MICHEAL_DONALD_648614",
@@ -705,7 +738,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796268452,
-   "photo": null
+   "photo": "photos/MKE_MICHEAL_DONALD_648614.jpg"
   },
   {
    "key": "FDL_IGNOFFO_VINCENT_2026-12-02",
@@ -4512,39 +4545,6 @@
    "more": 1,
    "ts": 1796029472,
    "photo": null
-  },
-  {
-   "key": "DOU_CAMPBELL_ROCKMOND_2026-11-30",
-   "name": "Rockmond A Campbell",
-   "age": "25",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Assault No Weapon, Agg Injury",
-   "more": 1,
-   "ts": 1796026608,
-   "photo": "photos/DOU_CAMPBELL_ROCKMOND_2026-11-30.jpg"
-  },
-  {
-   "key": "RC_BURNETTE_CHAMPAYN_120011076711965",
-   "name": "Champayn Deshauna Burnette",
-   "age": "38",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796025887,
-   "photo": "photos/RC_BURNETTE_CHAMPAYN_120011076711965.jpg"
-  },
-  {
-   "key": "RC_BOOTH_CHRISTOPHER_120011076713092",
-   "name": "Christopher Marshon Booth",
-   "age": "31",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796025885,
-   "photo": "photos/RC_BOOTH_CHRISTOPHER_120011076713092.jpg"
   },
   {
    "key": "MKE_DOLLISON_JAMES_287601",
