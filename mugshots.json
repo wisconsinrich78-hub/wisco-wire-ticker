@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-03T04:38:46+00:00",
+ "updated": "2026-12-03T05:38:46+00:00",
  "items": [
+  {
+   "key": "MKE_AUTRY_WILLIAM_298258",
+   "name": "William Craig Autry",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796275654,
+   "photo": null
+  },
+  {
+   "key": "MKE_PATTERSON_GLENN_402214",
+   "name": "Glenn Patterson",
+   "age": "34",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796275653,
+   "photo": null
+  },
+  {
+   "key": "MKE_CARMONANAJERA_ERNESTO_648616",
+   "name": "Ernesto Carmona-Najera",
+   "age": "50",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796275651,
+   "photo": null
+  },
+  {
+   "key": "RC_BUTLER_WILLIAM_120011076815720",
+   "name": "William Jeffery Butler",
+   "age": "45",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796274284,
+   "photo": "photos/RC_BUTLER_WILLIAM_120011076815720.jpg"
+  },
+  {
+   "key": "MKE_SMITH_MARKUS_299128",
+   "name": "Markus Wayne Smith",
+   "age": "41",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1796273850,
+   "photo": null
+  },
+  {
+   "key": "MKE_TWITTYMONTGOMERY_DAMARIUS_648615",
+   "name": "Damarius Twitty-Montgomery",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
+   "more": 6,
+   "ts": 1796273848,
+   "photo": null
+  },
   {
    "key": "DOU_WALDUM_LANCE_2026-12-02",
    "name": "Lance A Waldum",
@@ -156,61 +222,6 @@
    "photo": null
   },
   {
-   "key": "MKE_ASCHENBRENNER_KRISTY_2027443",
-   "name": "Kristy Marie Aschenbrenner",
-   "age": "46",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796264860,
-   "photo": "photos/MKE_ASCHENBRENNER_KRISTY_2027443.jpg"
-  },
-  {
-   "key": "RC_HERRERA_MARCO_120011076812016",
-   "name": "Marco A Herrera",
-   "age": "31",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct - Causing a Disturbance",
-   "more": 0,
-   "ts": 1796263491,
-   "photo": null
-  },
-  {
-   "key": "RC_VONWERDER_DUSTIN_120011076812110",
-   "name": "Dustin Hall Vonwerder",
-   "age": "41",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796263488,
-   "photo": null
-  },
-  {
-   "key": "MKE_SUMMIT_YOLANDA_355206",
-   "name": "Yolanda Camile Summit",
-   "age": "46",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1796263066,
-   "photo": null
-  },
-  {
-   "key": "MKE_MOORE_TRAYVION_648613",
-   "name": "Trayvion D Moore",
-   "age": "22",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796263064,
-   "photo": null
-  },
-  {
    "key": "BALDWIN_PRESTON_2026-12-02",
    "name": "Preston Paul Baldwin",
    "age": "35",
@@ -231,17 +242,6 @@
    "more": 2,
    "ts": 1796260654,
    "photo": "photos/DOU_RANTALA_JEFFREY_2026-12-02.jpg"
-  },
-  {
-   "key": "RC_RODRIGUEZ_OSBALDO_120011076810734",
-   "name": "Osbaldo Rodriguez",
-   "age": "51",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796259883,
-   "photo": "photos/RC_RODRIGUEZ_OSBALDO_120011076810734.jpg"
   },
   {
    "key": "PARKES_ASHTON_2026-12-02",
@@ -532,6 +532,72 @@
  ],
  "all_items": [
   {
+   "key": "MKE_AUTRY_WILLIAM_298258",
+   "name": "William Craig Autry",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796275654,
+   "photo": null
+  },
+  {
+   "key": "MKE_PATTERSON_GLENN_402214",
+   "name": "Glenn Patterson",
+   "age": "34",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796275653,
+   "photo": null
+  },
+  {
+   "key": "MKE_CARMONANAJERA_ERNESTO_648616",
+   "name": "Ernesto Carmona-Najera",
+   "age": "50",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796275651,
+   "photo": null
+  },
+  {
+   "key": "RC_BUTLER_WILLIAM_120011076815720",
+   "name": "William Jeffery Butler",
+   "age": "45",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796274284,
+   "photo": "photos/RC_BUTLER_WILLIAM_120011076815720.jpg"
+  },
+  {
+   "key": "MKE_SMITH_MARKUS_299128",
+   "name": "Markus Wayne Smith",
+   "age": "41",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1796273850,
+   "photo": null
+  },
+  {
+   "key": "MKE_TWITTYMONTGOMERY_DAMARIUS_648615",
+   "name": "Damarius Twitty-Montgomery",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
+   "more": 6,
+   "ts": 1796273848,
+   "photo": null
+  },
+  {
    "key": "DOU_WALDUM_LANCE_2026-12-02",
    "name": "Lance A Waldum",
    "age": "56",
@@ -713,8 +779,8 @@
    "age": "41",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Causing Child < 13 to View/Listen to Sexual Activity",
+   "more": 3,
    "ts": 1796263488,
    "photo": null
   },
@@ -878,7 +944,7 @@
    "age": "28",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possession of Firearm - Adjudicated Delinquent",
+   "charge": "Possess w/ Intent-Amphetamine (>3-10g)",
    "more": 7,
    "ts": 1796256108,
    "photo": null
@@ -889,7 +955,7 @@
    "age": "33",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Operate w/o Valid License (3rd+ w/in 3Yrs)",
+   "charge": "Possession of Narcotic Drugs",
    "more": 1,
    "ts": 1796256106,
    "photo": null
@@ -991,7 +1057,7 @@
    "charge": "Charges Pending",
    "more": 4,
    "ts": 1796248657,
-   "photo": null
+   "photo": "photos/MKE_JONES_JASON_283877.jpg"
   },
   {
    "key": "MKE_FLIPPIN_JEVONTE_384638",
