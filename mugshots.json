@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-03T16:38:46+00:00",
+ "updated": "2026-12-03T17:38:47+00:00",
  "items": [
+  {
+   "key": "MKE_VANN_DEANGELO_341606",
+   "name": "Deangelo Vann",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796318856,
+   "photo": null
+  },
+  {
+   "key": "MKE_HUNLEY_ASHLEY_397712",
+   "name": "Ashley S Hunley",
+   "age": "40",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796317059,
+   "photo": null
+  },
+  {
+   "key": "MKE_FITZPATRICK_VICTOR_624574",
+   "name": "Victor George Fitzpatrick",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796317057,
+   "photo": null
+  },
+  {
+   "key": "MKE_MEAN_JAWUAN_640401",
+   "name": "Jawuan Antwaun Mean",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796317056,
+   "photo": null
+  },
+  {
+   "key": "MKE_PONCE_LESTER_646101",
+   "name": "Lester A Ponce",
+   "age": "40",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796317054,
+   "photo": null
+  },
   {
    "key": "MKE_HARRIS_TOMMY_180942",
    "name": "Tommy Clay Harris",
@@ -87,7 +142,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1796315289,
-   "photo": null
+   "photo": "photos/MKE_ANDERSON_SHEVONNE_621327.jpg"
   },
   {
    "key": "MKE_CLARKE_BRENNA_623407",
@@ -121,61 +176,6 @@
    "more": 0,
    "ts": 1796315281,
    "photo": "photos/MKE_GARNER_JIMMICA_648621.jpg"
-  },
-  {
-   "key": "MKE_PENIGAR_TANYLA_648622",
-   "name": "Tanyla Latesha Penigar",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796315279,
-   "photo": null
-  },
-  {
-   "key": "MKE_GUEVARAPANTOJA_ISAI_648623",
-   "name": "Isai Guevara Pantoja",
-   "age": "41",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796315275,
-   "photo": null
-  },
-  {
-   "key": "MKE_YEGGER_DAFONTA_648624",
-   "name": "Dafonta L Yegger",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Carry Concealed Weapon",
-   "more": 0,
-   "ts": 1796315273,
-   "photo": null
-  },
-  {
-   "key": "MKE_MCCAA_XAVIER_648625",
-   "name": "Xavier McCaa",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796315271,
-   "photo": "photos/MKE_MCCAA_XAVIER_648625.jpg"
-  },
-  {
-   "key": "RC_ARANDA_DAVID_120011076826793",
-   "name": "David Lee Aranda",
-   "age": "29",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "OWI (1st W/Passenger < 16 Yrs Old)",
-   "more": 0,
-   "ts": 1796313883,
-   "photo": "photos/RC_ARANDA_DAVID_120011076826793.jpg"
   },
   {
    "key": "TREM_SOTO_JOSEPH_3531",
@@ -532,6 +532,61 @@
  ],
  "all_items": [
   {
+   "key": "MKE_VANN_DEANGELO_341606",
+   "name": "Deangelo Vann",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796318856,
+   "photo": null
+  },
+  {
+   "key": "MKE_HUNLEY_ASHLEY_397712",
+   "name": "Ashley S Hunley",
+   "age": "40",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796317059,
+   "photo": null
+  },
+  {
+   "key": "MKE_FITZPATRICK_VICTOR_624574",
+   "name": "Victor George Fitzpatrick",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796317057,
+   "photo": null
+  },
+  {
+   "key": "MKE_MEAN_JAWUAN_640401",
+   "name": "Jawuan Antwaun Mean",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796317056,
+   "photo": null
+  },
+  {
+   "key": "MKE_PONCE_LESTER_646101",
+   "name": "Lester A Ponce",
+   "age": "40",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796317054,
+   "photo": null
+  },
+  {
    "key": "MKE_HARRIS_TOMMY_180942",
    "name": "Tommy Clay Harris",
    "age": "69",
@@ -617,7 +672,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1796315289,
-   "photo": null
+   "photo": "photos/MKE_ANDERSON_SHEVONNE_621327.jpg"
   },
   {
    "key": "MKE_CLARKE_BRENNA_623407",
@@ -837,7 +892,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796291851,
-   "photo": null
+   "photo": "photos/MKE_OLSON_KERENSA_648619.jpg"
   },
   {
    "key": "MKE_BROWNWARD_SHAQUITTA_608223",
@@ -4479,61 +4534,6 @@
    "more": 0,
    "ts": 1796061874,
    "photo": "photos/RC_BUTLER_SHAWNTEARA_120011076728965.jpg"
-  },
-  {
-   "key": "MKE_FLOWERS_CAMERON_393689",
-   "name": "Cameron Sentrez Flowers",
-   "age": "37",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Retail Theft - Intentionally Take (<=$500)",
-   "more": 0,
-   "ts": 1796059656,
-   "photo": "photos/MKE_FLOWERS_CAMERON_393689.jpg"
-  },
-  {
-   "key": "MKE_CASTANEDA_AZAIR_614848",
-   "name": "Azair Castaneda",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
-   "more": 2,
-   "ts": 1796059654,
-   "photo": "photos/MKE_CASTANEDA_AZAIR_614848.jpg"
-  },
-  {
-   "key": "MAR_CALHOUN_JOSHEBA_2026-11-30",
-   "name": "Josheba Leeann Calhoun",
-   "age": "25",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Operating While Under the Influence 2nd",
-   "more": 0,
-   "ts": 1796059211,
-   "photo": "photos/MAR_CALHOUN_JOSHEBA_2026-11-30.jpg"
-  },
-  {
-   "key": "MAR_RIEDEL_TREVOR_2026-11-30",
-   "name": "Trevor A Riedel",
-   "age": "37",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Failure to Appear Warrant - Misdemeanor",
-   "more": 0,
-   "ts": 1796059164,
-   "photo": "photos/MAR_RIEDEL_TREVOR_2026-11-30.jpg"
-  },
-  {
-   "key": "MKE_WINBUSH_DEMARCO_545557",
-   "name": "Demarco Jacques Winbush",
-   "age": "29",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Possess w/Intent-Cocaine (>5-15g)",
-   "more": 0,
-   "ts": 1796057859,
-   "photo": "photos/MKE_WINBUSH_DEMARCO_545557.jpg"
   },
   {
    "key": "KEN_DERBY_JOSHUA_2024-00003776",
