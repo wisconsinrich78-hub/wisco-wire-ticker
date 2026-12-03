@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-03T08:38:48+00:00",
+ "updated": "2026-12-03T09:38:46+00:00",
  "items": [
+  {
+   "key": "MKE_BROWNWARD_SHAQUITTA_608223",
+   "name": "Shaquitta Jacinta Brown-Ward",
+   "age": "34",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Domestic Abuse Assessments (TRO/IN JCT)",
+   "more": 4,
+   "ts": 1796290054,
+   "photo": null
+  },
+  {
+   "key": "MKE_JONES_KING_648617",
+   "name": "King Elon Jones",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796290051,
+   "photo": null
+  },
+  {
+   "key": "RC_JENDERS_STEVEN_120011076820098",
+   "name": "Steven Michael Jenders",
+   "age": "49",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Threat to Court/Legal System Personnel",
+   "more": 2,
+   "ts": 1796288679,
+   "photo": "photos/RC_JENDERS_STEVEN_120011076820098.jpg"
+  },
+  {
+   "key": "RC_GORDON_DARIUS_120011076820146",
+   "name": "Darius Lavon Gordon",
+   "age": "28",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796288676,
+   "photo": "photos/RC_GORDON_DARIUS_120011076820146.jpg"
+  },
   {
    "key": "MKE_HAMILTON_AMONTE_375524",
    "name": "Amonte D Hamilton",
@@ -29,7 +73,7 @@
    "age": "45",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Bail Jumping-Misdemeanor",
    "more": 0,
    "ts": 1796285081,
    "photo": "photos/RC_SPEARS_JOSEPH_120011076818672.jpg"
@@ -43,7 +87,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1796279249,
-   "photo": null
+   "photo": "photos/MKE_DAVIS_CORDELL_531132.jpg"
   },
   {
    "key": "RC_MUNTS_PHILLIP_120011076817460",
@@ -62,8 +106,8 @@
    "age": "54",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Substantial Battery",
+   "more": 1,
    "ts": 1796277917,
    "photo": "photos/RC_MUNTS_PHILLIP_120011076817472.jpg"
   },
@@ -98,7 +142,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796275653,
-   "photo": null
+   "photo": "photos/MKE_PATTERSON_GLENN_402214.jpg"
   },
   {
    "key": "MKE_CARMONANAJERA_ERNESTO_648616",
@@ -109,7 +153,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1796275651,
-   "photo": null
+   "photo": "photos/MKE_CARMONANAJERA_ERNESTO_648616.jpg"
   },
   {
    "key": "RC_BUTLER_WILLIAM_120011076815720",
@@ -142,7 +186,7 @@
    "charge": "Armed Robbery",
    "more": 6,
    "ts": 1796273848,
-   "photo": null
+   "photo": "photos/MKE_TWITTYMONTGOMERY_DAMARIUS_648615.jpg"
   },
   {
    "key": "DOU_WALDUM_LANCE_2026-12-02",
@@ -156,17 +200,6 @@
    "photo": "photos/DOU_WALDUM_LANCE_2026-12-02.jpg"
   },
   {
-   "key": "RC_JENSEN_KENNETH_120011076814688",
-   "name": "Kenneth Scott Jensen",
-   "age": "20",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct - Causing a Disturbance",
-   "more": 1,
-   "ts": 1796270683,
-   "photo": "photos/RC_JENSEN_KENNETH_120011076814688.jpg"
-  },
-  {
    "key": "HEROD_JASMINE_2026-12-02",
    "name": "Jasmine A Herod",
    "age": "37",
@@ -176,39 +209,6 @@
    "more": 3,
    "ts": 1796270633,
    "photo": "photos/HEROD_JASMINE_2026-12-02.jpg"
-  },
-  {
-   "key": "MKE_BROWN_BRYANT_412406",
-   "name": "Bryant Brown",
-   "age": "34",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796268457,
-   "photo": "photos/MKE_BROWN_BRYANT_412406.jpg"
-  },
-  {
-   "key": "MKE_SPENCER_ROBERT_602938",
-   "name": "Robert Spencer",
-   "age": "64",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796268455,
-   "photo": "photos/MKE_SPENCER_ROBERT_602938.jpg"
-  },
-  {
-   "key": "MKE_MICHEAL_DONALD_648614",
-   "name": "Donald Ray Micheal",
-   "age": "41",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796268452,
-   "photo": "photos/MKE_MICHEAL_DONALD_648614.jpg"
   },
   {
    "key": "FDL_IGNOFFO_VINCENT_2026-12-02",
@@ -532,6 +532,50 @@
  ],
  "all_items": [
   {
+   "key": "MKE_BROWNWARD_SHAQUITTA_608223",
+   "name": "Shaquitta Jacinta Brown-Ward",
+   "age": "34",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Domestic Abuse Assessments (TRO/IN JCT)",
+   "more": 4,
+   "ts": 1796290054,
+   "photo": null
+  },
+  {
+   "key": "MKE_JONES_KING_648617",
+   "name": "King Elon Jones",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796290051,
+   "photo": null
+  },
+  {
+   "key": "RC_JENDERS_STEVEN_120011076820098",
+   "name": "Steven Michael Jenders",
+   "age": "49",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Threat to Court/Legal System Personnel",
+   "more": 2,
+   "ts": 1796288679,
+   "photo": "photos/RC_JENDERS_STEVEN_120011076820098.jpg"
+  },
+  {
+   "key": "RC_GORDON_DARIUS_120011076820146",
+   "name": "Darius Lavon Gordon",
+   "age": "28",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796288676,
+   "photo": "photos/RC_GORDON_DARIUS_120011076820146.jpg"
+  },
+  {
    "key": "MKE_HAMILTON_AMONTE_375524",
    "name": "Amonte D Hamilton",
    "age": "34",
@@ -559,7 +603,7 @@
    "age": "45",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Bail Jumping-Misdemeanor",
    "more": 0,
    "ts": 1796285081,
    "photo": "photos/RC_SPEARS_JOSEPH_120011076818672.jpg"
@@ -573,7 +617,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1796279249,
-   "photo": null
+   "photo": "photos/MKE_DAVIS_CORDELL_531132.jpg"
   },
   {
    "key": "RC_MUNTS_PHILLIP_120011076817460",
@@ -592,8 +636,8 @@
    "age": "54",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Substantial Battery",
+   "more": 1,
    "ts": 1796277917,
    "photo": "photos/RC_MUNTS_PHILLIP_120011076817472.jpg"
   },
@@ -628,7 +672,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796275653,
-   "photo": null
+   "photo": "photos/MKE_PATTERSON_GLENN_402214.jpg"
   },
   {
    "key": "MKE_CARMONANAJERA_ERNESTO_648616",
@@ -639,7 +683,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1796275651,
-   "photo": null
+   "photo": "photos/MKE_CARMONANAJERA_ERNESTO_648616.jpg"
   },
   {
    "key": "RC_BUTLER_WILLIAM_120011076815720",
@@ -672,7 +716,7 @@
    "charge": "Armed Robbery",
    "more": 6,
    "ts": 1796273848,
-   "photo": null
+   "photo": "photos/MKE_TWITTYMONTGOMERY_DAMARIUS_648615.jpg"
   },
   {
    "key": "DOU_WALDUM_LANCE_2026-12-02",
@@ -768,8 +812,8 @@
    "age": "35",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Bail Jumping-felony",
+   "more": 1,
    "ts": 1796267079,
    "photo": "photos/RC_BRIGNONIMOLINA_JOSE_120011076812869.jpg"
   },
@@ -790,8 +834,8 @@
    "age": "63",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Use a Computer to Facilitate a Child Sex Crime",
+   "more": 2,
    "ts": 1796267074,
    "photo": null
   },
@@ -4512,39 +4556,6 @@
    "more": 1,
    "ts": 1796054652,
    "photo": "photos/TREM_LEE_JERMAINE_6225.jpg"
-  },
-  {
-   "key": "MKE_MARSHALL_TYRONE_396456",
-   "name": "Tyrone Marshall",
-   "age": "34",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1796030852,
-   "photo": "photos/MKE_MARSHALL_TYRONE_396456.jpg"
-  },
-  {
-   "key": "MKE_GRIFFIN_BOBBY_518601",
-   "name": "Bobby Wayne Griffin",
-   "age": "60",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1796030850,
-   "photo": "photos/MKE_GRIFFIN_BOBBY_518601.jpg"
-  },
-  {
-   "key": "RC_PERNALETESILVA_ANGEL_120011076713711",
-   "name": "Angel Gabriel Pernalete-Silva",
-   "age": "18",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Possess Drug Paraphernalia",
-   "more": 1,
-   "ts": 1796029472,
-   "photo": null
   },
   {
    "key": "MKE_DOLLISON_JAMES_287601",
