@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-03T20:38:42+00:00",
+ "updated": "2026-12-03T21:38:49+00:00",
  "items": [
+  {
+   "key": "MKE_CURTIS_AUTUMN_371336",
+   "name": "Autumn L Curtis",
+   "age": "36",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796333253,
+   "photo": null
+  },
+  {
+   "key": "RC_DASKO_MARCHELLO_120011076837559",
+   "name": "Marchello Anthony Dasko",
+   "age": "20",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796331898,
+   "photo": "photos/RC_DASKO_MARCHELLO_120011076837559.jpg"
+  },
+  {
+   "key": "RC_WILLIAMS_FALANDRIC_120011076837819",
+   "name": "Falandric Alexzander Williams",
+   "age": "25",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796331895,
+   "photo": "photos/RC_WILLIAMS_FALANDRIC_120011076837819.jpg"
+  },
+  {
+   "key": "RC_BUTLER_TERRANCE_120011076838638",
+   "name": "Terrance Sirod Butler",
+   "age": "41",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796331892,
+   "photo": null
+  },
+  {
+   "key": "RC_YOUNG_CASSANDRA_120011076839135",
+   "name": "Cassandra Patrice Young",
+   "age": "36",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796331889,
+   "photo": null
+  },
   {
    "key": "MKE_GREEN_SIRROB_520315",
    "name": "Sirrob L Green",
@@ -29,8 +84,8 @@
    "age": "35",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Possess Drug Paraphernalia",
+   "more": 3,
    "ts": 1796328281,
    "photo": "photos/RC_OSBORNE_CRYSTAL_120011076837115.jpg"
   },
@@ -51,7 +106,7 @@
    "age": "19",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
    "more": 0,
    "ts": 1796328276,
    "photo": "photos/RC_OCANAS_ANGELO_120011076837347.jpg"
@@ -134,17 +189,6 @@
    "photo": null
   },
   {
-   "key": "MKE_PEREZ_ELIAS_639738",
-   "name": "Elias Jesus Perez",
-   "age": "23",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796322457,
-   "photo": null
-  },
-  {
    "key": "DOU_HOLSCLAW_BRITTANY_2026-12-03",
    "name": "Brittany R Holsclaw",
    "age": "30",
@@ -154,50 +198,6 @@
    "more": 0,
    "ts": 1796321811,
    "photo": "photos/DOU_HOLSCLAW_BRITTANY_2026-12-03.jpg"
-  },
-  {
-   "key": "RC_MUELLER_MADALYNN_120011076832008",
-   "name": "Madalynn Faith Mueller",
-   "age": "19",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Misdemeanor Battery",
-   "more": 0,
-   "ts": 1796321426,
-   "photo": null
-  },
-  {
-   "key": "RC_CUCCIA_ELIJAH_120011076832462",
-   "name": "Elijah J Cuccia",
-   "age": "21",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Misdemeanor Battery",
-   "more": 0,
-   "ts": 1796321423,
-   "photo": null
-  },
-  {
-   "key": "MKE_VANN_DEANGELO_341606",
-   "name": "Deangelo Vann",
-   "age": "43",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796318856,
-   "photo": null
-  },
-  {
-   "key": "MKE_HUNLEY_ASHLEY_397712",
-   "name": "Ashley S Hunley",
-   "age": "40",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796317059,
-   "photo": null
   },
   {
    "key": "TREM_SOTO_JOSEPH_3531",
@@ -532,6 +532,61 @@
  ],
  "all_items": [
   {
+   "key": "MKE_CURTIS_AUTUMN_371336",
+   "name": "Autumn L Curtis",
+   "age": "36",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796333253,
+   "photo": null
+  },
+  {
+   "key": "RC_DASKO_MARCHELLO_120011076837559",
+   "name": "Marchello Anthony Dasko",
+   "age": "20",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796331898,
+   "photo": "photos/RC_DASKO_MARCHELLO_120011076837559.jpg"
+  },
+  {
+   "key": "RC_WILLIAMS_FALANDRIC_120011076837819",
+   "name": "Falandric Alexzander Williams",
+   "age": "25",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796331895,
+   "photo": "photos/RC_WILLIAMS_FALANDRIC_120011076837819.jpg"
+  },
+  {
+   "key": "RC_BUTLER_TERRANCE_120011076838638",
+   "name": "Terrance Sirod Butler",
+   "age": "41",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796331892,
+   "photo": null
+  },
+  {
+   "key": "RC_YOUNG_CASSANDRA_120011076839135",
+   "name": "Cassandra Patrice Young",
+   "age": "36",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796331889,
+   "photo": null
+  },
+  {
    "key": "MKE_GREEN_SIRROB_520315",
    "name": "Sirrob L Green",
    "age": "27",
@@ -559,8 +614,8 @@
    "age": "35",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Possess Drug Paraphernalia",
+   "more": 3,
    "ts": 1796328281,
    "photo": "photos/RC_OSBORNE_CRYSTAL_120011076837115.jpg"
   },
@@ -581,7 +636,7 @@
    "age": "19",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
    "more": 0,
    "ts": 1796328276,
    "photo": "photos/RC_OCANAS_ANGELO_120011076837347.jpg"
@@ -837,7 +892,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796315292,
-   "photo": null
+   "photo": "photos/MKE_NELSON_CARTER_610686.jpg"
   },
   {
    "key": "MKE_ANDERSON_SHEVONNE_621327",
@@ -4360,61 +4415,6 @@
    "photo": "photos/MKE_SWIFTJOHNSON_SHACARRIA_644855.jpg"
   },
   {
-   "key": "BINGHAM_DYLAN_2026-11-30",
-   "name": "Dylan J Bingham",
-   "age": "24",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1796073799,
-   "photo": null
-  },
-  {
-   "key": "FDL_HEIN_COLBY_2026-11-30",
-   "name": "Colby Daniel Hein",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Transport - Warrant",
-   "more": 0,
-   "ts": 1796073373,
-   "photo": "photos/FDL_HEIN_COLBY_2026-11-30.jpg"
-  },
-  {
-   "key": "RC_KING_ANTHONY_120011076733710",
-   "name": "Anthony Pernell King",
-   "age": "56",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796072692,
-   "photo": "photos/RC_KING_ANTHONY_120011076733710.jpg"
-  },
-  {
-   "key": "RC_TORRES_STEPHANO_120011076733789",
-   "name": "Stephano Marcel Torres",
-   "age": "33",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796072690,
-   "photo": "photos/RC_TORRES_STEPHANO_120011076733789.jpg"
-  },
-  {
-   "key": "RC_COUSINS_DAKARIUS_120011076733859",
-   "name": "Dakarius C Cousins",
-   "age": "32",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796072687,
-   "photo": "photos/RC_COUSINS_DAKARIUS_120011076733859.jpg"
-  },
-  {
    "key": "RC_ROGERS_JADEN_120011076734571",
    "name": "Jaden K Rogers",
    "age": "19",
@@ -4426,17 +4426,6 @@
    "photo": "photos/RC_ROGERS_JADEN_120011076734571.jpg"
   },
   {
-   "key": "RC_NAJERADIAZ_CHARLIE_120011076734671",
-   "name": "Charlie Najera-Diaz",
-   "age": "32",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796072682,
-   "photo": "photos/RC_NAJERADIAZ_CHARLIE_120011076734671.jpg"
-  },
-  {
    "key": "RC_MELVILLE_COLLIN_120011076734786",
    "name": "Collin J Melville",
    "age": "33",
@@ -4446,28 +4435,6 @@
    "more": 9,
    "ts": 1796072679,
    "photo": "photos/RC_MELVILLE_COLLIN_120011076734786.jpg"
-  },
-  {
-   "key": "RC_MIDDENDORP_DARIEN_120011076734856",
-   "name": "Darien K Middendorp",
-   "age": "28",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Retail Theft - Alter Price - (<=$500)",
-   "more": 1,
-   "ts": 1796072676,
-   "photo": null
-  },
-  {
-   "key": "RC_RANSOM_SABASTIAN_120011076735295",
-   "name": "Sabastian Calvin Ransom",
-   "age": "46",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796072674,
-   "photo": "photos/RC_RANSOM_SABASTIAN_120011076735295.jpg"
   },
   {
    "key": "KEN_ROBERTS_MATTHEW_2026-00006566",
