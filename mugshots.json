@@ -1,14 +1,80 @@
 {
- "updated": "2026-12-03T00:26:41+00:00",
+ "updated": "2026-12-03T01:38:46+00:00",
  "items": [
+  {
+   "key": "BALDWIN_PRESTON_2026-12-02",
+   "name": "Preston Paul Baldwin",
+   "age": "35",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796261002,
+   "photo": null
+  },
+  {
+   "key": "DOU_RANTALA_JEFFREY_2026-12-02",
+   "name": "Jeffrey S Rantala",
+   "age": "43",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Assault, Simple",
+   "more": 2,
+   "ts": 1796260654,
+   "photo": "photos/DOU_RANTALA_JEFFREY_2026-12-02.jpg"
+  },
+  {
+   "key": "RC_RODRIGUEZ_OSBALDO_120011076810734",
+   "name": "Osbaldo Rodriguez",
+   "age": "51",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796259883,
+   "photo": "photos/RC_RODRIGUEZ_OSBALDO_120011076810734.jpg"
+  },
+  {
+   "key": "MKE_CLEMONS_CONNELL_175895",
+   "name": "Connell Clemons",
+   "age": "66",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (4th)",
+   "more": 0,
+   "ts": 1796259464,
+   "photo": null
+  },
+  {
+   "key": "MKE_HERRING_MARCELLA_259677",
+   "name": "Marcella P Herring",
+   "age": "53",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operating While Revoked (Rev due to alc/contr subst/refusal)",
+   "more": 3,
+   "ts": 1796259462,
+   "photo": null
+  },
+  {
+   "key": "MKE_TERRY_KENDRICK_402679",
+   "name": "Kendrick Lamour Terry",
+   "age": "38",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Prisoner Throw/Expel Bodily Substances",
+   "more": 0,
+   "ts": 1796259460,
+   "photo": null
+  },
   {
    "key": "RC_JONES_JONAH_120011076808926",
    "name": "Jonah Robert Jones",
    "age": "23",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Use a Computer to Facilitate a Child Sex Crime",
+   "more": 2,
    "ts": 1796256303,
    "photo": "photos/RC_JONES_JONAH_120011076808926.jpg"
   },
@@ -29,10 +95,10 @@
    "age": "42",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Battery",
+   "charge": "Domestic Abuse Surcharges",
    "more": 5,
    "ts": 1796256116,
-   "photo": null
+   "photo": "photos/MKE_TURNER_ANTYON_296355.jpg"
   },
   {
    "key": "MKE_HARRIS_JAMES_345106",
@@ -41,7 +107,7 @@
    "county": "Milwaukee County",
    "region": "southeast",
    "charge": "Charges Pending",
-   "more": 4,
+   "more": 8,
    "ts": 1796256114,
    "photo": null
   },
@@ -65,7 +131,7 @@
    "charge": "Habitual Criminality",
    "more": 5,
    "ts": 1796256110,
-   "photo": null
+   "photo": "photos/MKE_RIVERASANTIAGO_VICENTE_415366.jpg"
   },
   {
    "key": "MKE_BANKS_DOMINICK_644352",
@@ -73,8 +139,8 @@
    "age": "28",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possess w/ Intent-Amphetamine (>3-10g)",
-   "more": 5,
+   "charge": "Possess w/Intent-Cocaine (>1-5g)",
+   "more": 7,
    "ts": 1796256108,
    "photo": null
   },
@@ -154,50 +220,6 @@
    "more": 0,
    "ts": 1796249079,
    "photo": "photos/RC_GARCIA_JOSE_120011076806453.jpg"
-  },
-  {
-   "key": "RC_VINSON_BOBBY_120011076806511",
-   "name": "Bobby Joe Vinson",
-   "age": "51",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796249076,
-   "photo": "photos/RC_VINSON_BOBBY_120011076806511.jpg"
-  },
-  {
-   "key": "RC_PETTY_ROBERT_120011076806552",
-   "name": "Robert Damond Jr Petty",
-   "age": "54",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796249073,
-   "photo": "photos/RC_PETTY_ROBERT_120011076806552.jpg"
-  },
-  {
-   "key": "MKE_JONES_JASON_283877",
-   "name": "Jason Lavar Jones",
-   "age": "47",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 4,
-   "ts": 1796248657,
-   "photo": null
-  },
-  {
-   "key": "MKE_FLIPPIN_JEVONTE_384638",
-   "name": "Jevonte Lashawn Flippin",
-   "age": "35",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Battery or Threat to Judge, Prosecutor, or Law Enforcement Officer",
-   "more": 1,
-   "ts": 1796248655,
-   "photo": "photos/MKE_FLIPPIN_JEVONTE_384638.jpg"
   },
   {
    "key": "FORDEN_ZACHARY_2026-12-02",
@@ -497,17 +519,6 @@
    "photo": "photos/FDL_MYERS_JOHN_2026-12-01.jpg"
   },
   {
-   "key": "KAMPMEIER_DALE_2026-12-01",
-   "name": "Dale W Kampmeier",
-   "age": "42",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796159033,
-   "photo": null
-  },
-  {
    "key": "FDL_BAUMANN_BRANDON_2026-12-01",
    "name": "Brandon Alex Baumann",
    "age": "",
@@ -517,28 +528,83 @@
    "more": 0,
    "ts": 1796141760,
    "photo": "photos/FDL_BAUMANN_BRANDON_2026-12-01.jpg"
-  },
-  {
-   "key": "MAR_RUTZEN_DYLAN_2026-11-30_1540404",
-   "name": "Dylan R Rutzen",
-   "age": "26",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1796116766,
-   "photo": "photos/MAR_RUTZEN_DYLAN_2026-11-30_1540404.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "BALDWIN_PRESTON_2026-12-02",
+   "name": "Preston Paul Baldwin",
+   "age": "35",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796261002,
+   "photo": null
+  },
+  {
+   "key": "DOU_RANTALA_JEFFREY_2026-12-02",
+   "name": "Jeffrey S Rantala",
+   "age": "43",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Assault, Simple",
+   "more": 2,
+   "ts": 1796260654,
+   "photo": "photos/DOU_RANTALA_JEFFREY_2026-12-02.jpg"
+  },
+  {
+   "key": "RC_RODRIGUEZ_OSBALDO_120011076810734",
+   "name": "Osbaldo Rodriguez",
+   "age": "51",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796259883,
+   "photo": "photos/RC_RODRIGUEZ_OSBALDO_120011076810734.jpg"
+  },
+  {
+   "key": "MKE_CLEMONS_CONNELL_175895",
+   "name": "Connell Clemons",
+   "age": "66",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (4th)",
+   "more": 0,
+   "ts": 1796259464,
+   "photo": null
+  },
+  {
+   "key": "MKE_HERRING_MARCELLA_259677",
+   "name": "Marcella P Herring",
+   "age": "53",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operating While Revoked (Rev due to alc/contr subst/refusal)",
+   "more": 3,
+   "ts": 1796259462,
+   "photo": null
+  },
+  {
+   "key": "MKE_TERRY_KENDRICK_402679",
+   "name": "Kendrick Lamour Terry",
+   "age": "38",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Prisoner Throw/Expel Bodily Substances",
+   "more": 0,
+   "ts": 1796259460,
+   "photo": null
+  },
   {
    "key": "RC_JONES_JONAH_120011076808926",
    "name": "Jonah Robert Jones",
    "age": "23",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Use a Computer to Facilitate a Child Sex Crime",
+   "more": 2,
    "ts": 1796256303,
    "photo": "photos/RC_JONES_JONAH_120011076808926.jpg"
   },
@@ -559,10 +625,10 @@
    "age": "42",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Battery",
+   "charge": "Domestic Abuse Surcharges",
    "more": 5,
    "ts": 1796256116,
-   "photo": null
+   "photo": "photos/MKE_TURNER_ANTYON_296355.jpg"
   },
   {
    "key": "MKE_HARRIS_JAMES_345106",
@@ -571,7 +637,7 @@
    "county": "Milwaukee County",
    "region": "southeast",
    "charge": "Charges Pending",
-   "more": 4,
+   "more": 8,
    "ts": 1796256114,
    "photo": null
   },
@@ -595,7 +661,7 @@
    "charge": "Habitual Criminality",
    "more": 5,
    "ts": 1796256110,
-   "photo": null
+   "photo": "photos/MKE_RIVERASANTIAGO_VICENTE_415366.jpg"
   },
   {
    "key": "MKE_BANKS_DOMINICK_644352",
@@ -603,8 +669,8 @@
    "age": "28",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possess w/ Intent-Amphetamine (>3-10g)",
-   "more": 5,
+   "charge": "Possess w/Intent-Cocaine (>1-5g)",
+   "more": 7,
    "ts": 1796256108,
    "photo": null
   },
@@ -702,8 +768,8 @@
    "age": "54",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Possess with Intent-Cocaine (>40g)",
+   "more": 1,
    "ts": 1796249073,
    "photo": "photos/RC_PETTY_ROBERT_120011076806552.jpg"
   },
