@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-04T03:38:45+00:00",
+ "updated": "2026-12-04T04:38:45+00:00",
  "items": [
+  {
+   "key": "RC_SYED_ADNAN_120011076850865",
+   "name": "Adnan P Syed",
+   "age": "26",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796357100,
+   "photo": null
+  },
+  {
+   "key": "MKE_TINSLEY_ANTONIO_288529",
+   "name": "Antonio Javonni Tinsley",
+   "age": "45",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Bail Jumping-Felony",
+   "more": 5,
+   "ts": 1796356657,
+   "photo": null
+  },
+  {
+   "key": "MKE_CASSELL_COREY_393839",
+   "name": "Corey Mitchell Cassell",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 28,
+   "ts": 1796356655,
+   "photo": null
+  },
   {
    "key": "MKE_DEPRIEST_THOMAS_219848",
    "name": "Thomas Edison Depriest",
@@ -29,7 +62,7 @@
    "age": "19",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Charges Pending",
    "more": 0,
    "ts": 1796354855,
    "photo": null
@@ -40,7 +73,7 @@
    "age": "27",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "1st-Degree Recklessly Endangering Safety",
+   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
    "more": 10,
    "ts": 1796351253,
    "photo": null
@@ -161,42 +194,9 @@
    "age": "18",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "4th Degree Sexual Assault",
    "more": 0,
    "ts": 1796346300,
-   "photo": null
-  },
-  {
-   "key": "RC_CRUZ_ERNESTO_120011076844671",
-   "name": "Ernesto Cruz",
-   "age": "32",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Criminal Damage To Property",
-   "more": 7,
-   "ts": 1796346297,
-   "photo": "photos/RC_CRUZ_ERNESTO_120011076844671.jpg"
-  },
-  {
-   "key": "MKE_ALLISON_LOUIS_232883",
-   "name": "Louis Glen Allison",
-   "age": "55",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "1st Degree Reckless Injury",
-   "more": 5,
-   "ts": 1796345866,
-   "photo": null
-  },
-  {
-   "key": "MKE_LAMBERT_TROY_640453",
-   "name": "Troy Alan Lambert",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796345864,
    "photo": null
   },
   {
@@ -532,6 +532,39 @@
  ],
  "all_items": [
   {
+   "key": "RC_SYED_ADNAN_120011076850865",
+   "name": "Adnan P Syed",
+   "age": "26",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796357100,
+   "photo": null
+  },
+  {
+   "key": "MKE_TINSLEY_ANTONIO_288529",
+   "name": "Antonio Javonni Tinsley",
+   "age": "45",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Bail Jumping-Felony",
+   "more": 5,
+   "ts": 1796356657,
+   "photo": null
+  },
+  {
+   "key": "MKE_CASSELL_COREY_393839",
+   "name": "Corey Mitchell Cassell",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 28,
+   "ts": 1796356655,
+   "photo": null
+  },
+  {
    "key": "MKE_DEPRIEST_THOMAS_219848",
    "name": "Thomas Edison Depriest",
    "age": "56",
@@ -559,7 +592,7 @@
    "age": "19",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Charges Pending",
    "more": 0,
    "ts": 1796354855,
    "photo": null
@@ -570,7 +603,7 @@
    "age": "27",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "1st-Degree Recklessly Endangering Safety",
+   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
    "more": 10,
    "ts": 1796351253,
    "photo": null
@@ -691,7 +724,7 @@
    "age": "18",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "4th Degree Sexual Assault",
    "more": 0,
    "ts": 1796346300,
    "photo": null
@@ -875,7 +908,7 @@
   {
    "key": "MKE_BROADY_GARY_238036",
    "name": "Gary Ezel Broady",
-   "age": "52",
+   "age": "Height",
    "county": "Milwaukee County",
    "region": "southeast",
    "charge": "Intimidate Victim/Domestic Abuse Crime",
@@ -889,10 +922,10 @@
    "age": "24",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Negligent Handling of Burning Material",
+   "charge": "Misappropriate ID Info - Obtain Money",
    "more": 1,
    "ts": 1796344054,
-   "photo": null
+   "photo": "photos/MKE_BREMER_EMMA_648627.jpg"
   },
   {
    "key": "MKE_JACKSON_RAHMIERE_648628",
@@ -4602,17 +4635,6 @@
    "photo": "photos/MKE_BLUM_BRANDON_607199.jpg"
   },
   {
-   "key": "RC_NELSON_DANIEL_120011076705498",
-   "name": "Daniel Robert Nelson",
-   "age": "34",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796004276,
-   "photo": "photos/RC_NELSON_DANIEL_120011076705498.jpg"
-  },
-  {
    "key": "RC_AVILES_DIONISIO_120011076706837",
    "name": "Dionisio Aviles",
    "age": "33",
@@ -7121,6 +7143,17 @@
    "photo": null
   },
   {
+   "key": "OLSON_ROBERT_2026-11-25_PHOTO_UPDATE",
+   "name": "Robert D Olson",
+   "age": "30",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Ignition Interlock Device Tampering",
+   "more": 2,
+   "ts": 1795600028,
+   "photo": "photos/OLSON_ROBERT_2026-11-25_PHOTO_UPDATE.jpg"
+  },
+  {
    "key": "TRAYWICK_TERRANCE_2026-11-25",
    "name": "Terrance M Traywick",
    "age": "27",
@@ -7306,6 +7339,17 @@
    "more": 1,
    "ts": 1795582026,
    "photo": null
+  },
+  {
+   "key": "LEWIS_TERRY_2026-11-24_PHOTO_UPDATE",
+   "name": "Terry J Lewis",
+   "age": "61",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Criminal Damage to Property",
+   "more": 1,
+   "ts": 1795582026,
+   "photo": "photos/LEWIS_TERRY_2026-11-24_PHOTO_UPDATE.jpg"
   },
   {
    "key": "MKE_WILLIAMS_SAMUEL_618658",
