@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-04T16:38:46+00:00",
+ "updated": "2026-12-04T17:38:49+00:00",
  "items": [
+  {
+   "key": "MKE_KNEZIC_LAURA_357313",
+   "name": "Laura Francis Knezic",
+   "age": "45",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796405250,
+   "photo": null
+  },
+  {
+   "key": "MKE_BRAY_LARRY_602788",
+   "name": "Larry Charles Bray",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 7,
+   "ts": 1796405248,
+   "photo": null
+  },
+  {
+   "key": "RC_STIER_T_120011076864919",
+   "name": "T Brandon Stier",
+   "age": "34",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796404415,
+   "photo": null
+  },
+  {
+   "key": "RC_FRANKLIN_LARON_120011076866224",
+   "name": "Laron J Franklin",
+   "age": "25",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796404413,
+   "photo": "photos/RC_FRANKLIN_LARON_120011076866224.jpg"
+  },
+  {
+   "key": "MKE_BRAY_LARRY_609749",
+   "name": "Larry C Bray",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796403450,
+   "photo": null
+  },
   {
    "key": "MKE_BLACKWELL_JESSE_211139",
    "name": "Jesse James Blackwell",
@@ -87,7 +142,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796401656,
-   "photo": null
+   "photo": "photos/MKE_CLARK_JULIAN_648637.jpg"
   },
   {
    "key": "MKE_ARELLANO_ALEXIS_648638",
@@ -156,28 +211,6 @@
    "photo": "photos/DOU_RABBITT_BRITTANY_2026-12-04.jpg"
   },
   {
-   "key": "MKE_PAUL_CARLISA_261624",
-   "name": "Carlisa Y Paul",
-   "age": "54",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796378249,
-   "photo": "photos/MKE_PAUL_CARLISA_261624.jpg"
-  },
-  {
-   "key": "MKE_BELL_KIEANA_648636",
-   "name": "Kieana M Bell",
-   "age": "21",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1796378247,
-   "photo": "photos/MKE_BELL_KIEANA_648636.jpg"
-  },
-  {
    "key": "CODY_KENNEDY_2026-12-04",
    "name": "Kennedy V Cody",
    "age": "31",
@@ -187,17 +220,6 @@
    "more": 0,
    "ts": 1796376329,
    "photo": null
-  },
-  {
-   "key": "MKE_BENTLEYNEWELLJR_DALE_642244",
-   "name": "Dale E Bentley Newell Jr",
-   "age": "43",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1796372850,
-   "photo": "photos/MKE_BENTLEYNEWELLJR_DALE_642244.jpg"
   },
   {
    "key": "MILLER_PHILLIP_2026-12-04",
@@ -220,28 +242,6 @@
    "more": 0,
    "ts": 1796371698,
    "photo": null
-  },
-  {
-   "key": "MKE_WARD_ROBIN_365552",
-   "name": "Robin Rachell Ward",
-   "age": "40",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796371065,
-   "photo": "photos/MKE_WARD_ROBIN_365552.jpg"
-  },
-  {
-   "key": "MKE_STEWART_JERRELL_648634",
-   "name": "Jerrell Lamont Stewart",
-   "age": "21",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796371064,
-   "photo": "photos/MKE_STEWART_JERRELL_648634.jpg"
   },
   {
    "key": "FDL_REYESRAMIREZ_DOMINGO_2026-12-04",
@@ -532,6 +532,61 @@
  ],
  "all_items": [
   {
+   "key": "MKE_KNEZIC_LAURA_357313",
+   "name": "Laura Francis Knezic",
+   "age": "45",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796405250,
+   "photo": null
+  },
+  {
+   "key": "MKE_BRAY_LARRY_602788",
+   "name": "Larry Charles Bray",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 7,
+   "ts": 1796405248,
+   "photo": null
+  },
+  {
+   "key": "RC_STIER_T_120011076864919",
+   "name": "T Brandon Stier",
+   "age": "34",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796404415,
+   "photo": null
+  },
+  {
+   "key": "RC_FRANKLIN_LARON_120011076866224",
+   "name": "Laron J Franklin",
+   "age": "25",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796404413,
+   "photo": "photos/RC_FRANKLIN_LARON_120011076866224.jpg"
+  },
+  {
+   "key": "MKE_BRAY_LARRY_609749",
+   "name": "Larry C Bray",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796403450,
+   "photo": null
+  },
+  {
    "key": "MKE_BLACKWELL_JESSE_211139",
    "name": "Jesse James Blackwell",
    "age": "60",
@@ -617,7 +672,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796401656,
-   "photo": null
+   "photo": "photos/MKE_CLARK_JULIAN_648637.jpg"
   },
   {
    "key": "MKE_ARELLANO_ALEXIS_648638",
@@ -4239,17 +4294,6 @@
    "photo": null
   },
   {
-   "key": "MKE_JEFFERSON_KEYANA_501080",
-   "name": "Keyana Lakeisha Jefferson",
-   "age": "42",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796146063,
-   "photo": "photos/MKE_JEFFERSON_KEYANA_501080.jpg"
-  },
-  {
    "key": "MKE_GREEN_JAMARION_633891",
    "name": "Jamarion Sincere Green",
    "age": "20",
@@ -4259,72 +4303,6 @@
    "more": 3,
    "ts": 1796146060,
    "photo": "photos/MKE_GREEN_JAMARION_633891.jpg"
-  },
-  {
-   "key": "MKE_DOUGLAS_JALEEL_639684",
-   "name": "Jaleel M Douglas",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1796146058,
-   "photo": "photos/MKE_DOUGLAS_JALEEL_639684.jpg"
-  },
-  {
-   "key": "MKE_TAYLOR_AQUAN_648585",
-   "name": "Aquan Dearion Taylor",
-   "age": "17",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1796146055,
-   "photo": "photos/MKE_TAYLOR_AQUAN_648585.jpg"
-  },
-  {
-   "key": "MKE_HAMPTON_MONICA_2044917",
-   "name": "Monica Hampton",
-   "age": "35",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796146053,
-   "photo": "photos/MKE_HAMPTON_MONICA_2044917.jpg"
-  },
-  {
-   "key": "RC_WILLIAMS_BRANDON_120011076763875",
-   "name": "Brandon C Williams",
-   "age": "29",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796144682,
-   "photo": "photos/RC_WILLIAMS_BRANDON_120011076763875.jpg"
-  },
-  {
-   "key": "KELLY_BROOKLYN_2026-12-01",
-   "name": "Brooklyn E Kelly",
-   "age": "17",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Fin.Transaction Card-Fraudulent Use <=$2,500",
-   "more": 0,
-   "ts": 1796144641,
-   "photo": null
-  },
-  {
-   "key": "MKE_LASLIE_ANTHONY_383848",
-   "name": "Anthony C Laslie",
-   "age": "38",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1796144262,
-   "photo": "photos/MKE_LASLIE_ANTHONY_383848.jpg"
   },
   {
    "key": "TABOR_ZACHARY_2026-12-01",
