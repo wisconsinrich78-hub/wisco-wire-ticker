@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-04T07:38:48+00:00",
+ "updated": "2026-12-04T08:38:46+00:00",
  "items": [
+  {
+   "key": "MKE_BENTLEYNEWELLJR_DALE_642244",
+   "name": "Dale E Bentley Newell Jr",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796372850,
+   "photo": null
+  },
+  {
+   "key": "MILLER_PHILLIP_2026-12-04",
+   "name": "Phillip L Miller",
+   "age": "29",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Out of County Warrant",
+   "more": 0,
+   "ts": 1796371770,
+   "photo": null
+  },
+  {
+   "key": "MALLETTE_CHRISTOPHER_2026-12-04",
+   "name": "Christopher A Mallette",
+   "age": "60",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796371698,
+   "photo": null
+  },
+  {
+   "key": "MKE_WARD_ROBIN_365552",
+   "name": "Robin Rachell Ward",
+   "age": "40",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796371065,
+   "photo": null
+  },
+  {
+   "key": "MKE_STEWART_JERRELL_648634",
+   "name": "Jerrell Lamont Stewart",
+   "age": "21",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796371064,
+   "photo": null
+  },
+  {
+   "key": "MKE_WASHINGTON_JAKAI_648635",
+   "name": "Jakai Ray Washington",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796371062,
+   "photo": null
+  },
   {
    "key": "FDL_REYESRAMIREZ_DOMINGO_2026-12-04",
    "name": "Domingo Reyes-Ramirez",
@@ -106,8 +172,8 @@
    "age": "28",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Bail Jumping-felony",
+   "more": 6,
    "ts": 1796367223,
    "photo": "photos/RC_SMITH_JAMAL_120011076854219.jpg"
   },
@@ -194,54 +260,10 @@
    "age": "30",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Battery- Misd A",
+   "more": 3,
    "ts": 1796360703,
    "photo": "photos/RC_PARUSZKIEWICZ_JEFFREY_120011076851145.jpg"
-  },
-  {
-   "key": "MKE_GRIFFIN_DAVID_401891",
-   "name": "David Nathaniel Griffin",
-   "age": "33",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Domestic Abuse Surcharges",
-   "more": 91,
-   "ts": 1796360251,
-   "photo": null
-  },
-  {
-   "key": "RC_SYED_ADNAN_120011076850865",
-   "name": "Adnan P Syed",
-   "age": "26",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796357100,
-   "photo": null
-  },
-  {
-   "key": "MKE_TINSLEY_ANTONIO_288529",
-   "name": "Antonio Javonni Tinsley",
-   "age": "45",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Bail Jumping-Felony",
-   "more": 5,
-   "ts": 1796356657,
-   "photo": "photos/MKE_TINSLEY_ANTONIO_288529.jpg"
-  },
-  {
-   "key": "MKE_CASSELL_COREY_393839",
-   "name": "Corey Mitchell Cassell",
-   "age": "37",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 28,
-   "ts": 1796356655,
-   "photo": "photos/MKE_CASSELL_COREY_393839.jpg"
   },
   {
    "key": "DOU_LAGREW_DAVID_2026-12-03",
@@ -486,28 +508,6 @@
    "photo": "photos/FDL_TYNAN_JACOB_2026-12-02.jpg"
   },
   {
-   "key": "HANKEL_MALACHI_2026-12-02",
-   "name": "Malachi C Hankel",
-   "age": "41",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 1,
-   "ts": 1796231034,
-   "photo": "photos/HANKEL_MALACHI_2026-12-02.jpg"
-  },
-  {
-   "key": "TRALMER_MACEY_2026-12-02",
-   "name": "Macey M Tralmer",
-   "age": "30",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 2,
-   "ts": 1796231034,
-   "photo": "photos/TRALMER_MACEY_2026-12-02.jpg"
-  },
-  {
    "key": "FDL_AUGUSTYNOWICZ_DEVIN_2026-12-02",
    "name": "Devin Joseph Augustynowicz",
    "age": "",
@@ -531,6 +531,72 @@
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_BENTLEYNEWELLJR_DALE_642244",
+   "name": "Dale E Bentley Newell Jr",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796372850,
+   "photo": null
+  },
+  {
+   "key": "MILLER_PHILLIP_2026-12-04",
+   "name": "Phillip L Miller",
+   "age": "29",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Out of County Warrant",
+   "more": 0,
+   "ts": 1796371770,
+   "photo": null
+  },
+  {
+   "key": "MALLETTE_CHRISTOPHER_2026-12-04",
+   "name": "Christopher A Mallette",
+   "age": "60",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796371698,
+   "photo": null
+  },
+  {
+   "key": "MKE_WARD_ROBIN_365552",
+   "name": "Robin Rachell Ward",
+   "age": "40",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796371065,
+   "photo": null
+  },
+  {
+   "key": "MKE_STEWART_JERRELL_648634",
+   "name": "Jerrell Lamont Stewart",
+   "age": "21",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796371064,
+   "photo": null
+  },
+  {
+   "key": "MKE_WASHINGTON_JAKAI_648635",
+   "name": "Jakai Ray Washington",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796371062,
+   "photo": null
+  },
   {
    "key": "FDL_REYESRAMIREZ_DOMINGO_2026-12-04",
    "name": "Domingo Reyes-Ramirez",
@@ -636,8 +702,8 @@
    "age": "28",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Bail Jumping-felony",
+   "more": 6,
    "ts": 1796367223,
    "photo": "photos/RC_SMITH_JAMAL_120011076854219.jpg"
   },
@@ -724,8 +790,8 @@
    "age": "30",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Battery- Misd A",
+   "more": 3,
    "ts": 1796360703,
    "photo": "photos/RC_PARUSZKIEWICZ_JEFFREY_120011076851145.jpg"
   },
@@ -735,10 +801,10 @@
    "age": "33",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Domestic Abuse Surcharges",
+   "charge": "Habitual Criminality",
    "more": 91,
    "ts": 1796360251,
-   "photo": null
+   "photo": "photos/MKE_GRIFFIN_DAVID_401891.jpg"
   },
   {
    "key": "RC_SYED_ADNAN_120011076850865",
@@ -746,8 +812,8 @@
    "age": "26",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Use a Computer to Facilitate a Child Sex Crime",
+   "more": 1,
    "ts": 1796357100,
    "photo": null
   },
@@ -1101,7 +1167,7 @@
    "charge": "OWI (3rd)",
    "more": 0,
    "ts": 1796345862,
-   "photo": null
+   "photo": "photos/MKE_CHACHAGONZALEZ_JOSE_648629.jpg"
   },
   {
    "key": "MKE_STONE_DAVID_192111",
@@ -1112,7 +1178,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796344059,
-   "photo": null
+   "photo": "photos/MKE_STONE_DAVID_192111.jpg"
   },
   {
    "key": "MKE_BROADY_GARY_238036",
@@ -4338,17 +4404,6 @@
    "photo": "photos/DOU_ZUBER_ALYSSA_2026-12-01.jpg"
   },
   {
-   "key": "DOU_ALDINGER_DARREN_2026-12-01",
-   "name": "Darren A Aldinger",
-   "age": "64",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Cont Subst/Possess Synthetics",
-   "more": 1,
-   "ts": 1796113340,
-   "photo": "photos/DOU_ALDINGER_DARREN_2026-12-01.jpg"
-  },
-  {
    "key": "MAR_PETERSON_DOUGLAS_2026-11-27_17159201",
    "name": "Douglas Alan Peterson",
    "age": "63",
@@ -4369,17 +4424,6 @@
    "more": 1,
    "ts": 1796113162,
    "photo": "photos/MAR_ADAMS_KAVISA_2026-11-30_17176201.jpg"
-  },
-  {
-   "key": "RC_TOWNES_TIHLER_120011076752240",
-   "name": "Tihler Benjamin Townes",
-   "age": "28",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796112287,
-   "photo": "photos/RC_TOWNES_TIHLER_120011076752240.jpg"
   },
   {
    "key": "MAR_GLYNN_ORVIL_2026-11-30_17175901",
