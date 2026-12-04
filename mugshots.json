@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-04T21:38:43+00:00",
+ "updated": "2026-12-04T22:38:45+00:00",
  "items": [
+  {
+   "key": "RC_JOHNSON_TINA_120011076874402",
+   "name": "Tina Yvonne Johnson",
+   "age": "61",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796422015,
+   "photo": "photos/RC_JOHNSON_TINA_120011076874402.jpg"
+  },
+  {
+   "key": "DOGGETT_KEVIN_2026-12-04",
+   "name": "Kevin Wayne Doggett",
+   "age": "43",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Out of State Warrant",
+   "more": 1,
+   "ts": 1796421968,
+   "photo": null
+  },
+  {
+   "key": "MKE_LIPSCOMB_MAURICE_366534",
+   "name": "Maurice Lipscomb",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (3rd)",
+   "more": 0,
+   "ts": 1796421459,
+   "photo": null
+  },
+  {
+   "key": "MKE_ESTRADA_MELANIE_618310",
+   "name": "Melanie D Estrada",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796421457,
+   "photo": null
+  },
+  {
+   "key": "MKE_MCGHEE_MARSALIS_643487",
+   "name": "Marsalis L McGhee",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (3rd)",
+   "more": 0,
+   "ts": 1796421455,
+   "photo": null
+  },
   {
    "key": "MKE_BAILEY_CAROUS_320811",
    "name": "Carous J Bailey",
@@ -29,8 +84,8 @@
    "age": "51",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "OWI (4th)",
+   "more": 1,
    "ts": 1796419653,
    "photo": null
   },
@@ -321,50 +376,6 @@
    "photo": "photos/RC_LARRY_JOHN_120011076870868.jpg"
   },
   {
-   "key": "RC_GARCIA_ANTHONY_120011076871049",
-   "name": "Anthony Garcia",
-   "age": "29",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Operate W/O Valid License (2nd W/In 3 Yrs)",
-   "more": 0,
-   "ts": 1796414748,
-   "photo": "photos/RC_GARCIA_ANTHONY_120011076871049.jpg"
-  },
-  {
-   "key": "RC_JACKSON_DEANGELO_120011076871133",
-   "name": "Deangelo M Jackson",
-   "age": "32",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796414746,
-   "photo": "photos/RC_JACKSON_DEANGELO_120011076871133.jpg"
-  },
-  {
-   "key": "RC_AKINSHEMOYIN_KAYODE_120011076871302",
-   "name": "Kayode Kevin Akinshemoyin",
-   "age": "40",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Operating While Revoked (Rev Due to Alc/Cont Subst/Refusal)",
-   "more": 0,
-   "ts": 1796414743,
-   "photo": "photos/RC_AKINSHEMOYIN_KAYODE_120011076871302.jpg"
-  },
-  {
-   "key": "MKE_JOHNSON_JOHN_546220",
-   "name": "John Nashawn Johnson",
-   "age": "27",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796414253,
-   "photo": null
-  },
-  {
    "key": "SARVER_RHETT_2026-12-04",
    "name": "Rhett A Sarver",
    "age": "29",
@@ -517,20 +528,64 @@
    "more": 1,
    "ts": 1796368049,
    "photo": null
-  },
-  {
-   "key": "AURS_KEVIN_2026-12-04",
-   "name": "Kevin C Aurs",
-   "age": "30",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 0,
-   "ts": 1796367972,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "RC_JOHNSON_TINA_120011076874402",
+   "name": "Tina Yvonne Johnson",
+   "age": "61",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796422015,
+   "photo": "photos/RC_JOHNSON_TINA_120011076874402.jpg"
+  },
+  {
+   "key": "DOGGETT_KEVIN_2026-12-04",
+   "name": "Kevin Wayne Doggett",
+   "age": "43",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Out of State Warrant",
+   "more": 1,
+   "ts": 1796421968,
+   "photo": null
+  },
+  {
+   "key": "MKE_LIPSCOMB_MAURICE_366534",
+   "name": "Maurice Lipscomb",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (3rd)",
+   "more": 0,
+   "ts": 1796421459,
+   "photo": null
+  },
+  {
+   "key": "MKE_ESTRADA_MELANIE_618310",
+   "name": "Melanie D Estrada",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796421457,
+   "photo": null
+  },
+  {
+   "key": "MKE_MCGHEE_MARSALIS_643487",
+   "name": "Marsalis L McGhee",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (3rd)",
+   "more": 0,
+   "ts": 1796421455,
+   "photo": null
+  },
   {
    "key": "MKE_BAILEY_CAROUS_320811",
    "name": "Carous J Bailey",
@@ -559,8 +614,8 @@
    "age": "51",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "OWI (4th)",
+   "more": 1,
    "ts": 1796419653,
    "photo": null
   },
@@ -1079,7 +1134,7 @@
    "charge": "Bail Jumping-Misdemeanor",
    "more": 4,
    "ts": 1796408853,
-   "photo": null
+   "photo": "photos/MKE_GOWDY_WESLEY_616234.jpg"
   },
   {
    "key": "MKE_GROCE_DEVARI_648641",
@@ -1167,7 +1222,7 @@
    "charge": "Charges Pending",
    "more": 7,
    "ts": 1796405248,
-   "photo": null
+   "photo": "photos/MKE_BRAY_LARRY_602788.jpg"
   },
   {
    "key": "RC_STIER_T_120011076864919",
@@ -3650,8 +3705,8 @@
    "age": "25",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
+   "charge": "Habitual Criminality",
+   "more": 3,
    "ts": 1796236047,
    "photo": "photos/MKE_PHILLIPS_SYMMION_605542.jpg"
   },
@@ -4481,17 +4536,6 @@
    "photo": "photos/MKE_SILVESTRE_LUIS_645425.jpg"
   },
   {
-   "key": "DOU_PETERSON_ERIC_2026-12-01",
-   "name": "Eric J Peterson",
-   "age": "42",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Probation/Parole Violation",
-   "more": 0,
-   "ts": 1796163362,
-   "photo": "photos/DOU_PETERSON_ERIC_2026-12-01.jpg"
-  },
-  {
    "key": "HOU_GOETZINGER_JOSHUADAVID_6346",
    "name": "Joshua David Goetzinger",
    "age": "39",
@@ -4501,28 +4545,6 @@
    "more": 0,
    "ts": 1796162653,
    "photo": "photos/HOU_GOETZINGER_JOSHUADAVID_6346.jpg"
-  },
-  {
-   "key": "WALKER_BRIAN_2026-12-01",
-   "name": "Brian S Walker",
-   "age": "43",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Felony",
-   "more": 0,
-   "ts": 1796162649,
-   "photo": null
-  },
-  {
-   "key": "MKE_WARD_BISHOP_648590",
-   "name": "Bishop Benny A Ward",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 7,
-   "ts": 1796162256,
-   "photo": "photos/MKE_WARD_BISHOP_648590.jpg"
   },
   {
    "key": "STENBERG_WADE_2026-12-01",
