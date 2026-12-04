@@ -1,13 +1,101 @@
 {
- "updated": "2026-12-04T17:38:49+00:00",
+ "updated": "2026-12-04T18:38:45+00:00",
  "items": [
+  {
+   "key": "MKE_FRITZ_DANIEL_315502",
+   "name": "Daniel John Fritz",
+   "age": "52",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796408855,
+   "photo": null
+  },
+  {
+   "key": "MKE_GOWDY_WESLEY_616234",
+   "name": "Wesley Charles Gowdy",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 3,
+   "ts": 1796408853,
+   "photo": null
+  },
+  {
+   "key": "MKE_GROCE_DEVARI_648641",
+   "name": "Devari L Groce",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796408851,
+   "photo": null
+  },
+  {
+   "key": "DOU_SALUS_ANDREW_2026-12-04",
+   "name": "Andrew H Salus",
+   "age": "45",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Probation/Parole Violation",
+   "more": 0,
+   "ts": 1796408219,
+   "photo": "photos/DOU_SALUS_ANDREW_2026-12-04.jpg"
+  },
+  {
+   "key": "FDL_SCHICKERT_JACKSON_2026-12-04",
+   "name": "Jackson Lee Schickert",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796408204,
+   "photo": "photos/FDL_SCHICKERT_JACKSON_2026-12-04.jpg"
+  },
+  {
+   "key": "FDL_PAPPLE_CODY_2026-12-04",
+   "name": "Cody James Papple",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796408197,
+   "photo": "photos/FDL_PAPPLE_CODY_2026-12-04.jpg"
+  },
+  {
+   "key": "FDL_CUKER_GENE_2026-12-04",
+   "name": "Gene James Cuker",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796408169,
+   "photo": "photos/FDL_CUKER_GENE_2026-12-04.jpg"
+  },
+  {
+   "key": "BRABANT_WILLIAM_2026-12-04",
+   "name": "William M Brabant",
+   "age": "43",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1796407832,
+   "photo": null
+  },
   {
    "key": "MKE_KNEZIC_LAURA_357313",
    "name": "Laura Francis Knezic",
    "age": "45",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Possess with Intent-Cocaine (>40g)",
    "more": 0,
    "ts": 1796405250,
    "photo": null
@@ -131,7 +219,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1796401658,
-   "photo": null
+   "photo": "photos/MKE_ZIZZO_JAYSON_633450.jpg"
   },
   {
    "key": "MKE_CLARK_JULIAN_648637",
@@ -143,39 +231,6 @@
    "more": 1,
    "ts": 1796401656,
    "photo": "photos/MKE_CLARK_JULIAN_648637.jpg"
-  },
-  {
-   "key": "MKE_ARELLANO_ALEXIS_648638",
-   "name": "Alexis Faith Arellano",
-   "age": "23",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 5,
-   "ts": 1796401654,
-   "photo": null
-  },
-  {
-   "key": "MKE_PRATT_KENZIE_648639",
-   "name": "Kenzie Roshawn Pratt",
-   "age": "41",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796401653,
-   "photo": "photos/MKE_PRATT_KENZIE_648639.jpg"
-  },
-  {
-   "key": "MKE_ABRAR_ABYAZ_648640",
-   "name": "Abyaz Abrar",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796401651,
-   "photo": null
   },
   {
    "key": "TREM_KAMINSKI_CARL_3263",
@@ -453,17 +508,6 @@
    "photo": null
   },
   {
-   "key": "BALDWIN_PRESTON_2026-12-02",
-   "name": "Preston Paul Baldwin",
-   "age": "35",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796261002,
-   "photo": null
-  },
-  {
    "key": "DOU_RANTALA_JEFFREY_2026-12-02",
    "name": "Jeffrey S Rantala",
    "age": "43",
@@ -484,60 +528,104 @@
    "more": 3,
    "ts": 1796249839,
    "photo": "photos/DOU_BOETTCHER_AMANDA_2026-12-02.jpg"
-  },
+  }
+ ],
+ "all_items": [
   {
-   "key": "FDL_BINDERT_LISA_2026-12-02",
-   "name": "Lisa Marie Bindert",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796242561,
-   "photo": "photos/FDL_BINDERT_LISA_2026-12-02.jpg"
-  },
-  {
-   "key": "DOU_CHILES_TROY_2026-12-02",
-   "name": "Troy J Chiles",
+   "key": "MKE_FRITZ_DANIEL_315502",
+   "name": "Daniel John Fritz",
    "age": "52",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796408855,
+   "photo": null
+  },
+  {
+   "key": "MKE_GOWDY_WESLEY_616234",
+   "name": "Wesley Charles Gowdy",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 3,
+   "ts": 1796408853,
+   "photo": null
+  },
+  {
+   "key": "MKE_GROCE_DEVARI_648641",
+   "name": "Devari L Groce",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796408851,
+   "photo": null
+  },
+  {
+   "key": "DOU_SALUS_ANDREW_2026-12-04",
+   "name": "Andrew H Salus",
+   "age": "45",
    "county": "Douglas County",
    "region": "northwest",
-   "charge": "Warrant Arrest",
+   "charge": "Probation/Parole Violation",
    "more": 0,
-   "ts": 1796239000,
-   "photo": "photos/DOU_CHILES_TROY_2026-12-02.jpg"
+   "ts": 1796408219,
+   "photo": "photos/DOU_SALUS_ANDREW_2026-12-04.jpg"
   },
   {
-   "key": "FDL_TYNAN_JACOB_2026-12-02",
-   "name": "Jacob Lee Tynan",
+   "key": "FDL_SCHICKERT_JACKSON_2026-12-04",
+   "name": "Jackson Lee Schickert",
    "age": "",
    "county": "Fond du Lac County",
    "region": "northeast",
    "charge": "",
    "more": 0,
-   "ts": 1796231800,
-   "photo": "photos/FDL_TYNAN_JACOB_2026-12-02.jpg"
+   "ts": 1796408204,
+   "photo": "photos/FDL_SCHICKERT_JACKSON_2026-12-04.jpg"
   },
   {
-   "key": "FDL_AUGUSTYNOWICZ_DEVIN_2026-12-02",
-   "name": "Devin Joseph Augustynowicz",
+   "key": "FDL_PAPPLE_CODY_2026-12-04",
+   "name": "Cody James Papple",
    "age": "",
    "county": "Fond du Lac County",
    "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796408197,
+   "photo": "photos/FDL_PAPPLE_CODY_2026-12-04.jpg"
+  },
+  {
+   "key": "FDL_CUKER_GENE_2026-12-04",
+   "name": "Gene James Cuker",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796408169,
+   "photo": "photos/FDL_CUKER_GENE_2026-12-04.jpg"
+  },
+  {
+   "key": "BRABANT_WILLIAM_2026-12-04",
+   "name": "William M Brabant",
+   "age": "43",
+   "county": "La Crosse County",
+   "region": "southwest",
    "charge": "Disorderly Conduct",
    "more": 1,
-   "ts": 1796195760,
-   "photo": "photos/FDL_AUGUSTYNOWICZ_DEVIN_2026-12-02.jpg"
-  }
- ],
- "all_items": [
+   "ts": 1796407832,
+   "photo": null
+  },
   {
    "key": "MKE_KNEZIC_LAURA_357313",
    "name": "Laura Francis Knezic",
    "age": "45",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Possess with Intent-Cocaine (>40g)",
    "more": 0,
    "ts": 1796405250,
    "photo": null
@@ -661,7 +749,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1796401658,
-   "photo": null
+   "photo": "photos/MKE_ZIZZO_JAYSON_633450.jpg"
   },
   {
    "key": "MKE_CLARK_JULIAN_648637",
@@ -705,7 +793,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796401651,
-   "photo": null
+   "photo": "photos/MKE_ABRAR_ABYAZ_648640.jpg"
   },
   {
    "key": "TREM_KAMINSKI_CARL_3263",
@@ -4215,83 +4303,6 @@
    "more": 0,
    "ts": 1796151467,
    "photo": "photos/MKE_GODWIN_SHAQUILLE_642096.jpg"
-  },
-  {
-   "key": "MKE_NICHOLS_LYDELL_415515",
-   "name": "Lydell LaMichael Nichols",
-   "age": "31",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "1st Degree Child Sexual Assault - Intercourse with Person under 12",
-   "more": 0,
-   "ts": 1796149658,
-   "photo": "photos/MKE_NICHOLS_LYDELL_415515.jpg"
-  },
-  {
-   "key": "MKE_GIRLEY_JAMAR_648586",
-   "name": "Jamar K Girley",
-   "age": "33",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796149656,
-   "photo": "photos/MKE_GIRLEY_JAMAR_648586.jpg"
-  },
-  {
-   "key": "MKE_OLSON_AARON_2036926",
-   "name": "Aaron C Olson",
-   "age": "45",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "OWI (3rd)",
-   "more": 0,
-   "ts": 1796149654,
-   "photo": "photos/MKE_OLSON_AARON_2036926.jpg"
-  },
-  {
-   "key": "MKE_ROBY_JOCELYN_2060524",
-   "name": "Jocelyn Lashanet Roby",
-   "age": "34",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796149653,
-   "photo": "photos/MKE_ROBY_JOCELYN_2060524.jpg"
-  },
-  {
-   "key": "RC_WILLIAMS_XZAVIER_120011076767334",
-   "name": "Xzavier Williams",
-   "age": "32",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Department Of Corrections Hold",
-   "more": 0,
-   "ts": 1796148285,
-   "photo": null
-  },
-  {
-   "key": "RC_COON_CHARLES_120011076767502",
-   "name": "Charles Coon",
-   "age": "48",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Department Of Corrections Hold",
-   "more": 0,
-   "ts": 1796148282,
-   "photo": null
-  },
-  {
-   "key": "RC_PARKS_BRANDON_120011076767659",
-   "name": "Brandon L Parks",
-   "age": "36",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Department Of Corrections Hold",
-   "more": 0,
-   "ts": 1796148280,
-   "photo": null
   },
   {
    "key": "MKE_GREEN_JAMARION_633891",
