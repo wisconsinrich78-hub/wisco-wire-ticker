@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-04T18:38:45+00:00",
+ "updated": "2026-12-04T19:38:45+00:00",
  "items": [
+  {
+   "key": "SARVER_RHETT_2026-12-04",
+   "name": "Rhett A Sarver",
+   "age": "29",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Lacrosse County Arrest/Bench Warrant",
+   "more": 3,
+   "ts": 1796411161,
+   "photo": "photos/SARVER_RHETT_2026-12-04.jpg"
+  },
+  {
+   "key": "MKE_PARCHMAN_WILLIAM_396432",
+   "name": "William Anthony Parchman",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1796410654,
+   "photo": null
+  },
+  {
+   "key": "MKE_GRADY_BRUCE_623971",
+   "name": "Bruce Bernard Grady",
+   "age": "57",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1796410652,
+   "photo": null
+  },
+  {
+   "key": "MKE_SANTIAGO_CARLOS_646993",
+   "name": "Carlos Jose Santiago",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Fin.Transaction Card-Fraudulent Use <=$2500",
+   "more": 6,
+   "ts": 1796410650,
+   "photo": null
+  },
   {
    "key": "MKE_FRITZ_DANIEL_315502",
    "name": "Daniel John Fritz",
@@ -19,7 +63,7 @@
    "county": "Milwaukee County",
    "region": "southeast",
    "charge": "Bail Jumping-Misdemeanor",
-   "more": 3,
+   "more": 4,
    "ts": 1796408853,
    "photo": null
   },
@@ -29,7 +73,7 @@
    "age": "18",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Charges Pending",
    "more": 0,
    "ts": 1796408851,
    "photo": null
@@ -98,7 +142,7 @@
    "charge": "Possess with Intent-Cocaine (>40g)",
    "more": 0,
    "ts": 1796405250,
-   "photo": null
+   "photo": "photos/MKE_KNEZIC_LAURA_357313.jpg"
   },
   {
    "key": "MKE_BRAY_LARRY_602788",
@@ -153,7 +197,7 @@
    "charge": "Retail Theft - Intentionally Take (<=$500)",
    "more": 0,
    "ts": 1796401672,
-   "photo": null
+   "photo": "photos/MKE_BLACKWELL_JESSE_211139.jpg"
   },
   {
    "key": "MKE_ROJAS_MIGUEL_346974",
@@ -164,7 +208,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1796401669,
-   "photo": null
+   "photo": "photos/MKE_ROJAS_MIGUEL_346974.jpg"
   },
   {
    "key": "MKE_WILLIAMS_RICKY_360164",
@@ -198,39 +242,6 @@
    "more": 0,
    "ts": 1796401662,
    "photo": "photos/MKE_POIRIER_REBECCA_406456.jpg"
-  },
-  {
-   "key": "MKE_WADE_DEENA_512054",
-   "name": "Deena Shenice Wade",
-   "age": "42",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796401660,
-   "photo": "photos/MKE_WADE_DEENA_512054.jpg"
-  },
-  {
-   "key": "MKE_ZIZZO_JAYSON_633450",
-   "name": "Jayson Alexander Zizzo",
-   "age": "21",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1796401658,
-   "photo": "photos/MKE_ZIZZO_JAYSON_633450.jpg"
-  },
-  {
-   "key": "MKE_CLARK_JULIAN_648637",
-   "name": "Julian D Clark",
-   "age": "17",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796401656,
-   "photo": "photos/MKE_CLARK_JULIAN_648637.jpg"
   },
   {
    "key": "TREM_KAMINSKI_CARL_3263",
@@ -497,17 +508,6 @@
    "photo": "photos/FDL_IGNOFFO_VINCENT_2026-12-02.jpg"
   },
   {
-   "key": "MANTHE_TAYLOR_2026-12-02",
-   "name": "Taylor L Manthe",
-   "age": "30",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 1,
-   "ts": 1796267033,
-   "photo": null
-  },
-  {
    "key": "DOU_RANTALA_JEFFREY_2026-12-02",
    "name": "Jeffrey S Rantala",
    "age": "43",
@@ -532,6 +532,50 @@
  ],
  "all_items": [
   {
+   "key": "SARVER_RHETT_2026-12-04",
+   "name": "Rhett A Sarver",
+   "age": "29",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Lacrosse County Arrest/Bench Warrant",
+   "more": 3,
+   "ts": 1796411161,
+   "photo": "photos/SARVER_RHETT_2026-12-04.jpg"
+  },
+  {
+   "key": "MKE_PARCHMAN_WILLIAM_396432",
+   "name": "William Anthony Parchman",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1796410654,
+   "photo": null
+  },
+  {
+   "key": "MKE_GRADY_BRUCE_623971",
+   "name": "Bruce Bernard Grady",
+   "age": "57",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1796410652,
+   "photo": null
+  },
+  {
+   "key": "MKE_SANTIAGO_CARLOS_646993",
+   "name": "Carlos Jose Santiago",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Fin.Transaction Card-Fraudulent Use <=$2500",
+   "more": 6,
+   "ts": 1796410650,
+   "photo": null
+  },
+  {
    "key": "MKE_FRITZ_DANIEL_315502",
    "name": "Daniel John Fritz",
    "age": "52",
@@ -549,7 +593,7 @@
    "county": "Milwaukee County",
    "region": "southeast",
    "charge": "Bail Jumping-Misdemeanor",
-   "more": 3,
+   "more": 4,
    "ts": 1796408853,
    "photo": null
   },
@@ -559,7 +603,7 @@
    "age": "18",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Charges Pending",
    "more": 0,
    "ts": 1796408851,
    "photo": null
@@ -628,7 +672,7 @@
    "charge": "Possess with Intent-Cocaine (>40g)",
    "more": 0,
    "ts": 1796405250,
-   "photo": null
+   "photo": "photos/MKE_KNEZIC_LAURA_357313.jpg"
   },
   {
    "key": "MKE_BRAY_LARRY_602788",
@@ -683,7 +727,7 @@
    "charge": "Retail Theft - Intentionally Take (<=$500)",
    "more": 0,
    "ts": 1796401672,
-   "photo": null
+   "photo": "photos/MKE_BLACKWELL_JESSE_211139.jpg"
   },
   {
    "key": "MKE_ROJAS_MIGUEL_346974",
@@ -694,7 +738,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1796401669,
-   "photo": null
+   "photo": "photos/MKE_ROJAS_MIGUEL_346974.jpg"
   },
   {
    "key": "MKE_WILLIAMS_RICKY_360164",
@@ -771,7 +815,7 @@
    "charge": "Disorderly Conduct",
    "more": 5,
    "ts": 1796401654,
-   "photo": null
+   "photo": "photos/MKE_ARELLANO_ALEXIS_648638.jpg"
   },
   {
    "key": "MKE_PRATT_KENZIE_648639",
@@ -4195,17 +4239,6 @@
    "photo": "photos/MKE_GARCIA_ANTHONY_648588.jpg"
   },
   {
-   "key": "RC_JOHNSON_AMARE_120011076767807",
-   "name": "Amare T Johnson",
-   "age": "23",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Department Of Corrections Hold",
-   "more": 0,
-   "ts": 1796151887,
-   "photo": null
-  },
-  {
    "key": "RC_DELACRUZ_JOHNNIE_120011076768003",
    "name": "Johnnie Delacruz",
    "age": "30",
@@ -4215,94 +4248,6 @@
    "more": 0,
    "ts": 1796151885,
    "photo": "photos/RC_DELACRUZ_JOHNNIE_120011076768003.jpg"
-  },
-  {
-   "key": "RC_TOMPKINS_CORTEZ_120011076768161",
-   "name": "Cortez Tompkins",
-   "age": "42",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Department Of Corrections Hold",
-   "more": 0,
-   "ts": 1796151882,
-   "photo": null
-  },
-  {
-   "key": "RC_MILLS_OCTAVIUS_120011076768270",
-   "name": "Octavius J Mills",
-   "age": "31",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Department Of Corrections Hold",
-   "more": 0,
-   "ts": 1796151880,
-   "photo": null
-  },
-  {
-   "key": "RC_MINERPINKSTON_DEMIKO_120011076768378",
-   "name": "Demiko M Miner-Pinkston",
-   "age": "28",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Department Of Corrections Hold",
-   "more": 0,
-   "ts": 1796151878,
-   "photo": null
-  },
-  {
-   "key": "RC_HERNANDEZ_FERNANDO_120011076768467",
-   "name": "Fernando Hernandez",
-   "age": "35",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Department Of Corrections Hold",
-   "more": 0,
-   "ts": 1796151875,
-   "photo": null
-  },
-  {
-   "key": "RC_BURZYNSKI_SCOTT_120011076768566",
-   "name": "Scott G Burzynski",
-   "age": "36",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Department Of Corrections Hold",
-   "more": 0,
-   "ts": 1796151873,
-   "photo": null
-  },
-  {
-   "key": "MKE_PULLINGS_JAMES_605715",
-   "name": "James RayMichael Pullings",
-   "age": "67",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1796151470,
-   "photo": "photos/MKE_PULLINGS_JAMES_605715.jpg"
-  },
-  {
-   "key": "MKE_JOHNSON_ANDREA_615015",
-   "name": "Andrea Z Johnson",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796151469,
-   "photo": "photos/MKE_JOHNSON_ANDREA_615015.jpg"
-  },
-  {
-   "key": "MKE_GODWIN_SHAQUILLE_642096",
-   "name": "Shaquille L Godwin",
-   "age": "30",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796151467,
-   "photo": "photos/MKE_GODWIN_SHAQUILLE_642096.jpg"
   },
   {
    "key": "MKE_GREEN_JAMARION_633891",
