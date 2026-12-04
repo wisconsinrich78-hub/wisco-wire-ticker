@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-04T00:54:50+00:00",
+ "updated": "2026-12-04T01:38:45+00:00",
  "items": [
+  {
+   "key": "DOU_MCNEARY_JAMIE_2026-12-03",
+   "name": "Jamie P Mcneary",
+   "age": "57",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Theft, Property, Other",
+   "more": 1,
+   "ts": 1796347153,
+   "photo": "photos/DOU_MCNEARY_JAMIE_2026-12-03.jpg"
+  },
+  {
+   "key": "RC_DURANT_CHRISTIAN_120011076844621",
+   "name": "Christian Durant",
+   "age": "18",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796346300,
+   "photo": null
+  },
+  {
+   "key": "RC_CRUZ_ERNESTO_120011076844671",
+   "name": "Ernesto Cruz",
+   "age": "32",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796346297,
+   "photo": "photos/RC_CRUZ_ERNESTO_120011076844671.jpg"
+  },
+  {
+   "key": "MKE_ALLISON_LOUIS_232883",
+   "name": "Louis Glen Allison",
+   "age": "55",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "1st Degree Reckless Injury",
+   "more": 5,
+   "ts": 1796345866,
+   "photo": null
+  },
+  {
+   "key": "MKE_LAMBERT_TROY_640453",
+   "name": "Troy Alan Lambert",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796345864,
+   "photo": null
+  },
+  {
+   "key": "MKE_CHACHAGONZALEZ_JOSE_648629",
+   "name": "Jose Alberto Chacha-Gonzalez",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (3rd)",
+   "more": 0,
+   "ts": 1796345862,
+   "photo": null
+  },
   {
    "key": "MKE_STONE_DAVID_192111",
    "name": "David Robert Stone",
@@ -84,7 +150,7 @@
    "age": "33",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possess w/Intent-Cocaine (>5-15g)",
+   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
    "more": 2,
    "ts": 1796340458,
    "photo": null
@@ -131,61 +197,6 @@
    "charge": "Retail Theft - Intentionally Take >$500 - $5000)",
    "more": 0,
    "ts": 1796338681,
-   "photo": null
-  },
-  {
-   "key": "MKE_DAVIS_AARON_348459",
-   "name": "Aaron Dewayne Davis",
-   "age": "38",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "1st Degree Child Sex Assault - Sexual Contact with Person under Age\u2026",
-   "more": 0,
-   "ts": 1796338679,
-   "photo": null
-  },
-  {
-   "key": "RC_JENKINS_REGINALD_120011076841066",
-   "name": "Reginald Jenkins",
-   "age": "37",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796335513,
-   "photo": null
-  },
-  {
-   "key": "MKE_WARREN_JERRY_504419",
-   "name": "Jerry K Warren",
-   "age": "29",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796335083,
-   "photo": null
-  },
-  {
-   "key": "MKE_WILLIAMS_DEANDRE_614004",
-   "name": "Deandre Laron Turan Williams",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "2nd Degree Reckless Injury",
-   "more": 0,
-   "ts": 1796335079,
-   "photo": null
-  },
-  {
-   "key": "MKE_CURTIS_AUTUMN_371336",
-   "name": "Autumn L Curtis",
-   "age": "36",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796333253,
    "photo": null
   },
   {
@@ -517,20 +528,174 @@
    "more": 0,
    "ts": 1796184970,
    "photo": null
-  },
-  {
-   "key": "DOU_PRIEST_TAMMY_2026-12-01",
-   "name": "Tammy S Priest",
-   "age": "54",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Warrant Arrest",
-   "more": 0,
-   "ts": 1796177804,
-   "photo": "photos/DOU_PRIEST_TAMMY_2026-12-01.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "DOU_MCNEARY_JAMIE_2026-12-03",
+   "name": "Jamie P Mcneary",
+   "age": "57",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Theft, Property, Other",
+   "more": 1,
+   "ts": 1796347153,
+   "photo": "photos/DOU_MCNEARY_JAMIE_2026-12-03.jpg"
+  },
+  {
+   "key": "RC_DURANT_CHRISTIAN_120011076844621",
+   "name": "Christian Durant",
+   "age": "18",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796346300,
+   "photo": null
+  },
+  {
+   "key": "RC_CRUZ_ERNESTO_120011076844671",
+   "name": "Ernesto Cruz",
+   "age": "32",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796346297,
+   "photo": "photos/RC_CRUZ_ERNESTO_120011076844671.jpg"
+  },
+  {
+   "key": "WOOD_MINDY_2026-11-27",
+   "name": "Mindy A Wood",
+   "age": "51",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Felony Retail Theft >$500-$5,000",
+   "more": 2,
+   "ts": 1796346136,
+   "photo": "photos/WOOD_MINDY_2026-11-27.jpg"
+  },
+  {
+   "key": "BARKER_TRINA_2026-11-27",
+   "name": "Trina L Barker",
+   "age": "37",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 5,
+   "ts": 1796346134,
+   "photo": "photos/BARKER_TRINA_2026-11-27.jpg"
+  },
+  {
+   "key": "GERHARDT_KENNETH_2026-11-27",
+   "name": "Kenneth J Gerhardt",
+   "age": "43",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Criminal Damage to Property",
+   "more": 2,
+   "ts": 1796346130,
+   "photo": "photos/GERHARDT_KENNETH_2026-11-27.jpg"
+  },
+  {
+   "key": "NOTH_ZARIA_2026-11-26",
+   "name": "Zaria A Noth",
+   "age": "26",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "BATTERY - Domestic",
+   "more": 2,
+   "ts": 1796346126,
+   "photo": "photos/NOTH_ZARIA_2026-11-26.jpg"
+  },
+  {
+   "key": "TRAYLOR_TERRANCE_2026-11-25",
+   "name": "Terrance V Traylor",
+   "age": "51",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Battery",
+   "more": 2,
+   "ts": 1796346122,
+   "photo": "photos/TRAYLOR_TERRANCE_2026-11-25.jpg"
+  },
+  {
+   "key": "VANG_STEVEN_2026-11-25",
+   "name": "Steven Vang",
+   "age": "33",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "BAIL JUMPING-MISDEMEANOR - Domestic - 2 counts",
+   "more": 1,
+   "ts": 1796346117,
+   "photo": "photos/VANG_STEVEN_2026-11-25.jpg"
+  },
+  {
+   "key": "THURSTON_THEODORE_2026-11-24",
+   "name": "Theodore David Thurston",
+   "age": "52",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Battery to Health Care Provider",
+   "more": 2,
+   "ts": 1796346116,
+   "photo": "photos/THURSTON_THEODORE_2026-11-24.jpg"
+  },
+  {
+   "key": "STIKA_DYLAN_2026-11-24",
+   "name": "Dylan E Stika",
+   "age": "34",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Possession of Rx Without Prescription",
+   "more": 2,
+   "ts": 1796346108,
+   "photo": "photos/STIKA_DYLAN_2026-11-24.jpg"
+  },
+  {
+   "key": "BENOIT_DAMON_2026-11-23",
+   "name": "Damon P Benoit",
+   "age": "26",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Lacrosse County Arrest/Bench Warrant",
+   "more": 2,
+   "ts": 1796346104,
+   "photo": "photos/BENOIT_DAMON_2026-11-23.jpg"
+  },
+  {
+   "key": "MKE_ALLISON_LOUIS_232883",
+   "name": "Louis Glen Allison",
+   "age": "55",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "1st Degree Reckless Injury",
+   "more": 5,
+   "ts": 1796345866,
+   "photo": null
+  },
+  {
+   "key": "MKE_LAMBERT_TROY_640453",
+   "name": "Troy Alan Lambert",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796345864,
+   "photo": null
+  },
+  {
+   "key": "MKE_CHACHAGONZALEZ_JOSE_648629",
+   "name": "Jose Alberto Chacha-Gonzalez",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (3rd)",
+   "more": 0,
+   "ts": 1796345862,
+   "photo": null
+  },
   {
    "key": "MKE_STONE_DAVID_192111",
    "name": "David Robert Stone",
@@ -614,7 +779,7 @@
    "age": "33",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possess w/Intent-Cocaine (>5-15g)",
+   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
    "more": 2,
    "ts": 1796340458,
    "photo": null
@@ -680,7 +845,7 @@
    "age": "37",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Operating While Under the Influence",
    "more": 0,
    "ts": 1796335513,
    "photo": null
@@ -870,7 +1035,7 @@
    "charge": "Sex Registry Violation",
    "more": 1,
    "ts": 1796324262,
-   "photo": null
+   "photo": "photos/MKE_BOONE_DANIEL_233908.jpg"
   },
   {
    "key": "MKE_MARSHALL_WILLIAM_286611",
@@ -881,7 +1046,7 @@
    "charge": "Possession of Firearm - Convicted Felon in this State",
    "more": 0,
    "ts": 1796322460,
-   "photo": null
+   "photo": "photos/MKE_MARSHALL_WILLIAM_286611.jpg"
   },
   {
    "key": "MKE_VARELA_ANGELICA_421814",
@@ -2055,8 +2220,8 @@
    "age": "54",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
+   "charge": "Battery",
+   "more": 5,
    "ts": 1796241461,
    "photo": "photos/MKE_HAYES_IAN_269310.jpg"
   },
@@ -4402,17 +4567,6 @@
    "more": 7,
    "ts": 1795992704,
    "photo": null
-  },
-  {
-   "key": "MKE_KHAPUNYA_KAYLA_648564",
-   "name": "Kayla L Khapunya",
-   "age": "33",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1795987650,
-   "photo": "photos/MKE_KHAPUNYA_KAYLA_648564.jpg"
   },
   {
    "key": "MAR_COPPERSMITH_AIDAN_2026-11-29",
