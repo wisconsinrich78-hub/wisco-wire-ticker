@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-04T04:38:45+00:00",
+ "updated": "2026-12-04T05:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_PARR_ERIC_252660",
+   "name": "Eric Malik Parr",
+   "age": "54",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "2nd/Sub. Drug Off.-Class E/F/G/H/I Fel.",
+   "more": 2,
+   "ts": 1796362203,
+   "photo": null
+  },
+  {
+   "key": "MKE_ROBERTSON_DALE_360573",
+   "name": "Dale Robertson",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796362201,
+   "photo": null
+  },
+  {
+   "key": "MKE_SANDERS_DARREN_402419",
+   "name": "Darren QuentinLee Sanders",
+   "age": "36",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1796362199,
+   "photo": null
+  },
+  {
+   "key": "DOU_REIMER_WILLIAM_2026-12-03",
+   "name": "William R Reimer",
+   "age": "55",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Bail Jumping",
+   "more": 0,
+   "ts": 1796361417,
+   "photo": "photos/DOU_REIMER_WILLIAM_2026-12-03.jpg"
+  },
+  {
+   "key": "RC_PARUSZKIEWICZ_JEFFREY_120011076851145",
+   "name": "Jeffrey F Paruszkiewicz",
+   "age": "30",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796360703,
+   "photo": "photos/RC_PARUSZKIEWICZ_JEFFREY_120011076851145.jpg"
+  },
+  {
+   "key": "MKE_GRIFFIN_DAVID_401891",
+   "name": "David Nathaniel Griffin",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Habitual Criminality",
+   "more": 42,
+   "ts": 1796360251,
+   "photo": null
+  },
   {
    "key": "RC_SYED_ADNAN_120011076850865",
    "name": "Adnan P Syed",
@@ -73,7 +139,7 @@
    "age": "27",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
+   "charge": "Possession of Firearm - Convicted Felon in this State",
    "more": 10,
    "ts": 1796351253,
    "photo": null
@@ -117,7 +183,7 @@
    "age": "20",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
    "more": 0,
    "ts": 1796349950,
    "photo": null
@@ -134,50 +200,6 @@
    "photo": null
   },
   {
-   "key": "RC_BARBER_SHERMAN_120011076846478",
-   "name": "Sherman S Barber",
-   "age": "33",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796349944,
-   "photo": "photos/RC_BARBER_SHERMAN_120011076846478.jpg"
-  },
-  {
-   "key": "MKE_ARMON_JAMAL_406233",
-   "name": "Jamal Kennedy Armon",
-   "age": "34",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 7,
-   "ts": 1796349456,
-   "photo": null
-  },
-  {
-   "key": "MKE_GARBORG_CHRISTOPHER_643061",
-   "name": "Christopher T Garborg",
-   "age": "56",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Invade Privacy - Use Surveillance Device (Victim < 18 years old)",
-   "more": 7,
-   "ts": 1796349455,
-   "photo": null
-  },
-  {
-   "key": "MKE_TORREZVALLEJO_ROGELIO_648630",
-   "name": "Rogelio Torrez Vallejo",
-   "age": "39",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "OWI (3rd)",
-   "more": 0,
-   "ts": 1796349454,
-   "photo": null
-  },
-  {
    "key": "DOU_MCNEARY_JAMIE_2026-12-03",
    "name": "Jamie P Mcneary",
    "age": "57",
@@ -187,17 +209,6 @@
    "more": 1,
    "ts": 1796347153,
    "photo": "photos/DOU_MCNEARY_JAMIE_2026-12-03.jpg"
-  },
-  {
-   "key": "RC_DURANT_CHRISTIAN_120011076844621",
-   "name": "Christian Durant",
-   "age": "18",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "4th Degree Sexual Assault",
-   "more": 0,
-   "ts": 1796346300,
-   "photo": null
   },
   {
    "key": "FDL_LOPEZMARTINEZ_EDUIN_2026-12-03",
@@ -517,20 +528,75 @@
    "more": 1,
    "ts": 1796192167,
    "photo": "photos/FDL_FEUCHT_THOMAS_2026-12-01.jpg"
-  },
-  {
-   "key": "FDL_LAUDOLFF_NICHOLAS_2026-12-01",
-   "name": "Nicholas Lawrence Laudolff",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "FELONY BAIL JUMPING (x2)",
-   "more": 2,
-   "ts": 1796188589,
-   "photo": "photos/FDL_LAUDOLFF_NICHOLAS_2026-12-01.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_PARR_ERIC_252660",
+   "name": "Eric Malik Parr",
+   "age": "54",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "2nd/Sub. Drug Off.-Class E/F/G/H/I Fel.",
+   "more": 2,
+   "ts": 1796362203,
+   "photo": null
+  },
+  {
+   "key": "MKE_ROBERTSON_DALE_360573",
+   "name": "Dale Robertson",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796362201,
+   "photo": null
+  },
+  {
+   "key": "MKE_SANDERS_DARREN_402419",
+   "name": "Darren QuentinLee Sanders",
+   "age": "36",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1796362199,
+   "photo": null
+  },
+  {
+   "key": "DOU_REIMER_WILLIAM_2026-12-03",
+   "name": "William R Reimer",
+   "age": "55",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Bail Jumping",
+   "more": 0,
+   "ts": 1796361417,
+   "photo": "photos/DOU_REIMER_WILLIAM_2026-12-03.jpg"
+  },
+  {
+   "key": "RC_PARUSZKIEWICZ_JEFFREY_120011076851145",
+   "name": "Jeffrey F Paruszkiewicz",
+   "age": "30",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796360703,
+   "photo": "photos/RC_PARUSZKIEWICZ_JEFFREY_120011076851145.jpg"
+  },
+  {
+   "key": "MKE_GRIFFIN_DAVID_401891",
+   "name": "David Nathaniel Griffin",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Habitual Criminality",
+   "more": 42,
+   "ts": 1796360251,
+   "photo": null
+  },
   {
    "key": "RC_SYED_ADNAN_120011076850865",
    "name": "Adnan P Syed",
@@ -603,7 +669,7 @@
    "age": "27",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
+   "charge": "Possession of Firearm - Convicted Felon in this State",
    "more": 10,
    "ts": 1796351253,
    "photo": null
@@ -647,7 +713,7 @@
    "age": "20",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
    "more": 0,
    "ts": 1796349950,
    "photo": null
@@ -908,13 +974,13 @@
   {
    "key": "MKE_BROADY_GARY_238036",
    "name": "Gary Ezel Broady",
-   "age": "Height",
+   "age": "52",
    "county": "Milwaukee County",
    "region": "southeast",
    "charge": "Intimidate Victim/Domestic Abuse Crime",
    "more": 5,
    "ts": 1796344056,
-   "photo": null
+   "photo": "photos/MKE_BROADY_GARY_238036.jpg"
   },
   {
    "key": "MKE_BREMER_EMMA_648627",
@@ -980,7 +1046,7 @@
    "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
    "more": 2,
    "ts": 1796340458,
-   "photo": null
+   "photo": "photos/MKE_WATKINS_BRYAN_394037.jpg"
   },
   {
    "key": "MKE_BROWN_PATROBAS_404438",
@@ -1010,8 +1076,8 @@
    "age": "44",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Operating While Suspended",
+   "more": 2,
    "ts": 1796339104,
    "photo": null
   },
@@ -1035,7 +1101,7 @@
    "charge": "1st Degree Child Sex Assault - Sexual Contact with Person under Age\u2026",
    "more": 0,
    "ts": 1796338679,
-   "photo": null
+   "photo": "photos/MKE_DAVIS_AARON_348459.jpg"
   },
   {
    "key": "RC_JENKINS_REGINALD_120011076841066",
@@ -7372,6 +7438,17 @@
    "more": 0,
    "ts": 1795577001,
    "photo": null
+  },
+  {
+   "key": "TRAYWICK_TERRANCE_2026-11-24_PHOTO_UPDATE",
+   "name": "Terrance M Traywick",
+   "age": "27",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1795577001,
+   "photo": "photos/TRAYWICK_TERRANCE_2026-11-24_PHOTO_UPDATE.jpg"
   },
   {
    "key": "MAR_JONES_TOREON_2026-11-24_15867701",
