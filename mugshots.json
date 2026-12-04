@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-04T22:38:45+00:00",
+ "updated": "2026-12-04T23:04:36+00:00",
  "items": [
+  {
+   "key": "MKE_LEE_WILLIE_328654",
+   "name": "Willie Gunard Lee",
+   "age": "47",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 5,
+   "ts": 1796425108,
+   "photo": null
+  },
+  {
+   "key": "MKE_WATKINS_CRAIG_346987",
+   "name": "Craig Jacob Watkins",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 4,
+   "ts": 1796425106,
+   "photo": null
+  },
+  {
+   "key": "MKE_WILLIAMS_DALAWN_410725",
+   "name": "Dalawn D Williams",
+   "age": "31",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "1st-Degree Intentional Homicide",
+   "more": 3,
+   "ts": 1796425104,
+   "photo": null
+  },
+  {
+   "key": "MKE_BLAND_SAM_648644",
+   "name": "Sam Kalvin Bland",
+   "age": "31",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796425102,
+   "photo": null
+  },
+  {
+   "key": "MKE_WALLACE_ROVONTE_2065416",
+   "name": "Rovonte Deshawn Wallace",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Habitual Criminality",
+   "more": 6,
+   "ts": 1796425100,
+   "photo": null
+  },
   {
    "key": "RC_JOHNSON_TINA_120011076874402",
    "name": "Tina Yvonne Johnson",
@@ -142,17 +197,6 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796416337,
-   "photo": null
-  },
-  {
-   "key": "MKE_WOODS_ROSJAE_648643",
-   "name": "Rosjae D Woods",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Material Witness (Prisoner)",
-   "more": 0,
-   "ts": 1796416335,
    "photo": null
   },
   {
@@ -332,50 +376,6 @@
    "photo": "photos/DOU_DAVIS_KYLE_2026-08-12.jpg"
   },
   {
-   "key": "RC_STIER_BRANDON_120011076864919",
-   "name": "Brandon T Stier",
-   "age": "34",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796414758,
-   "photo": null
-  },
-  {
-   "key": "RC_MILLER_CHRISTINA_120011076870437",
-   "name": "Christina Marie Miller",
-   "age": "42",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796414756,
-   "photo": "photos/RC_MILLER_CHRISTINA_120011076870437.jpg"
-  },
-  {
-   "key": "RC_MARTIN_ADONIS_120011076870781",
-   "name": "Adonis Jamel Martin",
-   "age": "38",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796414753,
-   "photo": "photos/RC_MARTIN_ADONIS_120011076870781.jpg"
-  },
-  {
-   "key": "RC_LARRY_JOHN_120011076870868",
-   "name": "John Henry Larry",
-   "age": "36",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct - Causing a Disturbance",
-   "more": 1,
-   "ts": 1796414751,
-   "photo": "photos/RC_LARRY_JOHN_120011076870868.jpg"
-  },
-  {
    "key": "SARVER_RHETT_2026-12-04",
    "name": "Rhett A Sarver",
    "age": "29",
@@ -531,6 +531,61 @@
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_LEE_WILLIE_328654",
+   "name": "Willie Gunard Lee",
+   "age": "47",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 5,
+   "ts": 1796425108,
+   "photo": null
+  },
+  {
+   "key": "MKE_WATKINS_CRAIG_346987",
+   "name": "Craig Jacob Watkins",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 4,
+   "ts": 1796425106,
+   "photo": null
+  },
+  {
+   "key": "MKE_WILLIAMS_DALAWN_410725",
+   "name": "Dalawn D Williams",
+   "age": "31",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "1st-Degree Intentional Homicide",
+   "more": 3,
+   "ts": 1796425104,
+   "photo": null
+  },
+  {
+   "key": "MKE_BLAND_SAM_648644",
+   "name": "Sam Kalvin Bland",
+   "age": "31",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796425102,
+   "photo": null
+  },
+  {
+   "key": "MKE_WALLACE_ROVONTE_2065416",
+   "name": "Rovonte Deshawn Wallace",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Habitual Criminality",
+   "more": 6,
+   "ts": 1796425100,
+   "photo": null
+  },
   {
    "key": "RC_JOHNSON_TINA_120011076874402",
    "name": "Tina Yvonne Johnson",
@@ -3001,7 +3056,7 @@
    "age": "50",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "Extradition-Arrest Prior to Requisition",
    "more": 0,
    "ts": 1796275651,
    "photo": "photos/MKE_CARMONANAJERA_ERNESTO_648616.jpg"
@@ -4512,28 +4567,6 @@
    "more": 0,
    "ts": 1796167659,
    "photo": "photos/MKE_BAUER_JAMES_648592.jpg"
-  },
-  {
-   "key": "MKE_JACKSON_LAVON_397129",
-   "name": "Lavon Quincy Jackson",
-   "age": "32",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 4,
-   "ts": 1796165863,
-   "photo": "photos/MKE_JACKSON_LAVON_397129.jpg"
-  },
-  {
-   "key": "MKE_SILVESTRE_LUIS_645425",
-   "name": "Luis Enrique Silvestre",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "OWI (2nd)",
-   "more": 0,
-   "ts": 1796165861,
-   "photo": "photos/MKE_SILVESTRE_LUIS_645425.jpg"
   },
   {
    "key": "HOU_GOETZINGER_JOSHUADAVID_6346",
