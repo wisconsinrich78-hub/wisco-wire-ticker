@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-04T20:38:43+00:00",
+ "updated": "2026-12-04T21:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_BAILEY_CAROUS_320811",
+   "name": "Carous J Bailey",
+   "age": "49",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796419658,
+   "photo": null
+  },
+  {
+   "key": "MKE_SMITH_BRANDON_542774",
+   "name": "Brandon Jackson Smith",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "2nd-Degree Recklessly Endangering Safety",
+   "more": 1,
+   "ts": 1796419656,
+   "photo": null
+  },
+  {
+   "key": "MKE_CRUZMALDONADO_JOAQUIN_643560",
+   "name": "Joaquin Cruz Maldonado",
+   "age": "51",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796419653,
+   "photo": null
+  },
+  {
+   "key": "FDL_BAADE_TOBY_2026-12-04",
+   "name": "Toby Allen Baade",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796418957,
+   "photo": "photos/FDL_BAADE_TOBY_2026-12-04.jpg"
+  },
+  {
+   "key": "RC_TREVINO_RAGAN_120011076872202",
+   "name": "Ragan Deandra Trevino",
+   "age": "49",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Theft-Movable Property<=$2500",
+   "more": 1,
+   "ts": 1796418458,
+   "photo": "photos/RC_TREVINO_RAGAN_120011076872202.jpg"
+  },
+  {
+   "key": "RC_HUNTINGTON_KATHLEEN_120011076872251",
+   "name": "Kathleen Kay Huntington",
+   "age": "64",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796418456,
+   "photo": "photos/RC_HUNTINGTON_KATHLEEN_120011076872251.jpg"
+  },
   {
    "key": "MKE_ROTHE_PETER_645770",
    "name": "Peter Lawrence Rothe",
@@ -249,8 +315,8 @@
    "age": "36",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 1,
    "ts": 1796414751,
    "photo": "photos/RC_LARRY_JOHN_120011076870868.jpg"
   },
@@ -260,7 +326,7 @@
    "age": "29",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Operate W/O Valid License (2nd W/In 3 Yrs)",
    "more": 0,
    "ts": 1796414748,
    "photo": "photos/RC_GARCIA_ANTHONY_120011076871049.jpg"
@@ -282,7 +348,7 @@
    "age": "40",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Operating While Revoked (Rev Due to Alc/Cont Subst/Refusal)",
    "more": 0,
    "ts": 1796414743,
    "photo": "photos/RC_AKINSHEMOYIN_KAYODE_120011076871302.jpg"
@@ -308,61 +374,6 @@
    "more": 3,
    "ts": 1796411161,
    "photo": "photos/SARVER_RHETT_2026-12-04.jpg"
-  },
-  {
-   "key": "MKE_PARCHMAN_WILLIAM_396432",
-   "name": "William Anthony Parchman",
-   "age": "35",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1796410654,
-   "photo": null
-  },
-  {
-   "key": "MKE_GRADY_BRUCE_623971",
-   "name": "Bruce Bernard Grady",
-   "age": "57",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1796410652,
-   "photo": null
-  },
-  {
-   "key": "MKE_SANTIAGO_CARLOS_646993",
-   "name": "Carlos Jose Santiago",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Fin.Transaction Card-Fraudulent Use <=$2500",
-   "more": 6,
-   "ts": 1796410650,
-   "photo": null
-  },
-  {
-   "key": "MKE_FRITZ_DANIEL_315502",
-   "name": "Daniel John Fritz",
-   "age": "52",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796408855,
-   "photo": null
-  },
-  {
-   "key": "MKE_GOWDY_WESLEY_616234",
-   "name": "Wesley Charles Gowdy",
-   "age": "35",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 4,
-   "ts": 1796408853,
-   "photo": null
   },
   {
    "key": "FDL_SCHICKERT_JACKSON_2026-12-04",
@@ -517,20 +528,75 @@
    "more": 0,
    "ts": 1796367972,
    "photo": null
-  },
-  {
-   "key": "FDL_LOPEZMARTINEZ_EDUIN_2026-12-03",
-   "name": "Eduin Leonel Lopez Martinez",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Transport - Warrant",
-   "more": 1,
-   "ts": 1796343388,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_BAILEY_CAROUS_320811",
+   "name": "Carous J Bailey",
+   "age": "49",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796419658,
+   "photo": null
+  },
+  {
+   "key": "MKE_SMITH_BRANDON_542774",
+   "name": "Brandon Jackson Smith",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "2nd-Degree Recklessly Endangering Safety",
+   "more": 1,
+   "ts": 1796419656,
+   "photo": null
+  },
+  {
+   "key": "MKE_CRUZMALDONADO_JOAQUIN_643560",
+   "name": "Joaquin Cruz Maldonado",
+   "age": "51",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796419653,
+   "photo": null
+  },
+  {
+   "key": "FDL_BAADE_TOBY_2026-12-04",
+   "name": "Toby Allen Baade",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796418957,
+   "photo": "photos/FDL_BAADE_TOBY_2026-12-04.jpg"
+  },
+  {
+   "key": "RC_TREVINO_RAGAN_120011076872202",
+   "name": "Ragan Deandra Trevino",
+   "age": "49",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Theft-Movable Property<=$2500",
+   "more": 1,
+   "ts": 1796418458,
+   "photo": "photos/RC_TREVINO_RAGAN_120011076872202.jpg"
+  },
+  {
+   "key": "RC_HUNTINGTON_KATHLEEN_120011076872251",
+   "name": "Kathleen Kay Huntington",
+   "age": "64",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796418456,
+   "photo": "photos/RC_HUNTINGTON_KATHLEEN_120011076872251.jpg"
+  },
   {
    "key": "MKE_ROTHE_PETER_645770",
    "name": "Peter Lawrence Rothe",
@@ -900,8 +966,8 @@
    "age": "36",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 1,
    "ts": 1796414751,
    "photo": "photos/RC_LARRY_JOHN_120011076870868.jpg"
   },
@@ -911,7 +977,7 @@
    "age": "29",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Operate W/O Valid License (2nd W/In 3 Yrs)",
    "more": 0,
    "ts": 1796414748,
    "photo": "photos/RC_GARCIA_ANTHONY_120011076871049.jpg"
@@ -933,7 +999,7 @@
    "age": "40",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Operating While Revoked (Rev Due to Alc/Cont Subst/Refusal)",
    "more": 0,
    "ts": 1796414743,
    "photo": "photos/RC_AKINSHEMOYIN_KAYODE_120011076871302.jpg"
@@ -4470,28 +4536,6 @@
    "photo": null
   },
   {
-   "key": "FDL_MYERS_JOHN_2026-12-01",
-   "name": "John D Myers",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "OWI - 3rd Offense",
-   "more": 2,
-   "ts": 1796159782,
-   "photo": "photos/FDL_MYERS_JOHN_2026-12-01.jpg"
-  },
-  {
-   "key": "RC_ORTIZPINA_BERNALDO_120011076772874",
-   "name": "Bernaldo Ortiz-Pina",
-   "age": "39",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Violate a Domestic Abuse Temporary Restraining Order",
-   "more": 0,
-   "ts": 1796159078,
-   "photo": null
-  },
-  {
    "key": "RC_FILIPOVIC_ZIVORAD_120011076772887",
    "name": "Zivorad Filipovic",
    "age": "50",
@@ -4501,28 +4545,6 @@
    "more": 1,
    "ts": 1796159076,
    "photo": "photos/RC_FILIPOVIC_ZIVORAD_120011076772887.jpg"
-  },
-  {
-   "key": "RC_AST_LEANNE_120011076772904",
-   "name": "Leanne M Ast",
-   "age": "46",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796159074,
-   "photo": null
-  },
-  {
-   "key": "KAMPMEIER_DALE_2026-12-01",
-   "name": "Dale W Kampmeier",
-   "age": "42",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796159033,
-   "photo": null
   },
   {
    "key": "MKE_FLORES_VIVIAN_349293",
