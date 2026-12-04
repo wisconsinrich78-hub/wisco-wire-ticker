@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-04T05:38:43+00:00",
+ "updated": "2026-12-04T06:38:46+00:00",
  "items": [
+  {
+   "key": "MKE_GILMORE_ALEXANDER_627671",
+   "name": "Alexander Lee Gilmore",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Resisting or Obstructing an Officer",
+   "more": 1,
+   "ts": 1796365657,
+   "photo": null
+  },
+  {
+   "key": "MKE_HENDERSON_CHASE_639950",
+   "name": "Chase Henderson",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Criminal Damage to Property",
+   "more": 1,
+   "ts": 1796365654,
+   "photo": null
+  },
+  {
+   "key": "MKE_JONES_KEEFE_648632",
+   "name": "Keefe Jones",
+   "age": "58",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796365652,
+   "photo": null
+  },
   {
    "key": "MKE_PARR_ERIC_252660",
    "name": "Eric Malik Parr",
@@ -62,8 +95,8 @@
    "age": "33",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Habitual Criminality",
-   "more": 42,
+   "charge": "Domestic Abuse Surcharges",
+   "more": 73,
    "ts": 1796360251,
    "photo": null
   },
@@ -87,7 +120,7 @@
    "charge": "Bail Jumping-Felony",
    "more": 5,
    "ts": 1796356657,
-   "photo": null
+   "photo": "photos/MKE_TINSLEY_ANTONIO_288529.jpg"
   },
   {
    "key": "MKE_CASSELL_COREY_393839",
@@ -98,7 +131,7 @@
    "charge": "Bail Jumping-Misdemeanor",
    "more": 28,
    "ts": 1796356655,
-   "photo": null
+   "photo": "photos/MKE_CASSELL_COREY_393839.jpg"
   },
   {
    "key": "MKE_DEPRIEST_THOMAS_219848",
@@ -139,10 +172,10 @@
    "age": "27",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "charge": "Take and Drive Vehicle w/o Consent",
    "more": 10,
    "ts": 1796351253,
-   "photo": null
+   "photo": "photos/MKE_MCCLAIN_DMONTAE_534912.jpg"
   },
   {
    "key": "MKE_CHIPLEY_CHARLES_625324",
@@ -153,7 +186,7 @@
    "charge": "Habitual Criminality",
    "more": 7,
    "ts": 1796351250,
-   "photo": null
+   "photo": "photos/MKE_CHIPLEY_CHARLES_625324.jpg"
   },
   {
    "key": "DOU_LAGREW_DAVID_2026-12-03",
@@ -165,39 +198,6 @@
    "more": 0,
    "ts": 1796350850,
    "photo": "photos/DOU_LAGREW_DAVID_2026-12-03.jpg"
-  },
-  {
-   "key": "RC_GUERRAPEDROZA_RICARDO_120011076846249",
-   "name": "Ricardo Guerra-Pedroza",
-   "age": "36",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796349953,
-   "photo": null
-  },
-  {
-   "key": "RC_STONE_TAYLA_120011076846329",
-   "name": "Tayla Audrey Rose Stone",
-   "age": "20",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct - Causing a Disturbance",
-   "more": 0,
-   "ts": 1796349950,
-   "photo": null
-  },
-  {
-   "key": "RC_JACKSON_KENDALE_120011076846419",
-   "name": "Kendale Marcell Jackson",
-   "age": "49",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796349947,
-   "photo": null
   },
   {
    "key": "DOU_MCNEARY_JAMIE_2026-12-03",
@@ -532,6 +532,39 @@
  ],
  "all_items": [
   {
+   "key": "MKE_GILMORE_ALEXANDER_627671",
+   "name": "Alexander Lee Gilmore",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Resisting or Obstructing an Officer",
+   "more": 1,
+   "ts": 1796365657,
+   "photo": null
+  },
+  {
+   "key": "MKE_HENDERSON_CHASE_639950",
+   "name": "Chase Henderson",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Criminal Damage to Property",
+   "more": 1,
+   "ts": 1796365654,
+   "photo": null
+  },
+  {
+   "key": "MKE_JONES_KEEFE_648632",
+   "name": "Keefe Jones",
+   "age": "58",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796365652,
+   "photo": null
+  },
+  {
    "key": "MKE_PARR_ERIC_252660",
    "name": "Eric Malik Parr",
    "age": "54",
@@ -592,8 +625,8 @@
    "age": "33",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Habitual Criminality",
-   "more": 42,
+   "charge": "Domestic Abuse Surcharges",
+   "more": 73,
    "ts": 1796360251,
    "photo": null
   },
@@ -617,7 +650,7 @@
    "charge": "Bail Jumping-Felony",
    "more": 5,
    "ts": 1796356657,
-   "photo": null
+   "photo": "photos/MKE_TINSLEY_ANTONIO_288529.jpg"
   },
   {
    "key": "MKE_CASSELL_COREY_393839",
@@ -628,7 +661,7 @@
    "charge": "Bail Jumping-Misdemeanor",
    "more": 28,
    "ts": 1796356655,
-   "photo": null
+   "photo": "photos/MKE_CASSELL_COREY_393839.jpg"
   },
   {
    "key": "MKE_DEPRIEST_THOMAS_219848",
@@ -669,10 +702,10 @@
    "age": "27",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "charge": "Take and Drive Vehicle w/o Consent",
    "more": 10,
    "ts": 1796351253,
-   "photo": null
+   "photo": "photos/MKE_MCCLAIN_DMONTAE_534912.jpg"
   },
   {
    "key": "MKE_CHIPLEY_CHARLES_625324",
@@ -683,7 +716,7 @@
    "charge": "Habitual Criminality",
    "more": 7,
    "ts": 1796351250,
-   "photo": null
+   "photo": "photos/MKE_CHIPLEY_CHARLES_625324.jpg"
   },
   {
    "key": "DOU_LAGREW_DAVID_2026-12-03",
@@ -4305,28 +4338,6 @@
    "photo": "photos/MKE_WEAVER_WILLIE_238884.jpg"
   },
   {
-   "key": "MKE_TILLMAN_WINZO_631761",
-   "name": "Winzo C Tillman",
-   "age": "33",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 6,
-   "ts": 1796106458,
-   "photo": "photos/MKE_TILLMAN_WINZO_631761.jpg"
-  },
-  {
-   "key": "MKE_GRILL_ANTHONY_648579",
-   "name": "Anthony J Grill",
-   "age": "44",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1796106456,
-   "photo": "photos/MKE_GRILL_ANTHONY_648579.jpg"
-  },
-  {
    "key": "MAR_ADAMS_OLUFEMI_2026-11-30_17176101",
    "name": "Olufemi Afeshait Adams",
    "age": "29",
@@ -4358,17 +4369,6 @@
    "more": 2,
    "ts": 1796105957,
    "photo": "photos/MAR_GLYNN_ORVIL_2026-11-30_NOIMAGE.jpg"
-  },
-  {
-   "key": "RC_FOX_PAUL_120011076750980",
-   "name": "Paul Gordon Fox",
-   "age": "60",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Throwing or Discharging Bodily Fluids at Public Safety Worker or\u2026",
-   "more": 1,
-   "ts": 1796105080,
-   "photo": "photos/RC_FOX_PAUL_120011076750980.jpg"
   },
   {
    "key": "MAR_ADAMS_OLUFEMI_2026-11-30",
