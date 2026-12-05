@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-05T07:38:43+00:00",
+ "updated": "2026-12-05T08:38:45+00:00",
  "items": [
+  {
+   "key": "RC_LEITING_CAMERON_120011076884802",
+   "name": "Cameron J Leiting",
+   "age": "40",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 1,
+   "ts": 1796457931,
+   "photo": "photos/RC_LEITING_CAMERON_120011076884802.jpg"
+  },
+  {
+   "key": "RC_BRIWICK_GORDON_120011076885213",
+   "name": "Gordon William Briwick",
+   "age": "43",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796457929,
+   "photo": "photos/RC_BRIWICK_GORDON_120011076885213.jpg"
+  },
+  {
+   "key": "MKE_ROBERSON_LATOSHA_535774",
+   "name": "Latosha Shimeka Roberson",
+   "age": "47",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796457444,
+   "photo": null
+  },
   {
    "key": "MKE_SNEAD_DOROTHY_646761",
    "name": "Dorothy Faye Snead",
@@ -211,28 +244,6 @@
    "photo": "photos/MKE_CLAYTON_FLOYD_293618.jpg"
   },
   {
-   "key": "MKE_THAMS_CHRISTOPHER_643012",
-   "name": "Christopher C Thams",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 29,
-   "ts": 1796435849,
-   "photo": "photos/MKE_THAMS_CHRISTOPHER_643012.jpg"
-  },
-  {
-   "key": "RC_WILLIAMS_SCOTT_120011076878785",
-   "name": "Scott Williams",
-   "age": "47",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Operating While Under the Influence (3rd)",
-   "more": 0,
-   "ts": 1796432828,
-   "photo": "photos/RC_WILLIAMS_SCOTT_120011076878785.jpg"
-  },
-  {
    "key": "JOHNSON_BRANDON_2026-12-04",
    "name": "Brandon G Johnson",
    "age": "36",
@@ -241,17 +252,6 @@
    "charge": "Retail Theft-Intentionally Take <=$2,500",
    "more": 1,
    "ts": 1796432770,
-   "photo": null
-  },
-  {
-   "key": "MKE_LEWIS_JUNE_311395",
-   "name": "June Paul Lewis",
-   "age": "63",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796432257,
    "photo": null
   },
   {
@@ -532,6 +532,39 @@
  ],
  "all_items": [
   {
+   "key": "RC_LEITING_CAMERON_120011076884802",
+   "name": "Cameron J Leiting",
+   "age": "40",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 1,
+   "ts": 1796457931,
+   "photo": "photos/RC_LEITING_CAMERON_120011076884802.jpg"
+  },
+  {
+   "key": "RC_BRIWICK_GORDON_120011076885213",
+   "name": "Gordon William Briwick",
+   "age": "43",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796457929,
+   "photo": "photos/RC_BRIWICK_GORDON_120011076885213.jpg"
+  },
+  {
+   "key": "MKE_ROBERSON_LATOSHA_535774",
+   "name": "Latosha Shimeka Roberson",
+   "age": "47",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796457444,
+   "photo": null
+  },
+  {
    "key": "MKE_SNEAD_DOROTHY_646761",
    "name": "Dorothy Faye Snead",
    "age": "44",
@@ -793,7 +826,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796432255,
-   "photo": null
+   "photo": "photos/MKE_AZIDARAHMAN_MOHAMAD_646586.jpg"
   },
   {
    "key": "MKE_KAPPERS_DEVON_648646",
@@ -903,7 +936,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1796426857,
-   "photo": null
+   "photo": "photos/MKE_ZUEHL_OWEN_641450.jpg"
   },
   {
    "key": "MKE_LINDSEY_JAYLEN_648645",
@@ -4501,28 +4534,6 @@
    "more": 3,
    "ts": 1796202274,
    "photo": "photos/RC_ADAMS_MARQUAVIS_120011076789057.jpg"
-  },
-  {
-   "key": "MKE_BOGAN_WILLIE_359294",
-   "name": "Willie Arthur Bogan",
-   "age": "39",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1796200049,
-   "photo": "photos/MKE_BOGAN_WILLIE_359294.jpg"
-  },
-  {
-   "key": "MKE_REYNOLDS_CAMREN_648602",
-   "name": "Camren A Reynolds",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796200046,
-   "photo": "photos/MKE_REYNOLDS_CAMREN_648602.jpg"
   },
   {
    "key": "RC_MUELLER_JOSEPH_120011076788265",
