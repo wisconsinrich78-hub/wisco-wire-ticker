@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-05T01:38:45+00:00",
+ "updated": "2026-12-05T02:38:45+00:00",
  "items": [
+  {
+   "key": "MKE_BUTTS_DEON_332923",
+   "name": "Deon Lemone Butts",
+   "age": "45",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1796437647,
+   "photo": null
+  },
+  {
+   "key": "FDL_DOMMISSE_CARRESSA_2026-12-04",
+   "name": "Carressa Rose Dommisse",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1796436967,
+   "photo": "photos/FDL_DOMMISSE_CARRESSA_2026-12-04.jpg"
+  },
+  {
+   "key": "HOU_KOUNTKOFSKY_BRANDON_6349",
+   "name": "Brandon Kountkofsky",
+   "age": "41",
+   "county": "Houston County, MN",
+   "region": "southwest",
+   "charge": "Traffic - DWI - Operate Motor Vehicle Under I (Sentenced)",
+   "more": 0,
+   "ts": 1796436296,
+   "photo": "photos/HOU_KOUNTKOFSKY_BRANDON_6349.jpg"
+  },
+  {
+   "key": "MKE_CLAYTON_FLOYD_293618",
+   "name": "Floyd Thomas Clayton",
+   "age": "40",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
+   "more": 4,
+   "ts": 1796435851,
+   "photo": "photos/MKE_CLAYTON_FLOYD_293618.jpg"
+  },
+  {
+   "key": "MKE_THAMS_CHRISTOPHER_643012",
+   "name": "Christopher C Thams",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 29,
+   "ts": 1796435849,
+   "photo": null
+  },
   {
    "key": "RC_WILLIAMS_SCOTT_120011076878785",
    "name": "Scott Williams",
@@ -142,7 +197,7 @@
    "charge": "Bail Jumping-Felony",
    "more": 9,
    "ts": 1796426860,
-   "photo": null
+   "photo": "photos/MKE_GETER_DARRION_606586.jpg"
   },
   {
    "key": "MKE_ZUEHL_OWEN_641450",
@@ -209,39 +264,6 @@
    "more": 0,
    "ts": 1796425598,
    "photo": "photos/RC_PALMA_CYNTHIA_120011076876740.jpg"
-  },
-  {
-   "key": "MKE_LEE_WILLIE_328654",
-   "name": "Willie Gunard Lee",
-   "age": "47",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Domestic Abuse Surcharges",
-   "more": 5,
-   "ts": 1796425108,
-   "photo": null
-  },
-  {
-   "key": "MKE_WATKINS_CRAIG_346987",
-   "name": "Craig Jacob Watkins",
-   "age": "42",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 4,
-   "ts": 1796425106,
-   "photo": null
-  },
-  {
-   "key": "MKE_WILLIAMS_DALAWN_410725",
-   "name": "Dalawn D Williams",
-   "age": "31",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "1st-Degree Intentional Homicide",
-   "more": 3,
-   "ts": 1796425104,
-   "photo": null
   },
   {
    "key": "DOGGETT_KEVIN_2026-12-04",
@@ -506,31 +528,64 @@
    "more": 1,
    "ts": 1796401119,
    "photo": "photos/TREM_KAMINSKI_CARL_3263.jpg"
-  },
-  {
-   "key": "TREM_TRIPLETT_CLINTON_5474",
-   "name": "Clinton Troy Triplett",
-   "age": "35",
-   "county": "Trempealeau County",
-   "region": "southwest",
-   "charge": "Child Abuse - Intentionally Cause Harm",
-   "more": 0,
-   "ts": 1796401117,
-   "photo": "photos/TREM_TRIPLETT_CLINTON_5474.jpg"
-  },
-  {
-   "key": "CODY_KENNEDY_2026-12-04",
-   "name": "Kennedy V Cody",
-   "age": "31",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796376329,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_BUTTS_DEON_332923",
+   "name": "Deon Lemone Butts",
+   "age": "45",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1796437647,
+   "photo": null
+  },
+  {
+   "key": "FDL_DOMMISSE_CARRESSA_2026-12-04",
+   "name": "Carressa Rose Dommisse",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1796436967,
+   "photo": "photos/FDL_DOMMISSE_CARRESSA_2026-12-04.jpg"
+  },
+  {
+   "key": "HOU_KOUNTKOFSKY_BRANDON_6349",
+   "name": "Brandon Kountkofsky",
+   "age": "41",
+   "county": "Houston County, MN",
+   "region": "southwest",
+   "charge": "Traffic - DWI - Operate Motor Vehicle Under I (Sentenced)",
+   "more": 0,
+   "ts": 1796436296,
+   "photo": "photos/HOU_KOUNTKOFSKY_BRANDON_6349.jpg"
+  },
+  {
+   "key": "MKE_CLAYTON_FLOYD_293618",
+   "name": "Floyd Thomas Clayton",
+   "age": "40",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
+   "more": 4,
+   "ts": 1796435851,
+   "photo": "photos/MKE_CLAYTON_FLOYD_293618.jpg"
+  },
+  {
+   "key": "MKE_THAMS_CHRISTOPHER_643012",
+   "name": "Christopher C Thams",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 29,
+   "ts": 1796435849,
+   "photo": null
+  },
   {
    "key": "RC_WILLIAMS_SCOTT_120011076878785",
    "name": "Scott Williams",
@@ -672,7 +727,7 @@
    "charge": "Bail Jumping-Felony",
    "more": 9,
    "ts": 1796426860,
-   "photo": null
+   "photo": "photos/MKE_GETER_DARRION_606586.jpg"
   },
   {
    "key": "MKE_ZUEHL_OWEN_641450",
@@ -760,7 +815,7 @@
    "charge": "Charges Pending",
    "more": 4,
    "ts": 1796425106,
-   "photo": null
+   "photo": "photos/MKE_WATKINS_CRAIG_346987.jpg"
   },
   {
    "key": "MKE_WILLIAMS_DALAWN_410725",
@@ -782,7 +837,7 @@
    "charge": "Use Dangerous Weapon (Misdemeanor)",
    "more": 1,
    "ts": 1796425102,
-   "photo": null
+   "photo": "photos/MKE_BLAND_SAM_648644.jpg"
   },
   {
    "key": "MKE_WALLACE_ROVONTE_2065416",
@@ -790,7 +845,7 @@
    "age": "32",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Habitual Criminality",
+   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
    "more": 6,
    "ts": 1796425100,
    "photo": null
@@ -826,7 +881,7 @@
    "charge": "OWI (3rd)",
    "more": 0,
    "ts": 1796421459,
-   "photo": null
+   "photo": "photos/MKE_LIPSCOMB_MAURICE_366534.jpg"
   },
   {
    "key": "MKE_ESTRADA_MELANIE_618310",
@@ -848,7 +903,7 @@
    "charge": "OWI (3rd)",
    "more": 0,
    "ts": 1796421455,
-   "photo": null
+   "photo": "photos/MKE_MCGHEE_MARSALIS_643487.jpg"
   },
   {
    "key": "MKE_BAILEY_CAROUS_320811",
@@ -859,7 +914,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1796419658,
-   "photo": null
+   "photo": "photos/MKE_BAILEY_CAROUS_320811.jpg"
   },
   {
    "key": "MKE_SMITH_BRANDON_542774",
@@ -881,7 +936,7 @@
    "charge": "OWI (4th)",
    "more": 1,
    "ts": 1796419653,
-   "photo": null
+   "photo": "photos/MKE_CRUZMALDONADO_JOAQUIN_643560.jpg"
   },
   {
    "key": "FDL_BAADE_TOBY_2026-12-04",
