@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-05T05:38:46+00:00",
+ "updated": "2026-12-05T06:38:44+00:00",
  "items": [
+  {
+   "key": "MKE_SNEAD_DOROTHY_646761",
+   "name": "Dorothy Faye Snead",
+   "age": "44",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796452043,
+   "photo": null
+  },
+  {
+   "key": "HAMMERSMITH_EMILY_2026-12-05",
+   "name": "Emily J Hammersmith",
+   "age": "36",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796451933,
+   "photo": null
+  },
+  {
+   "key": "RC_MACEMON_ISAIAH_120011076883329",
+   "name": "Isaiah Lamont Macemon",
+   "age": "24",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 0,
+   "ts": 1796450810,
+   "photo": "photos/RC_MACEMON_ISAIAH_120011076883329.jpg"
+  },
+  {
+   "key": "SAAL_JEFFREY_2026-12-04",
+   "name": "Jeffrey S Saal",
+   "age": "34",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Extradition",
+   "more": 1,
+   "ts": 1796450764,
+   "photo": null
+  },
   {
    "key": "MKE_OLIVE_ERICK_296308",
    "name": "Erick Darnell Olive",
@@ -208,28 +252,6 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796432257,
-   "photo": null
-  },
-  {
-   "key": "MKE_AZIDARAHMAN_MOHAMAD_646586",
-   "name": "Mohamad SalimBin Azida-Rahman",
-   "age": "44",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796432255,
-   "photo": null
-  },
-  {
-   "key": "MKE_KAPPERS_DEVON_648646",
-   "name": "Devon Michael Kappers",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796432252,
    "photo": null
   },
   {
@@ -506,31 +528,53 @@
    "more": 0,
    "ts": 1796408204,
    "photo": "photos/FDL_SCHICKERT_JACKSON_2026-12-04.jpg"
-  },
-  {
-   "key": "FDL_PAPPLE_CODY_2026-12-04",
-   "name": "Cody James Papple",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796408197,
-   "photo": "photos/FDL_PAPPLE_CODY_2026-12-04.jpg"
-  },
-  {
-   "key": "FDL_CUKER_GENE_2026-12-04",
-   "name": "Gene James Cuker",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796408169,
-   "photo": "photos/FDL_CUKER_GENE_2026-12-04.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_SNEAD_DOROTHY_646761",
+   "name": "Dorothy Faye Snead",
+   "age": "44",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796452043,
+   "photo": null
+  },
+  {
+   "key": "HAMMERSMITH_EMILY_2026-12-05",
+   "name": "Emily J Hammersmith",
+   "age": "36",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796451933,
+   "photo": null
+  },
+  {
+   "key": "RC_MACEMON_ISAIAH_120011076883329",
+   "name": "Isaiah Lamont Macemon",
+   "age": "24",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 0,
+   "ts": 1796450810,
+   "photo": "photos/RC_MACEMON_ISAIAH_120011076883329.jpg"
+  },
+  {
+   "key": "SAAL_JEFFREY_2026-12-04",
+   "name": "Jeffrey S Saal",
+   "age": "34",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Extradition",
+   "more": 1,
+   "ts": 1796450764,
+   "photo": null
+  },
   {
    "key": "MKE_OLIVE_ERICK_296308",
    "name": "Erick Darnell Olive",
@@ -760,7 +804,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796432252,
-   "photo": null
+   "photo": "photos/MKE_KAPPERS_DEVON_648646.jpg"
   },
   {
    "key": "MKE_PEAVY_MARKEVIUS_346163",
@@ -771,7 +815,7 @@
    "charge": "Battery",
    "more": 4,
    "ts": 1796430467,
-   "photo": null
+   "photo": "photos/MKE_PEAVY_MARKEVIUS_346163.jpg"
   },
   {
    "key": "MKE_MOOREBEARD_CHRISTINE_538080",
@@ -4525,28 +4569,6 @@
    "photo": null
   },
   {
-   "key": "MKE_EZELLHOLLINS_STEVE_533918",
-   "name": "Steve Allen Ezell-Hollins",
-   "age": "29",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796192851,
-   "photo": "photos/MKE_EZELLHOLLINS_STEVE_533918.jpg"
-  },
-  {
-   "key": "MKE_JOHNSON_LONDON_634709",
-   "name": "London Harris Odell Johnson",
-   "age": "22",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796192849,
-   "photo": "photos/MKE_JOHNSON_LONDON_634709.jpg"
-  },
-  {
    "key": "MKE_DENOVA_JESUS_648599",
    "name": "Jesus Francisco DeNova",
    "age": "22",
@@ -4556,28 +4578,6 @@
    "more": 9,
    "ts": 1796192847,
    "photo": "photos/MKE_DENOVA_JESUS_648599.jpg"
-  },
-  {
-   "key": "FDL_KUHL_AUSTIN_2026-12-01",
-   "name": "Austin M Kuhl",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Knowingly Violate a Domestic Abuse Injunction",
-   "more": 1,
-   "ts": 1796192177,
-   "photo": "photos/FDL_KUHL_AUSTIN_2026-12-01.jpg"
-  },
-  {
-   "key": "FDL_FEUCHT_THOMAS_2026-12-01",
-   "name": "Thomas Lester Feucht",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "FELONY BAIL JUMPING (x2)",
-   "more": 1,
-   "ts": 1796192167,
-   "photo": "photos/FDL_FEUCHT_THOMAS_2026-12-01.jpg"
   },
   {
    "key": "MKE_MICHAEL_DONALD_216233",
