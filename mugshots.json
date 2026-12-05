@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-05T03:38:45+00:00",
+ "updated": "2026-12-05T04:38:45+00:00",
  "items": [
+  {
+   "key": "FDL_GALINDOBARTOLO_ANTONIA_2026-12-04",
+   "name": "Antonia Galindo Bartolo",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Felony Bail Jumping",
+   "more": 1,
+   "ts": 1796444169,
+   "photo": "photos/FDL_GALINDOBARTOLO_ANTONIA_2026-12-04.jpg"
+  },
+  {
+   "key": "DEWESTER_ISABELL_2026-12-04",
+   "name": "Isabell A Dewester",
+   "age": "20",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796443567,
+   "photo": null
+  },
+  {
+   "key": "MKE_FORD_ANDREA_296353",
+   "name": "Andrea Alisha Ford",
+   "age": "40",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796443057,
+   "photo": null
+  },
+  {
+   "key": "MKE_WHITE_KEVIN_328938",
+   "name": "Kevin Derell White",
+   "age": "46",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Failure to Support",
+   "more": 3,
+   "ts": 1796443054,
+   "photo": null
+  },
+  {
+   "key": "MKE_KUPKA_JERMY_646695",
+   "name": "Jermy M Kupka",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796443052,
+   "photo": null
+  },
   {
    "key": "MKE_SCHULTZ_JEREMY_1071",
    "name": "Jeremy T Schultz",
@@ -222,28 +277,6 @@
    "photo": null
   },
   {
-   "key": "MKE_LINDSEY_JAYLEN_648645",
-   "name": "Jaylen Lindsey",
-   "age": "18",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796426856,
-   "photo": null
-  },
-  {
-   "key": "MKE_JEFF_ANGELA_2065265",
-   "name": "Angela L Jeff",
-   "age": "35",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Carry Concealed Weapon",
-   "more": 0,
-   "ts": 1796426853,
-   "photo": null
-  },
-  {
    "key": "FDL_PENAARMENTA_OSCAR_2026-12-04",
    "name": "Oscar Pena Pena Armenta",
    "age": "",
@@ -253,17 +286,6 @@
    "more": 0,
    "ts": 1796426203,
    "photo": "photos/FDL_PENAARMENTA_OSCAR_2026-12-04.jpg"
-  },
-  {
-   "key": "RC_HERNANDEZ_PATRICK_120011076876280",
-   "name": "Patrick Hernandez",
-   "age": "44",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796425604,
-   "photo": "photos/RC_HERNANDEZ_PATRICK_120011076876280.jpg"
   },
   {
    "key": "DOGGETT_KEVIN_2026-12-04",
@@ -506,31 +528,64 @@
    "more": 0,
    "ts": 1796408169,
    "photo": "photos/FDL_CUKER_GENE_2026-12-04.jpg"
-  },
-  {
-   "key": "BRABANT_WILLIAM_2026-12-04",
-   "name": "William M Brabant",
-   "age": "43",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1796407832,
-   "photo": null
-  },
-  {
-   "key": "TREM_KAMINSKI_CARL_3263",
-   "name": "Carl Ervin Kaminski",
-   "age": "57",
-   "county": "Trempealeau County",
-   "region": "southwest",
-   "charge": "Possess Methamphetamine",
-   "more": 1,
-   "ts": 1796401119,
-   "photo": "photos/TREM_KAMINSKI_CARL_3263.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "FDL_GALINDOBARTOLO_ANTONIA_2026-12-04",
+   "name": "Antonia Galindo Bartolo",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Felony Bail Jumping",
+   "more": 1,
+   "ts": 1796444169,
+   "photo": "photos/FDL_GALINDOBARTOLO_ANTONIA_2026-12-04.jpg"
+  },
+  {
+   "key": "DEWESTER_ISABELL_2026-12-04",
+   "name": "Isabell A Dewester",
+   "age": "20",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796443567,
+   "photo": null
+  },
+  {
+   "key": "MKE_FORD_ANDREA_296353",
+   "name": "Andrea Alisha Ford",
+   "age": "40",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796443057,
+   "photo": null
+  },
+  {
+   "key": "MKE_WHITE_KEVIN_328938",
+   "name": "Kevin Derell White",
+   "age": "46",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Failure to Support",
+   "more": 3,
+   "ts": 1796443054,
+   "photo": null
+  },
+  {
+   "key": "MKE_KUPKA_JERMY_646695",
+   "name": "Jermy M Kupka",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796443052,
+   "photo": null
+  },
   {
    "key": "MKE_SCHULTZ_JEREMY_1071",
    "name": "Jeremy T Schultz",
@@ -815,7 +870,7 @@
    "charge": "Disorderly Conduct",
    "more": 5,
    "ts": 1796425108,
-   "photo": null
+   "photo": "photos/MKE_LEE_WILLIE_328654.jpg"
   },
   {
    "key": "MKE_WATKINS_CRAIG_346987",
