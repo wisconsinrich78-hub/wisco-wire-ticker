@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-05T02:38:45+00:00",
+ "updated": "2026-12-05T03:38:45+00:00",
  "items": [
+  {
+   "key": "MKE_SCHULTZ_JEREMY_1071",
+   "name": "Jeremy T Schultz",
+   "age": "52",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796441255,
+   "photo": null
+  },
   {
    "key": "MKE_BUTTS_DEON_332923",
    "name": "Deon Lemone Butts",
@@ -62,7 +73,7 @@
    "age": "47",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Operating While Under the Influence (3rd)",
    "more": 0,
    "ts": 1796432828,
    "photo": "photos/RC_WILLIAMS_SCOTT_120011076878785.jpg"
@@ -253,17 +264,6 @@
    "more": 0,
    "ts": 1796425604,
    "photo": "photos/RC_HERNANDEZ_PATRICK_120011076876280.jpg"
-  },
-  {
-   "key": "RC_PALMA_CYNTHIA_120011076876740",
-   "name": "Cynthia Palma",
-   "age": "32",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796425598,
-   "photo": "photos/RC_PALMA_CYNTHIA_120011076876740.jpg"
   },
   {
    "key": "DOGGETT_KEVIN_2026-12-04",
@@ -532,6 +532,17 @@
  ],
  "all_items": [
   {
+   "key": "MKE_SCHULTZ_JEREMY_1071",
+   "name": "Jeremy T Schultz",
+   "age": "52",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796441255,
+   "photo": null
+  },
+  {
    "key": "MKE_BUTTS_DEON_332923",
    "name": "Deon Lemone Butts",
    "age": "45",
@@ -592,7 +603,7 @@
    "age": "47",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Operating While Under the Influence (3rd)",
    "more": 0,
    "ts": 1796432828,
    "photo": "photos/RC_WILLIAMS_SCOTT_120011076878785.jpg"
@@ -801,7 +812,7 @@
    "age": "47",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Domestic Abuse Surcharges",
+   "charge": "Disorderly Conduct",
    "more": 5,
    "ts": 1796425108,
    "photo": null
@@ -826,7 +837,7 @@
    "charge": "1st-Degree Intentional Homicide",
    "more": 3,
    "ts": 1796425104,
-   "photo": null
+   "photo": "photos/MKE_WILLIAMS_DALAWN_410725.jpg"
   },
   {
    "key": "MKE_BLAND_SAM_648644",
@@ -845,10 +856,10 @@
    "age": "32",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
+   "charge": "Habitual Criminality",
    "more": 6,
    "ts": 1796425100,
-   "photo": null
+   "photo": "photos/MKE_WALLACE_ROVONTE_2065416.jpg"
   },
   {
    "key": "RC_JOHNSON_TINA_120011076874402",
