@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-05T08:38:45+00:00",
+ "updated": "2026-12-05T09:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_SMITH_SAMUEL_633559",
+   "name": "Samuel Lavelle Smith",
+   "age": "21",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796462844,
+   "photo": null
+  },
+  {
+   "key": "MKE_MILLIGHAN_DETERRION_648648",
+   "name": "Deterrion Malik Millighan",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796462842,
+   "photo": null
+  },
+  {
+   "key": "DOU_CHESTNUT_LATOYA_2026-12-05",
+   "name": "Latoya E Chestnut",
+   "age": "45",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Assault, Simple",
+   "more": 0,
+   "ts": 1796462202,
+   "photo": "photos/DOU_CHESTNUT_LATOYA_2026-12-05.jpg"
+  },
+  {
+   "key": "FDL_GOUGER_JACOB_2026-12-05",
+   "name": "Jacob Thomas Gouger",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Felony Criminal Damage to Property of >$2500",
+   "more": 1,
+   "ts": 1796462171,
+   "photo": "photos/FDL_GOUGER_JACOB_2026-12-05.jpg"
+  },
   {
    "key": "RC_LEITING_CAMERON_120011076884802",
    "name": "Cameron J Leiting",
@@ -18,8 +62,8 @@
    "age": "43",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 1,
    "ts": 1796457929,
    "photo": "photos/RC_BRIWICK_GORDON_120011076885213.jpg"
   },
@@ -197,18 +241,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796441255,
-   "photo": null
-  },
-  {
-   "key": "MKE_BUTTS_DEON_332923",
-   "name": "Deon Lemone Butts",
-   "age": "45",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1796437647,
-   "photo": null
+   "photo": "photos/MKE_SCHULTZ_JEREMY_1071.jpg"
   },
   {
    "key": "FDL_DOMMISSE_CARRESSA_2026-12-04",
@@ -231,17 +264,6 @@
    "more": 0,
    "ts": 1796436296,
    "photo": "photos/HOU_KOUNTKOFSKY_BRANDON_6349.jpg"
-  },
-  {
-   "key": "MKE_CLAYTON_FLOYD_293618",
-   "name": "Floyd Thomas Clayton",
-   "age": "40",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
-   "more": 4,
-   "ts": 1796435851,
-   "photo": "photos/MKE_CLAYTON_FLOYD_293618.jpg"
   },
   {
    "key": "JOHNSON_BRANDON_2026-12-04",
@@ -497,17 +519,6 @@
    "photo": "photos/DOU_LONETTO_RANDY_2026-08-04.jpg"
   },
   {
-   "key": "DOU_DAVIS_KYLE_2026-08-12",
-   "name": "Kyle L Davis",
-   "age": "32",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Probation/Parole Violation",
-   "more": 0,
-   "ts": 1796415593,
-   "photo": "photos/DOU_DAVIS_KYLE_2026-08-12.jpg"
-  },
-  {
    "key": "SARVER_RHETT_2026-12-04",
    "name": "Rhett A Sarver",
    "age": "29",
@@ -517,20 +528,53 @@
    "more": 3,
    "ts": 1796411161,
    "photo": "photos/SARVER_RHETT_2026-12-04.jpg"
-  },
-  {
-   "key": "FDL_SCHICKERT_JACKSON_2026-12-04",
-   "name": "Jackson Lee Schickert",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796408204,
-   "photo": "photos/FDL_SCHICKERT_JACKSON_2026-12-04.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_SMITH_SAMUEL_633559",
+   "name": "Samuel Lavelle Smith",
+   "age": "21",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796462844,
+   "photo": null
+  },
+  {
+   "key": "MKE_MILLIGHAN_DETERRION_648648",
+   "name": "Deterrion Malik Millighan",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796462842,
+   "photo": null
+  },
+  {
+   "key": "DOU_CHESTNUT_LATOYA_2026-12-05",
+   "name": "Latoya E Chestnut",
+   "age": "45",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Assault, Simple",
+   "more": 0,
+   "ts": 1796462202,
+   "photo": "photos/DOU_CHESTNUT_LATOYA_2026-12-05.jpg"
+  },
+  {
+   "key": "FDL_GOUGER_JACOB_2026-12-05",
+   "name": "Jacob Thomas Gouger",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Felony Criminal Damage to Property of >$2500",
+   "more": 1,
+   "ts": 1796462171,
+   "photo": "photos/FDL_GOUGER_JACOB_2026-12-05.jpg"
+  },
   {
    "key": "RC_LEITING_CAMERON_120011076884802",
    "name": "Cameron J Leiting",
@@ -548,8 +592,8 @@
    "age": "43",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 1,
    "ts": 1796457929,
    "photo": "photos/RC_BRIWICK_GORDON_120011076885213.jpg"
   },
@@ -727,7 +771,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796441255,
-   "photo": null
+   "photo": "photos/MKE_SCHULTZ_JEREMY_1071.jpg"
   },
   {
    "key": "MKE_BUTTS_DEON_332923",
@@ -738,7 +782,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1796437647,
-   "photo": null
+   "photo": "photos/MKE_BUTTS_DEON_332923.jpg"
   },
   {
    "key": "FDL_DOMMISSE_CARRESSA_2026-12-04",
@@ -815,7 +859,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796432257,
-   "photo": null
+   "photo": "photos/MKE_LEWIS_JUNE_311395.jpg"
   },
   {
    "key": "MKE_AZIDARAHMAN_MOHAMAD_646586",
