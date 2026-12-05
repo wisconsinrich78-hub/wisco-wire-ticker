@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-05T09:38:43+00:00",
+ "updated": "2026-12-05T10:20:12+00:00",
  "items": [
+  {
+   "key": "MKE_VINSON_RANDY_420761",
+   "name": "Randy Lamar Vinson",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796464659,
+   "photo": null
+  },
+  {
+   "key": "MKE_HARMON_RONTEZ_508991",
+   "name": "Rontez Demontae Harmon",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796464657,
+   "photo": null
+  },
+  {
+   "key": "MKE_ESPINOESPARZA_JUAN_608934",
+   "name": "Juan Pablo Espino-Esparza",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796464655,
+   "photo": null
+  },
+  {
+   "key": "MKE_RIVERA_NIEVES_648649",
+   "name": "Nieves Alfredo Rivera",
+   "age": "55",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possess Drug Paraphernalia (Forfeiture)",
+   "more": 0,
+   "ts": 1796464653,
+   "photo": null
+  },
   {
    "key": "MKE_SMITH_SAMUEL_633559",
    "name": "Samuel Lavelle Smith",
@@ -131,7 +175,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796448463,
-   "photo": null
+   "photo": "photos/MKE_OLIVE_ERICK_296308.jpg"
   },
   {
    "key": "MKE_VIVERETTE_TERRI_648647",
@@ -142,7 +186,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1796448461,
-   "photo": null
+   "photo": "photos/MKE_VIVERETTE_TERRI_648647.jpg"
   },
   {
    "key": "RC_ESPINOZA_FIDEL_120011076882322",
@@ -175,7 +219,7 @@
    "charge": "Retail Theft - Intentionally Take (<=$500)",
    "more": 7,
    "ts": 1796446652,
-   "photo": null
+   "photo": "photos/MKE_FULTZ_JAMES_611859.jpg"
   },
   {
    "key": "FDL_GALINDOBARTOLO_ANTONIA_2026-12-04",
@@ -198,50 +242,6 @@
    "more": 0,
    "ts": 1796443567,
    "photo": null
-  },
-  {
-   "key": "MKE_FORD_ANDREA_296353",
-   "name": "Andrea Alisha Ford",
-   "age": "40",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796443057,
-   "photo": null
-  },
-  {
-   "key": "MKE_WHITE_KEVIN_328938",
-   "name": "Kevin Derell White",
-   "age": "46",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Failure to Support",
-   "more": 3,
-   "ts": 1796443054,
-   "photo": null
-  },
-  {
-   "key": "MKE_KUPKA_JERMY_646695",
-   "name": "Jermy M Kupka",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796443052,
-   "photo": null
-  },
-  {
-   "key": "MKE_SCHULTZ_JEREMY_1071",
-   "name": "Jeremy T Schultz",
-   "age": "52",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796441255,
-   "photo": "photos/MKE_SCHULTZ_JEREMY_1071.jpg"
   },
   {
    "key": "FDL_DOMMISSE_CARRESSA_2026-12-04",
@@ -532,6 +532,50 @@
  ],
  "all_items": [
   {
+   "key": "MKE_VINSON_RANDY_420761",
+   "name": "Randy Lamar Vinson",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796464659,
+   "photo": null
+  },
+  {
+   "key": "MKE_HARMON_RONTEZ_508991",
+   "name": "Rontez Demontae Harmon",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796464657,
+   "photo": null
+  },
+  {
+   "key": "MKE_ESPINOESPARZA_JUAN_608934",
+   "name": "Juan Pablo Espino-Esparza",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796464655,
+   "photo": null
+  },
+  {
+   "key": "MKE_RIVERA_NIEVES_648649",
+   "name": "Nieves Alfredo Rivera",
+   "age": "55",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possess Drug Paraphernalia (Forfeiture)",
+   "more": 0,
+   "ts": 1796464653,
+   "photo": null
+  },
+  {
    "key": "MKE_SMITH_SAMUEL_633559",
    "name": "Samuel Lavelle Smith",
    "age": "21",
@@ -661,7 +705,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796448463,
-   "photo": null
+   "photo": "photos/MKE_OLIVE_ERICK_296308.jpg"
   },
   {
    "key": "MKE_VIVERETTE_TERRI_648647",
@@ -672,7 +716,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1796448461,
-   "photo": null
+   "photo": "photos/MKE_VIVERETTE_TERRI_648647.jpg"
   },
   {
    "key": "RC_ESPINOZA_FIDEL_120011076882322",
@@ -705,7 +749,7 @@
    "charge": "Retail Theft - Intentionally Take (<=$500)",
    "more": 7,
    "ts": 1796446652,
-   "photo": null
+   "photo": "photos/MKE_FULTZ_JAMES_611859.jpg"
   },
   {
    "key": "FDL_GALINDOBARTOLO_ANTONIA_2026-12-04",
@@ -738,7 +782,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796443057,
-   "photo": null
+   "photo": "photos/MKE_FORD_ANDREA_296353.jpg"
   },
   {
    "key": "MKE_WHITE_KEVIN_328938",
@@ -749,7 +793,7 @@
    "charge": "Failure to Support",
    "more": 3,
    "ts": 1796443054,
-   "photo": null
+   "photo": "photos/MKE_WHITE_KEVIN_328938.jpg"
   },
   {
    "key": "MKE_KUPKA_JERMY_646695",
@@ -4534,28 +4578,6 @@
    "more": 0,
    "ts": 1796227434,
    "photo": null
-  },
-  {
-   "key": "MKE_NASH_DAYLIN_638702",
-   "name": "Daylin Daquean Nash",
-   "age": "20",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796205452,
-   "photo": "photos/MKE_NASH_DAYLIN_638702.jpg"
-  },
-  {
-   "key": "MKE_HUTSON_MICAH_648603",
-   "name": "Micah Ezequiel Hutson",
-   "age": "17",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1796205451,
-   "photo": "photos/MKE_HUTSON_MICAH_648603.jpg"
   },
   {
    "key": "RC_VALDIVIAGARCIA_ORLANDO_120011076788771",
