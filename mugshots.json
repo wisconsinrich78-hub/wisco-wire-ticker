@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-05T00:38:44+00:00",
+ "updated": "2026-12-05T01:38:45+00:00",
  "items": [
+  {
+   "key": "RC_WILLIAMS_SCOTT_120011076878785",
+   "name": "Scott Williams",
+   "age": "47",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796432828,
+   "photo": "photos/RC_WILLIAMS_SCOTT_120011076878785.jpg"
+  },
+  {
+   "key": "JOHNSON_BRANDON_2026-12-04",
+   "name": "Brandon G Johnson",
+   "age": "36",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Retail Theft-Intentionally Take <=$2,500",
+   "more": 1,
+   "ts": 1796432770,
+   "photo": null
+  },
+  {
+   "key": "MKE_LEWIS_JUNE_311395",
+   "name": "June Paul Lewis",
+   "age": "63",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796432257,
+   "photo": null
+  },
+  {
+   "key": "MKE_AZIDARAHMAN_MOHAMAD_646586",
+   "name": "Mohamad SalimBin Azida-Rahman",
+   "age": "44",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796432255,
+   "photo": null
+  },
+  {
+   "key": "MKE_KAPPERS_DEVON_648646",
+   "name": "Devon Michael Kappers",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796432252,
+   "photo": null
+  },
   {
    "key": "MKE_PEAVY_MARKEVIUS_346163",
    "name": "Markevius Cortez Peavy",
@@ -189,39 +244,6 @@
    "photo": null
   },
   {
-   "key": "MKE_BLAND_SAM_648644",
-   "name": "Sam Kalvin Bland",
-   "age": "31",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Use Dangerous Weapon (Misdemeanor)",
-   "more": 1,
-   "ts": 1796425102,
-   "photo": null
-  },
-  {
-   "key": "MKE_WALLACE_ROVONTE_2065416",
-   "name": "Rovonte Deshawn Wallace",
-   "age": "32",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
-   "more": 6,
-   "ts": 1796425100,
-   "photo": null
-  },
-  {
-   "key": "RC_JOHNSON_TINA_120011076874402",
-   "name": "Tina Yvonne Johnson",
-   "age": "61",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796422015,
-   "photo": "photos/RC_JOHNSON_TINA_120011076874402.jpg"
-  },
-  {
    "key": "DOGGETT_KEVIN_2026-12-04",
    "name": "Kevin Wayne Doggett",
    "age": "43",
@@ -230,17 +252,6 @@
    "charge": "Out of State Warrant",
    "more": 1,
    "ts": 1796421968,
-   "photo": null
-  },
-  {
-   "key": "MKE_LIPSCOMB_MAURICE_366534",
-   "name": "Maurice Lipscomb",
-   "age": "43",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "OWI (3rd)",
-   "more": 0,
-   "ts": 1796421459,
    "photo": null
   },
   {
@@ -517,20 +528,64 @@
    "more": 0,
    "ts": 1796376329,
    "photo": null
-  },
-  {
-   "key": "MILLER_PHILLIP_2026-12-04",
-   "name": "Phillip L Miller",
-   "age": "29",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Out of County Warrant",
-   "more": 0,
-   "ts": 1796371770,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "RC_WILLIAMS_SCOTT_120011076878785",
+   "name": "Scott Williams",
+   "age": "47",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796432828,
+   "photo": "photos/RC_WILLIAMS_SCOTT_120011076878785.jpg"
+  },
+  {
+   "key": "JOHNSON_BRANDON_2026-12-04",
+   "name": "Brandon G Johnson",
+   "age": "36",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Retail Theft-Intentionally Take <=$2,500",
+   "more": 1,
+   "ts": 1796432770,
+   "photo": null
+  },
+  {
+   "key": "MKE_LEWIS_JUNE_311395",
+   "name": "June Paul Lewis",
+   "age": "63",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796432257,
+   "photo": null
+  },
+  {
+   "key": "MKE_AZIDARAHMAN_MOHAMAD_646586",
+   "name": "Mohamad SalimBin Azida-Rahman",
+   "age": "44",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796432255,
+   "photo": null
+  },
+  {
+   "key": "MKE_KAPPERS_DEVON_648646",
+   "name": "Devon Michael Kappers",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796432252,
+   "photo": null
+  },
   {
    "key": "MKE_PEAVY_MARKEVIUS_346163",
    "name": "Markevius Cortez Peavy",
@@ -735,7 +790,7 @@
    "age": "32",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
+   "charge": "Habitual Criminality",
    "more": 6,
    "ts": 1796425100,
    "photo": null
@@ -815,7 +870,7 @@
    "charge": "2nd-Degree Recklessly Endangering Safety",
    "more": 1,
    "ts": 1796419656,
-   "photo": null
+   "photo": "photos/MKE_SMITH_BRANDON_542774.jpg"
   },
   {
    "key": "MKE_CRUZMALDONADO_JOAQUIN_643560",
