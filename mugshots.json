@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-05T20:38:43+00:00",
+ "updated": "2026-12-05T21:38:47+00:00",
  "items": [
+  {
+   "key": "MKE_STEWARD_TYLER_623129",
+   "name": "Tyler Steward",
+   "age": "27",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796506050,
+   "photo": null
+  },
+  {
+   "key": "MKE_MALONE_MIYONA_648656",
+   "name": "Miyona Monet Malone",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 5,
+   "ts": 1796506047,
+   "photo": null
+  },
+  {
+   "key": "NORWOOD_JABORIUS_2026-12-05",
+   "name": "Jaborius J Norwood",
+   "age": "23",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Battery",
+   "more": 4,
+   "ts": 1796504765,
+   "photo": null
+  },
   {
    "key": "MKE_GIBBS_DEVANTAE_635909",
    "name": "Devantae Lamarr Gibbs",
@@ -209,28 +242,6 @@
    "more": 4,
    "ts": 1796488064,
    "photo": "photos/MKE_MAY_DARION_398245.jpg"
-  },
-  {
-   "key": "MKE_KIERN_ELIZABETH_521064",
-   "name": "Elizabeth Jane Kiern",
-   "age": "41",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1796488061,
-   "photo": "photos/MKE_KIERN_ELIZABETH_521064.jpg"
-  },
-  {
-   "key": "MKE_LANIERTHORNTON_CEDRIC_608659",
-   "name": "Cedric M Lanier-Thornton",
-   "age": "30",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1796488060,
-   "photo": "photos/MKE_LANIERTHORNTON_CEDRIC_608659.jpg"
   },
   {
    "key": "FLAHERTY_JEREMIAH_2026-12-05",
@@ -517,20 +528,42 @@
    "more": 2,
    "ts": 1796415604,
    "photo": "photos/DOU_SCHNELLER_ANTHONY_2026-04-28.jpg"
-  },
-  {
-   "key": "DOU_WILLIAMS_JOSEPH_2026-04-29",
-   "name": "Joseph D Williams",
-   "age": "37",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Weapons Offense",
-   "more": 2,
-   "ts": 1796415603,
-   "photo": "photos/DOU_WILLIAMS_JOSEPH_2026-04-29.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_STEWARD_TYLER_623129",
+   "name": "Tyler Steward",
+   "age": "27",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796506050,
+   "photo": null
+  },
+  {
+   "key": "MKE_MALONE_MIYONA_648656",
+   "name": "Miyona Monet Malone",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 5,
+   "ts": 1796506047,
+   "photo": null
+  },
+  {
+   "key": "NORWOOD_JABORIUS_2026-12-05",
+   "name": "Jaborius J Norwood",
+   "age": "23",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Battery",
+   "more": 4,
+   "ts": 1796504765,
+   "photo": null
+  },
   {
    "key": "MKE_GIBBS_DEVANTAE_635909",
    "name": "Devantae Lamarr Gibbs",
@@ -2264,7 +2297,7 @@
    "age": "36",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "Battery to Healthcare Provider or Family",
    "more": 1,
    "ts": 1796401664,
    "photo": "photos/MKE_MCADOO_ERICA_397451.jpg"
@@ -3991,7 +4024,7 @@
    "age": "41",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
    "more": 3,
    "ts": 1796273850,
    "photo": "photos/MKE_SMITH_MARKUS_299128.jpg"
@@ -4490,39 +4523,6 @@
    "more": 5,
    "ts": 1796248654,
    "photo": "photos/MKE_RAMSEY_RODERICK_648612.jpg"
-  },
-  {
-   "key": "FORDEN_ZACHARY_2026-12-02",
-   "name": "Zachary J Forden",
-   "age": "33",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1796246601,
-   "photo": null
-  },
-  {
-   "key": "RC_CASTILLO_BOBBIE_120011076804142",
-   "name": "Bobbie Joe Castillo",
-   "age": "41",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796245486,
-   "photo": "photos/RC_CASTILLO_BOBBIE_120011076804142.jpg"
-  },
-  {
-   "key": "MCKITTRICK_TIFFANY_2026-12-02",
-   "name": "Tiffany J Mckittrick",
-   "age": "38",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796245432,
-   "photo": null
   },
   {
    "key": "RC_ROGERS_ELYAH_120011076802177",
