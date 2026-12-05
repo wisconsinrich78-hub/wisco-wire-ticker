@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-05T04:38:45+00:00",
+ "updated": "2026-12-05T05:38:46+00:00",
  "items": [
+  {
+   "key": "MKE_OLIVE_ERICK_296308",
+   "name": "Erick Darnell Olive",
+   "age": "44",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796448463,
+   "photo": null
+  },
+  {
+   "key": "MKE_VIVERETTE_TERRI_648647",
+   "name": "Terri A.L. Viverette",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796448461,
+   "photo": null
+  },
+  {
+   "key": "RC_ESPINOZA_FIDEL_120011076882322",
+   "name": "Fidel Espinoza",
+   "age": "48",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Misdemeanor Battery",
+   "more": 0,
+   "ts": 1796447137,
+   "photo": "photos/RC_ESPINOZA_FIDEL_120011076882322.jpg"
+  },
+  {
+   "key": "RC_ROSS_MICHAEL_120011076882872",
+   "name": "Michael Anthony Ross",
+   "age": "31",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796447135,
+   "photo": null
+  },
+  {
+   "key": "MKE_FULTZ_JAMES_611859",
+   "name": "JaMes Marshell Fultz",
+   "age": "31",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Retail Theft - Intentionally Take (<=$500)",
+   "more": 7,
+   "ts": 1796446652,
+   "photo": null
+  },
   {
    "key": "FDL_GALINDOBARTOLO_ANTONIA_2026-12-04",
    "name": "Antonia Galindo Bartolo",
@@ -178,28 +233,6 @@
    "photo": null
   },
   {
-   "key": "MKE_PEAVY_MARKEVIUS_346163",
-   "name": "Markevius Cortez Peavy",
-   "age": "42",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Battery",
-   "more": 4,
-   "ts": 1796430467,
-   "photo": null
-  },
-  {
-   "key": "MKE_MOOREBEARD_CHRISTINE_538080",
-   "name": "Christine Simone Moore-Beard",
-   "age": "28",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796430464,
-   "photo": null
-  },
-  {
    "key": "FDL_SCHUH_DESTIN_2026-12-04",
    "name": "Destin Jo Schuh",
    "age": "",
@@ -209,17 +242,6 @@
    "more": 0,
    "ts": 1796429796,
    "photo": "photos/FDL_SCHUH_DESTIN_2026-12-04.jpg"
-  },
-  {
-   "key": "RC_LANG_MICHAEL_120011076877583",
-   "name": "Michael Craig Lang",
-   "age": "60",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796429293,
-   "photo": null
   },
   {
    "key": "TAYLOR_ANTWAN_2026-12-04",
@@ -252,28 +274,6 @@
    "charge": "Probation Violation",
    "more": 0,
    "ts": 1796426915,
-   "photo": null
-  },
-  {
-   "key": "MKE_GETER_DARRION_606586",
-   "name": "Darrion DeAngelo Geter",
-   "age": "27",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Bail Jumping-Felony",
-   "more": 9,
-   "ts": 1796426860,
-   "photo": "photos/MKE_GETER_DARRION_606586.jpg"
-  },
-  {
-   "key": "MKE_ZUEHL_OWEN_641450",
-   "name": "Owen K Zuehl",
-   "age": "23",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1796426857,
    "photo": null
   },
   {
@@ -531,6 +531,61 @@
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_OLIVE_ERICK_296308",
+   "name": "Erick Darnell Olive",
+   "age": "44",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796448463,
+   "photo": null
+  },
+  {
+   "key": "MKE_VIVERETTE_TERRI_648647",
+   "name": "Terri A.L. Viverette",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796448461,
+   "photo": null
+  },
+  {
+   "key": "RC_ESPINOZA_FIDEL_120011076882322",
+   "name": "Fidel Espinoza",
+   "age": "48",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Misdemeanor Battery",
+   "more": 0,
+   "ts": 1796447137,
+   "photo": "photos/RC_ESPINOZA_FIDEL_120011076882322.jpg"
+  },
+  {
+   "key": "RC_ROSS_MICHAEL_120011076882872",
+   "name": "Michael Anthony Ross",
+   "age": "31",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796447135,
+   "photo": null
+  },
+  {
+   "key": "MKE_FULTZ_JAMES_611859",
+   "name": "JaMes Marshell Fultz",
+   "age": "31",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Retail Theft - Intentionally Take (<=$500)",
+   "more": 7,
+   "ts": 1796446652,
+   "photo": null
+  },
   {
    "key": "FDL_GALINDOBARTOLO_ANTONIA_2026-12-04",
    "name": "Antonia Galindo Bartolo",
