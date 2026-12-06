@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-06T18:38:46+00:00",
+ "updated": "2026-12-06T19:38:46+00:00",
  "items": [
+  {
+   "key": "WILSON_SHAWN_2026-12-06",
+   "name": "Shawn Larry Wilson",
+   "age": "48",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Disorderly Conduct",
+   "more": 2,
+   "ts": 1796583965,
+   "photo": null
+  },
+  {
+   "key": "MKE_SEGURACAMBRON_EDWIN_642606",
+   "name": "Edwin Ramon Segura Cambron",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796583455,
+   "photo": null
+  },
+  {
+   "key": "MKE_TURNER_AHDREAM_648676",
+   "name": "Ahdream D Turner",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796583453,
+   "photo": null
+  },
   {
    "key": "FDL_HERNANDEZNEYHARD_CRISTIAN_2026-12-06",
    "name": "Cristian Lemuel Hernandez Neyhard",
@@ -43,7 +76,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796580075,
-   "photo": null
+   "photo": "photos/MKE_LUNAGUERRERA_MELANIE_648675.jpg"
   },
   {
    "key": "MKE_WILCOX_DALE_210844",
@@ -198,28 +231,6 @@
    "more": 0,
    "ts": 1796574454,
    "photo": "photos/MKE_ROSARIOARVELO_ALEXIS_648668.jpg"
-  },
-  {
-   "key": "MKE_NOLASCORESTO_JAYLIN_648669",
-   "name": "Jaylin Marvelle Nolasco-Resto",
-   "age": "20",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1796574452,
-   "photo": "photos/MKE_NOLASCORESTO_JAYLIN_648669.jpg"
-  },
-  {
-   "key": "MKE_RODRIGUEZGOMEZ_LEONARDO_648670",
-   "name": "Leonardo Rodriguez Gomez",
-   "age": "23",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796574450,
-   "photo": "photos/MKE_RODRIGUEZGOMEZ_LEONARDO_648670.jpg"
   },
   {
    "key": "ADAMS_BRANDON_2026-12-06",
@@ -453,17 +464,6 @@
    "photo": null
   },
   {
-   "key": "CIESLAK_ELLEN_2026-12-05",
-   "name": "Ellen M Cieslak",
-   "age": "26",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Operating While Intoxicated",
-   "more": 0,
-   "ts": 1796487795,
-   "photo": null
-  },
-  {
    "key": "DOU_STUBBLEFIELD_TREVON_2026-12-05",
    "name": "Trevon L Stubblefield",
    "age": "22",
@@ -532,6 +532,39 @@
  ],
  "all_items": [
   {
+   "key": "WILSON_SHAWN_2026-12-06",
+   "name": "Shawn Larry Wilson",
+   "age": "48",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Disorderly Conduct",
+   "more": 2,
+   "ts": 1796583965,
+   "photo": null
+  },
+  {
+   "key": "MKE_SEGURACAMBRON_EDWIN_642606",
+   "name": "Edwin Ramon Segura Cambron",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796583455,
+   "photo": null
+  },
+  {
+   "key": "MKE_TURNER_AHDREAM_648676",
+   "name": "Ahdream D Turner",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796583453,
+   "photo": null
+  },
+  {
    "key": "FDL_HERNANDEZNEYHARD_CRISTIAN_2026-12-06",
    "name": "Cristian Lemuel Hernandez Neyhard",
    "age": "",
@@ -573,7 +606,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796580075,
-   "photo": null
+   "photo": "photos/MKE_LUNAGUERRERA_MELANIE_648675.jpg"
   },
   {
    "key": "MKE_WILCOX_DALE_210844",
@@ -4028,39 +4061,6 @@
    "more": 0,
    "ts": 1796328274,
    "photo": null
-  },
-  {
-   "key": "FDL_GINCER_STEPHEN_2026-12-03",
-   "name": "Stephen Michael Gincer",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Transport - Writ",
-   "more": 0,
-   "ts": 1796325387,
-   "photo": "photos/FDL_GINCER_STEPHEN_2026-12-03.jpg"
-  },
-  {
-   "key": "RC_WOODALL_LEVERT_120011076834205",
-   "name": "Levert Woodall",
-   "age": "30",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796324680,
-   "photo": "photos/RC_WOODALL_LEVERT_120011076834205.jpg"
-  },
-  {
-   "key": "RC_TYSON_REMON_120011076834458",
-   "name": "Remon Blair Tyson",
-   "age": "34",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796324678,
-   "photo": "photos/RC_TYSON_REMON_120011076834458.jpg"
   },
   {
    "key": "MKE_BOONE_DANIEL_233908",
