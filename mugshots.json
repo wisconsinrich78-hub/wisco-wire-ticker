@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-06T17:38:46+00:00",
+ "updated": "2026-12-06T18:38:46+00:00",
  "items": [
+  {
+   "key": "FDL_HERNANDEZNEYHARD_CRISTIAN_2026-12-06",
+   "name": "Cristian Lemuel Hernandez Neyhard",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Warrant",
+   "more": 0,
+   "ts": 1796580978,
+   "photo": "photos/FDL_HERNANDEZNEYHARD_CRISTIAN_2026-12-06.jpg"
+  },
+  {
+   "key": "ERICKSON_WYLIE_2026-12-06",
+   "name": "Wylie L Erickson",
+   "age": "30",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Operating While Revoked (Rev Due to Alc/Cont Subst/Refusal)",
+   "more": 4,
+   "ts": 1796580374,
+   "photo": "photos/ERICKSON_WYLIE_2026-12-06.jpg"
+  },
+  {
+   "key": "MKE_THOMAS_KEVIN_370148",
+   "name": "Kevin Thomas",
+   "age": "40",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796580076,
+   "photo": "photos/MKE_THOMAS_KEVIN_370148.jpg"
+  },
+  {
+   "key": "MKE_LUNAGUERRERA_MELANIE_648675",
+   "name": "Melanie J Luna-Guerrera",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796580075,
+   "photo": null
+  },
   {
    "key": "MKE_WILCOX_DALE_210844",
    "name": "Dale Howard Wilcox",
@@ -10,7 +54,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796578051,
-   "photo": null
+   "photo": "photos/MKE_WILCOX_DALE_210844.jpg"
   },
   {
    "key": "MKE_FOWLKES_KALISA_399136",
@@ -32,7 +76,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796578048,
-   "photo": null
+   "photo": "photos/MKE_LOPEZFIGUEROA_ANTHONY_648674.jpg"
   },
   {
    "key": "DOWNS_DERRICK_2026-12-06",
@@ -209,28 +253,6 @@
    "more": 0,
    "ts": 1796573770,
    "photo": "photos/FDL_CARDENASVARGAS_EVA_2026-12-06.jpg"
-  },
-  {
-   "key": "RC_HULL_PHILLIP_120011076906752",
-   "name": "Phillip L Hull",
-   "age": "35",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796573154,
-   "photo": null
-  },
-  {
-   "key": "RC_BLAKELY_TRAVIS_120011076910440",
-   "name": "Travis Lovell Blakely",
-   "age": "53",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 4,
-   "ts": 1796573151,
-   "photo": "photos/RC_BLAKELY_TRAVIS_120011076910440.jpg"
   },
   {
    "key": "TREM_KAMPA_JAMIE_1879",
@@ -475,17 +497,6 @@
    "photo": "photos/FDL_GOUGER_JACOB_2026-12-05.jpg"
   },
   {
-   "key": "HAMMERSMITH_EMILY_2026-12-05",
-   "name": "Emily J Hammersmith",
-   "age": "36",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796451933,
-   "photo": null
-  },
-  {
    "key": "FDL_GALINDOBARTOLO_ANTONIA_2026-12-04",
    "name": "Antonia Galindo Bartolo",
    "age": "",
@@ -517,20 +528,53 @@
    "more": 0,
    "ts": 1796429796,
    "photo": "photos/FDL_SCHUH_DESTIN_2026-12-04.jpg"
-  },
-  {
-   "key": "FDL_PENAARMENTA_OSCAR_2026-12-04",
-   "name": "Oscar Pena Pena Armenta",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796426203,
-   "photo": "photos/FDL_PENAARMENTA_OSCAR_2026-12-04.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "FDL_HERNANDEZNEYHARD_CRISTIAN_2026-12-06",
+   "name": "Cristian Lemuel Hernandez Neyhard",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Warrant",
+   "more": 0,
+   "ts": 1796580978,
+   "photo": "photos/FDL_HERNANDEZNEYHARD_CRISTIAN_2026-12-06.jpg"
+  },
+  {
+   "key": "ERICKSON_WYLIE_2026-12-06",
+   "name": "Wylie L Erickson",
+   "age": "30",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Operating While Revoked (Rev Due to Alc/Cont Subst/Refusal)",
+   "more": 4,
+   "ts": 1796580374,
+   "photo": "photos/ERICKSON_WYLIE_2026-12-06.jpg"
+  },
+  {
+   "key": "MKE_THOMAS_KEVIN_370148",
+   "name": "Kevin Thomas",
+   "age": "40",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796580076,
+   "photo": "photos/MKE_THOMAS_KEVIN_370148.jpg"
+  },
+  {
+   "key": "MKE_LUNAGUERRERA_MELANIE_648675",
+   "name": "Melanie J Luna-Guerrera",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796580075,
+   "photo": null
+  },
   {
    "key": "MKE_WILCOX_DALE_210844",
    "name": "Dale Howard Wilcox",
@@ -540,7 +584,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796578051,
-   "photo": null
+   "photo": "photos/MKE_WILCOX_DALE_210844.jpg"
   },
   {
    "key": "MKE_FOWLKES_KALISA_399136",
@@ -562,7 +606,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796578048,
-   "photo": null
+   "photo": "photos/MKE_LOPEZFIGUEROA_ANTHONY_648674.jpg"
   },
   {
    "key": "DOWNS_DERRICK_2026-12-06",
@@ -4039,61 +4083,6 @@
    "more": 0,
    "ts": 1796322460,
    "photo": "photos/MKE_MARSHALL_WILLIAM_286611.jpg"
-  },
-  {
-   "key": "MKE_VARELA_ANGELICA_421814",
-   "name": "Angelica Elizabella Varela",
-   "age": "31",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796322458,
-   "photo": "photos/MKE_VARELA_ANGELICA_421814.jpg"
-  },
-  {
-   "key": "MKE_PEREZ_ELIAS_639738",
-   "name": "Elias Jesus Perez",
-   "age": "23",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796322457,
-   "photo": "photos/MKE_PEREZ_ELIAS_639738.jpg"
-  },
-  {
-   "key": "DOU_HOLSCLAW_BRITTANY_2026-12-03",
-   "name": "Brittany R Holsclaw",
-   "age": "30",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Theft, Property, Other",
-   "more": 0,
-   "ts": 1796321811,
-   "photo": "photos/DOU_HOLSCLAW_BRITTANY_2026-12-03.jpg"
-  },
-  {
-   "key": "RC_MUELLER_MADALYNN_120011076832008",
-   "name": "Madalynn Faith Mueller",
-   "age": "19",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Misdemeanor Battery",
-   "more": 0,
-   "ts": 1796321426,
-   "photo": null
-  },
-  {
-   "key": "RC_CUCCIA_ELIJAH_120011076832462",
-   "name": "Elijah J Cuccia",
-   "age": "21",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Misdemeanor Battery",
-   "more": 0,
-   "ts": 1796321423,
-   "photo": null
   },
   {
    "key": "MKE_EHLERT_ANTHONY_510388",
