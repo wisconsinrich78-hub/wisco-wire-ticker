@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-06T07:38:45+00:00",
+ "updated": "2026-12-06T08:38:44+00:00",
  "items": [
+  {
+   "key": "DOU_HAWKINS_RAEQWON_2026-12-06",
+   "name": "Raeqwon J Hawkins",
+   "age": "30",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Probation/Parole Violation",
+   "more": 0,
+   "ts": 1796545019,
+   "photo": "photos/DOU_HAWKINS_RAEQWON_2026-12-06.jpg"
+  },
+  {
+   "key": "RC_SCHULTZ_JUSTIN_120011076904161",
+   "name": "Justin Gregory Schultz",
+   "age": "38",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796544343,
+   "photo": "photos/RC_SCHULTZ_JUSTIN_120011076904161.jpg"
+  },
+  {
+   "key": "RC_LEE_DEMARION_120011076904423",
+   "name": "Demarion D Lee",
+   "age": "21",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796544341,
+   "photo": null
+  },
+  {
+   "key": "MKE_JACOBS_MICHAEL_295844",
+   "name": "Michael Curley Jacobs",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796543850,
+   "photo": null
+  },
   {
    "key": "MKE_PERKINS_YASMINE_420183",
    "name": "Yasmine Brianna Perkins",
@@ -189,28 +233,6 @@
    "photo": "photos/MKE_CHRISTIANHURT_DAMONTAE_648660.jpg"
   },
   {
-   "key": "MKE_WILTSE_BREAH_648659",
-   "name": "Breah Nichole Wiltse",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796522382,
-   "photo": "photos/MKE_WILTSE_BREAH_648659.jpg"
-  },
-  {
-   "key": "RC_ARMSTRONG_PRISCILLA_120011076898987",
-   "name": "Priscilla Jan Armstrong",
-   "age": "45",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Possess w/Intent-Cocaine (>1-5g)",
-   "more": 2,
-   "ts": 1796519223,
-   "photo": "photos/RC_ARMSTRONG_PRISCILLA_120011076898987.jpg"
-  },
-  {
    "key": "WINN_MELISSA_2026-12-05",
    "name": "Melissa D Winn",
    "age": "51",
@@ -220,17 +242,6 @@
    "more": 0,
    "ts": 1796519173,
    "photo": null
-  },
-  {
-   "key": "MKE_RUSHING_MALACHI_646819",
-   "name": "Malachi S Rushing",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796516846,
-   "photo": "photos/MKE_RUSHING_MALACHI_646819.jpg"
   },
   {
    "key": "DOU_SANIGAR_SEAN_2026-12-05",
@@ -517,20 +528,53 @@
    "more": 6,
    "ts": 1796415608,
    "photo": "photos/DOU_DAVIS_JERON_2025-05-19.jpg"
-  },
-  {
-   "key": "DOU_CHRISTIANSEN_BRADLEY_2025-12-03",
-   "name": "Bradley D Christiansen",
-   "age": "41",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Disorderly Conduct",
-   "more": 3,
-   "ts": 1796415607,
-   "photo": "photos/DOU_CHRISTIANSEN_BRADLEY_2025-12-03.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "DOU_HAWKINS_RAEQWON_2026-12-06",
+   "name": "Raeqwon J Hawkins",
+   "age": "30",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Probation/Parole Violation",
+   "more": 0,
+   "ts": 1796545019,
+   "photo": "photos/DOU_HAWKINS_RAEQWON_2026-12-06.jpg"
+  },
+  {
+   "key": "RC_SCHULTZ_JUSTIN_120011076904161",
+   "name": "Justin Gregory Schultz",
+   "age": "38",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796544343,
+   "photo": "photos/RC_SCHULTZ_JUSTIN_120011076904161.jpg"
+  },
+  {
+   "key": "RC_LEE_DEMARION_120011076904423",
+   "name": "Demarion D Lee",
+   "age": "21",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796544341,
+   "photo": null
+  },
+  {
+   "key": "MKE_JACOBS_MICHAEL_295844",
+   "name": "Michael Curley Jacobs",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796543850,
+   "photo": null
+  },
   {
    "key": "MKE_PERKINS_YASMINE_420183",
    "name": "Yasmine Brianna Perkins",
@@ -4149,39 +4193,6 @@
    "more": 6,
    "ts": 1796288676,
    "photo": "photos/RC_GORDON_DARIUS_120011076820146.jpg"
-  },
-  {
-   "key": "MKE_HAMILTON_AMONTE_375524",
-   "name": "Amonte D Hamilton",
-   "age": "34",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796286481,
-   "photo": "photos/MKE_HAMILTON_AMONTE_375524.jpg"
-  },
-  {
-   "key": "MKE_BROWN_ANTHONY_524191",
-   "name": "Anthony Cortez Brown",
-   "age": "29",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796286478,
-   "photo": "photos/MKE_BROWN_ANTHONY_524191.jpg"
-  },
-  {
-   "key": "RC_SPEARS_JOSEPH_120011076818672",
-   "name": "Joseph Jerell Spears",
-   "age": "45",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 0,
-   "ts": 1796285081,
-   "photo": "photos/RC_SPEARS_JOSEPH_120011076818672.jpg"
   },
   {
    "key": "RC_MUNTS_PHILLIP_120011076817472",
