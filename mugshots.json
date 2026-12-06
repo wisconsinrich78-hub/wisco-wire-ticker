@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-06T09:38:43+00:00",
+ "updated": "2026-12-06T10:38:44+00:00",
  "items": [
+  {
+   "key": "MKE_BAGGETT_KAIVON_648665",
+   "name": "Kaivon Oneal Baggett",
+   "age": "27",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796551043,
+   "photo": null
+  },
   {
    "key": "FDL_SILVABENITEZ_ALEXIS_2026-12-06",
    "name": "Alexis Silva Benitez",
@@ -62,10 +73,10 @@
    "age": "43",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 1,
    "ts": 1796543850,
-   "photo": null
+   "photo": "photos/MKE_JACOBS_MICHAEL_295844.jpg"
   },
   {
    "key": "MKE_PERKINS_YASMINE_420183",
@@ -197,7 +208,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796529457,
-   "photo": null
+   "photo": "photos/MKE_BODY_CHARLIE_648662.jpg"
   },
   {
    "key": "DOE_JOHN_2026-12-05",
@@ -231,17 +242,6 @@
    "more": 0,
    "ts": 1796526337,
    "photo": null
-  },
-  {
-   "key": "MKE_TORRESTORRES_STEVEN_642319",
-   "name": "Steven Torres Torres",
-   "age": "34",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796524050,
-   "photo": "photos/MKE_TORRESTORRES_STEVEN_642319.jpg"
   },
   {
    "key": "WINN_MELISSA_2026-12-05",
@@ -532,6 +532,17 @@
  ],
  "all_items": [
   {
+   "key": "MKE_BAGGETT_KAIVON_648665",
+   "name": "Kaivon Oneal Baggett",
+   "age": "27",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796551043,
+   "photo": null
+  },
+  {
    "key": "FDL_SILVABENITEZ_ALEXIS_2026-12-06",
    "name": "Alexis Silva Benitez",
    "age": "",
@@ -592,10 +603,10 @@
    "age": "43",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 1,
    "ts": 1796543850,
-   "photo": null
+   "photo": "photos/MKE_JACOBS_MICHAEL_295844.jpg"
   },
   {
    "key": "MKE_PERKINS_YASMINE_420183",
@@ -727,7 +738,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796529457,
-   "photo": null
+   "photo": "photos/MKE_BODY_CHARLIE_648662.jpg"
   },
   {
    "key": "DOE_JOHN_2026-12-05",
@@ -4094,83 +4105,6 @@
    "more": 0,
    "ts": 1796313832,
    "photo": null
-  },
-  {
-   "key": "MKE_ANDERSON_MARSHALL_295470",
-   "name": "Marshall Shawntell Anderson",
-   "age": "41",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796291862,
-   "photo": "photos/MKE_ANDERSON_MARSHALL_295470.jpg"
-  },
-  {
-   "key": "MKE_REYNOLDS_RICHARD_359439",
-   "name": "Richard Nmn Reynolds",
-   "age": "34",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796291860,
-   "photo": "photos/MKE_REYNOLDS_RICHARD_359439.jpg"
-  },
-  {
-   "key": "MKE_ALLEN_JUSTIN_621298",
-   "name": "Justin Octavion Allen",
-   "age": "23",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796291858,
-   "photo": "photos/MKE_ALLEN_JUSTIN_621298.jpg"
-  },
-  {
-   "key": "MKE_HALE_JAKQUIR_621878",
-   "name": "Jakquir Jakquise Hale",
-   "age": "21",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796291856,
-   "photo": "photos/MKE_HALE_JAKQUIR_621878.jpg"
-  },
-  {
-   "key": "MKE_EICHELBERGER_LEBRON_646785",
-   "name": "Lebron N Eichelberger",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796291854,
-   "photo": "photos/MKE_EICHELBERGER_LEBRON_646785.jpg"
-  },
-  {
-   "key": "MKE_MCGOWANVALES_WILLIE_648618",
-   "name": "Willie Mcgowan Vales",
-   "age": "21",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1796291853,
-   "photo": "photos/MKE_MCGOWANVALES_WILLIE_648618.jpg"
-  },
-  {
-   "key": "MKE_OLSON_KERENSA_648619",
-   "name": "Kerensa Margaret Olson",
-   "age": "53",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796291851,
-   "photo": "photos/MKE_OLSON_KERENSA_648619.jpg"
   },
   {
    "key": "MKE_BROWNWARD_SHAQUITTA_608223",
