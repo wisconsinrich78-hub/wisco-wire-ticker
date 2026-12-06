@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-06T16:50:35+00:00",
+ "updated": "2026-12-06T17:38:46+00:00",
  "items": [
+  {
+   "key": "MKE_WILCOX_DALE_210844",
+   "name": "Dale Howard Wilcox",
+   "age": "58",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796578051,
+   "photo": null
+  },
+  {
+   "key": "MKE_FOWLKES_KALISA_399136",
+   "name": "Kalisa Michelle Fowlkes",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1796578049,
+   "photo": null
+  },
+  {
+   "key": "MKE_LOPEZFIGUEROA_ANTHONY_648674",
+   "name": "Anthony R Lopez Figueroa",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796578048,
+   "photo": null
+  },
+  {
+   "key": "DOWNS_DERRICK_2026-12-06",
+   "name": "Derrick W Downs",
+   "age": "43",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Battery",
+   "more": 3,
+   "ts": 1796576879,
+   "photo": null
+  },
+  {
+   "key": "MKE_GOMEZ_RYAN_648671",
+   "name": "Ryan Javier Gomez",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796576255,
+   "photo": "photos/MKE_GOMEZ_RYAN_648671.jpg"
+  },
+  {
+   "key": "MKE_GOMEZ_CHRISTOPHER_648672",
+   "name": "Christopher Andrew Gomez",
+   "age": "21",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796576253,
+   "photo": "photos/MKE_GOMEZ_CHRISTOPHER_648672.jpg"
+  },
+  {
+   "key": "MKE_GOMEZ_MARCO_648673",
+   "name": "Marco Luis Gomez",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796576252,
+   "photo": "photos/MKE_GOMEZ_MARCO_648673.jpg"
+  },
   {
    "key": "LINSCOTTGELINAS_KENZIE_2026-12-06",
    "name": "Kenzie M Linscott Gelinas",
@@ -200,17 +277,6 @@
    "photo": "photos/TREM_PATERSON_SIDNEY_6236.jpg"
   },
   {
-   "key": "MKE_BAGGETT_KAIVON_648665",
-   "name": "Kaivon Oneal Baggett",
-   "age": "27",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796551043,
-   "photo": "photos/MKE_BAGGETT_KAIVON_648665.jpg"
-  },
-  {
    "key": "FDL_SILVABENITEZ_ALEXIS_2026-12-06",
    "name": "Alexis Silva Benitez",
    "age": "",
@@ -222,17 +288,6 @@
    "photo": null
   },
   {
-   "key": "RC_TRAYNOR_ISABELLA_120011076905042",
-   "name": "Isabella Mae Traynor",
-   "age": "19",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct - Causing a Disturbance",
-   "more": 1,
-   "ts": 1796547940,
-   "photo": "photos/RC_TRAYNOR_ISABELLA_120011076905042.jpg"
-  },
-  {
    "key": "DOU_HAWKINS_RAEQWON_2026-12-06",
    "name": "Raeqwon J Hawkins",
    "age": "30",
@@ -242,50 +297,6 @@
    "more": 0,
    "ts": 1796545019,
    "photo": "photos/DOU_HAWKINS_RAEQWON_2026-12-06.jpg"
-  },
-  {
-   "key": "RC_SCHULTZ_JUSTIN_120011076904161",
-   "name": "Justin Gregory Schultz",
-   "age": "38",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct - Causing a Disturbance",
-   "more": 1,
-   "ts": 1796544343,
-   "photo": "photos/RC_SCHULTZ_JUSTIN_120011076904161.jpg"
-  },
-  {
-   "key": "RC_LEE_DEMARION_120011076904423",
-   "name": "Demarion D Lee",
-   "age": "21",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796544341,
-   "photo": null
-  },
-  {
-   "key": "MKE_JACOBS_MICHAEL_295844",
-   "name": "Michael Curley Jacobs",
-   "age": "43",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796543850,
-   "photo": "photos/MKE_JACOBS_MICHAEL_295844.jpg"
-  },
-  {
-   "key": "MKE_PERKINS_YASMINE_420183",
-   "name": "Yasmine Brianna Perkins",
-   "age": "32",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1796538452,
-   "photo": "photos/MKE_PERKINS_YASMINE_420183.jpg"
   },
   {
    "key": "IVES_WILLIAM_2026-12-05",
@@ -497,17 +508,6 @@
    "photo": "photos/FDL_DOMMISSE_CARRESSA_2026-12-04.jpg"
   },
   {
-   "key": "HOU_KOUNTKOFSKY_BRANDON_6349",
-   "name": "Brandon Kountkofsky",
-   "age": "41",
-   "county": "Houston County, MN",
-   "region": "southwest",
-   "charge": "Traffic - DWI - Operate Motor Vehicle Under I (Sentenced)",
-   "more": 0,
-   "ts": 1796436296,
-   "photo": "photos/HOU_KOUNTKOFSKY_BRANDON_6349.jpg"
-  },
-  {
    "key": "FDL_SCHUH_DESTIN_2026-12-04",
    "name": "Destin Jo Schuh",
    "age": "",
@@ -531,6 +531,83 @@
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_WILCOX_DALE_210844",
+   "name": "Dale Howard Wilcox",
+   "age": "58",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796578051,
+   "photo": null
+  },
+  {
+   "key": "MKE_FOWLKES_KALISA_399136",
+   "name": "Kalisa Michelle Fowlkes",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1796578049,
+   "photo": null
+  },
+  {
+   "key": "MKE_LOPEZFIGUEROA_ANTHONY_648674",
+   "name": "Anthony R Lopez Figueroa",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796578048,
+   "photo": null
+  },
+  {
+   "key": "DOWNS_DERRICK_2026-12-06",
+   "name": "Derrick W Downs",
+   "age": "43",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Battery",
+   "more": 3,
+   "ts": 1796576879,
+   "photo": null
+  },
+  {
+   "key": "MKE_GOMEZ_RYAN_648671",
+   "name": "Ryan Javier Gomez",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796576255,
+   "photo": "photos/MKE_GOMEZ_RYAN_648671.jpg"
+  },
+  {
+   "key": "MKE_GOMEZ_CHRISTOPHER_648672",
+   "name": "Christopher Andrew Gomez",
+   "age": "21",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796576253,
+   "photo": "photos/MKE_GOMEZ_CHRISTOPHER_648672.jpg"
+  },
+  {
+   "key": "MKE_GOMEZ_MARCO_648673",
+   "name": "Marco Luis Gomez",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796576252,
+   "photo": "photos/MKE_GOMEZ_MARCO_648673.jpg"
+  },
   {
    "key": "LINSCOTTGELINAS_KENZIE_2026-12-06",
    "name": "Kenzie M Linscott Gelinas",
@@ -4017,61 +4094,6 @@
    "more": 0,
    "ts": 1796321423,
    "photo": null
-  },
-  {
-   "key": "MKE_VANN_DEANGELO_341606",
-   "name": "Deangelo Vann",
-   "age": "43",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796318856,
-   "photo": "photos/MKE_VANN_DEANGELO_341606.jpg"
-  },
-  {
-   "key": "MKE_HUNLEY_ASHLEY_397712",
-   "name": "Ashley S Hunley",
-   "age": "40",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796317059,
-   "photo": "photos/MKE_HUNLEY_ASHLEY_397712.jpg"
-  },
-  {
-   "key": "MKE_FITZPATRICK_VICTOR_624574",
-   "name": "Victor George Fitzpatrick",
-   "age": "22",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1796317057,
-   "photo": "photos/MKE_FITZPATRICK_VICTOR_624574.jpg"
-  },
-  {
-   "key": "MKE_MEAN_JAWUAN_640401",
-   "name": "Jawuan Antwaun Mean",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796317056,
-   "photo": "photos/MKE_MEAN_JAWUAN_640401.jpg"
-  },
-  {
-   "key": "MKE_PONCE_LESTER_646101",
-   "name": "Lester A Ponce",
-   "age": "40",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1796317054,
-   "photo": "photos/MKE_PONCE_LESTER_646101.jpg"
   },
   {
    "key": "MKE_EHLERT_ANTHONY_510388",
