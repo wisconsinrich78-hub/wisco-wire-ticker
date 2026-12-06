@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-06T02:38:46+00:00",
+ "updated": "2026-12-06T03:19:44+00:00",
  "items": [
+  {
+   "key": "RC_IDRIZI_ISA_120011076900550",
+   "name": "Isa Idrizi",
+   "age": "21",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Veh. Operator Flee/Elude Officer",
+   "more": 0,
+   "ts": 1796526337,
+   "photo": null
+  },
   {
    "key": "MKE_TORRESTORRES_STEVEN_642319",
    "name": "Steven Torres Torres",
@@ -65,18 +76,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796516846,
-   "photo": null
-  },
-  {
-   "key": "FISHER_TYLER_2026-12-05",
-   "name": "Tyler K Fisher",
-   "age": "27",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Battery",
-   "more": 4,
-   "ts": 1796516746,
-   "photo": null
+   "photo": "photos/MKE_RUSHING_MALACHI_646819.jpg"
   },
   {
    "key": "RC_ALVINODELASANCHA_GILBERTO_120011076889896",
@@ -167,17 +167,6 @@
    "photo": "photos/MKE_MALONE_MIYONA_648656.jpg"
   },
   {
-   "key": "NORWOOD_JABORIUS_2026-12-05",
-   "name": "Jaborius J Norwood",
-   "age": "23",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Battery",
-   "more": 4,
-   "ts": 1796504765,
-   "photo": null
-  },
-  {
    "key": "MKE_GIBBS_DEVANTAE_635909",
    "name": "Devantae Lamarr Gibbs",
    "age": "25",
@@ -231,17 +220,6 @@
    "more": 6,
    "ts": 1796500648,
    "photo": "photos/MKE_MIETHKE_CRAIG_616224.jpg"
-  },
-  {
-   "key": "MKE_KANNEGIESSERETAL_DANIEL_2056781",
-   "name": "Daniel Lloyd Kannegiesser ET AL",
-   "age": "54",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796500645,
-   "photo": "photos/MKE_KANNEGIESSERETAL_DANIEL_2056781.jpg"
   },
   {
    "key": "DOU_COLONNESE_ROBERT_2026-12-05",
@@ -343,17 +321,6 @@
    "photo": null
   },
   {
-   "key": "SAAL_JEFFREY_2026-12-04",
-   "name": "Jeffrey S Saal",
-   "age": "34",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Extradition",
-   "more": 1,
-   "ts": 1796450764,
-   "photo": null
-  },
-  {
    "key": "FDL_GALINDOBARTOLO_ANTONIA_2026-12-04",
    "name": "Antonia Galindo Bartolo",
    "age": "",
@@ -363,17 +330,6 @@
    "more": 1,
    "ts": 1796444169,
    "photo": "photos/FDL_GALINDOBARTOLO_ANTONIA_2026-12-04.jpg"
-  },
-  {
-   "key": "DEWESTER_ISABELL_2026-12-04",
-   "name": "Isabell A Dewester",
-   "age": "20",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796443567,
-   "photo": null
   },
   {
    "key": "FDL_DOMMISSE_CARRESSA_2026-12-04",
@@ -439,17 +395,6 @@
    "charge": "Hold on Revocation Order or Warrant",
    "more": 0,
    "ts": 1796429167,
-   "photo": null
-  },
-  {
-   "key": "COPPAGE_AARIEL_2026-12-04",
-   "name": "Aariel S Coppage",
-   "age": "26",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796426915,
    "photo": null
   },
   {
@@ -528,9 +473,75 @@
    "more": 6,
    "ts": 1796415608,
    "photo": "photos/DOU_DAVIS_JERON_2025-05-19.jpg"
+  },
+  {
+   "key": "DOU_CHRISTIANSEN_BRADLEY_2025-12-03",
+   "name": "Bradley D Christiansen",
+   "age": "41",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 3,
+   "ts": 1796415607,
+   "photo": "photos/DOU_CHRISTIANSEN_BRADLEY_2025-12-03.jpg"
+  },
+  {
+   "key": "DOU_MARCINIAK_WILLIAM_2026-04-14",
+   "name": "William T Marciniak",
+   "age": "55",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Child Exploitation",
+   "more": 2,
+   "ts": 1796415605,
+   "photo": "photos/DOU_MARCINIAK_WILLIAM_2026-04-14.jpg"
+  },
+  {
+   "key": "DOU_SCHNELLER_ANTHONY_2026-04-28",
+   "name": "Anthony D Schneller",
+   "age": "63",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Child Abuse or Neglect",
+   "more": 2,
+   "ts": 1796415604,
+   "photo": "photos/DOU_SCHNELLER_ANTHONY_2026-04-28.jpg"
+  },
+  {
+   "key": "DOU_WILLIAMS_JOSEPH_2026-04-29",
+   "name": "Joseph D Williams",
+   "age": "37",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Weapons Offense",
+   "more": 2,
+   "ts": 1796415603,
+   "photo": "photos/DOU_WILLIAMS_JOSEPH_2026-04-29.jpg"
+  },
+  {
+   "key": "DOU_MILLER_ANDREA_2026-05-21",
+   "name": "Andrea L Miller",
+   "age": "42",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 2,
+   "ts": 1796415601,
+   "photo": "photos/DOU_MILLER_ANDREA_2026-05-21.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "RC_IDRIZI_ISA_120011076900550",
+   "name": "Isa Idrizi",
+   "age": "21",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Veh. Operator Flee/Elude Officer",
+   "more": 0,
+   "ts": 1796526337,
+   "photo": null
+  },
   {
    "key": "MKE_TORRESTORRES_STEVEN_642319",
    "name": "Steven Torres Torres",
@@ -595,18 +606,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796516846,
-   "photo": null
-  },
-  {
-   "key": "FISHER_TYLER_2026-12-05",
-   "name": "Tyler K Fisher",
-   "age": "27",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Battery",
-   "more": 4,
-   "ts": 1796516746,
-   "photo": null
+   "photo": "photos/MKE_RUSHING_MALACHI_646819.jpg"
   },
   {
    "key": "RC_ALVINODELASANCHA_GILBERTO_120011076889896",
@@ -695,17 +695,6 @@
    "more": 5,
    "ts": 1796506047,
    "photo": "photos/MKE_MALONE_MIYONA_648656.jpg"
-  },
-  {
-   "key": "NORWOOD_JABORIUS_2026-12-05",
-   "name": "Jaborius J Norwood",
-   "age": "23",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Battery",
-   "more": 4,
-   "ts": 1796504765,
-   "photo": null
   },
   {
    "key": "MKE_GIBBS_DEVANTAE_635909",
@@ -1225,17 +1214,6 @@
    "photo": "photos/RC_MACEMON_ISAIAH_120011076883329.jpg"
   },
   {
-   "key": "SAAL_JEFFREY_2026-12-04",
-   "name": "Jeffrey S Saal",
-   "age": "34",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Extradition",
-   "more": 1,
-   "ts": 1796450764,
-   "photo": null
-  },
-  {
    "key": "MKE_OLIVE_ERICK_296308",
    "name": "Erick Darnell Olive",
    "age": "44",
@@ -1300,17 +1278,6 @@
    "more": 1,
    "ts": 1796444169,
    "photo": "photos/FDL_GALINDOBARTOLO_ANTONIA_2026-12-04.jpg"
-  },
-  {
-   "key": "DEWESTER_ISABELL_2026-12-04",
-   "name": "Isabell A Dewester",
-   "age": "20",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796443567,
-   "photo": null
   },
   {
    "key": "MKE_FORD_ANDREA_296353",
@@ -1530,17 +1497,6 @@
    "charge": "Hold on Revocation Order or Warrant",
    "more": 0,
    "ts": 1796429167,
-   "photo": null
-  },
-  {
-   "key": "COPPAGE_AARIEL_2026-12-04",
-   "name": "Aariel S Coppage",
-   "age": "26",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796426915,
    "photo": null
   },
   {
