@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-06T04:38:47+00:00",
+ "updated": "2026-12-06T05:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_GARCESVASQUEZ_ADELAINYS_648663",
+   "name": "Adelainys C Garces-Vasquez",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796534852,
+   "photo": null
+  },
+  {
+   "key": "IVES_WILLIAM_2026-12-05",
+   "name": "William G Ives",
+   "age": "46",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "La Crosse County Child Support W/C",
+   "more": 0,
+   "ts": 1796534736,
+   "photo": null
+  },
+  {
+   "key": "RC_MORENO_JOSE_120011076901743",
+   "name": "Jose Moreno",
+   "age": "36",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Possession of THC (Tetrahydrocannabinols) - (2nd and subsequent)",
+   "more": 1,
+   "ts": 1796533539,
+   "photo": "photos/RC_MORENO_JOSE_120011076901743.jpg"
+  },
+  {
+   "key": "MKE_EALY_MARK_381408",
+   "name": "Mark Anthony Ealy",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796533047,
+   "photo": null
+  },
   {
    "key": "OSTRUM_BOBBY_2026-12-05",
    "name": "Bobby L Ostrum",
@@ -10,7 +54,7 @@
    "charge": "Misdemeanor Retail Theft - Intentionally Take (<=$500)",
    "more": 2,
    "ts": 1796531218,
-   "photo": null
+   "photo": "photos/OSTRUM_BOBBY_2026-12-05.jpg"
   },
   {
    "key": "GOLNIGER_PHILIP_2026-12-05",
@@ -189,17 +233,6 @@
    "photo": "photos/MKE_JOHNSON_DAMIEN_648658.jpg"
   },
   {
-   "key": "MKE_DREW_ANTOINE_648657",
-   "name": "Antoine Devell Drew",
-   "age": "17",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796511463,
-   "photo": "photos/MKE_DREW_ANTOINE_648657.jpg"
-  },
-  {
    "key": "DOU_SANIGAR_SEAN_2026-12-05",
    "name": "Sean R Sanigar",
    "age": "37",
@@ -209,28 +242,6 @@
    "more": 0,
    "ts": 1796509021,
    "photo": "photos/DOU_SANIGAR_SEAN_2026-12-05.jpg"
-  },
-  {
-   "key": "MKE_CRAWFORD_LAKISHA_334303",
-   "name": "Lakisha Kenuate Crawford",
-   "age": "47",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 4,
-   "ts": 1796507855,
-   "photo": "photos/MKE_CRAWFORD_LAKISHA_334303.jpg"
-  },
-  {
-   "key": "MKE_STEWARD_TYLER_623129",
-   "name": "Tyler Steward",
-   "age": "27",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796506050,
-   "photo": "photos/MKE_STEWARD_TYLER_623129.jpg"
   },
   {
    "key": "FDL_ALARCONJUAREZ_JORGE_2026-12-05",
@@ -517,20 +528,53 @@
    "more": 3,
    "ts": 1796415607,
    "photo": "photos/DOU_CHRISTIANSEN_BRADLEY_2025-12-03.jpg"
-  },
-  {
-   "key": "DOU_MARCINIAK_WILLIAM_2026-04-14",
-   "name": "William T Marciniak",
-   "age": "55",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Child Exploitation",
-   "more": 2,
-   "ts": 1796415605,
-   "photo": "photos/DOU_MARCINIAK_WILLIAM_2026-04-14.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_GARCESVASQUEZ_ADELAINYS_648663",
+   "name": "Adelainys C Garces-Vasquez",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796534852,
+   "photo": null
+  },
+  {
+   "key": "IVES_WILLIAM_2026-12-05",
+   "name": "William G Ives",
+   "age": "46",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "La Crosse County Child Support W/C",
+   "more": 0,
+   "ts": 1796534736,
+   "photo": null
+  },
+  {
+   "key": "RC_MORENO_JOSE_120011076901743",
+   "name": "Jose Moreno",
+   "age": "36",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Possession of THC (Tetrahydrocannabinols) - (2nd and subsequent)",
+   "more": 1,
+   "ts": 1796533539,
+   "photo": "photos/RC_MORENO_JOSE_120011076901743.jpg"
+  },
+  {
+   "key": "MKE_EALY_MARK_381408",
+   "name": "Mark Anthony Ealy",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796533047,
+   "photo": null
+  },
   {
    "key": "OSTRUM_BOBBY_2026-12-05",
    "name": "Bobby L Ostrum",
@@ -540,7 +584,7 @@
    "charge": "Misdemeanor Retail Theft - Intentionally Take (<=$500)",
    "more": 2,
    "ts": 1796531218,
-   "photo": null
+   "photo": "photos/OSTRUM_BOBBY_2026-12-05.jpg"
   },
   {
    "key": "GOLNIGER_PHILIP_2026-12-05",
