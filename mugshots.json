@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-06T22:38:44+00:00",
+ "updated": "2026-12-06T23:38:43+00:00",
  "items": [
+  {
+   "key": "MAR_FOWLER_BRAD_2026-12-04",
+   "name": "Brad Joseph Fowler",
+   "age": "45",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796599796,
+   "photo": null
+  },
+  {
+   "key": "MKE_NOVOATORREZ_JOSE_648680",
+   "name": "Jose Alfredo Novoa Torrez",
+   "age": "46",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796599644,
+   "photo": null
+  },
+  {
+   "key": "MAR_JOHNSON_BENJAMIN_2026-12-04",
+   "name": "Benjamin Boyd Johnson",
+   "age": "52",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796599528,
+   "photo": null
+  },
+  {
+   "key": "MAR_HARMON_RICHARD_2026-12-06",
+   "name": "Richard Steven Harmon",
+   "age": "56",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possess W/Intent-Thc (<=200 Grams)",
+   "more": 4,
+   "ts": 1796599341,
+   "photo": "photos/MAR_HARMON_RICHARD_2026-12-06.jpg"
+  },
+  {
+   "key": "ROHRBACHER_JOHN_2026-12-06",
+   "name": "John Thomas Rohrbacher",
+   "age": "49",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Battery",
+   "more": 1,
+   "ts": 1796598367,
+   "photo": null
+  },
+  {
+   "key": "MKE_WITTNIK_MARIAH_648679",
+   "name": "Mariah A Wittnik",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796597849,
+   "photo": "photos/MKE_WITTNIK_MARIAH_648679.jpg"
+  },
   {
    "key": "GLONIGER_PHILIP_2026-12-05",
    "name": "Philip Gloniger",
@@ -233,28 +299,6 @@
    "photo": null
   },
   {
-   "key": "MKE_WILLIAMS_STEVE_406740",
-   "name": "Steve Lamar Williams",
-   "age": "35",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1796574463,
-   "photo": "photos/MKE_WILLIAMS_STEVE_406740.jpg"
-  },
-  {
-   "key": "MKE_PATTERSON_ANDREL_408469",
-   "name": "Andrel D Patterson",
-   "age": "37",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1796574460,
-   "photo": "photos/MKE_PATTERSON_ANDREL_408469.jpg"
-  },
-  {
    "key": "ADAMS_BRANDON_2026-12-06",
    "name": "Brandon Walter Adams",
    "age": "33",
@@ -431,17 +475,6 @@
    "photo": null
   },
   {
-   "key": "ZAHN_PATRICK_2026-12-05",
-   "name": "Patrick G Zahn",
-   "age": "43",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Possess Methamphetamine",
-   "more": 3,
-   "ts": 1796501180,
-   "photo": null
-  },
-  {
    "key": "DOU_COLONNESE_ROBERT_2026-12-05",
    "name": "Robert N Colonnese",
    "age": "27",
@@ -495,42 +528,75 @@
    "more": 0,
    "ts": 1796462202,
    "photo": "photos/DOU_CHESTNUT_LATOYA_2026-12-05.jpg"
-  },
-  {
-   "key": "FDL_GOUGER_JACOB_2026-12-05",
-   "name": "Jacob Thomas Gouger",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Felony Criminal Damage to Property of >$2500",
-   "more": 1,
-   "ts": 1796462171,
-   "photo": "photos/FDL_GOUGER_JACOB_2026-12-05.jpg"
-  },
-  {
-   "key": "FDL_GALINDOBARTOLO_ANTONIA_2026-12-04",
-   "name": "Antonia Galindo Bartolo",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Felony Bail Jumping",
-   "more": 1,
-   "ts": 1796444169,
-   "photo": "photos/FDL_GALINDOBARTOLO_ANTONIA_2026-12-04.jpg"
-  },
-  {
-   "key": "FDL_DOMMISSE_CARRESSA_2026-12-04",
-   "name": "Carressa Rose Dommisse",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1796436967,
-   "photo": "photos/FDL_DOMMISSE_CARRESSA_2026-12-04.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAR_FOWLER_BRAD_2026-12-04",
+   "name": "Brad Joseph Fowler",
+   "age": "45",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796599796,
+   "photo": null
+  },
+  {
+   "key": "MKE_NOVOATORREZ_JOSE_648680",
+   "name": "Jose Alfredo Novoa Torrez",
+   "age": "46",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796599644,
+   "photo": null
+  },
+  {
+   "key": "MAR_JOHNSON_BENJAMIN_2026-12-04",
+   "name": "Benjamin Boyd Johnson",
+   "age": "52",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796599528,
+   "photo": null
+  },
+  {
+   "key": "MAR_HARMON_RICHARD_2026-12-06",
+   "name": "Richard Steven Harmon",
+   "age": "56",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possess W/Intent-Thc (<=200 Grams)",
+   "more": 4,
+   "ts": 1796599341,
+   "photo": "photos/MAR_HARMON_RICHARD_2026-12-06.jpg"
+  },
+  {
+   "key": "ROHRBACHER_JOHN_2026-12-06",
+   "name": "John Thomas Rohrbacher",
+   "age": "49",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Battery",
+   "more": 1,
+   "ts": 1796598367,
+   "photo": null
+  },
+  {
+   "key": "MKE_WITTNIK_MARIAH_648679",
+   "name": "Mariah A Wittnik",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796597849,
+   "photo": "photos/MKE_WITTNIK_MARIAH_648679.jpg"
+  },
   {
    "key": "GLONIGER_PHILIP_2026-12-05",
    "name": "Philip Gloniger",
@@ -3898,61 +3964,6 @@
    "photo": null
   },
   {
-   "key": "MKE_SANDERS_WILLIE_299917",
-   "name": "Willie Lee Sanders",
-   "age": "41",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Carry Concealed Weapon",
-   "more": 6,
-   "ts": 1796340461,
-   "photo": "photos/MKE_SANDERS_WILLIE_299917.jpg"
-  },
-  {
-   "key": "MKE_WATKINS_BRYAN_394037",
-   "name": "Bryan Terrell Watkins",
-   "age": "33",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
-   "more": 2,
-   "ts": 1796340458,
-   "photo": "photos/MKE_WATKINS_BRYAN_394037.jpg"
-  },
-  {
-   "key": "MKE_BROWN_PATROBAS_404438",
-   "name": "Patrobas J Brown",
-   "age": "43",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1796340457,
-   "photo": "photos/MKE_BROWN_PATROBAS_404438.jpg"
-  },
-  {
-   "key": "MKE_BATES_MARK_409207",
-   "name": "Mark Anthony Bates",
-   "age": "32",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Theft-Movable Property fr. Person/Corpse",
-   "more": 3,
-   "ts": 1796340455,
-   "photo": null
-  },
-  {
-   "key": "RC_TAYLORCONNELLY_CASSANDRA_120011076842921",
-   "name": "Cassandra J Taylor Connelly",
-   "age": "44",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Operating While Suspended",
-   "more": 2,
-   "ts": 1796339104,
-   "photo": null
-  },
-  {
    "key": "MKE_LINNEAR_RAMONA_263043",
    "name": "Ramona Linnear",
    "age": "59",
@@ -3962,17 +3973,6 @@
    "more": 0,
    "ts": 1796338681,
    "photo": "photos/MKE_LINNEAR_RAMONA_263043.jpg"
-  },
-  {
-   "key": "MKE_DAVIS_AARON_348459",
-   "name": "Aaron Dewayne Davis",
-   "age": "38",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "1st Degree Child Sex Assault - Sexual Contact with Person under Age\u2026",
-   "more": 0,
-   "ts": 1796338679,
-   "photo": "photos/MKE_DAVIS_AARON_348459.jpg"
   },
   {
    "key": "RC_WILLIAMS_FALANDRIC_120011076837819",
