@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-06T20:38:42+00:00",
+ "updated": "2026-12-06T21:38:47+00:00",
  "items": [
+  {
+   "key": "RC_CASTILLO_DANIEL_120011076917039",
+   "name": "Daniel Castillo",
+   "age": "33",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 2,
+   "ts": 1796591132,
+   "photo": null
+  },
   {
    "key": "MKE_JOYNER_MABEL_334457",
    "name": "Mabel Ann Joyner",
@@ -21,7 +32,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796588852,
-   "photo": null
+   "photo": "photos/MKE_MCGRIFF_MICHAEL_648677.jpg"
   },
   {
    "key": "MKE_VIEYRAROJAS_SERGIO_648678",
@@ -32,7 +43,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796588850,
-   "photo": null
+   "photo": "photos/MKE_VIEYRAROJAS_SERGIO_648678.jpg"
   },
   {
    "key": "FDL_TURNER_JACOB_2026-12-06",
@@ -231,17 +242,6 @@
    "more": 2,
    "ts": 1796574460,
    "photo": "photos/MKE_PATTERSON_ANDREL_408469.jpg"
-  },
-  {
-   "key": "MKE_PRIDE_ARMOND_625739",
-   "name": "Armond Rashon Pride",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796574459,
-   "photo": "photos/MKE_PRIDE_ARMOND_625739.jpg"
   },
   {
    "key": "ADAMS_BRANDON_2026-12-06",
@@ -532,6 +532,17 @@
  ],
  "all_items": [
   {
+   "key": "RC_CASTILLO_DANIEL_120011076917039",
+   "name": "Daniel Castillo",
+   "age": "33",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 2,
+   "ts": 1796591132,
+   "photo": null
+  },
+  {
    "key": "MKE_JOYNER_MABEL_334457",
    "name": "Mabel Ann Joyner",
    "age": "48",
@@ -551,7 +562,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796588852,
-   "photo": null
+   "photo": "photos/MKE_MCGRIFF_MICHAEL_648677.jpg"
   },
   {
    "key": "MKE_VIEYRAROJAS_SERGIO_648678",
@@ -562,7 +573,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796588850,
-   "photo": null
+   "photo": "photos/MKE_VIEYRAROJAS_SERGIO_648678.jpg"
   },
   {
    "key": "FDL_TURNER_JACOB_2026-12-06",
@@ -3986,28 +3997,6 @@
    "photo": "photos/MKE_WILLIAMS_DEANDRE_614004.jpg"
   },
   {
-   "key": "MKE_CURTIS_AUTUMN_371336",
-   "name": "Autumn L Curtis",
-   "age": "36",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796333253,
-   "photo": "photos/MKE_CURTIS_AUTUMN_371336.jpg"
-  },
-  {
-   "key": "RC_DASKO_MARCHELLO_120011076837559",
-   "name": "Marchello Anthony Dasko",
-   "age": "20",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796331898,
-   "photo": "photos/RC_DASKO_MARCHELLO_120011076837559.jpg"
-  },
-  {
    "key": "RC_WILLIAMS_FALANDRIC_120011076837819",
    "name": "Falandric Alexzander Williams",
    "age": "25",
@@ -4017,28 +4006,6 @@
    "more": 6,
    "ts": 1796331895,
    "photo": "photos/RC_WILLIAMS_FALANDRIC_120011076837819.jpg"
-  },
-  {
-   "key": "RC_BUTLER_TERRANCE_120011076838638",
-   "name": "Terrance Sirod Butler",
-   "age": "41",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796331892,
-   "photo": null
-  },
-  {
-   "key": "RC_YOUNG_CASSANDRA_120011076839135",
-   "name": "Cassandra Patrice Young",
-   "age": "36",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Theft - Business Setting - (<=$2,500)",
-   "more": 7,
-   "ts": 1796331889,
-   "photo": null
   },
   {
    "key": "RC_OSBORNE_CRYSTAL_120011076837115",
