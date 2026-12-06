@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-06T08:38:44+00:00",
+ "updated": "2026-12-06T09:38:43+00:00",
  "items": [
+  {
+   "key": "FDL_SILVABENITEZ_ALEXIS_2026-12-06",
+   "name": "Alexis Silva Benitez",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Operate W/O Valid Licnse (2nd Offense W/In 3 Years)",
+   "more": 0,
+   "ts": 1796548693,
+   "photo": null
+  },
+  {
+   "key": "RC_TRAYNOR_ISABELLA_120011076905042",
+   "name": "Isabella Mae Traynor",
+   "age": "19",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 1,
+   "ts": 1796547940,
+   "photo": "photos/RC_TRAYNOR_ISABELLA_120011076905042.jpg"
+  },
   {
    "key": "DOU_HAWKINS_RAEQWON_2026-12-06",
    "name": "Raeqwon J Hawkins",
@@ -18,8 +40,8 @@
    "age": "38",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 1,
    "ts": 1796544343,
    "photo": "photos/RC_SCHULTZ_JUSTIN_120011076904161.jpg"
   },
@@ -220,17 +242,6 @@
    "more": 0,
    "ts": 1796524050,
    "photo": "photos/MKE_TORRESTORRES_STEVEN_642319.jpg"
-  },
-  {
-   "key": "MKE_CHRISTIANHURT_DAMONTAE_648660",
-   "name": "Damontae Trevon Christian Hurt",
-   "age": "23",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1796524048,
-   "photo": "photos/MKE_CHRISTIANHURT_DAMONTAE_648660.jpg"
   },
   {
    "key": "WINN_MELISSA_2026-12-05",
@@ -517,20 +528,31 @@
    "more": 4,
    "ts": 1796415609,
    "photo": "photos/DOU_THOMPSON_MICHAEL_2024-10-30.jpg"
-  },
-  {
-   "key": "DOU_DAVIS_JERON_2025-05-19",
-   "name": "Jeron R Davis",
-   "age": "36",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Probation/Parole Violation",
-   "more": 6,
-   "ts": 1796415608,
-   "photo": "photos/DOU_DAVIS_JERON_2025-05-19.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "FDL_SILVABENITEZ_ALEXIS_2026-12-06",
+   "name": "Alexis Silva Benitez",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Operate W/O Valid Licnse (2nd Offense W/In 3 Years)",
+   "more": 0,
+   "ts": 1796548693,
+   "photo": null
+  },
+  {
+   "key": "RC_TRAYNOR_ISABELLA_120011076905042",
+   "name": "Isabella Mae Traynor",
+   "age": "19",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 1,
+   "ts": 1796547940,
+   "photo": "photos/RC_TRAYNOR_ISABELLA_120011076905042.jpg"
+  },
   {
    "key": "DOU_HAWKINS_RAEQWON_2026-12-06",
    "name": "Raeqwon J Hawkins",
@@ -548,8 +570,8 @@
    "age": "38",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 1,
    "ts": 1796544343,
    "photo": "photos/RC_SCHULTZ_JUSTIN_120011076904161.jpg"
   },
@@ -4160,17 +4182,6 @@
    "more": 4,
    "ts": 1796290054,
    "photo": "photos/MKE_BROWNWARD_SHAQUITTA_608223.jpg"
-  },
-  {
-   "key": "MKE_JONES_KING_648617",
-   "name": "King Elon Jones",
-   "age": "18",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796290051,
-   "photo": "photos/MKE_JONES_KING_648617.jpg"
   },
   {
    "key": "RC_JENDERS_STEVEN_120011076820098",
