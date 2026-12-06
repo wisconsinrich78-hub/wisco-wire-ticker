@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-05T23:38:42+00:00",
+ "updated": "2026-12-06T00:38:44+00:00",
  "items": [
+  {
+   "key": "MKE_RUSHING_MALACHI_646819",
+   "name": "Malachi S Rushing",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796516846,
+   "photo": null
+  },
+  {
+   "key": "FISHER_TYLER_2026-12-05",
+   "name": "Tyler K Fisher",
+   "age": "27",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Battery",
+   "more": 4,
+   "ts": 1796516746,
+   "photo": null
+  },
+  {
+   "key": "RC_ALVINODELASANCHA_GILBERTO_120011076889896",
+   "name": "Gilberto Alvino De La Sancha",
+   "age": "31",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Operating While Under the Influence",
+   "more": 1,
+   "ts": 1796515536,
+   "photo": "photos/RC_ALVINODELASANCHA_GILBERTO_120011076889896.jpg"
+  },
   {
    "key": "MKE_PECO_ATHANIEL_633713",
    "name": "Athaniel D Peco",
@@ -10,7 +43,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796513250,
-   "photo": null
+   "photo": "photos/MKE_PECO_ATHANIEL_633713.jpg"
   },
   {
    "key": "MKE_JOHNSON_DAMIEN_648658",
@@ -18,8 +51,8 @@
    "age": "28",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 5,
    "ts": 1796513248,
    "photo": null
   },
@@ -142,7 +175,7 @@
    "charge": "Disorderly Conduct",
    "more": 6,
    "ts": 1796500648,
-   "photo": null
+   "photo": "photos/MKE_MIETHKE_CRAIG_616224.jpg"
   },
   {
    "key": "MKE_KANNEGIESSERETAL_DANIEL_2056781",
@@ -198,28 +231,6 @@
    "more": 1,
    "ts": 1796491652,
    "photo": "photos/MKE_GREEN_TRISTEN_627538.jpg"
-  },
-  {
-   "key": "MKE_WILSON_DAMARI_636046",
-   "name": "Damari L Wilson",
-   "age": "22",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1796491649,
-   "photo": "photos/MKE_WILSON_DAMARI_636046.jpg"
-  },
-  {
-   "key": "MKE_WILKERSON_XAYVION_648654",
-   "name": "Xayvion Anthony Wilkerson",
-   "age": "23",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796491647,
-   "photo": "photos/MKE_WILKERSON_XAYVION_648654.jpg"
   },
   {
    "key": "DOU_COLONNESE_ROBERT_2026-12-05",
@@ -517,20 +528,42 @@
    "more": 3,
    "ts": 1796415607,
    "photo": "photos/DOU_CHRISTIANSEN_BRADLEY_2025-12-03.jpg"
-  },
-  {
-   "key": "DOU_MARCINIAK_WILLIAM_2026-04-14",
-   "name": "William T Marciniak",
-   "age": "55",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Child Exploitation",
-   "more": 2,
-   "ts": 1796415605,
-   "photo": "photos/DOU_MARCINIAK_WILLIAM_2026-04-14.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_RUSHING_MALACHI_646819",
+   "name": "Malachi S Rushing",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796516846,
+   "photo": null
+  },
+  {
+   "key": "FISHER_TYLER_2026-12-05",
+   "name": "Tyler K Fisher",
+   "age": "27",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Battery",
+   "more": 4,
+   "ts": 1796516746,
+   "photo": null
+  },
+  {
+   "key": "RC_ALVINODELASANCHA_GILBERTO_120011076889896",
+   "name": "Gilberto Alvino De La Sancha",
+   "age": "31",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Operating While Under the Influence",
+   "more": 1,
+   "ts": 1796515536,
+   "photo": "photos/RC_ALVINODELASANCHA_GILBERTO_120011076889896.jpg"
+  },
   {
    "key": "MKE_PECO_ATHANIEL_633713",
    "name": "Athaniel D Peco",
@@ -540,7 +573,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796513250,
-   "photo": null
+   "photo": "photos/MKE_PECO_ATHANIEL_633713.jpg"
   },
   {
    "key": "MKE_JOHNSON_DAMIEN_648658",
@@ -548,8 +581,8 @@
    "age": "28",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 5,
    "ts": 1796513248,
    "photo": null
   },
@@ -672,7 +705,7 @@
    "charge": "Disorderly Conduct",
    "more": 6,
    "ts": 1796500648,
-   "photo": null
+   "photo": "photos/MKE_MIETHKE_CRAIG_616224.jpg"
   },
   {
    "key": "MKE_KANNEGIESSERETAL_DANIEL_2056781",
@@ -2143,8 +2176,8 @@
    "age": "35",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 6,
    "ts": 1796410654,
    "photo": "photos/MKE_PARCHMAN_WILLIAM_396432.jpg"
   },
@@ -4030,28 +4063,6 @@
    "photo": null
   },
   {
-   "key": "MKE_AUTRY_WILLIAM_298258",
-   "name": "William Craig Autry",
-   "age": "43",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796275654,
-   "photo": "photos/MKE_AUTRY_WILLIAM_298258.jpg"
-  },
-  {
-   "key": "MKE_PATTERSON_GLENN_402214",
-   "name": "Glenn Patterson",
-   "age": "34",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796275653,
-   "photo": "photos/MKE_PATTERSON_GLENN_402214.jpg"
-  },
-  {
    "key": "MKE_CARMONANAJERA_ERNESTO_648616",
    "name": "Ernesto Carmona-Najera",
    "age": "50",
@@ -4096,17 +4107,6 @@
    "photo": "photos/MKE_TWITTYMONTGOMERY_DAMARIUS_648615.jpg"
   },
   {
-   "key": "DOU_WALDUM_LANCE_2026-12-02",
-   "name": "Lance A Waldum",
-   "age": "56",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Assault, Simple",
-   "more": 2,
-   "ts": 1796271470,
-   "photo": "photos/DOU_WALDUM_LANCE_2026-12-02.jpg"
-  },
-  {
    "key": "RC_JENSEN_KENNETH_120011076814688",
    "name": "Kenneth Scott Jensen",
    "age": "20",
@@ -4129,61 +4129,6 @@
    "photo": "photos/HEROD_JASMINE_2026-12-02.jpg"
   },
   {
-   "key": "MKE_BROWN_BRYANT_412406",
-   "name": "Bryant Brown",
-   "age": "34",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796268457,
-   "photo": "photos/MKE_BROWN_BRYANT_412406.jpg"
-  },
-  {
-   "key": "MKE_SPENCER_ROBERT_602938",
-   "name": "Robert Spencer",
-   "age": "64",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796268455,
-   "photo": "photos/MKE_SPENCER_ROBERT_602938.jpg"
-  },
-  {
-   "key": "MKE_MICHEAL_DONALD_648614",
-   "name": "Donald Ray Micheal",
-   "age": "41",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796268452,
-   "photo": "photos/MKE_MICHEAL_DONALD_648614.jpg"
-  },
-  {
-   "key": "FDL_IGNOFFO_VINCENT_2026-12-02",
-   "name": "Vincent J Ignoffo",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796267776,
-   "photo": "photos/FDL_IGNOFFO_VINCENT_2026-12-02.jpg"
-  },
-  {
-   "key": "RC_BRENNER_CHRISTIAN_120011076812558",
-   "name": "Christian David Brenner",
-   "age": "25",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796267082,
-   "photo": "photos/RC_BRENNER_CHRISTIAN_120011076812558.jpg"
-  },
-  {
    "key": "RC_BRIGNONIMOLINA_JOSE_120011076812869",
    "name": "Jose C Brignoni molina",
    "age": "35",
@@ -4193,28 +4138,6 @@
    "more": 1,
    "ts": 1796267079,
    "photo": "photos/RC_BRIGNONIMOLINA_JOSE_120011076812869.jpg"
-  },
-  {
-   "key": "RC_MCKENZIE_MASON_120011076812992",
-   "name": "Mason Mckenzie",
-   "age": "20",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796267077,
-   "photo": null
-  },
-  {
-   "key": "RC_WEINZIERL_THOMAS_120011076813091",
-   "name": "Thomas Allen Weinzierl",
-   "age": "63",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Use a Computer to Facilitate a Child Sex Crime",
-   "more": 2,
-   "ts": 1796267074,
-   "photo": null
   },
   {
    "key": "MANTHE_TAYLOR_2026-12-02",
@@ -4250,39 +4173,6 @@
    "photo": "photos/MKE_BACZANSKI_SHANNON_545815.jpg"
   },
   {
-   "key": "MKE_ASCHENBRENNER_KRISTY_2027443",
-   "name": "Kristy Marie Aschenbrenner",
-   "age": "46",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796264860,
-   "photo": "photos/MKE_ASCHENBRENNER_KRISTY_2027443.jpg"
-  },
-  {
-   "key": "RC_HERRERA_MARCO_120011076812016",
-   "name": "Marco A Herrera",
-   "age": "31",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct - Causing a Disturbance",
-   "more": 0,
-   "ts": 1796263491,
-   "photo": null
-  },
-  {
-   "key": "RC_VONWERDER_DUSTIN_120011076812110",
-   "name": "Dustin Hall Vonwerder",
-   "age": "41",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Causing Child < 13 to View/Listen to Sexual Activity",
-   "more": 3,
-   "ts": 1796263488,
-   "photo": null
-  },
-  {
    "key": "MKE_SUMMIT_YOLANDA_355206",
    "name": "Yolanda Camile Summit",
    "age": "46",
@@ -4292,50 +4182,6 @@
    "more": 2,
    "ts": 1796263066,
    "photo": "photos/MKE_SUMMIT_YOLANDA_355206.jpg"
-  },
-  {
-   "key": "MKE_MOORE_TRAYVION_648613",
-   "name": "Trayvion D Moore",
-   "age": "22",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796263064,
-   "photo": "photos/MKE_MOORE_TRAYVION_648613.jpg"
-  },
-  {
-   "key": "BALDWIN_PRESTON_2026-12-02",
-   "name": "Preston Paul Baldwin",
-   "age": "35",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796261002,
-   "photo": null
-  },
-  {
-   "key": "DOU_RANTALA_JEFFREY_2026-12-02",
-   "name": "Jeffrey S Rantala",
-   "age": "43",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Assault, Simple",
-   "more": 2,
-   "ts": 1796260654,
-   "photo": "photos/DOU_RANTALA_JEFFREY_2026-12-02.jpg"
-  },
-  {
-   "key": "RC_RODRIGUEZ_OSBALDO_120011076810734",
-   "name": "Osbaldo Rodriguez",
-   "age": "51",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796259883,
-   "photo": "photos/RC_RODRIGUEZ_OSBALDO_120011076810734.jpg"
   },
   {
    "key": "MKE_CLEMONS_CONNELL_175895",
@@ -4382,17 +4228,6 @@
    "photo": "photos/RC_JONES_JONAH_120011076808926.jpg"
   },
   {
-   "key": "PARKES_ASHTON_2026-12-02",
-   "name": "Ashton J Parkes",
-   "age": "19",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1796256254,
-   "photo": null
-  },
-  {
    "key": "MKE_TURNER_ANTYON_296355",
    "name": "Antyon Ray Turner",
    "age": "42",
@@ -4402,28 +4237,6 @@
    "more": 5,
    "ts": 1796256116,
    "photo": "photos/MKE_TURNER_ANTYON_296355.jpg"
-  },
-  {
-   "key": "MKE_HARRIS_JAMES_345106",
-   "name": "James T Harris",
-   "age": "61",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 8,
-   "ts": 1796256114,
-   "photo": "photos/MKE_HARRIS_JAMES_345106.jpg"
-  },
-  {
-   "key": "MKE_JACKSON_LANCE_375440",
-   "name": "Lance Dawayne Jackson",
-   "age": "39",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796256112,
-   "photo": "photos/MKE_JACKSON_LANCE_375440.jpg"
   },
   {
    "key": "MKE_RIVERASANTIAGO_VICENTE_415366",
@@ -4446,17 +4259,6 @@
    "more": 7,
    "ts": 1796256108,
    "photo": "photos/MKE_BANKS_DOMINICK_644352.jpg"
-  },
-  {
-   "key": "MKE_REED_LAMONTE_2061560",
-   "name": "Lamonte Te Reed",
-   "age": "33",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Possession of Narcotic Drugs",
-   "more": 1,
-   "ts": 1796256106,
-   "photo": "photos/MKE_REED_LAMONTE_2061560.jpg"
   },
   {
    "key": "RC_JABS_JOSHUA_120011076806584",
