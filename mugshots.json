@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-07T22:38:45+00:00",
+ "updated": "2026-12-07T23:07:48+00:00",
  "items": [
+  {
+   "key": "RC_BRISCOE_GREGORY_120011076953767",
+   "name": "Gregory S Briscoe",
+   "age": "67",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 1,
+   "ts": 1796684721,
+   "photo": null
+  },
+  {
+   "key": "CAMPBELL_MATTHEW_2026-12-07",
+   "name": "Matthew L Campbell",
+   "age": "42",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796684643,
+   "photo": null
+  },
+  {
+   "key": "BJERGUM_MICHAEL_2026-12-07",
+   "name": "Michael Gary Bjergum",
+   "age": "52",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796684641,
+   "photo": null
+  },
   {
    "key": "MAR_DOYLE_DAVID_2026-12-02",
    "name": "David Robert Doyle",
@@ -40,7 +73,7 @@
    "age": "35",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
    "more": 0,
    "ts": 1796681125,
    "photo": null
@@ -73,7 +106,7 @@
    "age": "32",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Theft-Movable Property-Special Facts",
+   "charge": "Habitual Criminality",
    "more": 7,
    "ts": 1796680704,
    "photo": null
@@ -84,7 +117,7 @@
    "age": "31",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Stalking",
+   "charge": "Increased Penalty - Elder Person Victim (1-10 Year (s) Imprisonment)",
    "more": 3,
    "ts": 1796680699,
    "photo": null
@@ -142,7 +175,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796678871,
-   "photo": null
+   "photo": "photos/MKE_TREVINO_JALISSA_642220.jpg"
   },
   {
    "key": "MAR_JOHNSON_BENJAMIN_2026-12-04_300239",
@@ -227,7 +260,7 @@
    "age": "33",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "OWI (3rd)",
+   "charge": "OWI (2nd)",
    "more": 1,
    "ts": 1796675286,
    "photo": null
@@ -242,17 +275,6 @@
    "more": 1,
    "ts": 1796674294,
    "photo": "photos/KEN_WILLIAMS_JAMES_2026-00006703.jpg"
-  },
-  {
-   "key": "KEN_MAYS_MARCEL_2026-00006702",
-   "name": "Marcel Mays",
-   "age": "57",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Felony",
-   "more": 0,
-   "ts": 1796674222,
-   "photo": "photos/KEN_MAYS_MARCEL_2026-00006702.jpg"
   },
   {
    "key": "GLONINGER_PHILIP_2026-12-05",
@@ -420,17 +442,6 @@
    "photo": null
   },
   {
-   "key": "MAHNKE_DARRIN_2026-12-07",
-   "name": "Darrin Kenneth Mahnke",
-   "age": "60",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 0,
-   "ts": 1796664485,
-   "photo": null
-  },
-  {
    "key": "FDL_VANHIERDEN_ANGELA_2026-12-07",
    "name": "Angela Marie Van Hierden",
    "age": "",
@@ -473,17 +484,6 @@
    "more": 0,
    "ts": 1796635160,
    "photo": null
-  },
-  {
-   "key": "SWEENEY_ERIC_2026-12-07",
-   "name": "Eric J Sweeney",
-   "age": "52",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "La Crosse County Child Support W/C",
-   "more": 3,
-   "ts": 1796630786,
-   "photo": "photos/SWEENEY_ERIC_2026-12-07.jpg"
   },
   {
    "key": "MAR_WITHERS_ZACHARY_2026-12-06_2845816",
@@ -532,6 +532,39 @@
  ],
  "all_items": [
   {
+   "key": "RC_BRISCOE_GREGORY_120011076953767",
+   "name": "Gregory S Briscoe",
+   "age": "67",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 1,
+   "ts": 1796684721,
+   "photo": null
+  },
+  {
+   "key": "CAMPBELL_MATTHEW_2026-12-07",
+   "name": "Matthew L Campbell",
+   "age": "42",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796684643,
+   "photo": null
+  },
+  {
+   "key": "BJERGUM_MICHAEL_2026-12-07",
+   "name": "Michael Gary Bjergum",
+   "age": "52",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796684641,
+   "photo": null
+  },
+  {
    "key": "MAR_DOYLE_DAVID_2026-12-02",
    "name": "David Robert Doyle",
    "age": "44",
@@ -570,7 +603,7 @@
    "age": "35",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
    "more": 0,
    "ts": 1796681125,
    "photo": null
@@ -603,7 +636,7 @@
    "age": "32",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Theft-Movable Property-Special Facts",
+   "charge": "Habitual Criminality",
    "more": 7,
    "ts": 1796680704,
    "photo": null
@@ -614,7 +647,7 @@
    "age": "31",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Stalking",
+   "charge": "Increased Penalty - Elder Person Victim (1-10 Year (s) Imprisonment)",
    "more": 3,
    "ts": 1796680699,
    "photo": null
@@ -672,7 +705,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796678871,
-   "photo": null
+   "photo": "photos/MKE_TREVINO_JALISSA_642220.jpg"
   },
   {
    "key": "MAR_JOHNSON_BENJAMIN_2026-12-04_300239",
@@ -757,7 +790,7 @@
    "age": "33",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "OWI (3rd)",
+   "charge": "OWI (2nd)",
    "more": 1,
    "ts": 1796675286,
    "photo": null
@@ -848,7 +881,7 @@
    "charge": "OWI (3rd)",
    "more": 0,
    "ts": 1796669921,
-   "photo": null
+   "photo": "photos/MKE_SZMAGALSKI_MATTHEW_268008.jpg"
   },
   {
    "key": "MKE_JACKSON_RANDELL_510742",
@@ -1024,7 +1057,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1796668108,
-   "photo": null
+   "photo": "photos/MKE_MILLER_ANTHONY_268270.jpg"
   },
   {
    "key": "FDL_LOPEZCANTU_JUAN_2026-12-07",
@@ -4437,28 +4470,6 @@
    "photo": "photos/MKE_LEE_WILLIE_328654.jpg"
   },
   {
-   "key": "MKE_WATKINS_CRAIG_346987",
-   "name": "Craig Jacob Watkins",
-   "age": "42",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 4,
-   "ts": 1796425106,
-   "photo": "photos/MKE_WATKINS_CRAIG_346987.jpg"
-  },
-  {
-   "key": "MKE_WILLIAMS_DALAWN_410725",
-   "name": "Dalawn D Williams",
-   "age": "31",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "1st-Degree Intentional Homicide",
-   "more": 3,
-   "ts": 1796425104,
-   "photo": "photos/MKE_WILLIAMS_DALAWN_410725.jpg"
-  },
-  {
    "key": "MKE_BLAND_SAM_648644",
    "name": "Sam Kalvin Bland",
    "age": "31",
@@ -4468,17 +4479,6 @@
    "more": 1,
    "ts": 1796425102,
    "photo": "photos/MKE_BLAND_SAM_648644.jpg"
-  },
-  {
-   "key": "MKE_WALLACE_ROVONTE_2065416",
-   "name": "Rovonte Deshawn Wallace",
-   "age": "32",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Habitual Criminality",
-   "more": 6,
-   "ts": 1796425100,
-   "photo": "photos/MKE_WALLACE_ROVONTE_2065416.jpg"
   },
   {
    "key": "RC_JOHNSON_TINA_120011076874402",
