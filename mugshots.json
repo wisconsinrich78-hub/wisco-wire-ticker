@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-07T17:30:55+00:00",
+ "updated": "2026-12-07T17:38:46+00:00",
  "items": [
+  {
+   "key": "RC_DAVIS_RICHARD_120011076939876",
+   "name": "Richard Earl Davis",
+   "age": "49",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796664886,
+   "photo": "photos/RC_DAVIS_RICHARD_120011076939876.jpg"
+  },
+  {
+   "key": "RC_EDWARDS_DANERYS_120011076939956",
+   "name": "Danerys Edwards",
+   "age": "41",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796664882,
+   "photo": "photos/RC_EDWARDS_DANERYS_120011076939956.jpg"
+  },
+  {
+   "key": "RC_FISHER_FAITH_120011076940705",
+   "name": "Faith M Fisher",
+   "age": "29",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796664878,
+   "photo": "photos/RC_FISHER_FAITH_120011076940705.jpg"
+  },
+  {
+   "key": "BOSWORTH_DANIELLE_2026-12-07",
+   "name": "Danielle A Bosworth",
+   "age": "32",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Retail Theft-Alter Price <=$2,500",
+   "more": 0,
+   "ts": 1796664784,
+   "photo": null
+  },
+  {
+   "key": "ALLENMUNSON_MAISIE_2026-12-07",
+   "name": "Maisie E Allen Munson",
+   "age": "29",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796664702,
+   "photo": null
+  },
   {
    "key": "MAHNKE_DARRIN_2026-12-07",
    "name": "Darrin Kenneth Mahnke",
@@ -165,39 +220,6 @@
    "more": 2,
    "ts": 1796660968,
    "photo": null
-  },
-  {
-   "key": "MKE_STANLEY_CARL_633158",
-   "name": "Carl Frank Stanley",
-   "age": "33",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Domestic Abuse Surcharges",
-   "more": 3,
-   "ts": 1796660961,
-   "photo": "photos/MKE_STANLEY_CARL_633158.jpg"
-  },
-  {
-   "key": "MKE_SHELL_RASHAAN_641497",
-   "name": "Rashaan C. Shell",
-   "age": "28",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "2nd/Sub. Drug Offense-Class C/D Felony",
-   "more": 1,
-   "ts": 1796660947,
-   "photo": "photos/MKE_SHELL_RASHAAN_641497.jpg"
-  },
-  {
-   "key": "MKE_GREEN_RIHANNA_647097",
-   "name": "Rihanna Lynn Green",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796660939,
-   "photo": "photos/MKE_GREEN_RIHANNA_647097.jpg"
   },
   {
    "key": "FDL_VILLAROS_ANTHONY_2026-12-07",
@@ -506,31 +528,64 @@
    "more": 0,
    "ts": 1796580978,
    "photo": "photos/FDL_HERNANDEZNEYHARD_CRISTIAN_2026-12-06.jpg"
-  },
-  {
-   "key": "ERICKSON_WYLIE_2026-12-06",
-   "name": "Wylie L Erickson",
-   "age": "30",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Operating While Revoked (Rev Due to Alc/Cont Subst/Refusal)",
-   "more": 4,
-   "ts": 1796580374,
-   "photo": "photos/ERICKSON_WYLIE_2026-12-06.jpg"
-  },
-  {
-   "key": "DOWNS_DERRICK_2026-12-06",
-   "name": "Derrick W Downs",
-   "age": "43",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Battery",
-   "more": 3,
-   "ts": 1796576879,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "RC_DAVIS_RICHARD_120011076939876",
+   "name": "Richard Earl Davis",
+   "age": "49",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796664886,
+   "photo": "photos/RC_DAVIS_RICHARD_120011076939876.jpg"
+  },
+  {
+   "key": "RC_EDWARDS_DANERYS_120011076939956",
+   "name": "Danerys Edwards",
+   "age": "41",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796664882,
+   "photo": "photos/RC_EDWARDS_DANERYS_120011076939956.jpg"
+  },
+  {
+   "key": "RC_FISHER_FAITH_120011076940705",
+   "name": "Faith M Fisher",
+   "age": "29",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796664878,
+   "photo": "photos/RC_FISHER_FAITH_120011076940705.jpg"
+  },
+  {
+   "key": "BOSWORTH_DANIELLE_2026-12-07",
+   "name": "Danielle A Bosworth",
+   "age": "32",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Retail Theft-Alter Price <=$2,500",
+   "more": 0,
+   "ts": 1796664784,
+   "photo": null
+  },
+  {
+   "key": "ALLENMUNSON_MAISIE_2026-12-07",
+   "name": "Maisie E Allen Munson",
+   "age": "29",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796664702,
+   "photo": null
+  },
   {
    "key": "MAHNKE_DARRIN_2026-12-07",
    "name": "Darrin Kenneth Mahnke",
