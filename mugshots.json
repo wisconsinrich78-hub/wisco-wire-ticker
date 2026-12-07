@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-07T07:38:57+00:00",
+ "updated": "2026-12-07T08:38:45+00:00",
  "items": [
+  {
+   "key": "KEN_GARRETT_JEMEIL_2026-00006696",
+   "name": "Jemeil Antonio Garrett",
+   "age": "47",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Operate Left of Center",
+   "more": 2,
+   "ts": 1796631065,
+   "photo": "photos/KEN_GARRETT_JEMEIL_2026-00006696.jpg"
+  },
+  {
+   "key": "SWEENEY_ERIC_2026-12-07",
+   "name": "Eric J Sweeney",
+   "age": "52",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "La Crosse County Child Support W/C",
+   "more": 3,
+   "ts": 1796630786,
+   "photo": "photos/SWEENEY_ERIC_2026-12-07.jpg"
+  },
+  {
+   "key": "MKE_MARTIN_CARLOTTA_394765",
+   "name": "Carlotta Jasmine Martin",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796630291,
+   "photo": "photos/MKE_MARTIN_CARLOTTA_394765.jpg"
+  },
+  {
+   "key": "MKE_SANTOSOBIL_JUAN_648685",
+   "name": "Juan Santos Obil",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796630285,
+   "photo": null
+  },
+  {
+   "key": "MKE_CRUZMARTINEZ_FERNANDO_648686",
+   "name": "Fernando Cruz-Martinez",
+   "age": "56",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1796630280,
+   "photo": null
+  },
   {
    "key": "MAR_WITHERS_ZACHARY_2026-12-06_2845816",
    "name": "Zachary Bruce Withers",
@@ -18,7 +73,7 @@
    "age": "22",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Contempt Of Court - Child Support Commitment & Other Sanctions\u2026",
    "more": 0,
    "ts": 1796627923,
    "photo": null
@@ -187,50 +242,6 @@
    "more": 0,
    "ts": 1796623601,
    "photo": null
-  },
-  {
-   "key": "KEN_RUSS_ELLIOT_2026-00006694",
-   "name": "Elliot B Russ",
-   "age": "51",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796622868,
-   "photo": null
-  },
-  {
-   "key": "KEN_WRAY_TYLER_2026-00006651",
-   "name": "Tyler C H Wray",
-   "age": "27",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct - Domestic Abuse Repeater",
-   "more": 1,
-   "ts": 1796622681,
-   "photo": "photos/KEN_WRAY_TYLER_2026-00006651.jpg"
-  },
-  {
-   "key": "KEN_WILLIAMS_TARON_2026-00006664",
-   "name": "Taron Maurice Williams",
-   "age": "30",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 3,
-   "ts": 1796622606,
-   "photo": "photos/KEN_WILLIAMS_TARON_2026-00006664.jpg"
-  },
-  {
-   "key": "KEN_WILKINS_MARVIN_2026-00006647",
-   "name": "MARVIN ALLANDREAUS Junior WILKINS",
-   "age": "19",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 3,
-   "ts": 1796622525,
-   "photo": "photos/KEN_WILKINS_MARVIN_2026-00006647.jpg"
   },
   {
    "key": "DOU_HOULE_DENNIS_2026-12-06",
@@ -517,20 +528,64 @@
    "more": 0,
    "ts": 1796573107,
    "photo": "photos/TREM_KAMPA_JAMIE_1879.jpg"
-  },
-  {
-   "key": "TREM_LUPTON_SHAWNA_6234",
-   "name": "Shawna Marie Lupton",
-   "age": "54",
-   "county": "Trempealeau County",
-   "region": "southwest",
-   "charge": "Possess Methamphetamine",
-   "more": 1,
-   "ts": 1796573106,
-   "photo": "photos/TREM_LUPTON_SHAWNA_6234.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "KEN_GARRETT_JEMEIL_2026-00006696",
+   "name": "Jemeil Antonio Garrett",
+   "age": "47",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Operate Left of Center",
+   "more": 2,
+   "ts": 1796631065,
+   "photo": "photos/KEN_GARRETT_JEMEIL_2026-00006696.jpg"
+  },
+  {
+   "key": "SWEENEY_ERIC_2026-12-07",
+   "name": "Eric J Sweeney",
+   "age": "52",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "La Crosse County Child Support W/C",
+   "more": 3,
+   "ts": 1796630786,
+   "photo": "photos/SWEENEY_ERIC_2026-12-07.jpg"
+  },
+  {
+   "key": "MKE_MARTIN_CARLOTTA_394765",
+   "name": "Carlotta Jasmine Martin",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796630291,
+   "photo": "photos/MKE_MARTIN_CARLOTTA_394765.jpg"
+  },
+  {
+   "key": "MKE_SANTOSOBIL_JUAN_648685",
+   "name": "Juan Santos Obil",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796630285,
+   "photo": null
+  },
+  {
+   "key": "MKE_CRUZMARTINEZ_FERNANDO_648686",
+   "name": "Fernando Cruz-Martinez",
+   "age": "56",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1796630280,
+   "photo": null
+  },
   {
    "key": "MAR_WITHERS_ZACHARY_2026-12-06_2845816",
    "name": "Zachary Bruce Withers",
@@ -548,7 +603,7 @@
    "age": "22",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Contempt Of Court - Child Support Commitment & Other Sanctions\u2026",
    "more": 0,
    "ts": 1796627923,
    "photo": null
@@ -837,7 +892,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1796621242,
-   "photo": null
+   "photo": "photos/MKE_QUENONES_MADELINE_648684.jpg"
   },
   {
    "key": "KEN_STOFFERAHN_NICHOLAS_2026-00006689",
@@ -4336,72 +4391,6 @@
    "more": 0,
    "ts": 1796376329,
    "photo": null
-  },
-  {
-   "key": "MKE_BENTLEYNEWELLJR_DALE_642244",
-   "name": "Dale E Bentley Newell Jr",
-   "age": "43",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1796372850,
-   "photo": "photos/MKE_BENTLEYNEWELLJR_DALE_642244.jpg"
-  },
-  {
-   "key": "MILLER_PHILLIP_2026-12-04",
-   "name": "Phillip L Miller",
-   "age": "29",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Out of County Warrant",
-   "more": 0,
-   "ts": 1796371770,
-   "photo": null
-  },
-  {
-   "key": "MALLETTE_CHRISTOPHER_2026-12-04",
-   "name": "Christopher A Mallette",
-   "age": "60",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796371698,
-   "photo": null
-  },
-  {
-   "key": "MKE_WARD_ROBIN_365552",
-   "name": "Robin Rachell Ward",
-   "age": "40",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796371065,
-   "photo": "photos/MKE_WARD_ROBIN_365552.jpg"
-  },
-  {
-   "key": "MKE_STEWART_JERRELL_648634",
-   "name": "Jerrell Lamont Stewart",
-   "age": "21",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796371064,
-   "photo": "photos/MKE_STEWART_JERRELL_648634.jpg"
-  },
-  {
-   "key": "MKE_WASHINGTON_JAKAI_648635",
-   "name": "Jakai Ray Washington",
-   "age": "23",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796371062,
-   "photo": "photos/MKE_WASHINGTON_JAKAI_648635.jpg"
   },
   {
    "key": "ONEY_REBECCA_2026-12-03",
