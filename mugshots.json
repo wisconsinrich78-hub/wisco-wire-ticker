@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-07T03:38:45+00:00",
+ "updated": "2026-12-07T04:10:02+00:00",
  "items": [
+  {
+   "key": "KEN_JANUARY_EMMANUEL_2026-00006641",
+   "name": "Emmanuel Josiah January",
+   "age": "32",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Intentionally Fail/Submit Biological Specimen",
+   "more": 0,
+   "ts": 1796616509,
+   "photo": "photos/KEN_JANUARY_EMMANUEL_2026-00006641.jpg"
+  },
+  {
+   "key": "KEN_HUNTER_NIEAMA_2026-00006663",
+   "name": "Nieama Leshamonne Hunter",
+   "age": "32",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Probation and Parole - Felony",
+   "more": 0,
+   "ts": 1796615930,
+   "photo": "photos/KEN_HUNTER_NIEAMA_2026-00006663.jpg"
+  },
+  {
+   "key": "MKE_RHODES_DEIVEONTAY_636699",
+   "name": "Deiveontay K Rhodes",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796615851,
+   "photo": null
+  },
+  {
+   "key": "KEN_MAHMUDI_RAHEEM_2026-00006666",
+   "name": "Raheem Marcil Mahmudi",
+   "age": "26",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Probation and Parole - Felony",
+   "more": 0,
+   "ts": 1796614827,
+   "photo": null
+  },
   {
    "key": "MKE_RHODESJR_DANTE_519484",
    "name": "Dante K Rhodes Jr",
@@ -21,7 +65,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796614043,
-   "photo": null
+   "photo": "photos/MKE_REIDEDARI_JAHSIAH_642264.jpg"
   },
   {
    "key": "KEN_MADSEN_DUSTIN_2026-00006652",
@@ -101,28 +145,6 @@
    "photo": "photos/KEN_LEE_LACHELSEY_2026-00006679.jpg"
   },
   {
-   "key": "KEN_JANUARY_EMMANUEL_2026-00006641",
-   "name": "Emmanuel Josiah January",
-   "age": "32",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Intentionally Fail/Submit Biological Specimen",
-   "more": 0,
-   "ts": 1796613091,
-   "photo": "photos/KEN_JANUARY_EMMANUEL_2026-00006641.jpg"
-  },
-  {
-   "key": "KEN_HUNTER_NIEAMA_2026-00006663",
-   "name": "Nieama Leshamonne Hunter",
-   "age": "32",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Felony",
-   "more": 0,
-   "ts": 1796613016,
-   "photo": "photos/KEN_HUNTER_NIEAMA_2026-00006663.jpg"
-  },
-  {
    "key": "KEN_JUAREZFLORES_GABRIEL_2026-00006644",
    "name": "Gabriel Juarez-Flores",
    "age": "56",
@@ -164,7 +186,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796610451,
-   "photo": null
+   "photo": "photos/MKE_RAMSEY_BRANDEN_625288.jpg"
   },
   {
    "key": "KEN_HICKS_SHAVARIA_2026-00006667",
@@ -176,28 +198,6 @@
    "more": 3,
    "ts": 1796610338,
    "photo": "photos/KEN_HICKS_SHAVARIA_2026-00006667.jpg"
-  },
-  {
-   "key": "KEN_HATCHER_LEOTIS_2026-00006668",
-   "name": "Leotis Hatcher",
-   "age": "50",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1796610267,
-   "photo": "photos/KEN_HATCHER_LEOTIS_2026-00006668.jpg"
-  },
-  {
-   "key": "KEN_GONZALES_ROLANDO_2026-00006638",
-   "name": "Rolando Quintana Gonzales",
-   "age": "63",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct - County/Municipality",
-   "more": 1,
-   "ts": 1796610195,
-   "photo": "photos/KEN_GONZALES_ROLANDO_2026-00006638.jpg"
   },
   {
    "key": "MAR_BENFORDSTURZL_JR_2026-12-02",
@@ -532,6 +532,50 @@
  ],
  "all_items": [
   {
+   "key": "KEN_JANUARY_EMMANUEL_2026-00006641",
+   "name": "Emmanuel Josiah January",
+   "age": "32",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Intentionally Fail/Submit Biological Specimen",
+   "more": 0,
+   "ts": 1796616509,
+   "photo": "photos/KEN_JANUARY_EMMANUEL_2026-00006641.jpg"
+  },
+  {
+   "key": "KEN_HUNTER_NIEAMA_2026-00006663",
+   "name": "Nieama Leshamonne Hunter",
+   "age": "32",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Probation and Parole - Felony",
+   "more": 0,
+   "ts": 1796615930,
+   "photo": "photos/KEN_HUNTER_NIEAMA_2026-00006663.jpg"
+  },
+  {
+   "key": "MKE_RHODES_DEIVEONTAY_636699",
+   "name": "Deiveontay K Rhodes",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796615851,
+   "photo": null
+  },
+  {
+   "key": "KEN_MAHMUDI_RAHEEM_2026-00006666",
+   "name": "Raheem Marcil Mahmudi",
+   "age": "26",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Probation and Parole - Felony",
+   "more": 0,
+   "ts": 1796614827,
+   "photo": null
+  },
+  {
    "key": "MKE_RHODESJR_DANTE_519484",
    "name": "Dante K Rhodes Jr",
    "age": "29",
@@ -551,7 +595,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796614043,
-   "photo": null
+   "photo": "photos/MKE_REIDEDARI_JAHSIAH_642264.jpg"
   },
   {
    "key": "KEN_MADSEN_DUSTIN_2026-00006652",
@@ -631,28 +675,6 @@
    "photo": "photos/KEN_LEE_LACHELSEY_2026-00006679.jpg"
   },
   {
-   "key": "KEN_JANUARY_EMMANUEL_2026-00006641",
-   "name": "Emmanuel Josiah January",
-   "age": "32",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Intentionally Fail/Submit Biological Specimen",
-   "more": 0,
-   "ts": 1796613091,
-   "photo": "photos/KEN_JANUARY_EMMANUEL_2026-00006641.jpg"
-  },
-  {
-   "key": "KEN_HUNTER_NIEAMA_2026-00006663",
-   "name": "Nieama Leshamonne Hunter",
-   "age": "32",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Felony",
-   "more": 0,
-   "ts": 1796613016,
-   "photo": "photos/KEN_HUNTER_NIEAMA_2026-00006663.jpg"
-  },
-  {
    "key": "KEN_JUAREZFLORES_GABRIEL_2026-00006644",
    "name": "Gabriel Juarez-Flores",
    "age": "56",
@@ -694,7 +716,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796610451,
-   "photo": null
+   "photo": "photos/MKE_RAMSEY_BRANDEN_625288.jpg"
   },
   {
    "key": "KEN_HICKS_SHAVARIA_2026-00006667",
@@ -793,7 +815,7 @@
    "charge": "Domestic Abuse-Inflict Pain/Injury/Illness",
    "more": 14,
    "ts": 1796608649,
-   "photo": null
+   "photo": "photos/MKE_MCCROY_JOHN_358634.jpg"
   },
   {
    "key": "KEN_FRAZIER_MICHAEL_2026-00006691",
