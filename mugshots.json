@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-07T16:38:49+00:00",
+ "updated": "2026-12-07T17:01:37+00:00",
  "items": [
+  {
+   "key": "RC_JARRETT_ANTOINETTE_120011076928406",
+   "name": "Antoinette Latrice Jarrett",
+   "age": "40",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Operating While Revoked (Rev Due to Alc/Cont Subst/Refusal)",
+   "more": 0,
+   "ts": 1796661675,
+   "photo": "photos/RC_JARRETT_ANTOINETTE_120011076928406.jpg"
+  },
+  {
+   "key": "RC_WILLIAMS_JOSEPH_120011076929941",
+   "name": "Joseph David Williams",
+   "age": "38",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 1,
+   "ts": 1796661666,
+   "photo": "photos/RC_WILLIAMS_JOSEPH_120011076929941.jpg"
+  },
+  {
+   "key": "RC_WHITESIDE_ROLLAND_120011076930973",
+   "name": "Rolland Anderson Whiteside",
+   "age": "20",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Manuf/Deliver Cocaine (>1-5g)",
+   "more": 3,
+   "ts": 1796661657,
+   "photo": "photos/RC_WHITESIDE_ROLLAND_120011076930973.jpg"
+  },
+  {
+   "key": "RC_ESPARZA_ROBYN_120011076936579",
+   "name": "Robyn Agnes Esparza",
+   "age": "58",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Operating While Under the Influence (3rd)",
+   "more": 3,
+   "ts": 1796661649,
+   "photo": "photos/RC_ESPARZA_ROBYN_120011076936579.jpg"
+  },
   {
    "key": "MKE_SEABERRY_ARTHUR_287567",
    "name": "Arthur Devon Seaberry",
@@ -131,51 +175,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1796660939,
-   "photo": null
-  },
-  {
-   "key": "MKE_SMITH_KEITH_648687",
-   "name": "Keith Smith",
-   "age": "31",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Habitual Criminality",
-   "more": 2,
-   "ts": 1796660933,
-   "photo": "photos/MKE_SMITH_KEITH_648687.jpg"
-  },
-  {
-   "key": "MKE_ARIAS_EVERARDO_648688",
-   "name": "Everardo Arias",
-   "age": "46",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796660924,
-   "photo": "photos/MKE_ARIAS_EVERARDO_648688.jpg"
-  },
-  {
-   "key": "MKE_PAPP_ANDREW_648690",
-   "name": "Andrew Scott Papp",
-   "age": "37",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Domestic Abuse Surcharges",
-   "more": 4,
-   "ts": 1796660918,
-   "photo": null
-  },
-  {
-   "key": "MKE_MARTINEZ_BERENICE_648691",
-   "name": "Berenice Martinez",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 4,
-   "ts": 1796660912,
-   "photo": null
+   "photo": "photos/MKE_GREEN_RIHANNA_647097.jpg"
   },
   {
    "key": "FDL_VILLAROS_ANTHONY_2026-12-07",
@@ -532,6 +532,50 @@
  ],
  "all_items": [
   {
+   "key": "RC_JARRETT_ANTOINETTE_120011076928406",
+   "name": "Antoinette Latrice Jarrett",
+   "age": "40",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Operating While Revoked (Rev Due to Alc/Cont Subst/Refusal)",
+   "more": 0,
+   "ts": 1796661675,
+   "photo": "photos/RC_JARRETT_ANTOINETTE_120011076928406.jpg"
+  },
+  {
+   "key": "RC_WILLIAMS_JOSEPH_120011076929941",
+   "name": "Joseph David Williams",
+   "age": "38",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 1,
+   "ts": 1796661666,
+   "photo": "photos/RC_WILLIAMS_JOSEPH_120011076929941.jpg"
+  },
+  {
+   "key": "RC_WHITESIDE_ROLLAND_120011076930973",
+   "name": "Rolland Anderson Whiteside",
+   "age": "20",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Manuf/Deliver Cocaine (>1-5g)",
+   "more": 3,
+   "ts": 1796661657,
+   "photo": "photos/RC_WHITESIDE_ROLLAND_120011076930973.jpg"
+  },
+  {
+   "key": "RC_ESPARZA_ROBYN_120011076936579",
+   "name": "Robyn Agnes Esparza",
+   "age": "58",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Operating While Under the Influence (3rd)",
+   "more": 3,
+   "ts": 1796661649,
+   "photo": "photos/RC_ESPARZA_ROBYN_120011076936579.jpg"
+  },
+  {
    "key": "MKE_SEABERRY_ARTHUR_287567",
    "name": "Arthur Devon Seaberry",
    "age": "44",
@@ -661,7 +705,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1796660939,
-   "photo": null
+   "photo": "photos/MKE_GREEN_RIHANNA_647097.jpg"
   },
   {
    "key": "MKE_SMITH_KEITH_648687",
@@ -4413,17 +4457,6 @@
    "more": 0,
    "ts": 1796404413,
    "photo": "photos/RC_FRANKLIN_LARON_120011076866224.jpg"
-  },
-  {
-   "key": "MKE_BRAY_LARRY_609749",
-   "name": "Larry C Bray",
-   "age": "37",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796403450,
-   "photo": null
   },
   {
    "key": "TREM_KAMINSKI_CARL_3263",
