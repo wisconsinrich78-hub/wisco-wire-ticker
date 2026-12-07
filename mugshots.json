@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-07T08:38:45+00:00",
+ "updated": "2026-12-07T09:38:48+00:00",
  "items": [
+  {
+   "key": "MAR_BERNALCADENA_REYES_2026-12-07",
+   "name": "Reyes A Bernal Cadena",
+   "age": "36",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1796635160,
+   "photo": null
+  },
   {
    "key": "KEN_GARRETT_JEMEIL_2026-00006696",
    "name": "Jemeil Antonio Garrett",
@@ -398,17 +409,6 @@
    "photo": "photos/MAR_MARQUARDT_BRIAN_2026-12-04.jpg"
   },
   {
-   "key": "MAR_JACKSON_CHRISTOPHER_2026-12-04",
-   "name": "Christopher Perriye Jackson",
-   "age": "39",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Possess Drug Paraphernalia",
-   "more": 1,
-   "ts": 1796602090,
-   "photo": "photos/MAR_JACKSON_CHRISTOPHER_2026-12-04.jpg"
-  },
-  {
    "key": "ROHRBACHER_JOHN_2026-12-06",
    "name": "John Thomas Rohrbacher",
    "age": "49",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "MAR_BERNALCADENA_REYES_2026-12-07",
+   "name": "Reyes A Bernal Cadena",
+   "age": "36",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1796635160,
+   "photo": null
+  },
   {
    "key": "KEN_GARRETT_JEMEIL_2026-00006696",
    "name": "Jemeil Antonio Garrett",
@@ -779,8 +790,8 @@
    "age": "51",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Disorderly Conduct",
+   "more": 3,
    "ts": 1796622868,
    "photo": null
   },
@@ -4380,17 +4391,6 @@
    "more": 2,
    "ts": 1796378247,
    "photo": "photos/MKE_BELL_KIEANA_648636.jpg"
-  },
-  {
-   "key": "CODY_KENNEDY_2026-12-04",
-   "name": "Kennedy V Cody",
-   "age": "31",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796376329,
-   "photo": null
   },
   {
    "key": "ONEY_REBECCA_2026-12-03",
