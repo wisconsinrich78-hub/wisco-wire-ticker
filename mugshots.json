@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-08T18:38:42+00:00",
+ "updated": "2026-12-08T19:14:16+00:00",
  "items": [
+  {
+   "key": "RC_DAVIS_QUINTIN_120011076982746",
+   "name": "Quintin O Davis",
+   "age": "34",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796756684,
+   "photo": null
+  },
+  {
+   "key": "MKE_WASH_CYMONE_417059",
+   "name": "Cymone T Wash",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796756247,
+   "photo": null
+  },
   {
    "key": "MKE_ELAWA_TAREK_648707",
    "name": "Tarek Hamdy Elawa",
@@ -131,7 +153,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796747263,
-   "photo": null
+   "photo": "photos/MKE_HARRIS_MICHAEL_181261.jpg"
   },
   {
    "key": "MKE_WALLACE_TRAYSHAUN_397500",
@@ -142,7 +164,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1796747261,
-   "photo": null
+   "photo": "photos/MKE_WALLACE_TRAYSHAUN_397500.jpg"
   },
   {
    "key": "MKE_JACKSON_DOMINIQUE_401836",
@@ -194,10 +216,10 @@
    "age": "27",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Strangulation and Suffocation",
+   "charge": "1st Deg.Sexual Assault/Great Bodily Harm",
    "more": 1,
    "ts": 1796747251,
-   "photo": null
+   "photo": "photos/MKE_DINUNNO_GIANLUCA_648705.jpg"
   },
   {
    "key": "MKE_MYERS_IRENE_2038207",
@@ -209,17 +231,6 @@
    "more": 3,
    "ts": 1796747249,
    "photo": "photos/MKE_MYERS_IRENE_2038207.jpg"
-  },
-  {
-   "key": "MKE_POWELL_MONTRELL_2058866",
-   "name": "Montrell Jeremy Powell",
-   "age": "29",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
-   "more": 2,
-   "ts": 1796747247,
-   "photo": "photos/MKE_POWELL_MONTRELL_2058866.jpg"
   },
   {
    "key": "MAR_BERNA_DOUGLAS_2026-12-07_17203501",
@@ -264,17 +275,6 @@
    "more": 1,
    "ts": 1796746585,
    "photo": "photos/FDL_KIVIOJA_DENNIS_2026-12-08.jpg"
-  },
-  {
-   "key": "KEN_SHENAULT_HENRY_2026-00006716",
-   "name": "Henry James Shenault",
-   "age": "45",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Exceeding Speed Zones (20-24 Mph)",
-   "more": 2,
-   "ts": 1796746501,
-   "photo": "photos/KEN_SHENAULT_HENRY_2026-00006716.jpg"
   },
   {
    "key": "TREM_TORRES_MARIANA_4708",
@@ -532,6 +532,28 @@
  ],
  "all_items": [
   {
+   "key": "RC_DAVIS_QUINTIN_120011076982746",
+   "name": "Quintin O Davis",
+   "age": "34",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796756684,
+   "photo": null
+  },
+  {
+   "key": "MKE_WASH_CYMONE_417059",
+   "name": "Cymone T Wash",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796756247,
+   "photo": null
+  },
+  {
    "key": "MKE_ELAWA_TAREK_648707",
    "name": "Tarek Hamdy Elawa",
    "age": "45",
@@ -661,7 +683,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796747263,
-   "photo": null
+   "photo": "photos/MKE_HARRIS_MICHAEL_181261.jpg"
   },
   {
    "key": "MKE_WALLACE_TRAYSHAUN_397500",
@@ -672,7 +694,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1796747261,
-   "photo": null
+   "photo": "photos/MKE_WALLACE_TRAYSHAUN_397500.jpg"
   },
   {
    "key": "MKE_JACKSON_DOMINIQUE_401836",
@@ -724,10 +746,10 @@
    "age": "27",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Strangulation and Suffocation",
+   "charge": "1st Deg.Sexual Assault/Great Bodily Harm",
    "more": 1,
    "ts": 1796747251,
-   "photo": null
+   "photo": "photos/MKE_DINUNNO_GIANLUCA_648705.jpg"
   },
   {
    "key": "MKE_MYERS_IRENE_2038207",
@@ -4787,17 +4809,6 @@
    "more": 0,
    "ts": 1796500645,
    "photo": "photos/MKE_KANNEGIESSERETAL_DANIEL_2056781.jpg"
-  },
-  {
-   "key": "MKE_MOSS_ALFONSO_524829",
-   "name": "Alfonso JavonteJacques Moss",
-   "age": "29",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1796497051,
-   "photo": "photos/MKE_MOSS_ALFONSO_524829.jpg"
   },
   {
    "key": "MKE_HARRIS_STEVE_648653",
