@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-08T07:37:11+00:00",
+ "updated": "2026-12-08T08:21:42+00:00",
  "items": [
+  {
+   "key": "RC_REYNOLDS_AVA_120011076966143",
+   "name": "Ava Reynolds",
+   "age": "31",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796717074,
+   "photo": "photos/RC_REYNOLDS_AVA_120011076966143.jpg"
+  },
+  {
+   "key": "LEWIS_DOUGLAS_2026-12-08",
+   "name": "Douglas C Lewis",
+   "age": "28",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Extradition",
+   "more": 2,
+   "ts": 1796717028,
+   "photo": null
+  },
+  {
+   "key": "MKE_HOLMAN_ZACHARY_617396",
+   "name": "Zachary A Holman",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796716644,
+   "photo": null
+  },
   {
    "key": "MAR_NASH_WALTER_2026-12-07_16307902",
    "name": "Walter Lucas Nash",
@@ -10,7 +43,7 @@
    "charge": "Disorderly Conduct",
    "more": 1,
    "ts": 1796714441,
-   "photo": null
+   "photo": "photos/MAR_NASH_WALTER_2026-12-07_16307902.jpg"
   },
   {
    "key": "RC_OAKLEY_JELEESA_120011076964658",
@@ -29,8 +62,8 @@
    "age": "35",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Bail Jumping-felony",
+   "more": 1,
    "ts": 1796713497,
    "photo": "photos/RC_MONETTE_CAMERON_120011076964808.jpg"
   },
@@ -219,28 +252,6 @@
    "charge": "Possess Drug Paraphernalia",
    "more": 1,
    "ts": 1796706230,
-   "photo": null
-  },
-  {
-   "key": "MKE_TURNER_KEELAY_543453",
-   "name": "Keelay Harold Turner",
-   "age": "27",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796705850,
-   "photo": null
-  },
-  {
-   "key": "MKE_LEE_ANTONIO_610650",
-   "name": "Antonio M Lee",
-   "age": "29",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Domestic Abuse Surcharges",
-   "more": 5,
-   "ts": 1796705848,
    "photo": null
   },
   {
@@ -517,20 +528,42 @@
    "more": 0,
    "ts": 1796667392,
    "photo": "photos/FDL_CRAWFORD_TOMMIE_2026-12-07.jpg"
-  },
-  {
-   "key": "BOSWORTH_DANIELLE_2026-12-07",
-   "name": "Danielle A Bosworth",
-   "age": "32",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Retail Theft-Alter Price <=$2,500",
-   "more": 0,
-   "ts": 1796664784,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "RC_REYNOLDS_AVA_120011076966143",
+   "name": "Ava Reynolds",
+   "age": "31",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796717074,
+   "photo": "photos/RC_REYNOLDS_AVA_120011076966143.jpg"
+  },
+  {
+   "key": "LEWIS_DOUGLAS_2026-12-08",
+   "name": "Douglas C Lewis",
+   "age": "28",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Extradition",
+   "more": 2,
+   "ts": 1796717028,
+   "photo": null
+  },
+  {
+   "key": "MKE_HOLMAN_ZACHARY_617396",
+   "name": "Zachary A Holman",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796716644,
+   "photo": null
+  },
   {
    "key": "MAR_NASH_WALTER_2026-12-07_16307902",
    "name": "Walter Lucas Nash",
@@ -540,7 +573,7 @@
    "charge": "Disorderly Conduct",
    "more": 1,
    "ts": 1796714441,
-   "photo": null
+   "photo": "photos/MAR_NASH_WALTER_2026-12-07_16307902.jpg"
   },
   {
    "key": "RC_OAKLEY_JELEESA_120011076964658",
@@ -559,8 +592,8 @@
    "age": "35",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Bail Jumping-felony",
+   "more": 1,
    "ts": 1796713497,
    "photo": "photos/RC_MONETTE_CAMERON_120011076964808.jpg"
   },
@@ -933,7 +966,7 @@
    "age": "45",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Maintain Drug Trafficking Place",
+   "charge": "2nd/Sub. Drug Off.-Class E/F/G/H/I Fel.",
    "more": 7,
    "ts": 1796696877,
    "photo": null
@@ -977,10 +1010,10 @@
    "age": "29",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "charge": "1st-Degree Intentional Homicide",
    "more": 1,
    "ts": 1796695077,
-   "photo": null
+   "photo": "photos/MKE_WHEELER_KIMBLE_420809.jpg"
   },
   {
    "key": "MURRAY_MATTHEW_2026-12-07",
@@ -4666,17 +4699,6 @@
    "more": 1,
    "ts": 1796457929,
    "photo": "photos/RC_BRIWICK_GORDON_120011076885213.jpg"
-  },
-  {
-   "key": "MKE_ROBERSON_LATOSHA_535774",
-   "name": "Latosha Shimeka Roberson",
-   "age": "47",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796457444,
-   "photo": "photos/MKE_ROBERSON_LATOSHA_535774.jpg"
   },
   {
    "key": "RC_MACEMON_ISAIAH_120011076883329",
