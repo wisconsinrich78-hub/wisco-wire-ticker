@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-08T03:09:51+00:00",
+ "updated": "2026-12-08T03:38:45+00:00",
  "items": [
+  {
+   "key": "MKE_MCLEAN_TERRY_252124",
+   "name": "Terry Patrick McLean",
+   "age": "50",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796700478,
+   "photo": null
+  },
+  {
+   "key": "MKE_POSTON_XAVIER_417366",
+   "name": "Xavier Greg Poston",
+   "age": "31",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Material Witness (Prisoner)",
+   "more": 0,
+   "ts": 1796700472,
+   "photo": null
+  },
+  {
+   "key": "MKE_BOLDEN_KENDRON_618914",
+   "name": "Kendron Romal Bolden",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Habitual Criminality",
+   "more": 6,
+   "ts": 1796700470,
+   "photo": null
+  },
+  {
+   "key": "FDL_BUREK_GEORGE_2026-12-07",
+   "name": "George R Burek",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Writ",
+   "more": 0,
+   "ts": 1796699766,
+   "photo": "photos/FDL_BUREK_GEORGE_2026-12-07.jpg"
+  },
+  {
+   "key": "KEN_PEREZESQUIVEL_ALYSSA_2026-00006711",
+   "name": "Alyssa Iris Perez-Esquivel",
+   "age": "28",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796699490,
+   "photo": "photos/KEN_PEREZESQUIVEL_ALYSSA_2026-00006711.jpg"
+  },
+  {
+   "key": "KEN_COOPER_ANTONIO_2026-00006710",
+   "name": "Antonio Cooper",
+   "age": "53",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796699419,
+   "photo": "photos/KEN_COOPER_ANTONIO_2026-00006710.jpg"
+  },
   {
    "key": "RC_CASTILLO_ERNESTO_120011076959539",
    "name": "Ernesto Castillo",
@@ -139,8 +205,8 @@
    "age": "23",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Operating While Revoked (Due to Alc/Cont Subst/Refusal)",
+   "more": 1,
    "ts": 1796692213,
    "photo": null
   },
@@ -178,50 +244,6 @@
    "photo": "photos/MKE_OKOKHERE_OSEMUDIAMEN_642097.jpg"
   },
   {
-   "key": "MKE_REEL_DAVID_648696",
-   "name": "David F Reel",
-   "age": "47",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 5,
-   "ts": 1796691467,
-   "photo": null
-  },
-  {
-   "key": "MKE_BANKS_LEON_286483",
-   "name": "Leon Jovani Banks",
-   "age": "46",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "1st-Degree Recklessly Endangering Safety",
-   "more": 2,
-   "ts": 1796689676,
-   "photo": null
-  },
-  {
-   "key": "MKE_ROSAJIMENEZ_JOSEPH_643218",
-   "name": "Joseph E Rosa Jimenez",
-   "age": "21",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Resisting or Obstructing an Officer",
-   "more": 0,
-   "ts": 1796689672,
-   "photo": "photos/MKE_ROSAJIMENEZ_JOSEPH_643218.jpg"
-  },
-  {
-   "key": "MKE_GONZALEZVALADEZ_ALONZO_644565",
-   "name": "Alonzo D Gonzalez-Valadez",
-   "age": "18",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Reckless Driving-Cause Bodily Harm",
-   "more": 1,
-   "ts": 1796689667,
-   "photo": "photos/MKE_GONZALEZVALADEZ_ALONZO_644565.jpg"
-  },
-  {
    "key": "MAR_VANG_MICHAEL_2026-12-01",
    "name": "Michael Vang",
    "age": "32",
@@ -231,17 +253,6 @@
    "more": 6,
    "ts": 1796689166,
    "photo": "photos/MAR_VANG_MICHAEL_2026-12-01.jpg"
-  },
-  {
-   "key": "KEN_CAMPBELL_JERMHAL_2026-00006707",
-   "name": "Jermhal Jermaine Campbell",
-   "age": "52",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796688737,
-   "photo": "photos/KEN_CAMPBELL_JERMHAL_2026-00006707.jpg"
   },
   {
    "key": "FDL_HOERTH_JENNIFER_2026-12-07",
@@ -517,20 +528,75 @@
    "more": 3,
    "ts": 1796630786,
    "photo": "photos/SWEENEY_ERIC_2026-12-07.jpg"
-  },
-  {
-   "key": "MAR_WITHERS_ZACHARY_2026-12-06_2845816",
-   "name": "Zachary Bruce Withers",
-   "age": "31",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Failure to Appear - Ncic Misdemeanor",
-   "more": 0,
-   "ts": 1796628141,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_MCLEAN_TERRY_252124",
+   "name": "Terry Patrick McLean",
+   "age": "50",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796700478,
+   "photo": null
+  },
+  {
+   "key": "MKE_POSTON_XAVIER_417366",
+   "name": "Xavier Greg Poston",
+   "age": "31",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Material Witness (Prisoner)",
+   "more": 0,
+   "ts": 1796700472,
+   "photo": null
+  },
+  {
+   "key": "MKE_BOLDEN_KENDRON_618914",
+   "name": "Kendron Romal Bolden",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Habitual Criminality",
+   "more": 6,
+   "ts": 1796700470,
+   "photo": null
+  },
+  {
+   "key": "FDL_BUREK_GEORGE_2026-12-07",
+   "name": "George R Burek",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Writ",
+   "more": 0,
+   "ts": 1796699766,
+   "photo": "photos/FDL_BUREK_GEORGE_2026-12-07.jpg"
+  },
+  {
+   "key": "KEN_PEREZESQUIVEL_ALYSSA_2026-00006711",
+   "name": "Alyssa Iris Perez-Esquivel",
+   "age": "28",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796699490,
+   "photo": "photos/KEN_PEREZESQUIVEL_ALYSSA_2026-00006711.jpg"
+  },
+  {
+   "key": "KEN_COOPER_ANTONIO_2026-00006710",
+   "name": "Antonio Cooper",
+   "age": "53",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796699419,
+   "photo": "photos/KEN_COOPER_ANTONIO_2026-00006710.jpg"
+  },
   {
    "key": "RC_CASTILLO_ERNESTO_120011076959539",
    "name": "Ernesto Castillo",
@@ -669,8 +735,8 @@
    "age": "23",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Operating While Revoked (Due to Alc/Cont Subst/Refusal)",
+   "more": 1,
    "ts": 1796692213,
    "photo": null
   },
@@ -768,7 +834,7 @@
    "age": "52",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Violation of Harrassment Injunction or Order",
    "more": 0,
    "ts": 1796688737,
    "photo": "photos/KEN_CAMPBELL_JERMHAL_2026-00006707.jpg"
