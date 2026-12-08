@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-08T01:12:12+00:00",
+ "updated": "2026-12-08T01:38:45+00:00",
  "items": [
+  {
+   "key": "MURRAY_MATTHEW_2026-12-07",
+   "name": "Matthew T Murray",
+   "age": "57",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Out of County Warrant",
+   "more": 0,
+   "ts": 1796693002,
+   "photo": null
+  },
+  {
+   "key": "FDL_MONCADAVASQUEZ_OSNEYDER_2026-12-07",
+   "name": "Osneyder J Moncada Vasquez",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "OWI - 2nd Offense",
+   "more": 1,
+   "ts": 1796692613,
+   "photo": "photos/FDL_MONCADAVASQUEZ_OSNEYDER_2026-12-07.jpg"
+  },
+  {
+   "key": "FDL_BROEDERS_JAMES_2026-12-07",
+   "name": "James Joseph Broeders",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796692568,
+   "photo": "photos/FDL_BROEDERS_JAMES_2026-12-07.jpg"
+  },
   {
    "key": "KEN_PEREZ_ALYSSA_2026-00006708",
    "name": "Alyssa Perez",
@@ -51,10 +84,10 @@
    "age": "23",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 2,
    "ts": 1796691468,
-   "photo": null
+   "photo": "photos/MKE_OKOKHERE_OSEMUDIAMEN_642097.jpg"
   },
   {
    "key": "MKE_REEL_DAVID_648696",
@@ -62,8 +95,8 @@
    "age": "47",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 5,
    "ts": 1796691467,
    "photo": null
   },
@@ -73,7 +106,7 @@
    "age": "46",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "1st-Degree Recklessly Endangering Safety",
+   "charge": "1st-Degree Reckless Homicide",
    "more": 2,
    "ts": 1796689676,
    "photo": null
@@ -495,42 +528,42 @@
    "more": 0,
    "ts": 1796627633,
    "photo": "photos/MAR_WITHERS_ZACHARY_2026-12-06.jpg"
-  },
-  {
-   "key": "DAVIDS_KELLY_2026-12-07",
-   "name": "Kelly M Davids",
-   "age": "40",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Exp: OWI (1st W/Pass < 16 Yrs Old)",
-   "more": 0,
-   "ts": 1796627366,
-   "photo": null
-  },
-  {
-   "key": "FDL_MILLER_MATTHEW_2026-12-06",
-   "name": "Matthew H Miller",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Battery",
-   "more": 2,
-   "ts": 1796624241,
-   "photo": "photos/FDL_MILLER_MATTHEW_2026-12-06.jpg"
-  },
-  {
-   "key": "DOU_HOULE_DENNIS_2026-12-06",
-   "name": "Dennis J Houle",
-   "age": "43",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Threats/Harrassment",
-   "more": 5,
-   "ts": 1796613563,
-   "photo": "photos/DOU_HOULE_DENNIS_2026-12-06.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MURRAY_MATTHEW_2026-12-07",
+   "name": "Matthew T Murray",
+   "age": "57",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Out of County Warrant",
+   "more": 0,
+   "ts": 1796693002,
+   "photo": null
+  },
+  {
+   "key": "FDL_MONCADAVASQUEZ_OSNEYDER_2026-12-07",
+   "name": "Osneyder J Moncada Vasquez",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "OWI - 2nd Offense",
+   "more": 1,
+   "ts": 1796692613,
+   "photo": "photos/FDL_MONCADAVASQUEZ_OSNEYDER_2026-12-07.jpg"
+  },
+  {
+   "key": "FDL_BROEDERS_JAMES_2026-12-07",
+   "name": "James Joseph Broeders",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796692568,
+   "photo": "photos/FDL_BROEDERS_JAMES_2026-12-07.jpg"
+  },
   {
    "key": "KEN_PEREZ_ALYSSA_2026-00006708",
    "name": "Alyssa Perez",
@@ -581,10 +614,10 @@
    "age": "23",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 2,
    "ts": 1796691468,
-   "photo": null
+   "photo": "photos/MKE_OKOKHERE_OSEMUDIAMEN_642097.jpg"
   },
   {
    "key": "MKE_REEL_DAVID_648696",
@@ -592,8 +625,8 @@
    "age": "47",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 5,
    "ts": 1796691467,
    "photo": null
   },
@@ -603,7 +636,7 @@
    "age": "46",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "1st-Degree Recklessly Endangering Safety",
+   "charge": "1st-Degree Reckless Homicide",
    "more": 2,
    "ts": 1796689676,
    "photo": null
@@ -823,7 +856,7 @@
    "age": "32",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Armed Robbery",
+   "charge": "Habitual Criminality",
    "more": 8,
    "ts": 1796680704,
    "photo": null
@@ -834,7 +867,7 @@
    "age": "31",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Stalking",
+   "charge": "Increased Penalty - Elder Person Victim (1-10 Year (s) Imprisonment)",
    "more": 3,
    "ts": 1796680699,
    "photo": null
@@ -859,7 +892,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1796678884,
-   "photo": null
+   "photo": "photos/MKE_WILLIAMS_KEIRON_371553.jpg"
   },
   {
    "key": "MKE_HULL_PHILLIP_372594",
