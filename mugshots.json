@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-08T06:32:07+00:00",
+ "updated": "2026-12-08T07:07:41+00:00",
  "items": [
+  {
+   "key": "RC_OAKLEY_JELEESA_120011076964658",
+   "name": "Jeleesa D Oakley",
+   "age": "37",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796713499,
+   "photo": null
+  },
+  {
+   "key": "RC_MONETTE_CAMERON_120011076964808",
+   "name": "Cameron Monette",
+   "age": "35",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796713497,
+   "photo": "photos/RC_MONETTE_CAMERON_120011076964808.jpg"
+  },
+  {
+   "key": "RC_THORTON_DEMARI_120011076964880",
+   "name": "Demari Thorton",
+   "age": "19",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Carrying a Concealed Weapon-Aggravated Unlawful Use",
+   "more": 1,
+   "ts": 1796713494,
+   "photo": null
+  },
+  {
+   "key": "MKE_AUSTIN_JOSEPH_290285",
+   "name": "Joseph Austin",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operate w/o Valid License (2nd w/in 3 Yrs)",
+   "more": 7,
+   "ts": 1796713047,
+   "photo": null
+  },
+  {
+   "key": "MKE_JOHNSON_KENNETH_2065563",
+   "name": "Kenneth R Johnson",
+   "age": "31",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796713045,
+   "photo": null
+  },
   {
    "key": "MKE_COTTON_JAMEKIA_619309",
    "name": "Jamekia Doretha Cotton",
@@ -187,61 +242,6 @@
    "more": 3,
    "ts": 1796703561,
    "photo": "photos/MAR_WOLLER_JACOB_2026-12-07_23503.jpg"
-  },
-  {
-   "key": "KEN_ROMAN_CARLOS_2026-00006712",
-   "name": "Carlos Juan Roman",
-   "age": "41",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "No Tail Lamp/Defective Tail Lamp-Night",
-   "more": 8,
-   "ts": 1796703005,
-   "photo": null
-  },
-  {
-   "key": "RC_DEJESUS_JOVANNY_120011076960951",
-   "name": "Jovanny Dejesus",
-   "age": "39",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796702699,
-   "photo": "photos/RC_DEJESUS_JOVANNY_120011076960951.jpg"
-  },
-  {
-   "key": "MKE_SMITH_RAYMOND_407185",
-   "name": "Raymond Travis Smith",
-   "age": "34",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796702264,
-   "photo": null
-  },
-  {
-   "key": "MKE_TATE_JOHN_648697",
-   "name": "John Willie Tate",
-   "age": "54",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796702260,
-   "photo": null
-  },
-  {
-   "key": "MKE_MCLEAN_TERRY_252124",
-   "name": "Terry Patrick McLean",
-   "age": "50",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1796700478,
-   "photo": null
   },
   {
    "key": "FDL_BUREK_GEORGE_2026-12-07",
@@ -531,6 +531,61 @@
   }
  ],
  "all_items": [
+  {
+   "key": "RC_OAKLEY_JELEESA_120011076964658",
+   "name": "Jeleesa D Oakley",
+   "age": "37",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796713499,
+   "photo": null
+  },
+  {
+   "key": "RC_MONETTE_CAMERON_120011076964808",
+   "name": "Cameron Monette",
+   "age": "35",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796713497,
+   "photo": "photos/RC_MONETTE_CAMERON_120011076964808.jpg"
+  },
+  {
+   "key": "RC_THORTON_DEMARI_120011076964880",
+   "name": "Demari Thorton",
+   "age": "19",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Carrying a Concealed Weapon-Aggravated Unlawful Use",
+   "more": 1,
+   "ts": 1796713494,
+   "photo": null
+  },
+  {
+   "key": "MKE_AUSTIN_JOSEPH_290285",
+   "name": "Joseph Austin",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operate w/o Valid License (2nd w/in 3 Yrs)",
+   "more": 7,
+   "ts": 1796713047,
+   "photo": null
+  },
+  {
+   "key": "MKE_JOHNSON_KENNETH_2065563",
+   "name": "Kenneth R Johnson",
+   "age": "31",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796713045,
+   "photo": null
+  },
   {
    "key": "MKE_COTTON_JAMEKIA_619309",
    "name": "Jamekia Doretha Cotton",
@@ -980,7 +1035,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796691474,
-   "photo": null
+   "photo": "photos/MKE_MORGAN_MICHAEL_420850.jpg"
   },
   {
    "key": "MKE_KNOX_NIKAVIOUS_639842",
