@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-08T00:18:08+00:00",
+ "updated": "2026-12-08T00:38:46+00:00",
  "items": [
+  {
+   "key": "MKE_BANKS_LEON_286483",
+   "name": "Leon Jovani Banks",
+   "age": "46",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "1st-Degree Reckless Homicide",
+   "more": 2,
+   "ts": 1796689676,
+   "photo": null
+  },
+  {
+   "key": "MKE_ROSAJIMENEZ_JOSEPH_643218",
+   "name": "Joseph E Rosa Jimenez",
+   "age": "21",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Resisting or Obstructing an Officer",
+   "more": 0,
+   "ts": 1796689672,
+   "photo": "photos/MKE_ROSAJIMENEZ_JOSEPH_643218.jpg"
+  },
+  {
+   "key": "MKE_GONZALEZVALADEZ_ALONZO_644565",
+   "name": "Alonzo D Gonzalez-Valadez",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Reckless Driving-Cause Bodily Harm",
+   "more": 1,
+   "ts": 1796689667,
+   "photo": "photos/MKE_GONZALEZVALADEZ_ALONZO_644565.jpg"
+  },
+  {
+   "key": "MAR_VANG_MICHAEL_2026-12-01",
+   "name": "Michael Vang",
+   "age": "32",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Battery by Prisoners",
+   "more": 6,
+   "ts": 1796689166,
+   "photo": "photos/MAR_VANG_MICHAEL_2026-12-01.jpg"
+  },
   {
    "key": "KEN_CAMPBELL_JERMHAL_2026-00006707",
    "name": "Jermhal Jermaine Campbell",
@@ -233,28 +277,6 @@
    "photo": null
   },
   {
-   "key": "MKE_THOMAS_GARY_640803",
-   "name": "Gary J Thomas",
-   "age": "47",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "OWI (2nd)",
-   "more": 0,
-   "ts": 1796678874,
-   "photo": "photos/MKE_THOMAS_GARY_640803.jpg"
-  },
-  {
-   "key": "MKE_TREVINO_JALISSA_642220",
-   "name": "Jalissa A Trevino",
-   "age": "22",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796678871,
-   "photo": "photos/MKE_TREVINO_JALISSA_642220.jpg"
-  },
-  {
    "key": "MAR_JOHNSON_BENJAMIN_2026-12-04_300239",
    "name": "Benjamin Boyd Johnson",
    "age": "52",
@@ -286,17 +308,6 @@
    "more": 0,
    "ts": 1796678225,
    "photo": "photos/FDL_POPE_ASHLEY_2026-12-07.jpg"
-  },
-  {
-   "key": "KEN_LONGSTREET_DARELL_2026-00006705",
-   "name": "Darell Lavonton Longstreet",
-   "age": "34",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Fail/Display Vehicle License Plates",
-   "more": 5,
-   "ts": 1796677848,
-   "photo": "photos/KEN_LONGSTREET_DARELL_2026-00006705.jpg"
   },
   {
    "key": "GLONINGER_PHILIP_2026-12-05",
@@ -517,20 +528,53 @@
    "more": 5,
    "ts": 1796613563,
    "photo": "photos/DOU_HOULE_DENNIS_2026-12-06.jpg"
-  },
-  {
-   "key": "FDL_ORELLANAAGUILERA_SHANTY_2026-12-06",
-   "name": "Shanty Joshua Orellana Aguilera",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Misdemeanor Bail Jumping",
-   "more": 0,
-   "ts": 1796613395,
-   "photo": "photos/FDL_ORELLANAAGUILERA_SHANTY_2026-12-06.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_BANKS_LEON_286483",
+   "name": "Leon Jovani Banks",
+   "age": "46",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "1st-Degree Reckless Homicide",
+   "more": 2,
+   "ts": 1796689676,
+   "photo": null
+  },
+  {
+   "key": "MKE_ROSAJIMENEZ_JOSEPH_643218",
+   "name": "Joseph E Rosa Jimenez",
+   "age": "21",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Resisting or Obstructing an Officer",
+   "more": 0,
+   "ts": 1796689672,
+   "photo": "photos/MKE_ROSAJIMENEZ_JOSEPH_643218.jpg"
+  },
+  {
+   "key": "MKE_GONZALEZVALADEZ_ALONZO_644565",
+   "name": "Alonzo D Gonzalez-Valadez",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Reckless Driving-Cause Bodily Harm",
+   "more": 1,
+   "ts": 1796689667,
+   "photo": "photos/MKE_GONZALEZVALADEZ_ALONZO_644565.jpg"
+  },
+  {
+   "key": "MAR_VANG_MICHAEL_2026-12-01",
+   "name": "Michael Vang",
+   "age": "32",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Battery by Prisoners",
+   "more": 6,
+   "ts": 1796689166,
+   "photo": "photos/MAR_VANG_MICHAEL_2026-12-01.jpg"
+  },
   {
    "key": "KEN_CAMPBELL_JERMHAL_2026-00006707",
    "name": "Jermhal Jermaine Campbell",
