@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-07T23:38:46+00:00",
+ "updated": "2026-12-08T00:18:08+00:00",
  "items": [
+  {
+   "key": "KEN_CAMPBELL_JERMHAL_2026-00006707",
+   "name": "Jermhal Jermaine Campbell",
+   "age": "52",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796688737,
+   "photo": "photos/KEN_CAMPBELL_JERMHAL_2026-00006707.jpg"
+  },
+  {
+   "key": "RC_MCMILLIONOBRIEN_LIAM_120011076955002",
+   "name": "Liam Patrick Mcmillion O'brien",
+   "age": "21",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796688310,
+   "photo": null
+  },
+  {
+   "key": "RC_WILLIAMS_JUQUAN_120011076956278",
+   "name": "Juquan Raphael Williams",
+   "age": "31",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796688307,
+   "photo": "photos/RC_WILLIAMS_JUQUAN_120011076956278.jpg"
+  },
   {
    "key": "MKE_WILLIAMS_TWANYAE_519843",
    "name": "Twanyae J Williams",
@@ -150,8 +183,8 @@
    "age": "32",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Habitual Criminality",
-   "more": 7,
+   "charge": "Armed Robbery",
+   "more": 8,
    "ts": 1796680704,
    "photo": null
   },
@@ -161,7 +194,7 @@
    "age": "31",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Increased Penalty - Elder Person Victim (1-10 Year (s) Imprisonment)",
+   "charge": "Stalking",
    "more": 3,
    "ts": 1796680699,
    "photo": null
@@ -266,39 +299,6 @@
    "photo": "photos/KEN_LONGSTREET_DARELL_2026-00006705.jpg"
   },
   {
-   "key": "RC_MUSCHLEWSKI_FIONA_120011076945794",
-   "name": "Fiona Snow Muschlewski",
-   "age": "23",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Resisting or Obstructing an Officer",
-   "more": 1,
-   "ts": 1796677550,
-   "photo": "photos/RC_MUSCHLEWSKI_FIONA_120011076945794.jpg"
-  },
-  {
-   "key": "RC_PEREZ_JORGE_120011076946098",
-   "name": "Jorge Antonio Perez",
-   "age": "41",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Operating Commercial Motor Vehicle without a License - WI Resident",
-   "more": 0,
-   "ts": 1796677545,
-   "photo": "photos/RC_PEREZ_JORGE_120011076946098.jpg"
-  },
-  {
-   "key": "RC_HARPER_JOSHUA_120011076946175",
-   "name": "Joshua Branden Harper",
-   "age": "35",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Operating while Intoxicated - 4th Offense, with a Minor Child in the\u2026",
-   "more": 0,
-   "ts": 1796677540,
-   "photo": "photos/RC_HARPER_JOSHUA_120011076946175.jpg"
-  },
-  {
    "key": "GLONINGER_PHILIP_2026-12-05",
    "name": "Philip Gloninger",
    "age": "25",
@@ -343,83 +343,6 @@
    "photo": "photos/HAMMERSMITH_EMILY_2026-12-05.jpg"
   },
   {
-   "key": "TAYLOR_ANTWAN_2026-12-04",
-   "name": "Antwan S Taylor",
-   "age": "33",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Felony",
-   "more": 0,
-   "ts": 1796668884,
-   "photo": "photos/TAYLOR_ANTWAN_2026-12-04.jpg"
-  },
-  {
-   "key": "MARTINEZ_CHRISTOPHER_2026-12-04",
-   "name": "Christopher M Martinez",
-   "age": "46",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Hold on Revocation Order or Warrant",
-   "more": 0,
-   "ts": 1796668875,
-   "photo": "photos/MARTINEZ_CHRISTOPHER_2026-12-04.jpg"
-  },
-  {
-   "key": "CODY_KENNEDY_2026-12-04",
-   "name": "Kennedy V Cody",
-   "age": "31",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796668836,
-   "photo": "photos/CODY_KENNEDY_2026-12-04.jpg"
-  },
-  {
-   "key": "MILLER_PHILLIP_2026-12-04",
-   "name": "Phillip L Miller",
-   "age": "29",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Out of County Warrant",
-   "more": 0,
-   "ts": 1796668828,
-   "photo": "photos/MILLER_PHILLIP_2026-12-04.jpg"
-  },
-  {
-   "key": "MALLETTE_CHRISTOPHER_2026-12-04",
-   "name": "Christopher A Mallette",
-   "age": "60",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796668819,
-   "photo": "photos/MALLETTE_CHRISTOPHER_2026-12-04.jpg"
-  },
-  {
-   "key": "AURS_KEVIN_2026-12-04",
-   "name": "Kevin C Aurs",
-   "age": "30",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 0,
-   "ts": 1796668808,
-   "photo": "photos/AURS_KEVIN_2026-12-04.jpg"
-  },
-  {
-   "key": "MOUA_NANCY_2026-12-03",
-   "name": "Nancy L Moua",
-   "age": "36",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Lacrosse County Arrest/Bench Warrant",
-   "more": 0,
-   "ts": 1796668796,
-   "photo": "photos/MOUA_NANCY_2026-12-03.jpg"
-  },
-  {
    "key": "FDL_LOPEZCANTU_JUAN_2026-12-07",
    "name": "Juan Jose Lopez Cantu",
    "age": "",
@@ -461,6 +384,17 @@
    "charge": "Probation Violation",
    "more": 0,
    "ts": 1796664702,
+   "photo": null
+  },
+  {
+   "key": "MAHNKE_DARRIN_2026-12-07",
+   "name": "Darrin Kenneth Mahnke",
+   "age": "60",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 0,
+   "ts": 1796664485,
    "photo": null
   },
   {
@@ -508,6 +442,17 @@
    "photo": null
   },
   {
+   "key": "SWEENEY_ERIC_2026-12-07",
+   "name": "Eric J Sweeney",
+   "age": "52",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "La Crosse County Child Support W/C",
+   "more": 3,
+   "ts": 1796630786,
+   "photo": "photos/SWEENEY_ERIC_2026-12-07.jpg"
+  },
+  {
    "key": "MAR_WITHERS_ZACHARY_2026-12-06_2845816",
    "name": "Zachary Bruce Withers",
    "age": "31",
@@ -516,6 +461,17 @@
    "charge": "Failure to Appear - Ncic Misdemeanor",
    "more": 0,
    "ts": 1796628141,
+   "photo": null
+  },
+  {
+   "key": "JONES_MELVIN_2026-12-07",
+   "name": "Melvin J Jones",
+   "age": "28",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Veh. Operator Flee/Elude Officer",
+   "more": 1,
+   "ts": 1796627854,
    "photo": null
   },
   {
@@ -528,9 +484,86 @@
    "more": 0,
    "ts": 1796627633,
    "photo": "photos/MAR_WITHERS_ZACHARY_2026-12-06.jpg"
+  },
+  {
+   "key": "DAVIDS_KELLY_2026-12-07",
+   "name": "Kelly M Davids",
+   "age": "40",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Exp: OWI (1st W/Pass < 16 Yrs Old)",
+   "more": 0,
+   "ts": 1796627366,
+   "photo": null
+  },
+  {
+   "key": "FDL_MILLER_MATTHEW_2026-12-06",
+   "name": "Matthew H Miller",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Battery",
+   "more": 2,
+   "ts": 1796624241,
+   "photo": "photos/FDL_MILLER_MATTHEW_2026-12-06.jpg"
+  },
+  {
+   "key": "DOU_HOULE_DENNIS_2026-12-06",
+   "name": "Dennis J Houle",
+   "age": "43",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Threats/Harrassment",
+   "more": 5,
+   "ts": 1796613563,
+   "photo": "photos/DOU_HOULE_DENNIS_2026-12-06.jpg"
+  },
+  {
+   "key": "FDL_ORELLANAAGUILERA_SHANTY_2026-12-06",
+   "name": "Shanty Joshua Orellana Aguilera",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Misdemeanor Bail Jumping",
+   "more": 0,
+   "ts": 1796613395,
+   "photo": "photos/FDL_ORELLANAAGUILERA_SHANTY_2026-12-06.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "KEN_CAMPBELL_JERMHAL_2026-00006707",
+   "name": "Jermhal Jermaine Campbell",
+   "age": "52",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796688737,
+   "photo": "photos/KEN_CAMPBELL_JERMHAL_2026-00006707.jpg"
+  },
+  {
+   "key": "RC_MCMILLIONOBRIEN_LIAM_120011076955002",
+   "name": "Liam Patrick Mcmillion O'brien",
+   "age": "21",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796688310,
+   "photo": null
+  },
+  {
+   "key": "RC_WILLIAMS_JUQUAN_120011076956278",
+   "name": "Juquan Raphael Williams",
+   "age": "31",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796688307,
+   "photo": "photos/RC_WILLIAMS_JUQUAN_120011076956278.jpg"
+  },
   {
    "key": "MKE_WILLIAMS_TWANYAE_519843",
    "name": "Twanyae J Williams",
@@ -680,8 +713,8 @@
    "age": "32",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Habitual Criminality",
-   "more": 7,
+   "charge": "Armed Robbery",
+   "more": 8,
    "ts": 1796680704,
    "photo": null
   },
@@ -691,7 +724,7 @@
    "age": "31",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Increased Penalty - Elder Person Victim (1-10 Year (s) Imprisonment)",
+   "charge": "Stalking",
    "more": 3,
    "ts": 1796680699,
    "photo": null
@@ -837,7 +870,7 @@
    "charge": "OWI (2nd)",
    "more": 1,
    "ts": 1796675286,
-   "photo": null
+   "photo": "photos/MKE_LICHTY_ALYSSA_648693.jpg"
   },
   {
    "key": "KEN_WILLIAMS_JAMES_2026-00006703",
@@ -870,7 +903,7 @@
    "charge": "Possession of Firearm - Convicted Felon in this State",
    "more": 2,
    "ts": 1796674132,
-   "photo": null
+   "photo": "photos/MKE_RHODES_OLU_386312.jpg"
   },
   {
    "key": "MKE_DAVIS_JADEAN_639186",
@@ -892,7 +925,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1796674122,
-   "photo": null
+   "photo": "photos/MKE_HUBBERT_NATALIA_646729.jpg"
   },
   {
    "key": "GLONINGER_PHILIP_2026-12-05",
@@ -936,7 +969,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796669915,
-   "photo": null
+   "photo": "photos/MKE_JACKSON_RANDELL_510742.jpg"
   },
   {
    "key": "MKE_SANCHEZPEROZO_ENDER_648692",
@@ -947,7 +980,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796669911,
-   "photo": null
+   "photo": "photos/MKE_SANCHEZPEROZO_ENDER_648692.jpg"
   },
   {
    "key": "WINN_MELISSA_2026-12-05",
@@ -970,83 +1003,6 @@
    "more": 0,
    "ts": 1796668908,
    "photo": "photos/HAMMERSMITH_EMILY_2026-12-05.jpg"
-  },
-  {
-   "key": "TAYLOR_ANTWAN_2026-12-04",
-   "name": "Antwan S Taylor",
-   "age": "33",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Felony",
-   "more": 0,
-   "ts": 1796668884,
-   "photo": "photos/TAYLOR_ANTWAN_2026-12-04.jpg"
-  },
-  {
-   "key": "MARTINEZ_CHRISTOPHER_2026-12-04",
-   "name": "Christopher M Martinez",
-   "age": "46",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Hold on Revocation Order or Warrant",
-   "more": 0,
-   "ts": 1796668875,
-   "photo": "photos/MARTINEZ_CHRISTOPHER_2026-12-04.jpg"
-  },
-  {
-   "key": "CODY_KENNEDY_2026-12-04",
-   "name": "Kennedy V Cody",
-   "age": "31",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796668836,
-   "photo": "photos/CODY_KENNEDY_2026-12-04.jpg"
-  },
-  {
-   "key": "MILLER_PHILLIP_2026-12-04",
-   "name": "Phillip L Miller",
-   "age": "29",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Out of County Warrant",
-   "more": 0,
-   "ts": 1796668828,
-   "photo": "photos/MILLER_PHILLIP_2026-12-04.jpg"
-  },
-  {
-   "key": "MALLETTE_CHRISTOPHER_2026-12-04",
-   "name": "Christopher A Mallette",
-   "age": "60",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796668819,
-   "photo": "photos/MALLETTE_CHRISTOPHER_2026-12-04.jpg"
-  },
-  {
-   "key": "AURS_KEVIN_2026-12-04",
-   "name": "Kevin C Aurs",
-   "age": "30",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 0,
-   "ts": 1796668808,
-   "photo": "photos/AURS_KEVIN_2026-12-04.jpg"
-  },
-  {
-   "key": "MOUA_NANCY_2026-12-03",
-   "name": "Nancy L Moua",
-   "age": "36",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Lacrosse County Arrest/Bench Warrant",
-   "more": 0,
-   "ts": 1796668796,
-   "photo": "photos/MOUA_NANCY_2026-12-03.jpg"
   },
   {
    "key": "FEYEN_ADAM_2026-11-30",
@@ -4151,28 +4107,6 @@
    "photo": "photos/RC_MACEMON_ISAIAH_120011076883329.jpg"
   },
   {
-   "key": "MKE_OLIVE_ERICK_296308",
-   "name": "Erick Darnell Olive",
-   "age": "44",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796448463,
-   "photo": "photos/MKE_OLIVE_ERICK_296308.jpg"
-  },
-  {
-   "key": "MKE_VIVERETTE_TERRI_648647",
-   "name": "Terri A.L. Viverette",
-   "age": "29",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796448461,
-   "photo": "photos/MKE_VIVERETTE_TERRI_648647.jpg"
-  },
-  {
    "key": "RC_ESPINOZA_FIDEL_120011076882322",
    "name": "Fidel Espinoza",
    "age": "48",
@@ -4195,94 +4129,6 @@
    "photo": null
   },
   {
-   "key": "MKE_FULTZ_JAMES_611859",
-   "name": "JaMes Marshell Fultz",
-   "age": "31",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Retail Theft - Intentionally Take (<=$500)",
-   "more": 7,
-   "ts": 1796446652,
-   "photo": "photos/MKE_FULTZ_JAMES_611859.jpg"
-  },
-  {
-   "key": "FDL_GALINDOBARTOLO_ANTONIA_2026-12-04",
-   "name": "Antonia Galindo Bartolo",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Felony Bail Jumping",
-   "more": 1,
-   "ts": 1796444169,
-   "photo": "photos/FDL_GALINDOBARTOLO_ANTONIA_2026-12-04.jpg"
-  },
-  {
-   "key": "MKE_FORD_ANDREA_296353",
-   "name": "Andrea Alisha Ford",
-   "age": "40",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796443057,
-   "photo": "photos/MKE_FORD_ANDREA_296353.jpg"
-  },
-  {
-   "key": "MKE_WHITE_KEVIN_328938",
-   "name": "Kevin Derell White",
-   "age": "46",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Failure to Support",
-   "more": 3,
-   "ts": 1796443054,
-   "photo": "photos/MKE_WHITE_KEVIN_328938.jpg"
-  },
-  {
-   "key": "MKE_KUPKA_JERMY_646695",
-   "name": "Jermy M Kupka",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796443052,
-   "photo": "photos/MKE_KUPKA_JERMY_646695.jpg"
-  },
-  {
-   "key": "MKE_SCHULTZ_JEREMY_1071",
-   "name": "Jeremy T Schultz",
-   "age": "52",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796441255,
-   "photo": "photos/MKE_SCHULTZ_JEREMY_1071.jpg"
-  },
-  {
-   "key": "MKE_BUTTS_DEON_332923",
-   "name": "Deon Lemone Butts",
-   "age": "45",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1796437647,
-   "photo": "photos/MKE_BUTTS_DEON_332923.jpg"
-  },
-  {
-   "key": "FDL_DOMMISSE_CARRESSA_2026-12-04",
-   "name": "Carressa Rose Dommisse",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1796436967,
-   "photo": "photos/FDL_DOMMISSE_CARRESSA_2026-12-04.jpg"
-  },
-  {
    "key": "HOU_KOUNTKOFSKY_BRANDON_6349",
    "name": "Brandon Kountkofsky",
    "age": "41",
@@ -4303,17 +4149,6 @@
    "more": 4,
    "ts": 1796435851,
    "photo": "photos/MKE_CLAYTON_FLOYD_293618.jpg"
-  },
-  {
-   "key": "MKE_THAMS_CHRISTOPHER_643012",
-   "name": "Christopher C Thams",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Strangulation and Suffocation",
-   "more": 59,
-   "ts": 1796435849,
-   "photo": "photos/MKE_THAMS_CHRISTOPHER_643012.jpg"
   },
   {
    "key": "RC_WILLIAMS_SCOTT_120011076878785",
@@ -4347,72 +4182,6 @@
    "more": 1,
    "ts": 1796432770,
    "photo": "photos/JOHNSON_BRANDON_2026-12-04_PHOTO_UPDATE.jpg"
-  },
-  {
-   "key": "MKE_LEWIS_JUNE_311395",
-   "name": "June Paul Lewis",
-   "age": "63",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796432257,
-   "photo": "photos/MKE_LEWIS_JUNE_311395.jpg"
-  },
-  {
-   "key": "MKE_AZIDARAHMAN_MOHAMAD_646586",
-   "name": "Mohamad SalimBin Azida-Rahman",
-   "age": "44",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796432255,
-   "photo": "photos/MKE_AZIDARAHMAN_MOHAMAD_646586.jpg"
-  },
-  {
-   "key": "MKE_KAPPERS_DEVON_648646",
-   "name": "Devon Michael Kappers",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796432252,
-   "photo": "photos/MKE_KAPPERS_DEVON_648646.jpg"
-  },
-  {
-   "key": "MKE_PEAVY_MARKEVIUS_346163",
-   "name": "Markevius Cortez Peavy",
-   "age": "42",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Battery",
-   "more": 4,
-   "ts": 1796430467,
-   "photo": "photos/MKE_PEAVY_MARKEVIUS_346163.jpg"
-  },
-  {
-   "key": "MKE_MOOREBEARD_CHRISTINE_538080",
-   "name": "Christine Simone Moore-Beard",
-   "age": "28",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796430464,
-   "photo": "photos/MKE_MOOREBEARD_CHRISTINE_538080.jpg"
-  },
-  {
-   "key": "FDL_SCHUH_DESTIN_2026-12-04",
-   "name": "Destin Jo Schuh",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796429796,
-   "photo": "photos/FDL_SCHUH_DESTIN_2026-12-04.jpg"
   },
   {
    "key": "RC_LANG_MICHAEL_120011076877583",
