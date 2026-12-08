@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-08T20:38:43+00:00",
+ "updated": "2026-12-08T21:27:23+00:00",
  "items": [
+  {
+   "key": "MAR_SUTCH_DOUGLAS_2026-12-08",
+   "name": "Douglas Andrew Sutch",
+   "age": "53",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Bail Jumping-Felony",
+   "more": 6,
+   "ts": 1796764759,
+   "photo": "photos/MAR_SUTCH_DOUGLAS_2026-12-08.jpg"
+  },
+  {
+   "key": "DOU_PAUL_CHISTOPHER_2026-12-08",
+   "name": "Chistopher G Paul",
+   "age": "53",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Housed for Other Agency",
+   "more": 0,
+   "ts": 1796764609,
+   "photo": "photos/DOU_PAUL_CHISTOPHER_2026-12-08.jpg"
+  },
+  {
+   "key": "KEN_BURRIS_ZACHERY_2026-00006728",
+   "name": "Zachery Burris",
+   "age": "58",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796764374,
+   "photo": null
+  },
+  {
+   "key": "KEN_ANDERSON_ZACHARIAH_2026-00006729",
+   "name": "Zachariah Joseph Anderson",
+   "age": "46",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796764316,
+   "photo": "photos/KEN_ANDERSON_ZACHARIAH_2026-00006729.jpg"
+  },
+  {
+   "key": "RC_JONES_MATTHEW_120011076987140",
+   "name": "Matthew Jones",
+   "age": "46",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796763887,
+   "photo": "photos/RC_JONES_MATTHEW_120011076987140.jpg"
+  },
+  {
+   "key": "RC_MEYER_NATHAN_120011076987467",
+   "name": "Nathan Meyer",
+   "age": "45",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796763884,
+   "photo": "photos/RC_MEYER_NATHAN_120011076987467.jpg"
+  },
+  {
+   "key": "RC_MOGREN_SARAH_120011076987551",
+   "name": "Sarah Jean Mogren",
+   "age": "43",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796763881,
+   "photo": null
+  },
+  {
+   "key": "RC_SHELBY_CYDAZIA_120011076988161",
+   "name": "Cydazia S Shelby",
+   "age": "23",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796763878,
+   "photo": "photos/RC_SHELBY_CYDAZIA_120011076988161.jpg"
+  },
   {
    "key": "MKE_PHILLIPS_AISHA_648710",
    "name": "Aisha A Phillips",
@@ -40,7 +128,7 @@
    "age": "39",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Probation and Parole - Felony",
    "more": 0,
    "ts": 1796760843,
    "photo": "photos/KEN_MUKKA_RYAN_2026-00006725.jpg"
@@ -123,39 +211,6 @@
    "photo": null
   },
   {
-   "key": "RC_DAVIS_QUINTIN_120011076982746",
-   "name": "Quintin O Davis",
-   "age": "34",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Resisting or Obstructing an Officer",
-   "more": 0,
-   "ts": 1796756684,
-   "photo": null
-  },
-  {
-   "key": "MKE_WASH_CYMONE_417059",
-   "name": "Cymone T Wash",
-   "age": "42",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796756247,
-   "photo": null
-  },
-  {
-   "key": "MKE_ELAWA_TAREK_648707",
-   "name": "Tarek Hamdy Elawa",
-   "age": "45",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Contempt of Court-Nonsummary/Punitive Sanction",
-   "more": 0,
-   "ts": 1796754453,
-   "photo": null
-  },
-  {
    "key": "MAR_COATES_CHRISTOPHER_2026-12-07_17203401",
    "name": "Christopher Warren Coates",
    "age": "37",
@@ -176,28 +231,6 @@
    "more": 0,
    "ts": 1796753805,
    "photo": "photos/FDL_REED_DONAJA_2026-12-08.jpg"
-  },
-  {
-   "key": "KEN_ROGELRODRIGUEZ_RODOLFO_2026-00006724",
-   "name": "Rodolfo Rogel-Rodriguez",
-   "age": "47",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Operating While Intox (3rd)",
-   "more": 0,
-   "ts": 1796753618,
-   "photo": "photos/KEN_ROGELRODRIGUEZ_RODOLFO_2026-00006724.jpg"
-  },
-  {
-   "key": "MKE_THOMAS_BOOKER_413694",
-   "name": "Booker L Thomas",
-   "age": "30",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1796750852,
-   "photo": "photos/MKE_THOMAS_BOOKER_413694.jpg"
   },
   {
    "key": "MAR_GALLION_ELIZABETH_2026-12-08",
@@ -231,17 +264,6 @@
    "more": 0,
    "ts": 1796750167,
    "photo": "photos/FDL_DIAZ_SAVANNA_2026-12-08.jpg"
-  },
-  {
-   "key": "MKE_PETTIS_KEVIN_282556",
-   "name": "Kevin Delon Pettis",
-   "age": "53",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Sex Registry Violation",
-   "more": 0,
-   "ts": 1796749051,
-   "photo": "photos/MKE_PETTIS_KEVIN_282556.jpg"
   },
   {
    "key": "MAR_BERNA_DOUGLAS_2026-12-07_17203501",
@@ -506,31 +528,97 @@
    "more": 6,
    "ts": 1796689166,
    "photo": "photos/MAR_VANG_MICHAEL_2026-12-01.jpg"
-  },
-  {
-   "key": "FDL_HOERTH_JENNIFER_2026-12-07",
-   "name": "Jennifer G Hoerth",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Possession of Cocaine",
-   "more": 7,
-   "ts": 1796685398,
-   "photo": "photos/FDL_HOERTH_JENNIFER_2026-12-07.jpg"
-  },
-  {
-   "key": "FDL_GALLEGO_ORION_2026-12-07",
-   "name": "Orion Abel Gallego",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Transport - Warrant",
-   "more": 0,
-   "ts": 1796685388,
-   "photo": "photos/FDL_GALLEGO_ORION_2026-12-07.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAR_SUTCH_DOUGLAS_2026-12-08",
+   "name": "Douglas Andrew Sutch",
+   "age": "53",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Bail Jumping-Felony",
+   "more": 6,
+   "ts": 1796764759,
+   "photo": "photos/MAR_SUTCH_DOUGLAS_2026-12-08.jpg"
+  },
+  {
+   "key": "DOU_PAUL_CHISTOPHER_2026-12-08",
+   "name": "Chistopher G Paul",
+   "age": "53",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Housed for Other Agency",
+   "more": 0,
+   "ts": 1796764609,
+   "photo": "photos/DOU_PAUL_CHISTOPHER_2026-12-08.jpg"
+  },
+  {
+   "key": "KEN_BURRIS_ZACHERY_2026-00006728",
+   "name": "Zachery Burris",
+   "age": "58",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796764374,
+   "photo": null
+  },
+  {
+   "key": "KEN_ANDERSON_ZACHARIAH_2026-00006729",
+   "name": "Zachariah Joseph Anderson",
+   "age": "46",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796764316,
+   "photo": "photos/KEN_ANDERSON_ZACHARIAH_2026-00006729.jpg"
+  },
+  {
+   "key": "RC_JONES_MATTHEW_120011076987140",
+   "name": "Matthew Jones",
+   "age": "46",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796763887,
+   "photo": "photos/RC_JONES_MATTHEW_120011076987140.jpg"
+  },
+  {
+   "key": "RC_MEYER_NATHAN_120011076987467",
+   "name": "Nathan Meyer",
+   "age": "45",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796763884,
+   "photo": "photos/RC_MEYER_NATHAN_120011076987467.jpg"
+  },
+  {
+   "key": "RC_MOGREN_SARAH_120011076987551",
+   "name": "Sarah Jean Mogren",
+   "age": "43",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796763881,
+   "photo": null
+  },
+  {
+   "key": "RC_SHELBY_CYDAZIA_120011076988161",
+   "name": "Cydazia S Shelby",
+   "age": "23",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796763878,
+   "photo": "photos/RC_SHELBY_CYDAZIA_120011076988161.jpg"
+  },
   {
    "key": "MKE_PHILLIPS_AISHA_648710",
    "name": "Aisha A Phillips",
@@ -570,7 +658,7 @@
    "age": "39",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Probation and Parole - Felony",
    "more": 0,
    "ts": 1796760843,
    "photo": "photos/KEN_MUKKA_RYAN_2026-00006725.jpg"
