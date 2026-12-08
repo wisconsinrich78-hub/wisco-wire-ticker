@@ -1,13 +1,79 @@
 {
- "updated": "2026-12-08T00:38:46+00:00",
+ "updated": "2026-12-08T01:12:12+00:00",
  "items": [
+  {
+   "key": "KEN_PEREZ_ALYSSA_2026-00006708",
+   "name": "Alyssa Perez",
+   "age": "28",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796692256,
+   "photo": null
+  },
+  {
+   "key": "KEN_PEREZRIVERA_RUFINO_2026-00006709",
+   "name": "Rufino Javier Perez Rivera",
+   "age": "23",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796692213,
+   "photo": null
+  },
+  {
+   "key": "MKE_MORGAN_MICHAEL_420850",
+   "name": "Michael Anthony Morgan",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796691474,
+   "photo": null
+  },
+  {
+   "key": "MKE_KNOX_NIKAVIOUS_639842",
+   "name": "Nikavious Xavier Knox",
+   "age": "21",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Prisoner Throw/Expel Bodily Substances",
+   "more": 0,
+   "ts": 1796691470,
+   "photo": null
+  },
+  {
+   "key": "MKE_OKOKHERE_OSEMUDIAMEN_642097",
+   "name": "Osemudiamen Okokhere",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796691468,
+   "photo": null
+  },
+  {
+   "key": "MKE_REEL_DAVID_648696",
+   "name": "David F Reel",
+   "age": "47",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796691467,
+   "photo": null
+  },
   {
    "key": "MKE_BANKS_LEON_286483",
    "name": "Leon Jovani Banks",
    "age": "46",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "1st-Degree Reckless Homicide",
+   "charge": "1st-Degree Recklessly Endangering Safety",
    "more": 2,
    "ts": 1796689676,
    "photo": null
@@ -73,8 +139,8 @@
    "age": "31",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Misdemeanor Battery",
+   "more": 2,
    "ts": 1796688307,
    "photo": "photos/RC_WILLIAMS_JUQUAN_120011076956278.jpg"
   },
@@ -200,17 +266,6 @@
    "photo": null
   },
   {
-   "key": "RC_IRVIN_JOSHUA_120011076951636",
-   "name": "Joshua Lee Irvin",
-   "age": "35",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Operating While Under the Influence (3rd)",
-   "more": 2,
-   "ts": 1796681119,
-   "photo": "photos/RC_IRVIN_JOSHUA_120011076951636.jpg"
-  },
-  {
    "key": "WILTSIE_LILLY_2026-12-07",
    "name": "Lilly L Wiltsie",
    "age": "22",
@@ -219,61 +274,6 @@
    "charge": "Battery",
    "more": 1,
    "ts": 1796681040,
-   "photo": null
-  },
-  {
-   "key": "MKE_HAWKINS_QUSHAWN_644172",
-   "name": "Qushawn Latrell Hawkins",
-   "age": "32",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Armed Robbery",
-   "more": 8,
-   "ts": 1796680704,
-   "photo": null
-  },
-  {
-   "key": "MKE_FREUD_EMANUEL_648694",
-   "name": "Emanuel T Freud",
-   "age": "31",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Stalking",
-   "more": 3,
-   "ts": 1796680699,
-   "photo": null
-  },
-  {
-   "key": "MKE_RIZOGUTIERREZ_ERIN_648695",
-   "name": "Erin Rizo Gutierrez",
-   "age": "32",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 6,
-   "ts": 1796680694,
-   "photo": null
-  },
-  {
-   "key": "MKE_WILLIAMS_KEIRON_371553",
-   "name": "Keiron Trickick Williams",
-   "age": "42",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1796678884,
-   "photo": null
-  },
-  {
-   "key": "MKE_HULL_PHILLIP_372594",
-   "name": "Phillip Lamont Hull",
-   "age": "35",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 5,
-   "ts": 1796678878,
    "photo": null
   },
   {
@@ -532,12 +532,78 @@
  ],
  "all_items": [
   {
+   "key": "KEN_PEREZ_ALYSSA_2026-00006708",
+   "name": "Alyssa Perez",
+   "age": "28",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796692256,
+   "photo": null
+  },
+  {
+   "key": "KEN_PEREZRIVERA_RUFINO_2026-00006709",
+   "name": "Rufino Javier Perez Rivera",
+   "age": "23",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796692213,
+   "photo": null
+  },
+  {
+   "key": "MKE_MORGAN_MICHAEL_420850",
+   "name": "Michael Anthony Morgan",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796691474,
+   "photo": null
+  },
+  {
+   "key": "MKE_KNOX_NIKAVIOUS_639842",
+   "name": "Nikavious Xavier Knox",
+   "age": "21",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Prisoner Throw/Expel Bodily Substances",
+   "more": 0,
+   "ts": 1796691470,
+   "photo": null
+  },
+  {
+   "key": "MKE_OKOKHERE_OSEMUDIAMEN_642097",
+   "name": "Osemudiamen Okokhere",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796691468,
+   "photo": null
+  },
+  {
+   "key": "MKE_REEL_DAVID_648696",
+   "name": "David F Reel",
+   "age": "47",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796691467,
+   "photo": null
+  },
+  {
    "key": "MKE_BANKS_LEON_286483",
    "name": "Leon Jovani Banks",
    "age": "46",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "1st-Degree Reckless Homicide",
+   "charge": "1st-Degree Recklessly Endangering Safety",
    "more": 2,
    "ts": 1796689676,
    "photo": null
@@ -603,8 +669,8 @@
    "age": "31",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Misdemeanor Battery",
+   "more": 2,
    "ts": 1796688307,
    "photo": "photos/RC_WILLIAMS_JUQUAN_120011076956278.jpg"
   },
@@ -804,7 +870,7 @@
    "charge": "Disorderly Conduct",
    "more": 5,
    "ts": 1796678878,
-   "photo": null
+   "photo": "photos/MKE_HULL_PHILLIP_372594.jpg"
   },
   {
    "key": "MKE_THOMAS_GARY_640803",
@@ -958,7 +1024,7 @@
    "charge": "Habitual Criminality",
    "more": 9,
    "ts": 1796674124,
-   "photo": null
+   "photo": "photos/MKE_DAVIS_JADEAN_639186.jpg"
   },
   {
    "key": "MKE_HUBBERT_NATALIA_646729",
