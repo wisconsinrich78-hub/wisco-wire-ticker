@@ -1,16 +1,27 @@
 {
- "updated": "2026-12-08T09:20:38+00:00",
+ "updated": "2026-12-08T09:38:43+00:00",
  "items": [
   {
-   "key": "RC_HICKS_SHAVARIA_120011076966452",
-   "name": "Shavaria C Hicks",
-   "age": "26",
-   "county": "Racine County",
+   "key": "KEN_MILLSAPS_GAGE_2026-00006628",
+   "name": "Gage Mykie Millsaps",
+   "age": "22",
+   "county": "Kenosha County",
    "region": "southeast",
-   "charge": "Operate W/O Valid License (2nd W/In 3 Yrs)",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 3,
+   "ts": 1796722697,
+   "photo": "photos/KEN_MILLSAPS_GAGE_2026-00006628.jpg"
+  },
+  {
+   "key": "KEN_HOWEN_RYAN_2026-00006704",
+   "name": "Ryan Jermaine Howen",
+   "age": "40",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Probation and Parole - Felony",
    "more": 0,
-   "ts": 1796720679,
-   "photo": "photos/RC_HICKS_SHAVARIA_120011076966452.jpg"
+   "ts": 1796722268,
+   "photo": "photos/KEN_HOWEN_RYAN_2026-00006704.jpg"
   },
   {
    "key": "KEN_COMPAN_KAVOENDREA_2026-00006714",
@@ -20,7 +31,7 @@
    "region": "southeast",
    "charge": "Probation and Parole - Felony",
    "more": 0,
-   "ts": 1796719017,
+   "ts": 1796722162,
    "photo": "photos/KEN_COMPAN_KAVOENDREA_2026-00006714.jpg"
   },
   {
@@ -31,8 +42,52 @@
    "region": "southeast",
    "charge": "",
    "more": 0,
-   "ts": 1796718499,
+   "ts": 1796722060,
    "photo": "photos/KEN_BAXTER_BRETT_2026-00006715.jpg"
+  },
+  {
+   "key": "MKE_BRANTLEY_MIA_648702",
+   "name": "Mia Racquell Brantley",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796722041,
+   "photo": null
+  },
+  {
+   "key": "MAR_BERNA_DOUGLAS_2026-12-07",
+   "name": "Douglas Lee Berna",
+   "age": "63",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Operating While Under the Influence 3rd",
+   "more": 0,
+   "ts": 1796721818,
+   "photo": null
+  },
+  {
+   "key": "MAR_COATES_CHRISTOPHER_2026-12-07",
+   "name": "Christopher Warren Coates",
+   "age": "37",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possession of Cocaine/Coca - 1st",
+   "more": 1,
+   "ts": 1796721603,
+   "photo": null
+  },
+  {
+   "key": "RC_HICKS_SHAVARIA_120011076966452",
+   "name": "Shavaria C Hicks",
+   "age": "26",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Operate W/O Valid License (2nd W/In 3 Yrs)",
+   "more": 0,
+   "ts": 1796720679,
+   "photo": "photos/RC_HICKS_SHAVARIA_120011076966452.jpg"
   },
   {
    "key": "RC_REYNOLDS_AVA_120011076966143",
@@ -175,39 +230,6 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796707652,
-   "photo": null
-  },
-  {
-   "key": "MKE_ESPRIELLA_SANTIAGO_648698",
-   "name": "Santiago D Espriella",
-   "age": "32",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796707650,
-   "photo": null
-  },
-  {
-   "key": "MKE_AZIDARAHMAN_MOHAMAD_648699",
-   "name": "Mohamad Salim Bin Azida Rahman",
-   "age": "44",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796707649,
-   "photo": null
-  },
-  {
-   "key": "MKE_THOMAS_MAKAYLA_648700",
-   "name": "Makayla Thomas",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Operate w/o Valid License (2nd w/in 3 Yrs)",
-   "more": 0,
-   "ts": 1796707647,
    "photo": null
   },
   {
@@ -506,41 +528,30 @@
    "more": 0,
    "ts": 1796668908,
    "photo": "photos/HAMMERSMITH_EMILY_2026-12-05.jpg"
-  },
-  {
-   "key": "FDL_LOPEZCANTU_JUAN_2026-12-07",
-   "name": "Juan Jose Lopez Cantu",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "OWI - 3rd Offense",
-   "more": 1,
-   "ts": 1796667430,
-   "photo": "photos/FDL_LOPEZCANTU_JUAN_2026-12-07.jpg"
-  },
-  {
-   "key": "FDL_CRAWFORD_TOMMIE_2026-12-07",
-   "name": "Tommie Lee Crawford",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796667392,
-   "photo": "photos/FDL_CRAWFORD_TOMMIE_2026-12-07.jpg"
   }
  ],
  "all_items": [
   {
-   "key": "RC_HICKS_SHAVARIA_120011076966452",
-   "name": "Shavaria C Hicks",
-   "age": "26",
-   "county": "Racine County",
+   "key": "KEN_MILLSAPS_GAGE_2026-00006628",
+   "name": "Gage Mykie Millsaps",
+   "age": "22",
+   "county": "Kenosha County",
    "region": "southeast",
-   "charge": "Operate W/O Valid License (2nd W/In 3 Yrs)",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 3,
+   "ts": 1796722697,
+   "photo": "photos/KEN_MILLSAPS_GAGE_2026-00006628.jpg"
+  },
+  {
+   "key": "KEN_HOWEN_RYAN_2026-00006704",
+   "name": "Ryan Jermaine Howen",
+   "age": "40",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Probation and Parole - Felony",
    "more": 0,
-   "ts": 1796720679,
-   "photo": "photos/RC_HICKS_SHAVARIA_120011076966452.jpg"
+   "ts": 1796722268,
+   "photo": "photos/KEN_HOWEN_RYAN_2026-00006704.jpg"
   },
   {
    "key": "KEN_COMPAN_KAVOENDREA_2026-00006714",
@@ -550,7 +561,7 @@
    "region": "southeast",
    "charge": "Probation and Parole - Felony",
    "more": 0,
-   "ts": 1796719017,
+   "ts": 1796722162,
    "photo": "photos/KEN_COMPAN_KAVOENDREA_2026-00006714.jpg"
   },
   {
@@ -561,8 +572,52 @@
    "region": "southeast",
    "charge": "",
    "more": 0,
-   "ts": 1796718499,
+   "ts": 1796722060,
    "photo": "photos/KEN_BAXTER_BRETT_2026-00006715.jpg"
+  },
+  {
+   "key": "MKE_BRANTLEY_MIA_648702",
+   "name": "Mia Racquell Brantley",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796722041,
+   "photo": null
+  },
+  {
+   "key": "MAR_BERNA_DOUGLAS_2026-12-07",
+   "name": "Douglas Lee Berna",
+   "age": "63",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Operating While Under the Influence 3rd",
+   "more": 0,
+   "ts": 1796721818,
+   "photo": null
+  },
+  {
+   "key": "MAR_COATES_CHRISTOPHER_2026-12-07",
+   "name": "Christopher Warren Coates",
+   "age": "37",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possession of Cocaine/Coca - 1st",
+   "more": 1,
+   "ts": 1796721603,
+   "photo": null
+  },
+  {
+   "key": "RC_HICKS_SHAVARIA_120011076966452",
+   "name": "Shavaria C Hicks",
+   "age": "26",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Operate W/O Valid License (2nd W/In 3 Yrs)",
+   "more": 0,
+   "ts": 1796720679,
+   "photo": "photos/RC_HICKS_SHAVARIA_120011076966452.jpg"
   },
   {
    "key": "RC_REYNOLDS_AVA_120011076966143",
@@ -826,7 +881,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796705850,
-   "photo": null
+   "photo": "photos/MKE_TURNER_KEELAY_543453.jpg"
   },
   {
    "key": "MKE_LEE_ANTONIO_610650",
@@ -914,7 +969,7 @@
    "charge": "Material Witness (Prisoner)",
    "more": 0,
    "ts": 1796700472,
-   "photo": null
+   "photo": "photos/MKE_POSTON_XAVIER_417366.jpg"
   },
   {
    "key": "MKE_BOLDEN_KENDRON_618914",
@@ -1013,7 +1068,7 @@
    "charge": "Child Enticement-Sexual Contact",
    "more": 1,
    "ts": 1796696874,
-   "photo": null
+   "photo": "photos/MKE_JAMES_LEMARQUEO_383888.jpg"
   },
   {
    "key": "MAR_WOLLER_JACOB_2026-12-07",
@@ -4666,28 +4721,6 @@
    "more": 0,
    "ts": 1796464653,
    "photo": "photos/MKE_RIVERA_NIEVES_648649.jpg"
-  },
-  {
-   "key": "MKE_SMITH_SAMUEL_633559",
-   "name": "Samuel Lavelle Smith",
-   "age": "21",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796462844,
-   "photo": "photos/MKE_SMITH_SAMUEL_633559.jpg"
-  },
-  {
-   "key": "MKE_MILLIGHAN_DETERRION_648648",
-   "name": "Deterrion Malik Millighan",
-   "age": "23",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796462842,
-   "photo": "photos/MKE_MILLIGHAN_DETERRION_648648.jpg"
   },
   {
    "key": "RC_LEITING_CAMERON_120011076884802",
