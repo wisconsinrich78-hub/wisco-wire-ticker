@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-08T01:38:45+00:00",
+ "updated": "2026-12-08T02:22:57+00:00",
  "items": [
+  {
+   "key": "FDL_GUELL_JACKSON_2026-12-07",
+   "name": "Jackson Jay Guell",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1796696177,
+   "photo": "photos/FDL_GUELL_JACKSON_2026-12-07.jpg"
+  },
+  {
+   "key": "MKE_WHEELER_KIMBLE_420809",
+   "name": "Kimble B Wheeler",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "1st-Degree Intentional Homicide",
+   "more": 1,
+   "ts": 1796695077,
+   "photo": null
+  },
   {
    "key": "MURRAY_MATTHEW_2026-12-07",
    "name": "Matthew T Murray",
@@ -216,8 +238,8 @@
    "age": "27",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Operate While Revoked (Cause Great Bodily Harm)",
+   "more": 1,
    "ts": 1796685024,
    "photo": "photos/KEN_JACKSON_JIMMIE_2026-00006706.jpg"
   },
@@ -286,17 +308,6 @@
    "more": 0,
    "ts": 1796681782,
    "photo": "photos/FDL_ENFELT_MASON_2026-12-07.jpg"
-  },
-  {
-   "key": "RC_CHRISTON_SHAKIRA_120011076951542",
-   "name": "Shakira J Christon",
-   "age": "35",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct - Causing a Disturbance",
-   "more": 0,
-   "ts": 1796681125,
-   "photo": null
   },
   {
    "key": "WILTSIE_LILLY_2026-12-07",
@@ -517,20 +528,31 @@
    "more": 1,
    "ts": 1796627854,
    "photo": null
-  },
-  {
-   "key": "MAR_WITHERS_ZACHARY_2026-12-06",
-   "name": "Zachary Bruce Withers",
-   "age": "31",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Failure to Appear - Ncic Misdemeanor",
-   "more": 0,
-   "ts": 1796627633,
-   "photo": "photos/MAR_WITHERS_ZACHARY_2026-12-06.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "FDL_GUELL_JACKSON_2026-12-07",
+   "name": "Jackson Jay Guell",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1796696177,
+   "photo": "photos/FDL_GUELL_JACKSON_2026-12-07.jpg"
+  },
+  {
+   "key": "MKE_WHEELER_KIMBLE_420809",
+   "name": "Kimble B Wheeler",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "1st-Degree Intentional Homicide",
+   "more": 1,
+   "ts": 1796695077,
+   "photo": null
+  },
   {
    "key": "MURRAY_MATTHEW_2026-12-07",
    "name": "Matthew T Murray",
@@ -746,8 +768,8 @@
    "age": "27",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Operate While Revoked (Cause Great Bodily Harm)",
+   "more": 1,
    "ts": 1796685024,
    "photo": "photos/KEN_JACKSON_JIMMIE_2026-00006706.jpg"
   },
@@ -4270,6 +4292,17 @@
    "more": 0,
    "ts": 1796447135,
    "photo": null
+  },
+  {
+   "key": "MKE_FULTZ_JAMES_611859",
+   "name": "JaMes Marshell Fultz",
+   "age": "31",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Retail Theft - Intentionally Take (<=$500)",
+   "more": 7,
+   "ts": 1796446652,
+   "photo": "photos/MKE_FULTZ_JAMES_611859.jpg"
   },
   {
    "key": "HOU_KOUNTKOFSKY_BRANDON_6349",
