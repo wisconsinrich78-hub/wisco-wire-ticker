@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-08T02:38:45+00:00",
+ "updated": "2026-12-08T03:09:51+00:00",
  "items": [
+  {
+   "key": "RC_CASTILLO_ERNESTO_120011076959539",
+   "name": "Ernesto Castillo",
+   "age": "23",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Criminal Damage To Property",
+   "more": 1,
+   "ts": 1796699106,
+   "photo": null
+  },
+  {
+   "key": "RC_PAGE_KEVIN_120011076960598",
+   "name": "Kevin Andrew Page",
+   "age": "35",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796699103,
+   "photo": "photos/RC_PAGE_KEVIN_120011076960598.jpg"
+  },
   {
    "key": "MKE_FLAKES_TANYA_185665",
    "name": "Tanya Marie Flakes",
@@ -172,7 +194,7 @@
    "age": "46",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "1st-Degree Reckless Homicide",
+   "charge": "1st-Degree Recklessly Endangering Safety",
    "more": 2,
    "ts": 1796689676,
    "photo": null
@@ -220,28 +242,6 @@
    "more": 0,
    "ts": 1796688737,
    "photo": "photos/KEN_CAMPBELL_JERMHAL_2026-00006707.jpg"
-  },
-  {
-   "key": "RC_MCMILLIONOBRIEN_LIAM_120011076955002",
-   "name": "Liam Patrick Mcmillion O'brien",
-   "age": "21",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796688310,
-   "photo": null
-  },
-  {
-   "key": "RC_WILLIAMS_JUQUAN_120011076956278",
-   "name": "Juquan Raphael Williams",
-   "age": "31",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Misdemeanor Battery",
-   "more": 2,
-   "ts": 1796688307,
-   "photo": "photos/RC_WILLIAMS_JUQUAN_120011076956278.jpg"
   },
   {
    "key": "FDL_HOERTH_JENNIFER_2026-12-07",
@@ -532,6 +532,28 @@
  ],
  "all_items": [
   {
+   "key": "RC_CASTILLO_ERNESTO_120011076959539",
+   "name": "Ernesto Castillo",
+   "age": "23",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Criminal Damage To Property",
+   "more": 1,
+   "ts": 1796699106,
+   "photo": null
+  },
+  {
+   "key": "RC_PAGE_KEVIN_120011076960598",
+   "name": "Kevin Andrew Page",
+   "age": "35",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796699103,
+   "photo": "photos/RC_PAGE_KEVIN_120011076960598.jpg"
+  },
+  {
    "key": "MKE_FLAKES_TANYA_185665",
    "name": "Tanya Marie Flakes",
    "age": "57",
@@ -702,7 +724,7 @@
    "age": "46",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "1st-Degree Reckless Homicide",
+   "charge": "1st-Degree Recklessly Endangering Safety",
    "more": 2,
    "ts": 1796689676,
    "photo": null
@@ -922,10 +944,10 @@
    "age": "32",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Theft-Movable Property-Special Facts",
+   "charge": "Habitual Criminality",
    "more": 8,
    "ts": 1796680704,
-   "photo": null
+   "photo": "photos/MKE_HAWKINS_QUSHAWN_644172.jpg"
   },
   {
    "key": "MKE_FREUD_EMANUEL_648694",
@@ -933,10 +955,10 @@
    "age": "31",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Stalking",
+   "charge": "Increased Penalty - Elder Person Victim (1-10 Year (s) Imprisonment)",
    "more": 3,
    "ts": 1796680699,
-   "photo": null
+   "photo": "photos/MKE_FREUD_EMANUEL_648694.jpg"
   },
   {
    "key": "MKE_RIZOGUTIERREZ_ERIN_648695",
@@ -947,7 +969,7 @@
    "charge": "Charges Pending",
    "more": 6,
    "ts": 1796680694,
-   "photo": null
+   "photo": "photos/MKE_RIZOGUTIERREZ_ERIN_648695.jpg"
   },
   {
    "key": "MKE_WILLIAMS_KEIRON_371553",
