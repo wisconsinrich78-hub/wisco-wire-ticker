@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-08T02:22:57+00:00",
+ "updated": "2026-12-08T02:38:45+00:00",
  "items": [
+  {
+   "key": "MKE_FLAKES_TANYA_185665",
+   "name": "Tanya Marie Flakes",
+   "age": "57",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 5,
+   "ts": 1796696880,
+   "photo": null
+  },
+  {
+   "key": "MKE_BODY_CHARLES_290688",
+   "name": "Charles Body",
+   "age": "45",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "2nd/Sub. Drug Off.-Class E/F/G/H/I Fel.",
+   "more": 7,
+   "ts": 1796696877,
+   "photo": null
+  },
+  {
+   "key": "MKE_JAMES_LEMARQUEO_383888",
+   "name": "Lemarqueo Kiriacus James",
+   "age": "36",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Child Enticement-Sexual Contact",
+   "more": 1,
+   "ts": 1796696874,
+   "photo": null
+  },
+  {
+   "key": "MAR_WOLLER_JACOB_2026-12-07",
+   "name": "Jacob James Woller",
+   "age": "38",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1796696529,
+   "photo": "photos/MAR_WOLLER_JACOB_2026-12-07.jpg"
+  },
   {
    "key": "FDL_GUELL_JACKSON_2026-12-07",
    "name": "Jackson Jay Guell",
@@ -200,17 +244,6 @@
    "photo": "photos/RC_WILLIAMS_JUQUAN_120011076956278.jpg"
   },
   {
-   "key": "MKE_WILLIAMS_TWANYAE_519843",
-   "name": "Twanyae J Williams",
-   "age": "27",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Possession of Firearm - Convicted Felon in this State",
-   "more": 1,
-   "ts": 1796686095,
-   "photo": null
-  },
-  {
    "key": "FDL_HOERTH_JENNIFER_2026-12-07",
    "name": "Jennifer G Hoerth",
    "age": "",
@@ -231,28 +264,6 @@
    "more": 0,
    "ts": 1796685388,
    "photo": "photos/FDL_GALLEGO_ORION_2026-12-07.jpg"
-  },
-  {
-   "key": "KEN_JACKSON_JIMMIE_2026-00006706",
-   "name": "JIMMIE JAY Third JACKSON",
-   "age": "27",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Operate While Revoked (Cause Great Bodily Harm)",
-   "more": 1,
-   "ts": 1796685024,
-   "photo": "photos/KEN_JACKSON_JIMMIE_2026-00006706.jpg"
-  },
-  {
-   "key": "RC_BRISCOE_GREGORY_120011076953767",
-   "name": "Gregory S Briscoe",
-   "age": "67",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct - Causing a Disturbance",
-   "more": 1,
-   "ts": 1796684721,
-   "photo": null
   },
   {
    "key": "CAMPBELL_MATTHEW_2026-12-07",
@@ -517,20 +528,53 @@
    "more": 0,
    "ts": 1796628141,
    "photo": null
-  },
-  {
-   "key": "JONES_MELVIN_2026-12-07",
-   "name": "Melvin J Jones",
-   "age": "28",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Veh. Operator Flee/Elude Officer",
-   "more": 1,
-   "ts": 1796627854,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_FLAKES_TANYA_185665",
+   "name": "Tanya Marie Flakes",
+   "age": "57",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 5,
+   "ts": 1796696880,
+   "photo": null
+  },
+  {
+   "key": "MKE_BODY_CHARLES_290688",
+   "name": "Charles Body",
+   "age": "45",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "2nd/Sub. Drug Off.-Class E/F/G/H/I Fel.",
+   "more": 7,
+   "ts": 1796696877,
+   "photo": null
+  },
+  {
+   "key": "MKE_JAMES_LEMARQUEO_383888",
+   "name": "Lemarqueo Kiriacus James",
+   "age": "36",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Child Enticement-Sexual Contact",
+   "more": 1,
+   "ts": 1796696874,
+   "photo": null
+  },
+  {
+   "key": "MAR_WOLLER_JACOB_2026-12-07",
+   "name": "Jacob James Woller",
+   "age": "38",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1796696529,
+   "photo": "photos/MAR_WOLLER_JACOB_2026-12-07.jpg"
+  },
   {
    "key": "FDL_GUELL_JACKSON_2026-12-07",
    "name": "Jackson Jay Guell",
@@ -878,7 +922,7 @@
    "age": "32",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Habitual Criminality",
+   "charge": "Theft-Movable Property-Special Facts",
    "more": 8,
    "ts": 1796680704,
    "photo": null
@@ -889,7 +933,7 @@
    "age": "31",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Increased Penalty - Elder Person Victim (1-10 Year (s) Imprisonment)",
+   "charge": "Stalking",
    "more": 3,
    "ts": 1796680699,
    "photo": null
