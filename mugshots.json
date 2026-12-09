@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-09T08:10:32+00:00",
+ "updated": "2026-12-09T09:09:00+00:00",
  "items": [
+  {
+   "key": "RC_OLSON_DAVID_120011077004562",
+   "name": "David Wade Olson",
+   "age": "49",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796807077,
+   "photo": "photos/RC_OLSON_DAVID_120011077004562.jpg"
+  },
+  {
+   "key": "KEN_CLARK_KATELYNN_2026-00006735",
+   "name": "Katelynn Cole Clark",
+   "age": "28",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Return on Writ",
+   "more": 0,
+   "ts": 1796805031,
+   "photo": "photos/KEN_CLARK_KATELYNN_2026-00006735.jpg"
+  },
+  {
+   "key": "KEN_CARDENAS_MELISSA_2026-00006736",
+   "name": "Melissa Roxanne Cardenas",
+   "age": "47",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Return on Writ",
+   "more": 0,
+   "ts": 1796804880,
+   "photo": "photos/KEN_CARDENAS_MELISSA_2026-00006736.jpg"
+  },
+  {
+   "key": "KEN_BUTLER_RYAN_2026-00006722",
+   "name": "Ryan Casadian Butler",
+   "age": "45",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Warrant Other Agency - Out of County",
+   "more": 0,
+   "ts": 1796804723,
+   "photo": "photos/KEN_BUTLER_RYAN_2026-00006722.jpg"
+  },
+  {
+   "key": "MAR_CHAMPINE_ALEXANDER_2026-12-09",
+   "name": "Alexander John Champine",
+   "age": "32",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possession of Methamphetamine",
+   "more": 1,
+   "ts": 1796804357,
+   "photo": "photos/MAR_CHAMPINE_ALEXANDER_2026-12-09.jpg"
+  },
+  {
+   "key": "DOU_KUROWICKI_MATTHEW_2026-12-08",
+   "name": "Matthew T Kurowicki",
+   "age": "43",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "OWI Alcohol or Drugs",
+   "more": 0,
+   "ts": 1796804221,
+   "photo": "photos/DOU_KUROWICKI_MATTHEW_2026-12-08.jpg"
+  },
   {
    "key": "MKE_EDGLESTON_WANQUILLA_627829",
    "name": "Wanquilla Angimeka Edgleston",
@@ -35,17 +101,6 @@
    "photo": "photos/KEN_TURNER_COREY_2026-00006604.jpg"
   },
   {
-   "key": "KEN_CLARK_KATELYNN_2026-00006735",
-   "name": "Katelynn Cole Clark",
-   "age": "28",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Return on Writ",
-   "more": 0,
-   "ts": 1796801012,
-   "photo": "photos/KEN_CLARK_KATELYNN_2026-00006735.jpg"
-  },
-  {
    "key": "HARNISCH_RICHARD_2026-12-09",
    "name": "Richard R Harnisch",
    "age": "81",
@@ -55,28 +110,6 @@
    "more": 0,
    "ts": 1796800998,
    "photo": null
-  },
-  {
-   "key": "KEN_CARDENAS_MELISSA_2026-00006736",
-   "name": "Melissa Roxanne Cardenas",
-   "age": "47",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Return on Writ",
-   "more": 0,
-   "ts": 1796800898,
-   "photo": "photos/KEN_CARDENAS_MELISSA_2026-00006736.jpg"
-  },
-  {
-   "key": "KEN_BUTLER_RYAN_2026-00006722",
-   "name": "Ryan Casadian Butler",
-   "age": "45",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Warrant Other Agency - Out of County",
-   "more": 0,
-   "ts": 1796800736,
-   "photo": "photos/KEN_BUTLER_RYAN_2026-00006722.jpg"
   },
   {
    "key": "MKE_MCGEE_DEAQUASE_612240",
@@ -186,17 +219,6 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1796794045,
-   "photo": null
-  },
-  {
-   "key": "MKE_SEARLE_ROBERT_2051780",
-   "name": "Robert D Searle",
-   "age": "33",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Ignition Interlock Device Tampering/Failure to Install/Violate Court\u2026",
-   "more": 1,
-   "ts": 1796794044,
    "photo": null
   },
   {
@@ -464,17 +486,6 @@
    "photo": null
   },
   {
-   "key": "MAR_COATES_CHRISTOPHER_2026-12-07",
-   "name": "Christopher Warren Coates",
-   "age": "37",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Possession of Cocaine/Coca - 1st",
-   "more": 1,
-   "ts": 1796721603,
-   "photo": null
-  },
-  {
    "key": "LEWIS_DOUGLAS_2026-12-08",
    "name": "Douglas C Lewis",
    "age": "28",
@@ -484,17 +495,6 @@
    "more": 2,
    "ts": 1796717028,
    "photo": null
-  },
-  {
-   "key": "MAR_NASH_WALTER_2026-12-07_16307902",
-   "name": "Walter Lucas Nash",
-   "age": "54",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1796714441,
-   "photo": "photos/MAR_NASH_WALTER_2026-12-07_16307902.jpg"
   },
   {
    "key": "SIEVERT_CHRISTINA_2026-12-08",
@@ -532,6 +532,72 @@
  ],
  "all_items": [
   {
+   "key": "RC_OLSON_DAVID_120011077004562",
+   "name": "David Wade Olson",
+   "age": "49",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796807077,
+   "photo": "photos/RC_OLSON_DAVID_120011077004562.jpg"
+  },
+  {
+   "key": "KEN_CLARK_KATELYNN_2026-00006735",
+   "name": "Katelynn Cole Clark",
+   "age": "28",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Return on Writ",
+   "more": 0,
+   "ts": 1796805031,
+   "photo": "photos/KEN_CLARK_KATELYNN_2026-00006735.jpg"
+  },
+  {
+   "key": "KEN_CARDENAS_MELISSA_2026-00006736",
+   "name": "Melissa Roxanne Cardenas",
+   "age": "47",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Return on Writ",
+   "more": 0,
+   "ts": 1796804880,
+   "photo": "photos/KEN_CARDENAS_MELISSA_2026-00006736.jpg"
+  },
+  {
+   "key": "KEN_BUTLER_RYAN_2026-00006722",
+   "name": "Ryan Casadian Butler",
+   "age": "45",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Warrant Other Agency - Out of County",
+   "more": 0,
+   "ts": 1796804723,
+   "photo": "photos/KEN_BUTLER_RYAN_2026-00006722.jpg"
+  },
+  {
+   "key": "MAR_CHAMPINE_ALEXANDER_2026-12-09",
+   "name": "Alexander John Champine",
+   "age": "32",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possession of Methamphetamine",
+   "more": 1,
+   "ts": 1796804357,
+   "photo": "photos/MAR_CHAMPINE_ALEXANDER_2026-12-09.jpg"
+  },
+  {
+   "key": "DOU_KUROWICKI_MATTHEW_2026-12-08",
+   "name": "Matthew T Kurowicki",
+   "age": "43",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "OWI Alcohol or Drugs",
+   "more": 0,
+   "ts": 1796804221,
+   "photo": "photos/DOU_KUROWICKI_MATTHEW_2026-12-08.jpg"
+  },
+  {
    "key": "MKE_EDGLESTON_WANQUILLA_627829",
    "name": "Wanquilla Angimeka Edgleston",
    "age": "42",
@@ -565,17 +631,6 @@
    "photo": "photos/KEN_TURNER_COREY_2026-00006604.jpg"
   },
   {
-   "key": "KEN_CLARK_KATELYNN_2026-00006735",
-   "name": "Katelynn Cole Clark",
-   "age": "28",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Return on Writ",
-   "more": 0,
-   "ts": 1796801012,
-   "photo": "photos/KEN_CLARK_KATELYNN_2026-00006735.jpg"
-  },
-  {
    "key": "HARNISCH_RICHARD_2026-12-09",
    "name": "Richard R Harnisch",
    "age": "81",
@@ -585,28 +640,6 @@
    "more": 0,
    "ts": 1796800998,
    "photo": null
-  },
-  {
-   "key": "KEN_CARDENAS_MELISSA_2026-00006736",
-   "name": "Melissa Roxanne Cardenas",
-   "age": "47",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Return on Writ",
-   "more": 0,
-   "ts": 1796800898,
-   "photo": "photos/KEN_CARDENAS_MELISSA_2026-00006736.jpg"
-  },
-  {
-   "key": "KEN_BUTLER_RYAN_2026-00006722",
-   "name": "Ryan Casadian Butler",
-   "age": "45",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Warrant Other Agency - Out of County",
-   "more": 0,
-   "ts": 1796800736,
-   "photo": "photos/KEN_BUTLER_RYAN_2026-00006722.jpg"
   },
   {
    "key": "MKE_MCGEE_DEAQUASE_612240",
@@ -782,7 +815,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1796792245,
-   "photo": null
+   "photo": "photos/MKE_KANE_ALEXANDER_501528.jpg"
   },
   {
    "key": "MKE_FRAZIER_TASHEIKA_513976",
@@ -815,7 +848,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796788647,
-   "photo": null
+   "photo": "photos/MKE_TOWNS_MARK_171620.jpg"
   },
   {
    "key": "MKE_MOORE_AARON_359790",
@@ -837,7 +870,7 @@
    "charge": "Charges Pending",
    "more": 5,
    "ts": 1796788644,
-   "photo": null
+   "photo": "photos/MKE_TREVINO_REYNALDO_533973.jpg"
   },
   {
    "key": "MKE_FOSTER_BRANDON_631602",
@@ -848,7 +881,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1796788642,
-   "photo": null
+   "photo": "photos/MKE_FOSTER_BRANDON_631602.jpg"
   },
   {
    "key": "MKE_CHAVEZ_MAKAI_643172",
@@ -5282,17 +5315,6 @@
    "more": 1,
    "ts": 1796547940,
    "photo": "photos/RC_TRAYNOR_ISABELLA_120011076905042.jpg"
-  },
-  {
-   "key": "DOU_HAWKINS_RAEQWON_2026-12-06",
-   "name": "Raeqwon J Hawkins",
-   "age": "30",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Probation/Parole Violation",
-   "more": 0,
-   "ts": 1796545019,
-   "photo": "photos/DOU_HAWKINS_RAEQWON_2026-12-06.jpg"
   },
   {
    "key": "RC_SCHULTZ_JUSTIN_120011076904161",
