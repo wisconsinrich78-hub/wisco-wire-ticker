@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-09T16:38:43+00:00",
+ "updated": "2026-12-09T17:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_CHANEL_HENDRIEX_648721",
+   "name": "Hendriex D Chanel",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796837249,
+   "photo": null
+  },
+  {
+   "key": "MKE_STEWART_UNIQUA_648722",
+   "name": "Uniqua Stewart",
+   "age": "34",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796837247,
+   "photo": null
+  },
+  {
+   "key": "RC_ANDERSON_DEANDRE_120011077014854",
+   "name": "Deandre D Anderson",
+   "age": "31",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796835891,
+   "photo": "photos/RC_ANDERSON_DEANDRE_120011077014854.jpg"
+  },
+  {
+   "key": "JANIS_JULIA_2026-12-09",
+   "name": "Julia A Janis",
+   "age": "24",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796835831,
+   "photo": null
+  },
+  {
+   "key": "MKE_GORDON_TREVION_403980",
+   "name": "Trevion D Gordon",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "more": 0,
+   "ts": 1796835446,
+   "photo": null
+  },
   {
    "key": "MKE_SELLERS_STEVEN_245819",
    "name": "Steven Scott Sellers",
@@ -10,7 +65,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1796833846,
-   "photo": null
+   "photo": "photos/MKE_SELLERS_STEVEN_245819.jpg"
   },
   {
    "key": "MKE_CARTER_CORDELL_296404",
@@ -87,7 +142,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796833830,
-   "photo": null
+   "photo": "photos/MKE_WALKER_ZARRIONATE_648719.jpg"
   },
   {
    "key": "MKE_GARCIAALLEN_TRAYVION_648720",
@@ -156,28 +211,6 @@
    "photo": "photos/RC_DYESS_JORDAN_120011077011245.jpg"
   },
   {
-   "key": "RC_CATANIA_MICHAEL_120011077011321",
-   "name": "Michael Christopher Catania",
-   "age": "48",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796832303,
-   "photo": null
-  },
-  {
-   "key": "RC_BROWN_TREMELL_120011077011391",
-   "name": "Tremell I Brown",
-   "age": "42",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796832300,
-   "photo": null
-  },
-  {
    "key": "TREM_WIECZOREK_MICHAEL_2664",
    "name": "Michael Ray Wieczorek",
    "age": "46",
@@ -242,28 +275,6 @@
    "more": 1,
    "ts": 1796832232,
    "photo": null
-  },
-  {
-   "key": "KEN_YOUNG_ROBERT_2026-00006621",
-   "name": "Robert Lane Young",
-   "age": "38",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Possess Short-Barreled Shotgun/Rifle",
-   "more": 1,
-   "ts": 1796809447,
-   "photo": "photos/KEN_YOUNG_ROBERT_2026-00006621.jpg"
-  },
-  {
-   "key": "KEN_WATSON_DAVID_2026-00006612",
-   "name": "David Shawn Watson",
-   "age": "51",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Intimidation of a Victim-Domestic Abuse",
-   "more": 3,
-   "ts": 1796809378,
-   "photo": "photos/KEN_WATSON_DAVID_2026-00006612.jpg"
   },
   {
    "key": "MAR_CHAMPINE_ALEXANDER_2026-12-09",
@@ -517,20 +528,64 @@
    "more": 0,
    "ts": 1796746587,
    "photo": "photos/FDL_LIMONES_JORGE_2026-12-08.jpg"
-  },
-  {
-   "key": "FDL_KIVIOJA_DENNIS_2026-12-08",
-   "name": "Dennis James Kivioja",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Transport - Warrant",
-   "more": 1,
-   "ts": 1796746585,
-   "photo": "photos/FDL_KIVIOJA_DENNIS_2026-12-08.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_CHANEL_HENDRIEX_648721",
+   "name": "Hendriex D Chanel",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796837249,
+   "photo": null
+  },
+  {
+   "key": "MKE_STEWART_UNIQUA_648722",
+   "name": "Uniqua Stewart",
+   "age": "34",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796837247,
+   "photo": null
+  },
+  {
+   "key": "RC_ANDERSON_DEANDRE_120011077014854",
+   "name": "Deandre D Anderson",
+   "age": "31",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796835891,
+   "photo": "photos/RC_ANDERSON_DEANDRE_120011077014854.jpg"
+  },
+  {
+   "key": "JANIS_JULIA_2026-12-09",
+   "name": "Julia A Janis",
+   "age": "24",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796835831,
+   "photo": null
+  },
+  {
+   "key": "MKE_GORDON_TREVION_403980",
+   "name": "Trevion D Gordon",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "more": 0,
+   "ts": 1796835446,
+   "photo": null
+  },
   {
    "key": "MKE_SELLERS_STEVEN_245819",
    "name": "Steven Scott Sellers",
@@ -540,7 +595,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1796833846,
-   "photo": null
+   "photo": "photos/MKE_SELLERS_STEVEN_245819.jpg"
   },
   {
    "key": "MKE_CARTER_CORDELL_296404",
@@ -617,7 +672,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796833830,
-   "photo": null
+   "photo": "photos/MKE_WALKER_ZARRIONATE_648719.jpg"
   },
   {
    "key": "MKE_GARCIAALLEN_TRAYVION_648720",
@@ -1002,7 +1057,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796794049,
-   "photo": null
+   "photo": "photos/MKE_KERR_ZACKORY_217347.jpg"
   },
   {
    "key": "MKE_MACLINWOODS_SHAMAR_631845",
@@ -2429,8 +2484,8 @@
    "age": "38",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
+   "charge": "Theft-Movable Property <=$2500",
+   "more": 2,
    "ts": 1796711243,
    "photo": "photos/MKE_COTTON_JAMEKIA_619309.jpg"
   },
@@ -5284,39 +5339,6 @@
    "photo": "photos/MKE_LUNAGUERRERA_MELANIE_648675.jpg"
   },
   {
-   "key": "MKE_WILCOX_DALE_210844",
-   "name": "Dale Howard Wilcox",
-   "age": "58",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796578051,
-   "photo": "photos/MKE_WILCOX_DALE_210844.jpg"
-  },
-  {
-   "key": "MKE_FOWLKES_KALISA_399136",
-   "name": "Kalisa Michelle Fowlkes",
-   "age": "37",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Failure to Appear",
-   "more": 0,
-   "ts": 1796578049,
-   "photo": "photos/MKE_FOWLKES_KALISA_399136.jpg"
-  },
-  {
-   "key": "MKE_LOPEZFIGUEROA_ANTHONY_648674",
-   "name": "Anthony R Lopez Figueroa",
-   "age": "32",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796578048,
-   "photo": "photos/MKE_LOPEZFIGUEROA_ANTHONY_648674.jpg"
-  },
-  {
    "key": "DOWNS_DERRICK_2026-12-06",
    "name": "Derrick W Downs",
    "age": "43",
@@ -5326,39 +5348,6 @@
    "more": 3,
    "ts": 1796576879,
    "photo": null
-  },
-  {
-   "key": "MKE_GOMEZ_RYAN_648671",
-   "name": "Ryan Javier Gomez",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796576255,
-   "photo": "photos/MKE_GOMEZ_RYAN_648671.jpg"
-  },
-  {
-   "key": "MKE_GOMEZ_CHRISTOPHER_648672",
-   "name": "Christopher Andrew Gomez",
-   "age": "21",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796576253,
-   "photo": "photos/MKE_GOMEZ_CHRISTOPHER_648672.jpg"
-  },
-  {
-   "key": "MKE_GOMEZ_MARCO_648673",
-   "name": "Marco Luis Gomez",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796576252,
-   "photo": "photos/MKE_GOMEZ_MARCO_648673.jpg"
   },
   {
    "key": "LINSCOTTGELINAS_KENZIE_2026-12-06",
