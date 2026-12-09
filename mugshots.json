@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-09T05:38:42+00:00",
+ "updated": "2026-12-09T06:08:49+00:00",
  "items": [
+  {
+   "key": "RC_MALDONADO_ANTHONY_120011077001269",
+   "name": "Anthony Maldonado",
+   "age": "20",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796796286,
+   "photo": "photos/RC_MALDONADO_ANTHONY_120011077001269.jpg"
+  },
+  {
+   "key": "RC_HALE_DAVONTE_120011077001716",
+   "name": "Davonte Adonis Hale",
+   "age": "27",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796796283,
+   "photo": null
+  },
   {
    "key": "KEN_HERNANDEZUGARTE_HEVEL_2026-00006744",
    "name": "Hevel O Hernandez-Ugarte",
@@ -51,8 +73,8 @@
    "age": "33",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Ignition Interlock Device Tampering/Failure to Install/Violate Court\u2026",
+   "more": 1,
    "ts": 1796794044,
    "photo": null
   },
@@ -175,28 +197,6 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1796788642,
-   "photo": null
-  },
-  {
-   "key": "MKE_CHAVEZ_MAKAI_643172",
-   "name": "Makai Chavez",
-   "age": "20",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1796786849,
-   "photo": null
-  },
-  {
-   "key": "MKE_SANDERS_JAMEILA_2054431",
-   "name": "Jameila J Sanders",
-   "age": "36",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "OWI (1st w/ Passenger < 16 Yrs Old)",
-   "more": 0,
-   "ts": 1796786848,
    "photo": null
   },
   {
@@ -532,6 +532,28 @@
  ],
  "all_items": [
   {
+   "key": "RC_MALDONADO_ANTHONY_120011077001269",
+   "name": "Anthony Maldonado",
+   "age": "20",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796796286,
+   "photo": "photos/RC_MALDONADO_ANTHONY_120011077001269.jpg"
+  },
+  {
+   "key": "RC_HALE_DAVONTE_120011077001716",
+   "name": "Davonte Adonis Hale",
+   "age": "27",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796796283,
+   "photo": null
+  },
+  {
    "key": "KEN_HERNANDEZUGARTE_HEVEL_2026-00006744",
    "name": "Hevel O Hernandez-Ugarte",
    "age": "24",
@@ -581,8 +603,8 @@
    "age": "33",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Ignition Interlock Device Tampering/Failure to Install/Violate Court\u2026",
+   "more": 1,
    "ts": 1796794044,
    "photo": null
   },
@@ -771,7 +793,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796783246,
-   "photo": null
+   "photo": "photos/MKE_WILKERSON_DESHAWN_614656.jpg"
   },
   {
    "key": "MAR_WOJCIECHOWSKI_SHANNON_2026-12-08",
