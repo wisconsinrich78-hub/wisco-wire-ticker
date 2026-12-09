@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-09T01:38:37+00:00",
+ "updated": "2026-12-09T02:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_WILKERSON_DESHAWN_614656",
+   "name": "Deshawn Marquez Wilkerson",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796783246,
+   "photo": null
+  },
+  {
+   "key": "MAR_WOJCIECHOWSKI_SHANNON_2026-12-08",
+   "name": "Shannon David Wojciechowski",
+   "age": "47",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possess Drug Paraphernalia",
+   "more": 3,
+   "ts": 1796782751,
+   "photo": "photos/MAR_WOJCIECHOWSKI_SHANNON_2026-12-08.jpg"
+  },
+  {
+   "key": "JOHNSON_TAYLOR_2026-12-08",
+   "name": "Taylor J Johnson",
+   "age": "37",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796781828,
+   "photo": null
+  },
+  {
+   "key": "MKE_POWELL_JOEDIC_643194",
+   "name": "Joedic Powell",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Armed Robbery",
+   "more": 0,
+   "ts": 1796781446,
+   "photo": null
+  },
+  {
+   "key": "MKE_ZIMA_RONALD_2035239",
+   "name": "Ronald J Zima",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (3rd)",
+   "more": 0,
+   "ts": 1796781444,
+   "photo": null
+  },
   {
    "key": "KEN_HALE_DAVONTE_2026-00006738",
    "name": "Davonte Adonis Hale",
@@ -73,7 +128,7 @@
    "age": "42",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Bail Jumping-Felony",
+   "charge": "Possess w/ Intent-Amphetamine (>10-50g)",
    "more": 1,
    "ts": 1796776051,
    "photo": null
@@ -153,7 +208,7 @@
    "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
    "more": 7,
    "ts": 1796772464,
-   "photo": null
+   "photo": "photos/MKE_SEMONS_FLOYD_622705.jpg"
   },
   {
    "key": "MKE_MOHAMADSHAKIR_MOHAMAD_634364",
@@ -175,40 +230,7 @@
    "charge": "Conspiracy",
    "more": 1,
    "ts": 1796772460,
-   "photo": null
-  },
-  {
-   "key": "MKE_WOOTEN_DAQUARION_637088",
-   "name": "Daquarion D Wooten",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Battery",
-   "more": 0,
-   "ts": 1796772459,
-   "photo": "photos/MKE_WOOTEN_DAQUARION_637088.jpg"
-  },
-  {
-   "key": "MKE_CADENA_VICTOR_639350",
-   "name": "Victor Hugo Cadena",
-   "age": "39",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796772457,
-   "photo": null
-  },
-  {
-   "key": "MKE_THAMES_CHRISTOPHER_643012",
-   "name": "Christopher Cordae Thames",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Habitual Criminality",
-   "more": 59,
-   "ts": 1796772454,
-   "photo": "photos/MKE_THAMES_CHRISTOPHER_643012.jpg"
+   "photo": "photos/MKE_DAVIS_ASHANTI_637045.jpg"
   },
   {
    "key": "MAR_SUTCH_DOUGLAS_2026-12-08",
@@ -497,17 +519,6 @@
    "photo": "photos/FDL_BUREK_GEORGE_2026-12-07.jpg"
   },
   {
-   "key": "MAR_WOLLER_JACOB_2026-12-07",
-   "name": "Jacob James Woller",
-   "age": "38",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1796696529,
-   "photo": "photos/MAR_WOLLER_JACOB_2026-12-07.jpg"
-  },
-  {
    "key": "FDL_GUELL_JACKSON_2026-12-07",
    "name": "Jackson Jay Guell",
    "age": "",
@@ -517,20 +528,64 @@
    "more": 0,
    "ts": 1796696177,
    "photo": "photos/FDL_GUELL_JACKSON_2026-12-07.jpg"
-  },
-  {
-   "key": "MURRAY_MATTHEW_2026-12-07",
-   "name": "Matthew T Murray",
-   "age": "57",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Out of County Warrant",
-   "more": 0,
-   "ts": 1796693002,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_WILKERSON_DESHAWN_614656",
+   "name": "Deshawn Marquez Wilkerson",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796783246,
+   "photo": null
+  },
+  {
+   "key": "MAR_WOJCIECHOWSKI_SHANNON_2026-12-08",
+   "name": "Shannon David Wojciechowski",
+   "age": "47",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possess Drug Paraphernalia",
+   "more": 3,
+   "ts": 1796782751,
+   "photo": "photos/MAR_WOJCIECHOWSKI_SHANNON_2026-12-08.jpg"
+  },
+  {
+   "key": "JOHNSON_TAYLOR_2026-12-08",
+   "name": "Taylor J Johnson",
+   "age": "37",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796781828,
+   "photo": null
+  },
+  {
+   "key": "MKE_POWELL_JOEDIC_643194",
+   "name": "Joedic Powell",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Armed Robbery",
+   "more": 0,
+   "ts": 1796781446,
+   "photo": null
+  },
+  {
+   "key": "MKE_ZIMA_RONALD_2035239",
+   "name": "Ronald J Zima",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (3rd)",
+   "more": 0,
+   "ts": 1796781444,
+   "photo": null
+  },
   {
    "key": "KEN_HALE_DAVONTE_2026-00006738",
    "name": "Davonte Adonis Hale",
@@ -603,7 +658,7 @@
    "age": "42",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Bail Jumping-Felony",
+   "charge": "Possess w/ Intent-Amphetamine (>10-50g)",
    "more": 1,
    "ts": 1796776051,
    "photo": null
@@ -683,7 +738,7 @@
    "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
    "more": 7,
    "ts": 1796772464,
-   "photo": null
+   "photo": "photos/MKE_SEMONS_FLOYD_622705.jpg"
   },
   {
    "key": "MKE_MOHAMADSHAKIR_MOHAMAD_634364",
@@ -705,7 +760,7 @@
    "charge": "Conspiracy",
    "more": 1,
    "ts": 1796772460,
-   "photo": null
+   "photo": "photos/MKE_DAVIS_ASHANTI_637045.jpg"
   },
   {
    "key": "MKE_WOOTEN_DAQUARION_637088",
@@ -749,7 +804,7 @@
    "charge": "Retail Theft - Intentionally Take >$500 - $5000)",
    "more": 0,
    "ts": 1796772452,
-   "photo": null
+   "photo": "photos/MKE_SULLIVAN_SEAN_645099.jpg"
   },
   {
    "key": "MKE_RAHIMULLAH_MOHAMED_648712",
@@ -779,7 +834,7 @@
    "age": "31",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Operating While Intox (3rd)",
    "more": 0,
    "ts": 1796768124,
    "photo": "photos/KEN_ROSALES_ALFREDO_2026-00006732.jpg"
@@ -790,8 +845,8 @@
    "age": "42",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Operate W/O Valid D/L",
+   "more": 2,
    "ts": 1796767974,
    "photo": null
   },
