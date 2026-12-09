@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-09T19:38:45+00:00",
+ "updated": "2026-12-09T20:38:48+00:00",
  "items": [
+  {
+   "key": "MKE_BIVINS_LAEL_616970",
+   "name": "Lael C Bivins",
+   "age": "27",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1796848058,
+   "photo": null
+  },
+  {
+   "key": "MKE_ALVA_EDUARDO_648718",
+   "name": "Eduardo Lee Alva",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796848056,
+   "photo": "photos/MKE_ALVA_EDUARDO_648718.jpg"
+  },
+  {
+   "key": "FDL_GRYER_ANTOINE_2026-12-09",
+   "name": "Antoine Jamal Gryer",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796847386,
+   "photo": "photos/FDL_GRYER_ANTOINE_2026-12-09.jpg"
+  },
+  {
+   "key": "RC_WRIGHT_DONTE_120011077019975",
+   "name": "Donte Andre Wright",
+   "age": "51",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796846714,
+   "photo": "photos/RC_WRIGHT_DONTE_120011077019975.jpg"
+  },
+  {
+   "key": "JOHNSON_JEFFREY_2026-12-09",
+   "name": "Jeffrey D Johnson",
+   "age": "35",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796846638,
+   "photo": null
+  },
+  {
+   "key": "MKE_RICKS_LODIA_210983",
+   "name": "Lodia Evan Ricks",
+   "age": "66",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796846278,
+   "photo": null
+  },
+  {
+   "key": "MKE_ALLEN_MARK_408044",
+   "name": "Mark A Allen",
+   "age": "41",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796846277,
+   "photo": null
+  },
   {
    "key": "SMITH_JOSEPH_2026-12-09",
    "name": "Joseph Ryan Smith",
@@ -65,7 +142,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796840851,
-   "photo": null
+   "photo": "photos/MKE_SCONCE_WILLIAM_265328.jpg"
   },
   {
    "key": "MKE_HENDRIEX_CHANEL_648721",
@@ -154,61 +231,6 @@
    "more": 0,
    "ts": 1796835831,
    "photo": null
-  },
-  {
-   "key": "MKE_GORDON_TREVION_403980",
-   "name": "Trevion D Gordon",
-   "age": "30",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Possession of Firearm - Convicted Felon in this State",
-   "more": 0,
-   "ts": 1796835446,
-   "photo": null
-  },
-  {
-   "key": "MKE_SELLERS_STEVEN_245819",
-   "name": "Steven Scott Sellers",
-   "age": "51",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1796833846,
-   "photo": "photos/MKE_SELLERS_STEVEN_245819.jpg"
-  },
-  {
-   "key": "MKE_CARTER_CORDELL_296404",
-   "name": "Cordell Marquis Carter",
-   "age": "43",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 13,
-   "ts": 1796833844,
-   "photo": null
-  },
-  {
-   "key": "MKE_OCLAIRE_ANTHONY_512892",
-   "name": "Anthony M Oclaire",
-   "age": "29",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Possess w/Intent-Cocaine (>5-15g)",
-   "more": 0,
-   "ts": 1796833841,
-   "photo": "photos/MKE_OCLAIRE_ANTHONY_512892.jpg"
-  },
-  {
-   "key": "MKE_CEJA_OSCAR_519448",
-   "name": "Oscar Andres Ceja",
-   "age": "28",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796833839,
-   "photo": "photos/MKE_CEJA_OSCAR_519448.jpg"
   },
   {
    "key": "FDL_PEER_NAHOMI_2026-12-09",
@@ -506,31 +528,86 @@
    "more": 2,
    "ts": 1796750286,
    "photo": "photos/DOU_HREN_KEVIN_2026-12-08.jpg"
-  },
-  {
-   "key": "FDL_DIAZ_SAVANNA_2026-12-08",
-   "name": "Savanna Marie Diaz",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Misdemeanor Bail Jumping",
-   "more": 0,
-   "ts": 1796750167,
-   "photo": "photos/FDL_DIAZ_SAVANNA_2026-12-08.jpg"
-  },
-  {
-   "key": "MAR_BERNA_DOUGLAS_2026-12-07_17203501",
-   "name": "Douglas Lee Berna",
-   "age": "63",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Operating While Under the Influence 3rd",
-   "more": 0,
-   "ts": 1796746922,
-   "photo": "photos/MAR_BERNA_DOUGLAS_2026-12-07_17203501.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_BIVINS_LAEL_616970",
+   "name": "Lael C Bivins",
+   "age": "27",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1796848058,
+   "photo": null
+  },
+  {
+   "key": "MKE_ALVA_EDUARDO_648718",
+   "name": "Eduardo Lee Alva",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796848056,
+   "photo": "photos/MKE_ALVA_EDUARDO_648718.jpg"
+  },
+  {
+   "key": "FDL_GRYER_ANTOINE_2026-12-09",
+   "name": "Antoine Jamal Gryer",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796847386,
+   "photo": "photos/FDL_GRYER_ANTOINE_2026-12-09.jpg"
+  },
+  {
+   "key": "RC_WRIGHT_DONTE_120011077019975",
+   "name": "Donte Andre Wright",
+   "age": "51",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796846714,
+   "photo": "photos/RC_WRIGHT_DONTE_120011077019975.jpg"
+  },
+  {
+   "key": "JOHNSON_JEFFREY_2026-12-09",
+   "name": "Jeffrey D Johnson",
+   "age": "35",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796846638,
+   "photo": null
+  },
+  {
+   "key": "MKE_RICKS_LODIA_210983",
+   "name": "Lodia Evan Ricks",
+   "age": "66",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796846278,
+   "photo": null
+  },
+  {
+   "key": "MKE_ALLEN_MARK_408044",
+   "name": "Mark A Allen",
+   "age": "41",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796846277,
+   "photo": null
+  },
   {
    "key": "SMITH_JOSEPH_2026-12-09",
    "name": "Joseph Ryan Smith",
@@ -595,7 +672,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796840851,
-   "photo": null
+   "photo": "photos/MKE_SCONCE_WILLIAM_265328.jpg"
   },
   {
    "key": "MKE_HENDRIEX_CHANEL_648721",
@@ -5326,50 +5403,6 @@
    "more": 2,
    "ts": 1796591132,
    "photo": null
-  },
-  {
-   "key": "MKE_JOYNER_MABEL_334457",
-   "name": "Mabel Ann Joyner",
-   "age": "48",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 6,
-   "ts": 1796588855,
-   "photo": "photos/MKE_JOYNER_MABEL_334457.jpg"
-  },
-  {
-   "key": "MKE_MCGRIFF_MICHAEL_648677",
-   "name": "Michael Dontate Mcgriff",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796588852,
-   "photo": "photos/MKE_MCGRIFF_MICHAEL_648677.jpg"
-  },
-  {
-   "key": "MKE_VIEYRAROJAS_SERGIO_648678",
-   "name": "Sergio Armando Vieyra-Rojas",
-   "age": "37",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796588850,
-   "photo": "photos/MKE_VIEYRAROJAS_SERGIO_648678.jpg"
-  },
-  {
-   "key": "FDL_TURNER_JACOB_2026-12-06",
-   "name": "Jacob Allan Turner",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796588197,
-   "photo": "photos/FDL_TURNER_JACOB_2026-12-06.jpg"
   },
   {
    "key": "WILSON_SHAWN_2026-12-06",
