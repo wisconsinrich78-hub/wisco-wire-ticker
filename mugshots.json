@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-09T00:38:45+00:00",
+ "updated": "2026-12-09T01:07:46+00:00",
  "items": [
+  {
+   "key": "THOMPSON_JAYLAH_2026-12-08",
+   "name": "Jaylah M Thompson",
+   "age": "21",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Lacrosse County Arrest/Bench Warrant",
+   "more": 1,
+   "ts": 1796778229,
+   "photo": null
+  },
+  {
+   "key": "MKE_CANADY_TERRENCE_600886",
+   "name": "Terrence L Canady",
+   "age": "27",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
+   "more": 3,
+   "ts": 1796777846,
+   "photo": null
+  },
   {
    "key": "MKE_BONDS_BRANDON_358267",
    "name": "Brandon Jermaine Bonds",
@@ -18,8 +40,8 @@
    "age": "35",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 2,
    "ts": 1796776049,
    "photo": null
   },
@@ -32,7 +54,7 @@
    "charge": "OWI (2nd)",
    "more": 0,
    "ts": 1796776047,
-   "photo": null
+   "photo": "photos/MKE_OLIVER_ANDREUS_536562.jpg"
   },
   {
    "key": "MKE_MARREROGARCIA_PEDRO_648714",
@@ -51,8 +73,8 @@
    "age": "27",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "False Imprisonment",
+   "more": 4,
    "ts": 1796774688,
    "photo": "photos/RC_SULLIVAN_DAVONTAI_120011076991893.jpg"
   },
@@ -95,7 +117,7 @@
    "age": "34",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
    "more": 7,
    "ts": 1796772464,
    "photo": null
@@ -164,17 +186,6 @@
    "charge": "Retail Theft - Intentionally Take >$500 - $5000)",
    "more": 0,
    "ts": 1796772452,
-   "photo": null
-  },
-  {
-   "key": "MKE_RAHIMULLAH_MOHAMED_648712",
-   "name": "Mohamed Hakim Rahimullah",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796772449,
    "photo": null
   },
   {
@@ -517,20 +528,31 @@
    "more": 0,
    "ts": 1796692568,
    "photo": "photos/FDL_BROEDERS_JAMES_2026-12-07.jpg"
-  },
-  {
-   "key": "MAR_VANG_MICHAEL_2026-12-01",
-   "name": "Michael Vang",
-   "age": "32",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Battery by Prisoners",
-   "more": 6,
-   "ts": 1796689166,
-   "photo": "photos/MAR_VANG_MICHAEL_2026-12-01.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "THOMPSON_JAYLAH_2026-12-08",
+   "name": "Jaylah M Thompson",
+   "age": "21",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Lacrosse County Arrest/Bench Warrant",
+   "more": 1,
+   "ts": 1796778229,
+   "photo": null
+  },
+  {
+   "key": "MKE_CANADY_TERRENCE_600886",
+   "name": "Terrence L Canady",
+   "age": "27",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
+   "more": 3,
+   "ts": 1796777846,
+   "photo": null
+  },
   {
    "key": "MKE_BONDS_BRANDON_358267",
    "name": "Brandon Jermaine Bonds",
@@ -548,8 +570,8 @@
    "age": "35",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 2,
    "ts": 1796776049,
    "photo": null
   },
@@ -562,7 +584,7 @@
    "charge": "OWI (2nd)",
    "more": 0,
    "ts": 1796776047,
-   "photo": null
+   "photo": "photos/MKE_OLIVER_ANDREUS_536562.jpg"
   },
   {
    "key": "MKE_MARREROGARCIA_PEDRO_648714",
@@ -581,8 +603,8 @@
    "age": "27",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "False Imprisonment",
+   "more": 4,
    "ts": 1796774688,
    "photo": "photos/RC_SULLIVAN_DAVONTAI_120011076991893.jpg"
   },
@@ -625,7 +647,7 @@
    "age": "34",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
    "more": 7,
    "ts": 1796772464,
    "photo": null
@@ -716,7 +738,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796772447,
-   "photo": null
+   "photo": "photos/MKE_BRZOSTOWICZ_LAURA_648713.jpg"
   },
   {
    "key": "KEN_ROSALES_ALFREDO_2026-00006732",
