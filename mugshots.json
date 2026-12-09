@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-09T02:38:43+00:00",
+ "updated": "2026-12-09T03:38:44+00:00",
  "items": [
+  {
+   "key": "MKE_CHAVEZ_MAKAI_643172",
+   "name": "Makai Chavez",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1796786849,
+   "photo": null
+  },
+  {
+   "key": "MKE_SANDERS_JAMEILA_2054431",
+   "name": "Jameila J Sanders",
+   "age": "36",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (1st w/ Passenger < 16 Yrs Old)",
+   "more": 0,
+   "ts": 1796786848,
+   "photo": null
+  },
+  {
+   "key": "MAR_WOJCIECHOWSKI_SHANNON_2026-12-08_4181608",
+   "name": "Shannon David Wojciechowski",
+   "age": "47",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possess Drug Paraphernalia",
+   "more": 3,
+   "ts": 1796786434,
+   "photo": "photos/MAR_WOJCIECHOWSKI_SHANNON_2026-12-08_4181608.jpg"
+  },
+  {
+   "key": "KEN_SHARP_TYVONN_2026-00006741",
+   "name": "Tyvonn Nathan Sharp",
+   "age": "22",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796785820,
+   "photo": "photos/KEN_SHARP_TYVONN_2026-00006741.jpg"
+  },
+  {
+   "key": "RC_AVILA_LUKAS_120011076997703",
+   "name": "Lukas J Avila",
+   "age": "40",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796785493,
+   "photo": "photos/RC_AVILA_LUKAS_120011076997703.jpg"
+  },
   {
    "key": "MKE_WILKERSON_DESHAWN_614656",
    "name": "Deshawn Marquez Wilkerson",
@@ -62,7 +117,7 @@
    "age": "27",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Warrant Other Agency - Out of County",
    "more": 0,
    "ts": 1796780218,
    "photo": "photos/KEN_HALE_DAVONTE_2026-00006738.jpg"
@@ -73,10 +128,10 @@
    "age": "35",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Probation and Parole - Felony",
    "more": 0,
    "ts": 1796780095,
-   "photo": null
+   "photo": "photos/KEN_GRIFFIN_DRASHAWN_2026-00006740.jpg"
   },
   {
    "key": "MAR_LANDRETTI_RYAN_2026-12-08",
@@ -118,7 +173,7 @@
    "county": "Milwaukee County",
    "region": "southeast",
    "charge": "2nd/Sub. Drug Off.-Class E/F/G/H/I Fel.",
-   "more": 9,
+   "more": 12,
    "ts": 1796777846,
    "photo": null
   },
@@ -186,51 +241,7 @@
    "charge": "Operate with Restricted Controlled Substance (3rd)",
    "more": 3,
    "ts": 1796772468,
-   "photo": null
-  },
-  {
-   "key": "MKE_VAUGHN_DIER_398737",
-   "name": "Dier C Vaughn",
-   "age": "31",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1796772466,
-   "photo": null
-  },
-  {
-   "key": "MKE_SEMONS_FLOYD_622705",
-   "name": "Floyd Lee Semons",
-   "age": "34",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
-   "more": 7,
-   "ts": 1796772464,
-   "photo": "photos/MKE_SEMONS_FLOYD_622705.jpg"
-  },
-  {
-   "key": "MKE_MOHAMADSHAKIR_MOHAMAD_634364",
-   "name": "Mohamad Y Mohamad Shakir",
-   "age": "40",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796772462,
-   "photo": null
-  },
-  {
-   "key": "MKE_DAVIS_ASHANTI_637045",
-   "name": "Ashanti Shequon Davis",
-   "age": "27",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Conspiracy",
-   "more": 1,
-   "ts": 1796772460,
-   "photo": "photos/MKE_DAVIS_ASHANTI_637045.jpg"
+   "photo": "photos/MKE_GRICE_JOSEPH_295410.jpg"
   },
   {
    "key": "MAR_SUTCH_DOUGLAS_2026-12-08",
@@ -497,17 +508,6 @@
    "photo": null
   },
   {
-   "key": "MAR_WOLLER_JACOB_2026-12-07_23503",
-   "name": "Jacob James Woller",
-   "age": "38",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Criminal Damage to Property",
-   "more": 3,
-   "ts": 1796703561,
-   "photo": "photos/MAR_WOLLER_JACOB_2026-12-07_23503.jpg"
-  },
-  {
    "key": "FDL_BUREK_GEORGE_2026-12-07",
    "name": "George R Burek",
    "age": "",
@@ -531,6 +531,61 @@
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_CHAVEZ_MAKAI_643172",
+   "name": "Makai Chavez",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1796786849,
+   "photo": null
+  },
+  {
+   "key": "MKE_SANDERS_JAMEILA_2054431",
+   "name": "Jameila J Sanders",
+   "age": "36",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (1st w/ Passenger < 16 Yrs Old)",
+   "more": 0,
+   "ts": 1796786848,
+   "photo": null
+  },
+  {
+   "key": "MAR_WOJCIECHOWSKI_SHANNON_2026-12-08_4181608",
+   "name": "Shannon David Wojciechowski",
+   "age": "47",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possess Drug Paraphernalia",
+   "more": 3,
+   "ts": 1796786434,
+   "photo": "photos/MAR_WOJCIECHOWSKI_SHANNON_2026-12-08_4181608.jpg"
+  },
+  {
+   "key": "KEN_SHARP_TYVONN_2026-00006741",
+   "name": "Tyvonn Nathan Sharp",
+   "age": "22",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796785820,
+   "photo": "photos/KEN_SHARP_TYVONN_2026-00006741.jpg"
+  },
+  {
+   "key": "RC_AVILA_LUKAS_120011076997703",
+   "name": "Lukas J Avila",
+   "age": "40",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796785493,
+   "photo": "photos/RC_AVILA_LUKAS_120011076997703.jpg"
+  },
   {
    "key": "MKE_WILKERSON_DESHAWN_614656",
    "name": "Deshawn Marquez Wilkerson",
@@ -592,7 +647,7 @@
    "age": "27",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Warrant Other Agency - Out of County",
    "more": 0,
    "ts": 1796780218,
    "photo": "photos/KEN_HALE_DAVONTE_2026-00006738.jpg"
@@ -603,10 +658,10 @@
    "age": "35",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Probation and Parole - Felony",
    "more": 0,
    "ts": 1796780095,
-   "photo": null
+   "photo": "photos/KEN_GRIFFIN_DRASHAWN_2026-00006740.jpg"
   },
   {
    "key": "MAR_LANDRETTI_RYAN_2026-12-08",
@@ -648,7 +703,7 @@
    "county": "Milwaukee County",
    "region": "southeast",
    "charge": "2nd/Sub. Drug Off.-Class E/F/G/H/I Fel.",
-   "more": 9,
+   "more": 12,
    "ts": 1796777846,
    "photo": null
   },
@@ -716,7 +771,7 @@
    "charge": "Operate with Restricted Controlled Substance (3rd)",
    "more": 3,
    "ts": 1796772468,
-   "photo": null
+   "photo": "photos/MKE_GRICE_JOSEPH_295410.jpg"
   },
   {
    "key": "MKE_VAUGHN_DIER_398737",
@@ -815,7 +870,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1796772449,
-   "photo": null
+   "photo": "photos/MKE_RAHIMULLAH_MOHAMED_648712.jpg"
   },
   {
    "key": "MKE_BRZOSTOWICZ_LAURA_648713",
