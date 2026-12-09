@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-09T04:38:44+00:00",
+ "updated": "2026-12-09T05:18:57+00:00",
  "items": [
+  {
+   "key": "RC_SALDIVAR_ELADIO_120011076999972",
+   "name": "Eladio Javier Saldivar",
+   "age": "46",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Identity Theft - Financial Gain - Obtain Money",
+   "more": 11,
+   "ts": 1796792685,
+   "photo": "photos/RC_SALDIVAR_ELADIO_120011076999972.jpg"
+  },
+  {
+   "key": "MKE_KANE_ALEXANDER_501528",
+   "name": "Alexander Douglas Kane",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796792245,
+   "photo": null
+  },
+  {
+   "key": "MKE_FRAZIER_TASHEIKA_513976",
+   "name": "Tasheika Latrice Frazier",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796792244,
+   "photo": null
+  },
   {
    "key": "FDL_LEWIS_GERALD_2026-12-08",
    "name": "Gerald Lee Lewis",
@@ -189,17 +222,6 @@
    "photo": "photos/KEN_HALE_DAVONTE_2026-00006738.jpg"
   },
   {
-   "key": "KEN_GRIFFIN_DRASHAWN_2026-00006740",
-   "name": "Drashawn J Griffin",
-   "age": "35",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Felony",
-   "more": 0,
-   "ts": 1796780095,
-   "photo": "photos/KEN_GRIFFIN_DRASHAWN_2026-00006740.jpg"
-  },
-  {
    "key": "MAR_LANDRETTI_RYAN_2026-12-08",
    "name": "Ryan Anthony Landretti",
    "age": "41",
@@ -230,28 +252,6 @@
    "charge": "Lacrosse County Arrest/Bench Warrant",
    "more": 1,
    "ts": 1796778229,
-   "photo": null
-  },
-  {
-   "key": "MKE_CANADY_TERRENCE_600886",
-   "name": "Terrence L Canady",
-   "age": "27",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "2nd/Sub. Drug Off.-Class E/F/G/H/I Fel.",
-   "more": 12,
-   "ts": 1796777846,
-   "photo": null
-  },
-  {
-   "key": "MKE_BONDS_BRANDON_358267",
-   "name": "Brandon Jermaine Bonds",
-   "age": "42",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Possess w/ Intent-Amphetamine (>10-50g)",
-   "more": 1,
-   "ts": 1796776051,
    "photo": null
   },
   {
@@ -531,6 +531,39 @@
   }
  ],
  "all_items": [
+  {
+   "key": "RC_SALDIVAR_ELADIO_120011076999972",
+   "name": "Eladio Javier Saldivar",
+   "age": "46",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Identity Theft - Financial Gain - Obtain Money",
+   "more": 11,
+   "ts": 1796792685,
+   "photo": "photos/RC_SALDIVAR_ELADIO_120011076999972.jpg"
+  },
+  {
+   "key": "MKE_KANE_ALEXANDER_501528",
+   "name": "Alexander Douglas Kane",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796792245,
+   "photo": null
+  },
+  {
+   "key": "MKE_FRAZIER_TASHEIKA_513976",
+   "name": "Tasheika Latrice Frazier",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796792244,
+   "photo": null
+  },
   {
    "key": "FDL_LEWIS_GERALD_2026-12-08",
    "name": "Gerald Lee Lewis",
