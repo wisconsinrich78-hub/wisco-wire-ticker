@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-09T17:38:43+00:00",
+ "updated": "2026-12-09T18:38:45+00:00",
  "items": [
+  {
+   "key": "MKE_SCONCE_WILLIAM_265328",
+   "name": "William Edward Sconce",
+   "age": "53",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796840851,
+   "photo": null
+  },
+  {
+   "key": "MKE_HENDRIEX_CHANEL_648721",
+   "name": "Chanel D Hendriex",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796840848,
+   "photo": null
+  },
+  {
+   "key": "SERVAIS_BRENNA_2026-12-09",
+   "name": "Brenna N Servais",
+   "age": "28",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 1,
+   "ts": 1796840599,
+   "photo": null
+  },
+  {
+   "key": "RC_LUNT_SCOTTIE_120011077015627",
+   "name": "Scottie Ray Lunt",
+   "age": "54",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Identity Theft - Financial Gain - Obtain Money",
+   "more": 2,
+   "ts": 1796839544,
+   "photo": "photos/RC_LUNT_SCOTTIE_120011077015627.jpg"
+  },
+  {
+   "key": "RC_KETCHUM_SUNSHINE_120011077016445",
+   "name": "Sunshine Katherine Ketchum",
+   "age": "38",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796839540,
+   "photo": "photos/RC_KETCHUM_SUNSHINE_120011077016445.jpg"
+  },
   {
    "key": "MKE_CHANEL_HENDRIEX_648721",
    "name": "Hendriex D Chanel",
@@ -18,8 +73,8 @@
    "age": "34",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 2,
    "ts": 1796837247,
    "photo": null
   },
@@ -131,7 +186,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796833833,
-   "photo": null
+   "photo": "photos/MKE_ALVA_RDUARDO_648718.jpg"
   },
   {
    "key": "MKE_WALKER_ZARRIONATE_648719",
@@ -143,28 +198,6 @@
    "more": 0,
    "ts": 1796833830,
    "photo": "photos/MKE_WALKER_ZARRIONATE_648719.jpg"
-  },
-  {
-   "key": "MKE_GARCIAALLEN_TRAYVION_648720",
-   "name": "Trayvion Garcia Allen",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 7,
-   "ts": 1796833828,
-   "photo": null
-  },
-  {
-   "key": "MKE_ZEMLICK_MEGAN_2048454",
-   "name": "Megan S Zemlick",
-   "age": "39",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796833826,
-   "photo": "photos/MKE_ZEMLICK_MEGAN_2048454.jpg"
   },
   {
    "key": "FDL_PEER_NAHOMI_2026-12-09",
@@ -187,28 +220,6 @@
    "more": 2,
    "ts": 1796832955,
    "photo": "photos/FDL_ALVARADOURRACO_CARLOS_2026-12-09.jpg"
-  },
-  {
-   "key": "RC_TOWNSEND_PERREYON_120011077011006",
-   "name": "Perreyon E Townsend",
-   "age": "26",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796832308,
-   "photo": "photos/RC_TOWNSEND_PERREYON_120011077011006.jpg"
-  },
-  {
-   "key": "RC_DYESS_JORDAN_120011077011245",
-   "name": "Jordan Deyon Dyess",
-   "age": "29",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796832305,
-   "photo": "photos/RC_DYESS_JORDAN_120011077011245.jpg"
   },
   {
    "key": "TREM_WIECZOREK_MICHAEL_2664",
@@ -517,20 +528,64 @@
    "more": 0,
    "ts": 1796746853,
    "photo": null
-  },
-  {
-   "key": "FDL_LIMONES_JORGE_2026-12-08",
-   "name": "Jorge Osvaldo Limones",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Transport - Warrant",
-   "more": 0,
-   "ts": 1796746587,
-   "photo": "photos/FDL_LIMONES_JORGE_2026-12-08.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_SCONCE_WILLIAM_265328",
+   "name": "William Edward Sconce",
+   "age": "53",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796840851,
+   "photo": null
+  },
+  {
+   "key": "MKE_HENDRIEX_CHANEL_648721",
+   "name": "Chanel D Hendriex",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796840848,
+   "photo": null
+  },
+  {
+   "key": "SERVAIS_BRENNA_2026-12-09",
+   "name": "Brenna N Servais",
+   "age": "28",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 1,
+   "ts": 1796840599,
+   "photo": null
+  },
+  {
+   "key": "RC_LUNT_SCOTTIE_120011077015627",
+   "name": "Scottie Ray Lunt",
+   "age": "54",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Identity Theft - Financial Gain - Obtain Money",
+   "more": 2,
+   "ts": 1796839544,
+   "photo": "photos/RC_LUNT_SCOTTIE_120011077015627.jpg"
+  },
+  {
+   "key": "RC_KETCHUM_SUNSHINE_120011077016445",
+   "name": "Sunshine Katherine Ketchum",
+   "age": "38",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796839540,
+   "photo": "photos/RC_KETCHUM_SUNSHINE_120011077016445.jpg"
+  },
   {
    "key": "MKE_CHANEL_HENDRIEX_648721",
    "name": "Hendriex D Chanel",
@@ -548,8 +603,8 @@
    "age": "34",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 2,
    "ts": 1796837247,
    "photo": null
   },
@@ -661,7 +716,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796833833,
-   "photo": null
+   "photo": "photos/MKE_ALVA_RDUARDO_648718.jpg"
   },
   {
    "key": "MKE_WALKER_ZARRIONATE_648719",
@@ -683,7 +738,7 @@
    "charge": "Charges Pending",
    "more": 7,
    "ts": 1796833828,
-   "photo": null
+   "photo": "photos/MKE_GARCIAALLEN_TRAYVION_648720.jpg"
   },
   {
    "key": "MKE_ZEMLICK_MEGAN_2048454",
@@ -5295,17 +5350,6 @@
    "photo": "photos/MKE_TURNER_AHDREAM_648676.jpg"
   },
   {
-   "key": "FDL_HERNANDEZNEYHARD_CRISTIAN_2026-12-06",
-   "name": "Cristian Lemuel Hernandez Neyhard",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Transport - Warrant",
-   "more": 0,
-   "ts": 1796580978,
-   "photo": "photos/FDL_HERNANDEZNEYHARD_CRISTIAN_2026-12-06.jpg"
-  },
-  {
    "key": "ERICKSON_WYLIE_2026-12-06",
    "name": "Wylie L Erickson",
    "age": "30",
@@ -5315,28 +5359,6 @@
    "more": 4,
    "ts": 1796580374,
    "photo": "photos/ERICKSON_WYLIE_2026-12-06.jpg"
-  },
-  {
-   "key": "MKE_THOMAS_KEVIN_370148",
-   "name": "Kevin Thomas",
-   "age": "40",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796580076,
-   "photo": "photos/MKE_THOMAS_KEVIN_370148.jpg"
-  },
-  {
-   "key": "MKE_LUNAGUERRERA_MELANIE_648675",
-   "name": "Melanie J Luna-Guerrera",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796580075,
-   "photo": "photos/MKE_LUNAGUERRERA_MELANIE_648675.jpg"
   },
   {
    "key": "DOWNS_DERRICK_2026-12-06",
