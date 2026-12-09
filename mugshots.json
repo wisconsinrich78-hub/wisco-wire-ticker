@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-09T09:38:42+00:00",
+ "updated": "2026-12-09T10:38:43+00:00",
  "items": [
+  {
+   "key": "KEN_YOUNG_ROBERT_2026-00006621",
+   "name": "Robert Lane Young",
+   "age": "38",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Possess Short-Barreled Shotgun/Rifle",
+   "more": 1,
+   "ts": 1796809447,
+   "photo": "photos/KEN_YOUNG_ROBERT_2026-00006621.jpg"
+  },
+  {
+   "key": "KEN_WATSON_DAVID_2026-00006612",
+   "name": "David Shawn Watson",
+   "age": "51",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Intimidation of a Victim-Domestic Abuse",
+   "more": 3,
+   "ts": 1796809378,
+   "photo": "photos/KEN_WATSON_DAVID_2026-00006612.jpg"
+  },
+  {
+   "key": "KEN_TURNER_COREY_2026-00006604",
+   "name": "Corey Joe Turner",
+   "age": "50",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Retail Theft-Intentionally Take (<=$500)",
+   "more": 1,
+   "ts": 1796809310,
+   "photo": "photos/KEN_TURNER_COREY_2026-00006604.jpg"
+  },
   {
    "key": "MKE_GUENETTE_EVAN_648717",
    "name": "Evan Jason Guenette",
@@ -18,8 +51,8 @@
    "age": "23",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Resisting or Obstructing an Officer",
+   "more": 3,
    "ts": 1796808412,
    "photo": "photos/KEN_DICKERSON_JORDON_2026-00006745.jpg"
   },
@@ -99,28 +132,6 @@
    "more": 0,
    "ts": 1796803047,
    "photo": null
-  },
-  {
-   "key": "KEN_WATSON_DAVID_2026-00006612",
-   "name": "David Shawn Watson",
-   "age": "51",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Intimidation of a Victim-Domestic Abuse",
-   "more": 3,
-   "ts": 1796801877,
-   "photo": "photos/KEN_WATSON_DAVID_2026-00006612.jpg"
-  },
-  {
-   "key": "KEN_TURNER_COREY_2026-00006604",
-   "name": "Corey Joe Turner",
-   "age": "50",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Retail Theft-Intentionally Take (<=$500)",
-   "more": 1,
-   "ts": 1796801765,
-   "photo": "photos/KEN_TURNER_COREY_2026-00006604.jpg"
   },
   {
    "key": "HARNISCH_RICHARD_2026-12-09",
@@ -208,17 +219,6 @@
    "charge": "False Imprisonment",
    "more": 2,
    "ts": 1796794095,
-   "photo": null
-  },
-  {
-   "key": "MKE_KERR_ZACKORY_217347",
-   "name": "Zackory John Kerr",
-   "age": "56",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796794049,
    "photo": null
   },
   {
@@ -532,6 +532,39 @@
  ],
  "all_items": [
   {
+   "key": "KEN_YOUNG_ROBERT_2026-00006621",
+   "name": "Robert Lane Young",
+   "age": "38",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Possess Short-Barreled Shotgun/Rifle",
+   "more": 1,
+   "ts": 1796809447,
+   "photo": "photos/KEN_YOUNG_ROBERT_2026-00006621.jpg"
+  },
+  {
+   "key": "KEN_WATSON_DAVID_2026-00006612",
+   "name": "David Shawn Watson",
+   "age": "51",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Intimidation of a Victim-Domestic Abuse",
+   "more": 3,
+   "ts": 1796809378,
+   "photo": "photos/KEN_WATSON_DAVID_2026-00006612.jpg"
+  },
+  {
+   "key": "KEN_TURNER_COREY_2026-00006604",
+   "name": "Corey Joe Turner",
+   "age": "50",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Retail Theft-Intentionally Take (<=$500)",
+   "more": 1,
+   "ts": 1796809310,
+   "photo": "photos/KEN_TURNER_COREY_2026-00006604.jpg"
+  },
+  {
    "key": "MKE_GUENETTE_EVAN_648717",
    "name": "Evan Jason Guenette",
    "age": "20",
@@ -548,8 +581,8 @@
    "age": "23",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Resisting or Obstructing an Officer",
+   "more": 3,
    "ts": 1796808412,
    "photo": "photos/KEN_DICKERSON_JORDON_2026-00006745.jpg"
   },
@@ -629,28 +662,6 @@
    "more": 0,
    "ts": 1796803047,
    "photo": null
-  },
-  {
-   "key": "KEN_WATSON_DAVID_2026-00006612",
-   "name": "David Shawn Watson",
-   "age": "51",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Intimidation of a Victim-Domestic Abuse",
-   "more": 3,
-   "ts": 1796801877,
-   "photo": "photos/KEN_WATSON_DAVID_2026-00006612.jpg"
-  },
-  {
-   "key": "KEN_TURNER_COREY_2026-00006604",
-   "name": "Corey Joe Turner",
-   "age": "50",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Retail Theft-Intentionally Take (<=$500)",
-   "more": 1,
-   "ts": 1796801765,
-   "photo": "photos/KEN_TURNER_COREY_2026-00006604.jpg"
   },
   {
    "key": "HARNISCH_RICHARD_2026-12-09",
@@ -1285,8 +1296,8 @@
    "age": "56",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Bail Jumping-Felony",
+   "more": 1,
    "ts": 1796767923,
    "photo": "photos/KEN_KIRK_STEVEN_2026-00006730.jpg"
   },
@@ -5304,17 +5315,6 @@
    "more": 2,
    "ts": 1796573102,
    "photo": "photos/TREM_PATERSON_SIDNEY_6236.jpg"
-  },
-  {
-   "key": "MKE_BAGGETT_KAIVON_648665",
-   "name": "Kaivon Oneal Baggett",
-   "age": "27",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796551043,
-   "photo": "photos/MKE_BAGGETT_KAIVON_648665.jpg"
   },
   {
    "key": "RC_TRAYNOR_ISABELLA_120011076905042",
