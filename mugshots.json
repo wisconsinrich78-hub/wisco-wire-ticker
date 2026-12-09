@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-09T01:07:46+00:00",
+ "updated": "2026-12-09T01:38:37+00:00",
  "items": [
+  {
+   "key": "KEN_HALE_DAVONTE_2026-00006738",
+   "name": "Davonte Adonis Hale",
+   "age": "27",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796780218,
+   "photo": "photos/KEN_HALE_DAVONTE_2026-00006738.jpg"
+  },
+  {
+   "key": "KEN_GRIFFIN_DRASHAWN_2026-00006740",
+   "name": "Drashawn J Griffin",
+   "age": "35",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796780095,
+   "photo": null
+  },
+  {
+   "key": "MAR_LANDRETTI_RYAN_2026-12-08",
+   "name": "Ryan Anthony Landretti",
+   "age": "41",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possession of Child Pornography",
+   "more": 0,
+   "ts": 1796779586,
+   "photo": null
+  },
+  {
+   "key": "MAR_GALLION_ELIZABETH_2026-12-08_1727309",
+   "name": "Elizabeth Bernadette Gallion",
+   "age": "42",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796779318,
+   "photo": null
+  },
   {
    "key": "THOMPSON_JAYLAH_2026-12-08",
    "name": "Jaylah M Thompson",
@@ -18,8 +62,8 @@
    "age": "27",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
-   "more": 3,
+   "charge": "2nd/Sub. Drug Off.-Class E/F/G/H/I Fel.",
+   "more": 9,
    "ts": 1796777846,
    "photo": null
   },
@@ -29,7 +73,7 @@
    "age": "42",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possess w/ Intent-Amphetamine (>10-50g)",
+   "charge": "Bail Jumping-Felony",
    "more": 1,
    "ts": 1796776051,
    "photo": null
@@ -77,17 +121,6 @@
    "more": 4,
    "ts": 1796774688,
    "photo": "photos/RC_SULLIVAN_DAVONTAI_120011076991893.jpg"
-  },
-  {
-   "key": "KEN_HALE_DAVONTE_2026-00006738",
-   "name": "Davonte Adonis Hale",
-   "age": "27",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796772482,
-   "photo": "photos/KEN_HALE_DAVONTE_2026-00006738.jpg"
   },
   {
    "key": "MKE_GRICE_JOSEPH_295410",
@@ -176,17 +209,6 @@
    "more": 59,
    "ts": 1796772454,
    "photo": "photos/MKE_THAMES_CHRISTOPHER_643012.jpg"
-  },
-  {
-   "key": "MKE_SULLIVAN_SEAN_645099",
-   "name": "Sean Michael Sullivan",
-   "age": "39",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Retail Theft - Intentionally Take >$500 - $5000)",
-   "more": 0,
-   "ts": 1796772452,
-   "photo": null
   },
   {
    "key": "MAR_SUTCH_DOUGLAS_2026-12-08",
@@ -506,31 +528,53 @@
    "more": 0,
    "ts": 1796693002,
    "photo": null
-  },
-  {
-   "key": "FDL_MONCADAVASQUEZ_OSNEYDER_2026-12-07",
-   "name": "Osneyder J Moncada Vasquez",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "OWI - 2nd Offense",
-   "more": 1,
-   "ts": 1796692613,
-   "photo": "photos/FDL_MONCADAVASQUEZ_OSNEYDER_2026-12-07.jpg"
-  },
-  {
-   "key": "FDL_BROEDERS_JAMES_2026-12-07",
-   "name": "James Joseph Broeders",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796692568,
-   "photo": "photos/FDL_BROEDERS_JAMES_2026-12-07.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "KEN_HALE_DAVONTE_2026-00006738",
+   "name": "Davonte Adonis Hale",
+   "age": "27",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796780218,
+   "photo": "photos/KEN_HALE_DAVONTE_2026-00006738.jpg"
+  },
+  {
+   "key": "KEN_GRIFFIN_DRASHAWN_2026-00006740",
+   "name": "Drashawn J Griffin",
+   "age": "35",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796780095,
+   "photo": null
+  },
+  {
+   "key": "MAR_LANDRETTI_RYAN_2026-12-08",
+   "name": "Ryan Anthony Landretti",
+   "age": "41",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possession of Child Pornography",
+   "more": 0,
+   "ts": 1796779586,
+   "photo": null
+  },
+  {
+   "key": "MAR_GALLION_ELIZABETH_2026-12-08_1727309",
+   "name": "Elizabeth Bernadette Gallion",
+   "age": "42",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796779318,
+   "photo": null
+  },
   {
    "key": "THOMPSON_JAYLAH_2026-12-08",
    "name": "Jaylah M Thompson",
@@ -548,8 +592,8 @@
    "age": "27",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
-   "more": 3,
+   "charge": "2nd/Sub. Drug Off.-Class E/F/G/H/I Fel.",
+   "more": 9,
    "ts": 1796777846,
    "photo": null
   },
@@ -559,7 +603,7 @@
    "age": "42",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possess w/ Intent-Amphetamine (>10-50g)",
+   "charge": "Bail Jumping-Felony",
    "more": 1,
    "ts": 1796776051,
    "photo": null
@@ -607,17 +651,6 @@
    "more": 4,
    "ts": 1796774688,
    "photo": "photos/RC_SULLIVAN_DAVONTAI_120011076991893.jpg"
-  },
-  {
-   "key": "KEN_HALE_DAVONTE_2026-00006738",
-   "name": "Davonte Adonis Hale",
-   "age": "27",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796772482,
-   "photo": "photos/KEN_HALE_DAVONTE_2026-00006738.jpg"
   },
   {
    "key": "MKE_GRICE_JOSEPH_295410",
@@ -779,7 +812,7 @@
    "age": "55",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Warrant Other Agency - Out of County",
    "more": 0,
    "ts": 1796767800,
    "photo": null
@@ -804,7 +837,7 @@
    "charge": "Operate with Restricted Controlled Substance (2nd)",
    "more": 1,
    "ts": 1796765249,
-   "photo": null
+   "photo": "photos/MKE_PERRY_MACKENZIE_643309.jpg"
   },
   {
    "key": "MAR_SUTCH_DOUGLAS_2026-12-08",
