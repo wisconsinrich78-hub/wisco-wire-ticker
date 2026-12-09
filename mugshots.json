@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-09T05:18:57+00:00",
+ "updated": "2026-12-09T05:38:42+00:00",
  "items": [
+  {
+   "key": "KEN_HERNANDEZUGARTE_HEVEL_2026-00006744",
+   "name": "Hevel O Hernandez-Ugarte",
+   "age": "24",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "False Imprisonment",
+   "more": 2,
+   "ts": 1796794095,
+   "photo": null
+  },
+  {
+   "key": "MKE_KERR_ZACKORY_217347",
+   "name": "Zackory John Kerr",
+   "age": "56",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796794049,
+   "photo": null
+  },
+  {
+   "key": "MKE_MACLINWOODS_SHAMAR_631845",
+   "name": "Shamar Robert Maclin-woods",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796794047,
+   "photo": null
+  },
+  {
+   "key": "MKE_DORSEY_ROMAN_648715",
+   "name": "Roman Alexander Dorsey",
+   "age": "27",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1796794045,
+   "photo": null
+  },
+  {
+   "key": "MKE_SEARLE_ROBERT_2051780",
+   "name": "Robert D Searle",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796794044,
+   "photo": null
+  },
+  {
+   "key": "DOU_HENZE_MICHELE_2026-12-08",
+   "name": "Michele K Henze",
+   "age": "53",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "OWI Alcohol or Drugs",
+   "more": 0,
+   "ts": 1796793994,
+   "photo": "photos/DOU_HENZE_MICHELE_2026-12-08.jpg"
+  },
+  {
+   "key": "KEN_FUERSTENAU_JAMES_2026-00006742",
+   "name": "James Donald Fuerstenau",
+   "age": "55",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1796793868,
+   "photo": "photos/KEN_FUERSTENAU_JAMES_2026-00006742.jpg"
+  },
+  {
+   "key": "KEN_CORREA_STEPHANIE_2026-00006743",
+   "name": "Stephanie Ernestina Correa",
+   "age": "39",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Failure Yield Right of Way Making Left Turn",
+   "more": 3,
+   "ts": 1796793640,
+   "photo": "photos/KEN_CORREA_STEPHANIE_2026-00006743.jpg"
+  },
   {
    "key": "RC_SALDIVAR_ELADIO_120011076999972",
    "name": "Eladio Javier Saldivar",
@@ -44,17 +132,6 @@
    "more": 1,
    "ts": 1796789778,
    "photo": null
-  },
-  {
-   "key": "KEN_CORREA_STEPHANIE_2026-00006743",
-   "name": "Stephanie Ernestina Correa",
-   "age": "39",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796789421,
-   "photo": "photos/KEN_CORREA_STEPHANIE_2026-00006743.jpg"
   },
   {
    "key": "MKE_TOWNS_MARK_171620",
@@ -134,39 +211,6 @@
    "photo": "photos/MAR_WOJCIECHOWSKI_SHANNON_2026-12-08_4181608.jpg"
   },
   {
-   "key": "KEN_SHARP_TYVONN_2026-00006741",
-   "name": "Tyvonn Nathan Sharp",
-   "age": "22",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796785820,
-   "photo": "photos/KEN_SHARP_TYVONN_2026-00006741.jpg"
-  },
-  {
-   "key": "RC_AVILA_LUKAS_120011076997703",
-   "name": "Lukas J Avila",
-   "age": "40",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 4,
-   "ts": 1796785493,
-   "photo": "photos/RC_AVILA_LUKAS_120011076997703.jpg"
-  },
-  {
-   "key": "MKE_WILKERSON_DESHAWN_614656",
-   "name": "Deshawn Marquez Wilkerson",
-   "age": "29",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796783246,
-   "photo": null
-  },
-  {
    "key": "MAR_WOJCIECHOWSKI_SHANNON_2026-12-08",
    "name": "Shannon David Wojciechowski",
    "age": "47",
@@ -187,39 +231,6 @@
    "more": 0,
    "ts": 1796781828,
    "photo": null
-  },
-  {
-   "key": "MKE_POWELL_JOEDIC_643194",
-   "name": "Joedic Powell",
-   "age": "18",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Armed Robbery",
-   "more": 0,
-   "ts": 1796781446,
-   "photo": null
-  },
-  {
-   "key": "MKE_ZIMA_RONALD_2035239",
-   "name": "Ronald J Zima",
-   "age": "42",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "OWI (3rd)",
-   "more": 0,
-   "ts": 1796781444,
-   "photo": "photos/MKE_ZIMA_RONALD_2035239.jpg"
-  },
-  {
-   "key": "KEN_HALE_DAVONTE_2026-00006738",
-   "name": "Davonte Adonis Hale",
-   "age": "27",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Warrant Other Agency - Out of County",
-   "more": 0,
-   "ts": 1796780218,
-   "photo": "photos/KEN_HALE_DAVONTE_2026-00006738.jpg"
   },
   {
    "key": "MAR_LANDRETTI_RYAN_2026-12-08",
@@ -486,17 +497,6 @@
    "photo": null
   },
   {
-   "key": "MAR_NASH_WALTER_2026-12-07",
-   "name": "Walter Lucas Nash",
-   "age": "54",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1796707306,
-   "photo": "photos/MAR_NASH_WALTER_2026-12-07.jpg"
-  },
-  {
    "key": "FDL_BENZINE_TYLER_2026-12-07",
    "name": "Tyler Scott Benzine",
    "age": "",
@@ -531,6 +531,94 @@
   }
  ],
  "all_items": [
+  {
+   "key": "KEN_HERNANDEZUGARTE_HEVEL_2026-00006744",
+   "name": "Hevel O Hernandez-Ugarte",
+   "age": "24",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "False Imprisonment",
+   "more": 2,
+   "ts": 1796794095,
+   "photo": null
+  },
+  {
+   "key": "MKE_KERR_ZACKORY_217347",
+   "name": "Zackory John Kerr",
+   "age": "56",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796794049,
+   "photo": null
+  },
+  {
+   "key": "MKE_MACLINWOODS_SHAMAR_631845",
+   "name": "Shamar Robert Maclin-woods",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796794047,
+   "photo": null
+  },
+  {
+   "key": "MKE_DORSEY_ROMAN_648715",
+   "name": "Roman Alexander Dorsey",
+   "age": "27",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1796794045,
+   "photo": null
+  },
+  {
+   "key": "MKE_SEARLE_ROBERT_2051780",
+   "name": "Robert D Searle",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796794044,
+   "photo": null
+  },
+  {
+   "key": "DOU_HENZE_MICHELE_2026-12-08",
+   "name": "Michele K Henze",
+   "age": "53",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "OWI Alcohol or Drugs",
+   "more": 0,
+   "ts": 1796793994,
+   "photo": "photos/DOU_HENZE_MICHELE_2026-12-08.jpg"
+  },
+  {
+   "key": "KEN_FUERSTENAU_JAMES_2026-00006742",
+   "name": "James Donald Fuerstenau",
+   "age": "55",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1796793868,
+   "photo": "photos/KEN_FUERSTENAU_JAMES_2026-00006742.jpg"
+  },
+  {
+   "key": "KEN_CORREA_STEPHANIE_2026-00006743",
+   "name": "Stephanie Ernestina Correa",
+   "age": "39",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Failure Yield Right of Way Making Left Turn",
+   "more": 3,
+   "ts": 1796793640,
+   "photo": "photos/KEN_CORREA_STEPHANIE_2026-00006743.jpg"
+  },
   {
    "key": "RC_SALDIVAR_ELADIO_120011076999972",
    "name": "Eladio Javier Saldivar",
@@ -574,17 +662,6 @@
    "more": 1,
    "ts": 1796789778,
    "photo": null
-  },
-  {
-   "key": "KEN_CORREA_STEPHANIE_2026-00006743",
-   "name": "Stephanie Ernestina Correa",
-   "age": "39",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796789421,
-   "photo": "photos/KEN_CORREA_STEPHANIE_2026-00006743.jpg"
   },
   {
    "key": "MKE_TOWNS_MARK_171620",
@@ -669,8 +746,8 @@
    "age": "22",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Possess W/Intent Designer Drugs >3 to 10 Grams",
+   "more": 2,
    "ts": 1796785820,
    "photo": "photos/KEN_SHARP_TYVONN_2026-00006741.jpg"
   },
