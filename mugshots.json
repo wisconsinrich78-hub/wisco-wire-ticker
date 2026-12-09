@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-09T07:12:28+00:00",
+ "updated": "2026-12-09T07:38:45+00:00",
  "items": [
+  {
+   "key": "KEN_WATSON_DAVID_2026-00006612",
+   "name": "David Shawn Watson",
+   "age": "51",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Intimidation of a Victim-Domestic Abuse",
+   "more": 3,
+   "ts": 1796801877,
+   "photo": "photos/KEN_WATSON_DAVID_2026-00006612.jpg"
+  },
+  {
+   "key": "KEN_TURNER_COREY_2026-00006604",
+   "name": "Corey Joe Turner",
+   "age": "50",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Retail Theft-Intentionally Take (<=$500)",
+   "more": 1,
+   "ts": 1796801765,
+   "photo": "photos/KEN_TURNER_COREY_2026-00006604.jpg"
+  },
   {
    "key": "KEN_CLARK_KATELYNN_2026-00006735",
    "name": "Katelynn Cole Clark",
@@ -9,8 +31,19 @@
    "region": "southeast",
    "charge": "Return on Writ",
    "more": 0,
-   "ts": 1796799898,
+   "ts": 1796801012,
    "photo": "photos/KEN_CLARK_KATELYNN_2026-00006735.jpg"
+  },
+  {
+   "key": "HARNISCH_RICHARD_2026-12-09",
+   "name": "Richard R Harnisch",
+   "age": "81",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796800998,
+   "photo": null
   },
   {
    "key": "KEN_CARDENAS_MELISSA_2026-00006736",
@@ -20,7 +53,7 @@
    "region": "southeast",
    "charge": "Return on Writ",
    "more": 0,
-   "ts": 1796799696,
+   "ts": 1796800898,
    "photo": "photos/KEN_CARDENAS_MELISSA_2026-00006736.jpg"
   },
   {
@@ -31,7 +64,7 @@
    "region": "southeast",
    "charge": "Warrant Other Agency - Out of County",
    "more": 0,
-   "ts": 1796799582,
+   "ts": 1796800736,
    "photo": "photos/KEN_BUTLER_RYAN_2026-00006722.jpg"
   },
   {
@@ -55,17 +88,6 @@
    "more": 3,
    "ts": 1796799441,
    "photo": null
-  },
-  {
-   "key": "KEN_TURNER_COREY_2026-00006604",
-   "name": "Corey Joe Turner",
-   "age": "50",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Retail Theft-Intentionally Take (<=$500)",
-   "more": 1,
-   "ts": 1796798827,
-   "photo": "photos/KEN_TURNER_COREY_2026-00006604.jpg"
   },
   {
    "key": "MKE_BEAMON_JAYDEN_617799",
@@ -109,7 +131,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796796283,
-   "photo": null
+   "photo": "photos/RC_HALE_DAVONTE_120011077001716.jpg"
   },
   {
    "key": "KEN_HERNANDEZUGARTE_HEVEL_2026-00006744",
@@ -187,17 +209,6 @@
    "more": 0,
    "ts": 1796793868,
    "photo": "photos/KEN_FUERSTENAU_JAMES_2026-00006742.jpg"
-  },
-  {
-   "key": "KEN_CORREA_STEPHANIE_2026-00006743",
-   "name": "Stephanie Ernestina Correa",
-   "age": "39",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Failure Yield Right of Way Making Left Turn",
-   "more": 3,
-   "ts": 1796793640,
-   "photo": "photos/KEN_CORREA_STEPHANIE_2026-00006743.jpg"
   },
   {
    "key": "FDL_LEWIS_GERALD_2026-12-08",
@@ -517,20 +528,31 @@
    "more": 4,
    "ts": 1796706966,
    "photo": "photos/FDL_BENZINE_TYLER_2026-12-07.jpg"
-  },
-  {
-   "key": "VUE_PAOCHOUA_2026-12-07",
-   "name": "Paochoua Vue",
-   "age": "36",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Possess Drug Paraphernalia",
-   "more": 1,
-   "ts": 1796706230,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "KEN_WATSON_DAVID_2026-00006612",
+   "name": "David Shawn Watson",
+   "age": "51",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Intimidation of a Victim-Domestic Abuse",
+   "more": 3,
+   "ts": 1796801877,
+   "photo": "photos/KEN_WATSON_DAVID_2026-00006612.jpg"
+  },
+  {
+   "key": "KEN_TURNER_COREY_2026-00006604",
+   "name": "Corey Joe Turner",
+   "age": "50",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Retail Theft-Intentionally Take (<=$500)",
+   "more": 1,
+   "ts": 1796801765,
+   "photo": "photos/KEN_TURNER_COREY_2026-00006604.jpg"
+  },
   {
    "key": "KEN_CLARK_KATELYNN_2026-00006735",
    "name": "Katelynn Cole Clark",
@@ -539,8 +561,19 @@
    "region": "southeast",
    "charge": "Return on Writ",
    "more": 0,
-   "ts": 1796799898,
+   "ts": 1796801012,
    "photo": "photos/KEN_CLARK_KATELYNN_2026-00006735.jpg"
+  },
+  {
+   "key": "HARNISCH_RICHARD_2026-12-09",
+   "name": "Richard R Harnisch",
+   "age": "81",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796800998,
+   "photo": null
   },
   {
    "key": "KEN_CARDENAS_MELISSA_2026-00006736",
@@ -550,7 +583,7 @@
    "region": "southeast",
    "charge": "Return on Writ",
    "more": 0,
-   "ts": 1796799696,
+   "ts": 1796800898,
    "photo": "photos/KEN_CARDENAS_MELISSA_2026-00006736.jpg"
   },
   {
@@ -561,7 +594,7 @@
    "region": "southeast",
    "charge": "Warrant Other Agency - Out of County",
    "more": 0,
-   "ts": 1796799582,
+   "ts": 1796800736,
    "photo": "photos/KEN_BUTLER_RYAN_2026-00006722.jpg"
   },
   {
@@ -585,17 +618,6 @@
    "more": 3,
    "ts": 1796799441,
    "photo": null
-  },
-  {
-   "key": "KEN_TURNER_COREY_2026-00006604",
-   "name": "Corey Joe Turner",
-   "age": "50",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Retail Theft-Intentionally Take (<=$500)",
-   "more": 1,
-   "ts": 1796798827,
-   "photo": "photos/KEN_TURNER_COREY_2026-00006604.jpg"
   },
   {
    "key": "MKE_BEAMON_JAYDEN_617799",
@@ -639,7 +661,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796796283,
-   "photo": null
+   "photo": "photos/RC_HALE_DAVONTE_120011077001716.jpg"
   },
   {
    "key": "KEN_HERNANDEZUGARTE_HEVEL_2026-00006744",
@@ -914,7 +936,7 @@
    "charge": "Armed Robbery",
    "more": 0,
    "ts": 1796781446,
-   "photo": null
+   "photo": "photos/MKE_POWELL_JOEDIC_643194.jpg"
   },
   {
    "key": "MKE_ZIMA_RONALD_2035239",
