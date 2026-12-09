@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-08T23:38:45+00:00",
+ "updated": "2026-12-09T00:38:45+00:00",
  "items": [
+  {
+   "key": "MKE_BONDS_BRANDON_358267",
+   "name": "Brandon Jermaine Bonds",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possess w/ Intent-Amphetamine (>10-50g)",
+   "more": 1,
+   "ts": 1796776051,
+   "photo": null
+  },
+  {
+   "key": "MKE_VINSONTURNEY_RASHADD_359556",
+   "name": "Rashadd Marcel Vinson-Turney",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796776049,
+   "photo": null
+  },
+  {
+   "key": "MKE_OLIVER_ANDREUS_536562",
+   "name": "Andreus D Oliver",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (2nd)",
+   "more": 0,
+   "ts": 1796776047,
+   "photo": null
+  },
+  {
+   "key": "MKE_MARREROGARCIA_PEDRO_648714",
+   "name": "Pedro Juan Marrero Garcia",
+   "age": "36",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796776046,
+   "photo": null
+  },
+  {
+   "key": "RC_SULLIVAN_DAVONTAI_120011076991893",
+   "name": "Davontai Trevon Sullivan",
+   "age": "27",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796774688,
+   "photo": "photos/RC_SULLIVAN_DAVONTAI_120011076991893.jpg"
+  },
   {
    "key": "KEN_HALE_DAVONTE_2026-00006738",
    "name": "Davonte Adonis Hale",
@@ -40,7 +95,7 @@
    "age": "34",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
+   "charge": "Possession of Firearm - Convicted Felon in this State",
    "more": 7,
    "ts": 1796772464,
    "photo": null
@@ -73,10 +128,10 @@
    "age": "19",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Battery",
    "more": 0,
    "ts": 1796772459,
-   "photo": null
+   "photo": "photos/MKE_WOOTEN_DAQUARION_637088.jpg"
   },
   {
    "key": "MKE_CADENA_VICTOR_639350",
@@ -120,61 +175,6 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1796772449,
-   "photo": null
-  },
-  {
-   "key": "MKE_BRZOSTOWICZ_LAURA_648713",
-   "name": "Laura Ellen Brzostowicz",
-   "age": "42",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796772447,
-   "photo": null
-  },
-  {
-   "key": "KEN_ROSALES_ALFREDO_2026-00006732",
-   "name": "Alfredo Rosales",
-   "age": "31",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796768124,
-   "photo": "photos/KEN_ROSALES_ALFREDO_2026-00006732.jpg"
-  },
-  {
-   "key": "KEN_MOORE_GEORGE_2026-00006734",
-   "name": "George Moore",
-   "age": "42",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796767974,
-   "photo": null
-  },
-  {
-   "key": "KEN_KIRK_STEVEN_2026-00006730",
-   "name": "STEVEN CURTIS Junior KIRK",
-   "age": "56",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796767923,
-   "photo": "photos/KEN_KIRK_STEVEN_2026-00006730.jpg"
-  },
-  {
-   "key": "KEN_ANGE_PHILIP_2026-00006731",
-   "name": "Philip Ange",
-   "age": "55",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796767800,
    "photo": null
   },
   {
@@ -532,6 +532,61 @@
  ],
  "all_items": [
   {
+   "key": "MKE_BONDS_BRANDON_358267",
+   "name": "Brandon Jermaine Bonds",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possess w/ Intent-Amphetamine (>10-50g)",
+   "more": 1,
+   "ts": 1796776051,
+   "photo": null
+  },
+  {
+   "key": "MKE_VINSONTURNEY_RASHADD_359556",
+   "name": "Rashadd Marcel Vinson-Turney",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796776049,
+   "photo": null
+  },
+  {
+   "key": "MKE_OLIVER_ANDREUS_536562",
+   "name": "Andreus D Oliver",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (2nd)",
+   "more": 0,
+   "ts": 1796776047,
+   "photo": null
+  },
+  {
+   "key": "MKE_MARREROGARCIA_PEDRO_648714",
+   "name": "Pedro Juan Marrero Garcia",
+   "age": "36",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796776046,
+   "photo": null
+  },
+  {
+   "key": "RC_SULLIVAN_DAVONTAI_120011076991893",
+   "name": "Davontai Trevon Sullivan",
+   "age": "27",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796774688,
+   "photo": "photos/RC_SULLIVAN_DAVONTAI_120011076991893.jpg"
+  },
+  {
    "key": "KEN_HALE_DAVONTE_2026-00006738",
    "name": "Davonte Adonis Hale",
    "age": "27",
@@ -570,7 +625,7 @@
    "age": "34",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
+   "charge": "Possession of Firearm - Convicted Felon in this State",
    "more": 7,
    "ts": 1796772464,
    "photo": null
@@ -603,10 +658,10 @@
    "age": "19",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Battery",
    "more": 0,
    "ts": 1796772459,
-   "photo": null
+   "photo": "photos/MKE_WOOTEN_DAQUARION_637088.jpg"
   },
   {
    "key": "MKE_CADENA_VICTOR_639350",
@@ -2554,28 +2609,6 @@
    "more": 1,
    "ts": 1796669911,
    "photo": "photos/MKE_SANCHEZPEROZO_ENDER_648692.jpg"
-  },
-  {
-   "key": "WINN_MELISSA_2026-12-05",
-   "name": "Melissa D Winn",
-   "age": "51",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Out of County Warrant",
-   "more": 0,
-   "ts": 1796669019,
-   "photo": "photos/WINN_MELISSA_2026-12-05.jpg"
-  },
-  {
-   "key": "HAMMERSMITH_EMILY_2026-12-05",
-   "name": "Emily J Hammersmith",
-   "age": "36",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796668908,
-   "photo": "photos/HAMMERSMITH_EMILY_2026-12-05.jpg"
   },
   {
    "key": "FEYEN_ADAM_2026-11-30",
@@ -4844,17 +4877,6 @@
    "photo": "photos/MKE_NIBER_ROBERT_2061604.jpg"
   },
   {
-   "key": "MKE_GARCESVASQUEZ_ADELAINYS_648663",
-   "name": "Adelainys C Garces-Vasquez",
-   "age": "33",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796534852,
-   "photo": "photos/MKE_GARCESVASQUEZ_ADELAINYS_648663.jpg"
-  },
-  {
    "key": "IVES_WILLIAM_2026-12-05",
    "name": "William G Ives",
    "age": "46",
@@ -4886,17 +4908,6 @@
    "more": 1,
    "ts": 1796533539,
    "photo": "photos/RC_MORENO_JOSE_120011076901743.jpg"
-  },
-  {
-   "key": "MKE_EALY_MARK_381408",
-   "name": "Mark Anthony Ealy",
-   "age": "35",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796533047,
-   "photo": "photos/MKE_EALY_MARK_381408.jpg"
   },
   {
    "key": "OSTRUM_BOBBY_2026-12-05",
@@ -4932,39 +4943,6 @@
    "photo": null
   },
   {
-   "key": "MKE_KEELER_SHARNICHE_600604",
-   "name": "Sharniche L Keeler",
-   "age": "37",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1796529460,
-   "photo": "photos/MKE_KEELER_SHARNICHE_600604.jpg"
-  },
-  {
-   "key": "MKE_GEE_MIGUEL_633931",
-   "name": "Miguel M Gee",
-   "age": "22",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796529459,
-   "photo": "photos/MKE_GEE_MIGUEL_633931.jpg"
-  },
-  {
-   "key": "MKE_BODY_CHARLIE_648662",
-   "name": "Charlie Body",
-   "age": "17",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796529457,
-   "photo": "photos/MKE_BODY_CHARLIE_648662.jpg"
-  },
-  {
    "key": "DOE_JOHN_2026-12-05",
    "name": "John Doe",
    "age": "25",
@@ -4976,17 +4954,6 @@
    "photo": null
   },
   {
-   "key": "MKE_KUNDINGER_ISABELLA_648661",
-   "name": "Isabella R Kundinger",
-   "age": "17",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 5,
-   "ts": 1796527648,
-   "photo": "photos/MKE_KUNDINGER_ISABELLA_648661.jpg"
-  },
-  {
    "key": "RC_IDRIZI_ISA_120011076900550",
    "name": "Isa Idrizi",
    "age": "21",
@@ -4996,28 +4963,6 @@
    "more": 0,
    "ts": 1796526337,
    "photo": null
-  },
-  {
-   "key": "MKE_TORRESTORRES_STEVEN_642319",
-   "name": "Steven Torres Torres",
-   "age": "34",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796524050,
-   "photo": "photos/MKE_TORRESTORRES_STEVEN_642319.jpg"
-  },
-  {
-   "key": "MKE_CHRISTIANHURT_DAMONTAE_648660",
-   "name": "Damontae Trevon Christian Hurt",
-   "age": "23",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1796524048,
-   "photo": "photos/MKE_CHRISTIANHURT_DAMONTAE_648660.jpg"
   },
   {
    "key": "MKE_WILTSE_BREAH_648659",
