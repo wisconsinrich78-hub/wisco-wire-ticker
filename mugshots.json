@@ -1,16 +1,27 @@
 {
- "updated": "2026-12-09T09:09:00+00:00",
+ "updated": "2026-12-09T09:38:42+00:00",
  "items": [
   {
-   "key": "RC_OLSON_DAVID_120011077004562",
-   "name": "David Wade Olson",
-   "age": "49",
-   "county": "Racine County",
+   "key": "MKE_GUENETTE_EVAN_648717",
+   "name": "Evan Jason Guenette",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796808443,
+   "photo": null
+  },
+  {
+   "key": "KEN_DICKERSON_JORDON_2026-00006745",
+   "name": "Jordon Namone Dickerson",
+   "age": "23",
+   "county": "Kenosha County",
    "region": "southeast",
    "charge": "",
    "more": 0,
-   "ts": 1796807077,
-   "photo": "photos/RC_OLSON_DAVID_120011077004562.jpg"
+   "ts": 1796808412,
+   "photo": "photos/KEN_DICKERSON_JORDON_2026-00006745.jpg"
   },
   {
    "key": "KEN_CLARK_KATELYNN_2026-00006735",
@@ -20,7 +31,7 @@
    "region": "southeast",
    "charge": "Return on Writ",
    "more": 0,
-   "ts": 1796805031,
+   "ts": 1796808182,
    "photo": "photos/KEN_CLARK_KATELYNN_2026-00006735.jpg"
   },
   {
@@ -31,7 +42,7 @@
    "region": "southeast",
    "charge": "Return on Writ",
    "more": 0,
-   "ts": 1796804880,
+   "ts": 1796808031,
    "photo": "photos/KEN_CARDENAS_MELISSA_2026-00006736.jpg"
   },
   {
@@ -42,8 +53,19 @@
    "region": "southeast",
    "charge": "Warrant Other Agency - Out of County",
    "more": 0,
-   "ts": 1796804723,
+   "ts": 1796807865,
    "photo": "photos/KEN_BUTLER_RYAN_2026-00006722.jpg"
+  },
+  {
+   "key": "RC_OLSON_DAVID_120011077004562",
+   "name": "David Wade Olson",
+   "age": "49",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796807077,
+   "photo": "photos/RC_OLSON_DAVID_120011077004562.jpg"
   },
   {
    "key": "MAR_CHAMPINE_ALEXANDER_2026-12-09",
@@ -197,28 +219,6 @@
    "charge": "",
    "more": 0,
    "ts": 1796794049,
-   "photo": null
-  },
-  {
-   "key": "MKE_MACLINWOODS_SHAMAR_631845",
-   "name": "Shamar Robert Maclin-woods",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796794047,
-   "photo": null
-  },
-  {
-   "key": "MKE_DORSEY_ROMAN_648715",
-   "name": "Roman Alexander Dorsey",
-   "age": "27",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1796794045,
    "photo": null
   },
   {
@@ -532,15 +532,26 @@
  ],
  "all_items": [
   {
-   "key": "RC_OLSON_DAVID_120011077004562",
-   "name": "David Wade Olson",
-   "age": "49",
-   "county": "Racine County",
+   "key": "MKE_GUENETTE_EVAN_648717",
+   "name": "Evan Jason Guenette",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796808443,
+   "photo": null
+  },
+  {
+   "key": "KEN_DICKERSON_JORDON_2026-00006745",
+   "name": "Jordon Namone Dickerson",
+   "age": "23",
+   "county": "Kenosha County",
    "region": "southeast",
    "charge": "",
    "more": 0,
-   "ts": 1796807077,
-   "photo": "photos/RC_OLSON_DAVID_120011077004562.jpg"
+   "ts": 1796808412,
+   "photo": "photos/KEN_DICKERSON_JORDON_2026-00006745.jpg"
   },
   {
    "key": "KEN_CLARK_KATELYNN_2026-00006735",
@@ -550,7 +561,7 @@
    "region": "southeast",
    "charge": "Return on Writ",
    "more": 0,
-   "ts": 1796805031,
+   "ts": 1796808182,
    "photo": "photos/KEN_CLARK_KATELYNN_2026-00006735.jpg"
   },
   {
@@ -561,7 +572,7 @@
    "region": "southeast",
    "charge": "Return on Writ",
    "more": 0,
-   "ts": 1796804880,
+   "ts": 1796808031,
    "photo": "photos/KEN_CARDENAS_MELISSA_2026-00006736.jpg"
   },
   {
@@ -572,8 +583,19 @@
    "region": "southeast",
    "charge": "Warrant Other Agency - Out of County",
    "more": 0,
-   "ts": 1796804723,
+   "ts": 1796807865,
    "photo": "photos/KEN_BUTLER_RYAN_2026-00006722.jpg"
+  },
+  {
+   "key": "RC_OLSON_DAVID_120011077004562",
+   "name": "David Wade Olson",
+   "age": "49",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796807077,
+   "photo": "photos/RC_OLSON_DAVID_120011077004562.jpg"
   },
   {
    "key": "MAR_CHAMPINE_ALEXANDER_2026-12-09",
@@ -5293,17 +5315,6 @@
    "more": 1,
    "ts": 1796551043,
    "photo": "photos/MKE_BAGGETT_KAIVON_648665.jpg"
-  },
-  {
-   "key": "FDL_SILVABENITEZ_ALEXIS_2026-12-06",
-   "name": "Alexis Silva Benitez",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Operate W/O Valid Licnse (2nd Offense W/In 3 Years)",
-   "more": 0,
-   "ts": 1796548693,
-   "photo": null
   },
   {
    "key": "RC_TRAYNOR_ISABELLA_120011076905042",
