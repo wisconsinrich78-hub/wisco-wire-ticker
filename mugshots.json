@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-09T03:38:44+00:00",
+ "updated": "2026-12-09T04:08:56+00:00",
  "items": [
+  {
+   "key": "MKE_TOWNS_MARK_171620",
+   "name": "Mark Anthony Towns",
+   "age": "69",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796788647,
+   "photo": null
+  },
+  {
+   "key": "MKE_MOORE_AARON_359790",
+   "name": "Aaron Keith Moore",
+   "age": "41",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "1st Reckless Homicide/Administer Drugs",
+   "more": 0,
+   "ts": 1796788646,
+   "photo": null
+  },
+  {
+   "key": "MKE_TREVINO_REYNALDO_533973",
+   "name": "Reynaldo Trevino",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 5,
+   "ts": 1796788644,
+   "photo": null
+  },
+  {
+   "key": "MKE_FOSTER_BRANDON_631602",
+   "name": "Brandon J Foster",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796788642,
+   "photo": null
+  },
   {
    "key": "MKE_CHAVEZ_MAKAI_643172",
    "name": "Makai Chavez",
@@ -51,8 +95,8 @@
    "age": "40",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 4,
    "ts": 1796785493,
    "photo": "photos/RC_AVILA_LUKAS_120011076997703.jpg"
   },
@@ -197,51 +241,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1796776049,
-   "photo": null
-  },
-  {
-   "key": "MKE_OLIVER_ANDREUS_536562",
-   "name": "Andreus D Oliver",
-   "age": "30",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "OWI (2nd)",
-   "more": 0,
-   "ts": 1796776047,
-   "photo": "photos/MKE_OLIVER_ANDREUS_536562.jpg"
-  },
-  {
-   "key": "MKE_MARREROGARCIA_PEDRO_648714",
-   "name": "Pedro Juan Marrero Garcia",
-   "age": "36",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796776046,
-   "photo": null
-  },
-  {
-   "key": "RC_SULLIVAN_DAVONTAI_120011076991893",
-   "name": "Davontai Trevon Sullivan",
-   "age": "27",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "False Imprisonment",
-   "more": 4,
-   "ts": 1796774688,
-   "photo": "photos/RC_SULLIVAN_DAVONTAI_120011076991893.jpg"
-  },
-  {
-   "key": "MKE_GRICE_JOSEPH_295410",
-   "name": "Joseph Dishon Grice",
-   "age": "41",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Operate with Restricted Controlled Substance (3rd)",
-   "more": 3,
-   "ts": 1796772468,
-   "photo": "photos/MKE_GRICE_JOSEPH_295410.jpg"
+   "photo": "photos/MKE_VINSONTURNEY_RASHADD_359556.jpg"
   },
   {
    "key": "MAR_SUTCH_DOUGLAS_2026-12-08",
@@ -532,6 +532,50 @@
  ],
  "all_items": [
   {
+   "key": "MKE_TOWNS_MARK_171620",
+   "name": "Mark Anthony Towns",
+   "age": "69",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796788647,
+   "photo": null
+  },
+  {
+   "key": "MKE_MOORE_AARON_359790",
+   "name": "Aaron Keith Moore",
+   "age": "41",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "1st Reckless Homicide/Administer Drugs",
+   "more": 0,
+   "ts": 1796788646,
+   "photo": null
+  },
+  {
+   "key": "MKE_TREVINO_REYNALDO_533973",
+   "name": "Reynaldo Trevino",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 5,
+   "ts": 1796788644,
+   "photo": null
+  },
+  {
+   "key": "MKE_FOSTER_BRANDON_631602",
+   "name": "Brandon J Foster",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796788642,
+   "photo": null
+  },
+  {
    "key": "MKE_CHAVEZ_MAKAI_643172",
    "name": "Makai Chavez",
    "age": "20",
@@ -581,8 +625,8 @@
    "age": "40",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 4,
    "ts": 1796785493,
    "photo": "photos/RC_AVILA_LUKAS_120011076997703.jpg"
   },
@@ -727,7 +771,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1796776049,
-   "photo": null
+   "photo": "photos/MKE_VINSONTURNEY_RASHADD_359556.jpg"
   },
   {
    "key": "MKE_OLIVER_ANDREUS_536562",
@@ -749,7 +793,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1796776046,
-   "photo": null
+   "photo": "photos/MKE_MARREROGARCIA_PEDRO_648714.jpg"
   },
   {
    "key": "RC_SULLIVAN_DAVONTAI_120011076991893",
@@ -782,7 +826,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1796772466,
-   "photo": null
+   "photo": "photos/MKE_VAUGHN_DIER_398737.jpg"
   },
   {
    "key": "MKE_SEMONS_FLOYD_622705",
@@ -804,7 +848,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796772462,
-   "photo": null
+   "photo": "photos/MKE_MOHAMADSHAKIR_MOHAMAD_634364.jpg"
   },
   {
    "key": "MKE_DAVIS_ASHANTI_637045",
@@ -837,7 +881,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1796772457,
-   "photo": null
+   "photo": "photos/MKE_CADENA_VICTOR_639350.jpg"
   },
   {
    "key": "MKE_THAMES_CHRISTOPHER_643012",
