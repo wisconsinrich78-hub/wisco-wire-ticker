@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:38:42+00:00",
+ "updated": "2026-12-09T07:12:28+00:00",
  "items": [
   {
    "key": "KEN_CLARK_KATELYNN_2026-00006735",
@@ -9,7 +9,7 @@
    "region": "southeast",
    "charge": "Return on Writ",
    "more": 0,
-   "ts": 1796798116,
+   "ts": 1796799898,
    "photo": "photos/KEN_CLARK_KATELYNN_2026-00006735.jpg"
   },
   {
@@ -20,7 +20,7 @@
    "region": "southeast",
    "charge": "Return on Writ",
    "more": 0,
-   "ts": 1796797972,
+   "ts": 1796799696,
    "photo": "photos/KEN_CARDENAS_MELISSA_2026-00006736.jpg"
   },
   {
@@ -31,8 +31,41 @@
    "region": "southeast",
    "charge": "Warrant Other Agency - Out of County",
    "more": 0,
-   "ts": 1796797856,
+   "ts": 1796799582,
    "photo": "photos/KEN_BUTLER_RYAN_2026-00006722.jpg"
+  },
+  {
+   "key": "MKE_MCGEE_DEAQUASE_612240",
+   "name": "Deaquase Mcgee",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796799443,
+   "photo": null
+  },
+  {
+   "key": "MKE_BRAVO_YESSENIA_648716",
+   "name": "Yessenia M Bravo",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1796799441,
+   "photo": null
+  },
+  {
+   "key": "KEN_TURNER_COREY_2026-00006604",
+   "name": "Corey Joe Turner",
+   "age": "50",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Retail Theft-Intentionally Take (<=$500)",
+   "more": 1,
+   "ts": 1796798827,
+   "photo": "photos/KEN_TURNER_COREY_2026-00006604.jpg"
   },
   {
    "key": "MKE_BEAMON_JAYDEN_617799",
@@ -165,39 +198,6 @@
    "more": 3,
    "ts": 1796793640,
    "photo": "photos/KEN_CORREA_STEPHANIE_2026-00006743.jpg"
-  },
-  {
-   "key": "RC_SALDIVAR_ELADIO_120011076999972",
-   "name": "Eladio Javier Saldivar",
-   "age": "46",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Identity Theft - Financial Gain - Obtain Money",
-   "more": 11,
-   "ts": 1796792685,
-   "photo": "photos/RC_SALDIVAR_ELADIO_120011076999972.jpg"
-  },
-  {
-   "key": "MKE_KANE_ALEXANDER_501528",
-   "name": "Alexander Douglas Kane",
-   "age": "37",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1796792245,
-   "photo": null
-  },
-  {
-   "key": "MKE_FRAZIER_TASHEIKA_513976",
-   "name": "Tasheika Latrice Frazier",
-   "age": "32",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796792244,
-   "photo": null
   },
   {
    "key": "FDL_LEWIS_GERALD_2026-12-08",
@@ -539,7 +539,7 @@
    "region": "southeast",
    "charge": "Return on Writ",
    "more": 0,
-   "ts": 1796798116,
+   "ts": 1796799898,
    "photo": "photos/KEN_CLARK_KATELYNN_2026-00006735.jpg"
   },
   {
@@ -550,7 +550,7 @@
    "region": "southeast",
    "charge": "Return on Writ",
    "more": 0,
-   "ts": 1796797972,
+   "ts": 1796799696,
    "photo": "photos/KEN_CARDENAS_MELISSA_2026-00006736.jpg"
   },
   {
@@ -561,8 +561,41 @@
    "region": "southeast",
    "charge": "Warrant Other Agency - Out of County",
    "more": 0,
-   "ts": 1796797856,
+   "ts": 1796799582,
    "photo": "photos/KEN_BUTLER_RYAN_2026-00006722.jpg"
+  },
+  {
+   "key": "MKE_MCGEE_DEAQUASE_612240",
+   "name": "Deaquase Mcgee",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796799443,
+   "photo": null
+  },
+  {
+   "key": "MKE_BRAVO_YESSENIA_648716",
+   "name": "Yessenia M Bravo",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1796799441,
+   "photo": null
+  },
+  {
+   "key": "KEN_TURNER_COREY_2026-00006604",
+   "name": "Corey Joe Turner",
+   "age": "50",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Retail Theft-Intentionally Take (<=$500)",
+   "more": 1,
+   "ts": 1796798827,
+   "photo": "photos/KEN_TURNER_COREY_2026-00006604.jpg"
   },
   {
    "key": "MKE_BEAMON_JAYDEN_617799",
@@ -804,7 +837,7 @@
    "charge": "OWI (1st w/ Passenger < 16 Yrs Old)",
    "more": 0,
    "ts": 1796786848,
-   "photo": null
+   "photo": "photos/MKE_SANDERS_JAMEILA_2054431.jpg"
   },
   {
    "key": "MAR_WOJCIECHOWSKI_SHANNON_2026-12-08_4181608",
@@ -958,7 +991,7 @@
    "charge": "2nd/Sub. Drug Off.-Class E/F/G/H/I Fel.",
    "more": 12,
    "ts": 1796777846,
-   "photo": null
+   "photo": "photos/MKE_CANADY_TERRENCE_600886.jpg"
   },
   {
    "key": "MKE_BONDS_BRANDON_358267",
@@ -969,7 +1002,7 @@
    "charge": "Possess w/ Intent-Amphetamine (>10-50g)",
    "more": 1,
    "ts": 1796776051,
-   "photo": null
+   "photo": "photos/MKE_BONDS_BRANDON_358267.jpg"
   },
   {
    "key": "MKE_VINSONTURNEY_RASHADD_359556",
