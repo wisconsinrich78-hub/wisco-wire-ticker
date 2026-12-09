@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-09T22:38:43+00:00",
+ "updated": "2026-12-09T23:38:44+00:00",
  "items": [
+  {
+   "key": "MKE_CLARK_JOURNEY_603876",
+   "name": "Journey M Clark",
+   "age": "27",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796858846,
+   "photo": null
+  },
+  {
+   "key": "FDL_CLEVELAND_CURTIS_2026-12-09",
+   "name": "Curtis David Cleveland",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Felony Intimidation of a Victim",
+   "more": 4,
+   "ts": 1796858164,
+   "photo": "photos/FDL_CLEVELAND_CURTIS_2026-12-09.jpg"
+  },
+  {
+   "key": "DOU_ROYER_BARRY_2026-12-09",
+   "name": "Barry K Royer",
+   "age": "69",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1796858159,
+   "photo": "photos/DOU_ROYER_BARRY_2026-12-09.jpg"
+  },
+  {
+   "key": "RC_JABS_JOSHUA_120011077026924",
+   "name": "Joshua T Jabs",
+   "age": "46",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796857485,
+   "photo": "photos/RC_JABS_JOSHUA_120011077026924.jpg"
+  },
+  {
+   "key": "DAVIDS_KELLY_2026-12-09",
+   "name": "Kelly M Davids",
+   "age": "40",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Exp: OWI (1st W/Pass < 16 Yrs Old)",
+   "more": 0,
+   "ts": 1796857431,
+   "photo": null
+  },
+  {
+   "key": "MKE_ROGERS_COREY_527511",
+   "name": "Corey Martino Rogers",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 4,
+   "ts": 1796857047,
+   "photo": null
+  },
+  {
+   "key": "MKE_HIRSHMAN_JOSEPH_611036",
+   "name": "Joseph P Hirshman",
+   "age": "38",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operating w/ PAC (3rd)",
+   "more": 0,
+   "ts": 1796857046,
+   "photo": null
+  },
   {
    "key": "FDL_BENZING_NICHOLAS_2026-12-09",
    "name": "Nicholas James Benzing",
@@ -18,7 +95,7 @@
    "age": "30",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possess w/Intent-Cocaine (>5-15g)",
+   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
    "more": 6,
    "ts": 1796853456,
    "photo": null
@@ -29,7 +106,7 @@
    "age": "30",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "charge": "Carry Concealed Weapon",
    "more": 1,
    "ts": 1796853454,
    "photo": null
@@ -208,50 +285,6 @@
    "charge": "Hold for Court",
    "more": 0,
    "ts": 1796844202,
-   "photo": null
-  },
-  {
-   "key": "MKE_JOHNSON_CHARLES_268510",
-   "name": "Charles Darnell Johnson",
-   "age": "50",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796842666,
-   "photo": null
-  },
-  {
-   "key": "MKE_COLLIER_DARRYL_299039",
-   "name": "Darryl J Collier",
-   "age": "41",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796842664,
-   "photo": null
-  },
-  {
-   "key": "MKE_MOORE_DAVONTE_398157",
-   "name": "Davonte Ocie Moore",
-   "age": "32",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Posses W/Intent-Fentanyl (<=10G)",
-   "more": 7,
-   "ts": 1796842662,
-   "photo": "photos/MKE_MOORE_DAVONTE_398157.jpg"
-  },
-  {
-   "key": "MKE_HENDERSON_CHRISTOPHER_600365",
-   "name": "Christopher Robert Henderson",
-   "age": "33",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1796842660,
    "photo": null
   },
   {
@@ -495,42 +528,86 @@
    "more": 1,
    "ts": 1796778229,
    "photo": null
-  },
-  {
-   "key": "MAR_SUTCH_DOUGLAS_2026-12-08",
-   "name": "Douglas Andrew Sutch",
-   "age": "53",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Bail Jumping-Felony",
-   "more": 6,
-   "ts": 1796764759,
-   "photo": "photos/MAR_SUTCH_DOUGLAS_2026-12-08.jpg"
-  },
-  {
-   "key": "DOU_PAUL_CHISTOPHER_2026-12-08",
-   "name": "Chistopher G Paul",
-   "age": "53",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Housed for Other Agency",
-   "more": 0,
-   "ts": 1796764609,
-   "photo": "photos/DOU_PAUL_CHISTOPHER_2026-12-08.jpg"
-  },
-  {
-   "key": "DOU_THOMAS_AMANDA_2026-12-08",
-   "name": "Amanda S Thomas",
-   "age": "34",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Child Abuse or Neglect",
-   "more": 0,
-   "ts": 1796760957,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_CLARK_JOURNEY_603876",
+   "name": "Journey M Clark",
+   "age": "27",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796858846,
+   "photo": null
+  },
+  {
+   "key": "FDL_CLEVELAND_CURTIS_2026-12-09",
+   "name": "Curtis David Cleveland",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Felony Intimidation of a Victim",
+   "more": 4,
+   "ts": 1796858164,
+   "photo": "photos/FDL_CLEVELAND_CURTIS_2026-12-09.jpg"
+  },
+  {
+   "key": "DOU_ROYER_BARRY_2026-12-09",
+   "name": "Barry K Royer",
+   "age": "69",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1796858159,
+   "photo": "photos/DOU_ROYER_BARRY_2026-12-09.jpg"
+  },
+  {
+   "key": "RC_JABS_JOSHUA_120011077026924",
+   "name": "Joshua T Jabs",
+   "age": "46",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796857485,
+   "photo": "photos/RC_JABS_JOSHUA_120011077026924.jpg"
+  },
+  {
+   "key": "DAVIDS_KELLY_2026-12-09",
+   "name": "Kelly M Davids",
+   "age": "40",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Exp: OWI (1st W/Pass < 16 Yrs Old)",
+   "more": 0,
+   "ts": 1796857431,
+   "photo": null
+  },
+  {
+   "key": "MKE_ROGERS_COREY_527511",
+   "name": "Corey Martino Rogers",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 4,
+   "ts": 1796857047,
+   "photo": null
+  },
+  {
+   "key": "MKE_HIRSHMAN_JOSEPH_611036",
+   "name": "Joseph P Hirshman",
+   "age": "38",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operating w/ PAC (3rd)",
+   "more": 0,
+   "ts": 1796857046,
+   "photo": null
+  },
   {
    "key": "FDL_BENZING_NICHOLAS_2026-12-09",
    "name": "Nicholas James Benzing",
@@ -548,7 +625,7 @@
    "age": "30",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possess w/Intent-Cocaine (>5-15g)",
+   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
    "more": 6,
    "ts": 1796853456,
    "photo": null
@@ -559,7 +636,7 @@
    "age": "30",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "charge": "Carry Concealed Weapon",
    "more": 1,
    "ts": 1796853454,
    "photo": null
@@ -5460,17 +5537,6 @@
    "photo": "photos/MAR_HARMON_RICHARD_2026-12-06.jpg"
   },
   {
-   "key": "MKE_NOVOATORREZ_JOSE_648680",
-   "name": "Jose Alfredo Novoa Torrez",
-   "age": "46",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796599644,
-   "photo": "photos/MKE_NOVOATORREZ_JOSE_648680.jpg"
-  },
-  {
    "key": "ROHRBACHER_JOHN_2026-12-06",
    "name": "John Thomas Rohrbacher",
    "age": "49",
@@ -5480,17 +5546,6 @@
    "more": 1,
    "ts": 1796598367,
    "photo": null
-  },
-  {
-   "key": "MKE_WITTNIK_MARIAH_648679",
-   "name": "Mariah A Wittnik",
-   "age": "30",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796597849,
-   "photo": "photos/MKE_WITTNIK_MARIAH_648679.jpg"
   },
   {
    "key": "GLONIGER_PHILIP_2026-12-05",
