@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-10T09:38:46+00:00",
+ "updated": "2026-12-10T10:38:42+00:00",
  "items": [
+  {
+   "key": "MKE_FAILS_ANTHONY_386521",
+   "name": "Anthony B Fails",
+   "age": "44",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796896643,
+   "photo": null
+  },
   {
    "key": "MKE_ALVAREZ_MARTINE_645790",
    "name": "Martine Alvarez",
@@ -84,7 +95,7 @@
    "age": "55",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Retail Theft - Intentionally Take (<=$500)",
+   "charge": "Retail Theft - Intentionally Conceal (<=$500)",
    "more": 4,
    "ts": 1796885849,
    "photo": null
@@ -120,7 +131,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1796884045,
-   "photo": null
+   "photo": "photos/MKE_LISCHEFSKI_JAMES_261615.jpg"
   },
   {
    "key": "MKE_GROVER_DIANE_605103",
@@ -131,7 +142,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796884044,
-   "photo": null
+   "photo": "photos/MKE_GROVER_DIANE_605103.jpg"
   },
   {
    "key": "MKE_HARRISONMCMILLIAN_LANAY_648727",
@@ -142,7 +153,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1796884042,
-   "photo": null
+   "photo": "photos/MKE_HARRISONMCMILLIAN_LANAY_648727.jpg"
   },
   {
    "key": "DOU_FONTAINE_JOSEPH_2026-12-09",
@@ -187,17 +198,6 @@
    "more": 0,
    "ts": 1796880449,
    "photo": "photos/MKE_ANDERSON_ELIJAH_632875.jpg"
-  },
-  {
-   "key": "MKE_GOMEZ_BRANDON_648726",
-   "name": "Brandon Lee Gomez",
-   "age": "23",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796880448,
-   "photo": "photos/MKE_GOMEZ_BRANDON_648726.jpg"
   },
   {
    "key": "DOU_WOODALL_AARON_2026-12-09",
@@ -532,6 +532,17 @@
  ],
  "all_items": [
   {
+   "key": "MKE_FAILS_ANTHONY_386521",
+   "name": "Anthony B Fails",
+   "age": "44",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796896643,
+   "photo": null
+  },
+  {
    "key": "MKE_ALVAREZ_MARTINE_645790",
    "name": "Martine Alvarez",
    "age": "34",
@@ -614,7 +625,7 @@
    "age": "55",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Retail Theft - Intentionally Take (<=$500)",
+   "charge": "Retail Theft - Intentionally Conceal (<=$500)",
    "more": 4,
    "ts": 1796885849,
    "photo": null
@@ -650,7 +661,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1796884045,
-   "photo": null
+   "photo": "photos/MKE_LISCHEFSKI_JAMES_261615.jpg"
   },
   {
    "key": "MKE_GROVER_DIANE_605103",
@@ -661,7 +672,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796884044,
-   "photo": null
+   "photo": "photos/MKE_GROVER_DIANE_605103.jpg"
   },
   {
    "key": "MKE_HARRISONMCMILLIAN_LANAY_648727",
@@ -672,7 +683,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1796884042,
-   "photo": null
+   "photo": "photos/MKE_HARRISONMCMILLIAN_LANAY_648727.jpg"
   },
   {
    "key": "DOU_FONTAINE_JOSEPH_2026-12-09",
