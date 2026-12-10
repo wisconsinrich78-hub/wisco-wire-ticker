@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-10T08:38:46+00:00",
+ "updated": "2026-12-10T09:38:46+00:00",
  "items": [
+  {
+   "key": "MKE_ALVAREZ_MARTINE_645790",
+   "name": "Martine Alvarez",
+   "age": "34",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796894843,
+   "photo": null
+  },
+  {
+   "key": "MKE_DIAZ_JAYLOREEN_647361",
+   "name": "Jayloreen Zariah Diaz",
+   "age": "17",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796894842,
+   "photo": null
+  },
+  {
+   "key": "MKE_HEREDIA_ROLANDO_648730",
+   "name": "Rolando Salvador Heredia",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796894840,
+   "photo": null
+  },
   {
    "key": "MKE_BECK_ANTAMOND_396331",
    "name": "Antamond Dawnte Beck",
@@ -51,7 +84,7 @@
    "age": "55",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Retail Theft - Intentionally Conceal (<=$500)",
+   "charge": "Retail Theft - Intentionally Take (<=$500)",
    "more": 4,
    "ts": 1796885849,
    "photo": null
@@ -76,7 +109,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1796885846,
-   "photo": null
+   "photo": "photos/MKE_BARNER_KEYMONI_648728.jpg"
   },
   {
    "key": "MKE_LISCHEFSKI_JAMES_261615",
@@ -153,7 +186,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796880449,
-   "photo": null
+   "photo": "photos/MKE_ANDERSON_ELIJAH_632875.jpg"
   },
   {
    "key": "MKE_GOMEZ_BRANDON_648726",
@@ -164,7 +197,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1796880448,
-   "photo": null
+   "photo": "photos/MKE_GOMEZ_BRANDON_648726.jpg"
   },
   {
    "key": "DOU_WOODALL_AARON_2026-12-09",
@@ -187,17 +220,6 @@
    "more": 0,
    "ts": 1796879782,
    "photo": "photos/FDL_KLEMMER_NOAH_2026-12-09.jpg"
-  },
-  {
-   "key": "MKE_PORTIS_LARELL_347898",
-   "name": "Larell D Portis",
-   "age": "37",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 1,
-   "ts": 1796878643,
-   "photo": "photos/MKE_PORTIS_LARELL_347898.jpg"
   },
   {
    "key": "FDL_BELL_TRAYON_2026-12-09",
@@ -231,28 +253,6 @@
    "more": 0,
    "ts": 1796872600,
    "photo": "photos/FDL_SUTRICK_DAHLTON_2026-12-09.jpg"
-  },
-  {
-   "key": "MKE_GRANT_KEYON_420474",
-   "name": "Keyon D Grant",
-   "age": "29",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1796867856,
-   "photo": "photos/MKE_GRANT_KEYON_420474.jpg"
-  },
-  {
-   "key": "MKE_LOPEZJIMENEZ_DEIMAR_648724",
-   "name": "Deimar G Lopez Jimenez",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796867854,
-   "photo": null
   },
   {
    "key": "FDL_SCHNEIDER_SPENCER_2026-12-09",
@@ -532,6 +532,39 @@
  ],
  "all_items": [
   {
+   "key": "MKE_ALVAREZ_MARTINE_645790",
+   "name": "Martine Alvarez",
+   "age": "34",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796894843,
+   "photo": null
+  },
+  {
+   "key": "MKE_DIAZ_JAYLOREEN_647361",
+   "name": "Jayloreen Zariah Diaz",
+   "age": "17",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796894842,
+   "photo": null
+  },
+  {
+   "key": "MKE_HEREDIA_ROLANDO_648730",
+   "name": "Rolando Salvador Heredia",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796894840,
+   "photo": null
+  },
+  {
    "key": "MKE_BECK_ANTAMOND_396331",
    "name": "Antamond Dawnte Beck",
    "age": "40",
@@ -581,7 +614,7 @@
    "age": "55",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Retail Theft - Intentionally Conceal (<=$500)",
+   "charge": "Retail Theft - Intentionally Take (<=$500)",
    "more": 4,
    "ts": 1796885849,
    "photo": null
@@ -606,7 +639,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1796885846,
-   "photo": null
+   "photo": "photos/MKE_BARNER_KEYMONI_648728.jpg"
   },
   {
    "key": "MKE_LISCHEFSKI_JAMES_261615",
@@ -683,7 +716,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796880449,
-   "photo": null
+   "photo": "photos/MKE_ANDERSON_ELIJAH_632875.jpg"
   },
   {
    "key": "MKE_GOMEZ_BRANDON_648726",
@@ -694,7 +727,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1796880448,
-   "photo": null
+   "photo": "photos/MKE_GOMEZ_BRANDON_648726.jpg"
   },
   {
    "key": "DOU_WOODALL_AARON_2026-12-09",
@@ -782,7 +815,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796867854,
-   "photo": null
+   "photo": "photos/MKE_LOPEZJIMENEZ_DEIMAR_648724.jpg"
   },
   {
    "key": "FDL_SCHNEIDER_SPENCER_2026-12-09",
@@ -947,7 +980,7 @@
    "charge": "Charges Pending",
    "more": 5,
    "ts": 1796851671,
-   "photo": null
+   "photo": "photos/MKE_TREADWAY_MONTREAL_404110.jpg"
   },
   {
    "key": "WHITE_MICHAEL_2026-12-09",
