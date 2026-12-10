@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-10T00:38:44+00:00",
+ "updated": "2026-12-10T01:38:43+00:00",
  "items": [
+  {
+   "key": "FDL_SCHNEIDER_SPENCER_2026-12-09",
+   "name": "Spencer Thomas Schneider",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796865395,
+   "photo": "photos/FDL_SCHNEIDER_SPENCER_2026-12-09.jpg"
+  },
+  {
+   "key": "MKE_EVANS_DEVERY_188628",
+   "name": "Devery Danell Evans",
+   "age": "61",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796864254,
+   "photo": null
+  },
+  {
+   "key": "MKE_BOYD_DANNY_397611",
+   "name": "Danny L Boyd",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "more": 0,
+   "ts": 1796864252,
+   "photo": "photos/MKE_BOYD_DANNY_397611.jpg"
+  },
+  {
+   "key": "MKE_LEE_DEMARION_648723",
+   "name": "Demarion D Lee",
+   "age": "21",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Drive or Operate Vehicle w/o Consent-Passenger",
+   "more": 1,
+   "ts": 1796864250,
+   "photo": null
+  },
   {
    "key": "MKE_CLARK_JOURNEY_603876",
    "name": "Journey M Clark",
@@ -76,7 +120,7 @@
    "charge": "Operating w/ PAC (3rd)",
    "more": 0,
    "ts": 1796857046,
-   "photo": null
+   "photo": "photos/MKE_HIRSHMAN_JOSEPH_611036.jpg"
   },
   {
    "key": "FDL_BENZING_NICHOLAS_2026-12-09",
@@ -98,7 +142,7 @@
    "charge": "Possess w/Intent-Cocaine (>5-15g)",
    "more": 6,
    "ts": 1796853456,
-   "photo": null
+   "photo": "photos/MKE_WOOTEN_ISAIAH_411605.jpg"
   },
   {
    "key": "MKE_HARRIS_KATRAWN_535895",
@@ -109,7 +153,7 @@
    "charge": "Possession of Firearm - Convicted Felon in this State",
    "more": 1,
    "ts": 1796853454,
-   "photo": null
+   "photo": "photos/MKE_HARRIS_KATRAWN_535895.jpg"
   },
   {
    "key": "MKE_TREADWAY_MONTREAL_404110",
@@ -233,17 +277,6 @@
    "photo": "photos/FDL_GRYER_ANTOINE_2026-12-09.jpg"
   },
   {
-   "key": "RC_WRIGHT_DONTE_120011077019975",
-   "name": "Donte Andre Wright",
-   "age": "51",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796846714,
-   "photo": "photos/RC_WRIGHT_DONTE_120011077019975.jpg"
-  },
-  {
    "key": "JOHNSON_JEFFREY_2026-12-09",
    "name": "Jeffrey D Johnson",
    "age": "35",
@@ -253,28 +286,6 @@
    "more": 0,
    "ts": 1796846638,
    "photo": null
-  },
-  {
-   "key": "MKE_RICKS_LODIA_210983",
-   "name": "Lodia Evan Ricks",
-   "age": "66",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796846278,
-   "photo": null
-  },
-  {
-   "key": "MKE_ALLEN_MARK_408044",
-   "name": "Mark A Allen",
-   "age": "41",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796846277,
-   "photo": "photos/MKE_ALLEN_MARK_408044.jpg"
   },
   {
    "key": "SMITH_JOSEPH_2026-12-09",
@@ -517,20 +528,53 @@
    "more": 0,
    "ts": 1796779318,
    "photo": null
-  },
-  {
-   "key": "THOMPSON_JAYLAH_2026-12-08",
-   "name": "Jaylah M Thompson",
-   "age": "21",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Lacrosse County Arrest/Bench Warrant",
-   "more": 1,
-   "ts": 1796778229,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "FDL_SCHNEIDER_SPENCER_2026-12-09",
+   "name": "Spencer Thomas Schneider",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796865395,
+   "photo": "photos/FDL_SCHNEIDER_SPENCER_2026-12-09.jpg"
+  },
+  {
+   "key": "MKE_EVANS_DEVERY_188628",
+   "name": "Devery Danell Evans",
+   "age": "61",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796864254,
+   "photo": null
+  },
+  {
+   "key": "MKE_BOYD_DANNY_397611",
+   "name": "Danny L Boyd",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "more": 0,
+   "ts": 1796864252,
+   "photo": "photos/MKE_BOYD_DANNY_397611.jpg"
+  },
+  {
+   "key": "MKE_LEE_DEMARION_648723",
+   "name": "Demarion D Lee",
+   "age": "21",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Drive or Operate Vehicle w/o Consent-Passenger",
+   "more": 1,
+   "ts": 1796864250,
+   "photo": null
+  },
   {
    "key": "MKE_CLARK_JOURNEY_603876",
    "name": "Journey M Clark",
@@ -606,7 +650,7 @@
    "charge": "Operating w/ PAC (3rd)",
    "more": 0,
    "ts": 1796857046,
-   "photo": null
+   "photo": "photos/MKE_HIRSHMAN_JOSEPH_611036.jpg"
   },
   {
    "key": "FDL_BENZING_NICHOLAS_2026-12-09",
@@ -628,7 +672,7 @@
    "charge": "Possess w/Intent-Cocaine (>5-15g)",
    "more": 6,
    "ts": 1796853456,
-   "photo": null
+   "photo": "photos/MKE_WOOTEN_ISAIAH_411605.jpg"
   },
   {
    "key": "MKE_HARRIS_KATRAWN_535895",
@@ -639,7 +683,7 @@
    "charge": "Possession of Firearm - Convicted Felon in this State",
    "more": 1,
    "ts": 1796853454,
-   "photo": null
+   "photo": "photos/MKE_HARRIS_KATRAWN_535895.jpg"
   },
   {
    "key": "MKE_TREADWAY_MONTREAL_404110",
