@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-10T18:38:44+00:00",
+ "updated": "2026-12-10T19:38:11+00:00",
  "items": [
+  {
+   "key": "MAR_SENORACKI_SAMANTHA_2026-12-10_3432506",
+   "name": "Samantha Rae Senoracki",
+   "age": "30",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796930388,
+   "photo": null
+  },
+  {
+   "key": "MKE_SPEARS_SAMUEL_259471",
+   "name": "Samuel Cornelius Spears",
+   "age": "49",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Use a Computer to Facilitate a Child Sex Crime",
+   "more": 0,
+   "ts": 1796929053,
+   "photo": null
+  },
+  {
+   "key": "MKE_CONN_DAYVON_611795",
+   "name": "Dayvon Layshawn Conn",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1796929051,
+   "photo": null
+  },
+  {
+   "key": "KEN_WILSON_GEORGEANNA_2026-00006765",
+   "name": "George-Anna Marie Wilson",
+   "age": "50",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 2,
+   "ts": 1796928213,
+   "photo": "photos/KEN_WILSON_GEORGEANNA_2026-00006765.jpg"
+  },
+  {
+   "key": "KEN_WILLIAMS_DSEAN_2026-00006750",
+   "name": "Dsean Armand Williams",
+   "age": "22",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Probation and Parole - Misd",
+   "more": 0,
+   "ts": 1796928143,
+   "photo": "photos/KEN_WILLIAMS_DSEAN_2026-00006750.jpg"
+  },
+  {
+   "key": "KEN_TAYLORCONNELLY_CASSONDRA_2026-00006748",
+   "name": "Cassondra Joyce Taylor-Connelly",
+   "age": "44",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Probation and Parole - Felony",
+   "more": 0,
+   "ts": 1796928067,
+   "photo": "photos/KEN_TAYLORCONNELLY_CASSONDRA_2026-00006748.jpg"
+  },
+  {
+   "key": "KEN_SPATES_MARY_2026-00006767",
+   "name": "Mary Ella Spates",
+   "age": "36",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Possession of Drug Paraphernalia",
+   "more": 3,
+   "ts": 1796927985,
+   "photo": "photos/KEN_SPATES_MARY_2026-00006767.jpg"
+  },
   {
    "key": "KEN_SOBOTKA_BRYAN_2026-00006772",
    "name": "Bryan G Sobotka",
@@ -84,8 +161,8 @@
    "age": "36",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 5,
    "ts": 1796927251,
    "photo": null
   },
@@ -112,61 +189,6 @@
    "photo": null
   },
   {
-   "key": "MKE_WILLIAMS_JAMES_648737",
-   "name": "James Arnold Williams",
-   "age": "73",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796927245,
-   "photo": null
-  },
-  {
-   "key": "KEN_GREGORY_DOGAN_2026-00006755",
-   "name": "DOGAN W Fourth GREGORY",
-   "age": "19",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Misd",
-   "more": 0,
-   "ts": 1796927234,
-   "photo": "photos/KEN_GREGORY_DOGAN_2026-00006755.jpg"
-  },
-  {
-   "key": "KEN_GARCIA_SERGIO_2026-00006752",
-   "name": "Sergio Garcia",
-   "age": "37",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Unsafe Lane Deviation",
-   "more": 5,
-   "ts": 1796927160,
-   "photo": "photos/KEN_GARCIA_SERGIO_2026-00006752.jpg"
-  },
-  {
-   "key": "KEN_GARCIA_MICHAEL_2026-00006758",
-   "name": "Michael Danielrichard Garcia",
-   "age": "32",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Operating While Suspended",
-   "more": 3,
-   "ts": 1796927089,
-   "photo": "photos/KEN_GARCIA_MICHAEL_2026-00006758.jpg"
-  },
-  {
-   "key": "KEN_GADEIKIS_JACQUELINE_2026-00006747",
-   "name": "Jacqueline Jayne Gadeikis",
-   "age": "60",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Possession of Marijuana",
-   "more": 4,
-   "ts": 1796927017,
-   "photo": "photos/KEN_GADEIKIS_JACQUELINE_2026-00006747.jpg"
-  },
-  {
    "key": "MAR_KASAT_ARIEL_2026-12-10",
    "name": "Ariel Kilee Kasat",
    "age": "19",
@@ -187,17 +209,6 @@
    "more": 0,
    "ts": 1796926754,
    "photo": "photos/MAR_JONES_JERMEL_2026-12-10_8667307.jpg"
-  },
-  {
-   "key": "KEN_COLLINS_JAMES_2026-00006762",
-   "name": "JAMES ANDRACE Junior COLLINS",
-   "age": "26",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1796926740,
-   "photo": "photos/KEN_COLLINS_JAMES_2026-00006762.jpg"
   },
   {
    "key": "MAR_JONES_JERMEL_2026-12-10",
@@ -398,17 +409,6 @@
    "photo": "photos/FDL_PETERSON_KENNETH_2026-12-09.jpg"
   },
   {
-   "key": "DOU_WOODALL_AARON_2026-12-09",
-   "name": "Aaron E Woodall",
-   "age": "49",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Theft, Property, Shoplifting",
-   "more": 2,
-   "ts": 1796879816,
-   "photo": "photos/DOU_WOODALL_AARON_2026-12-09.jpg"
-  },
-  {
    "key": "FDL_KLEMMER_NOAH_2026-12-09",
    "name": "Noah James Klemmer",
    "age": "",
@@ -532,6 +532,83 @@
  ],
  "all_items": [
   {
+   "key": "MAR_SENORACKI_SAMANTHA_2026-12-10_3432506",
+   "name": "Samantha Rae Senoracki",
+   "age": "30",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796930388,
+   "photo": null
+  },
+  {
+   "key": "MKE_SPEARS_SAMUEL_259471",
+   "name": "Samuel Cornelius Spears",
+   "age": "49",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Use a Computer to Facilitate a Child Sex Crime",
+   "more": 0,
+   "ts": 1796929053,
+   "photo": null
+  },
+  {
+   "key": "MKE_CONN_DAYVON_611795",
+   "name": "Dayvon Layshawn Conn",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1796929051,
+   "photo": null
+  },
+  {
+   "key": "KEN_WILSON_GEORGEANNA_2026-00006765",
+   "name": "George-Anna Marie Wilson",
+   "age": "50",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 2,
+   "ts": 1796928213,
+   "photo": "photos/KEN_WILSON_GEORGEANNA_2026-00006765.jpg"
+  },
+  {
+   "key": "KEN_WILLIAMS_DSEAN_2026-00006750",
+   "name": "Dsean Armand Williams",
+   "age": "22",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Probation and Parole - Misd",
+   "more": 0,
+   "ts": 1796928143,
+   "photo": "photos/KEN_WILLIAMS_DSEAN_2026-00006750.jpg"
+  },
+  {
+   "key": "KEN_TAYLORCONNELLY_CASSONDRA_2026-00006748",
+   "name": "Cassondra Joyce Taylor-Connelly",
+   "age": "44",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Probation and Parole - Felony",
+   "more": 0,
+   "ts": 1796928067,
+   "photo": "photos/KEN_TAYLORCONNELLY_CASSONDRA_2026-00006748.jpg"
+  },
+  {
+   "key": "KEN_SPATES_MARY_2026-00006767",
+   "name": "Mary Ella Spates",
+   "age": "36",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Possession of Drug Paraphernalia",
+   "more": 3,
+   "ts": 1796927985,
+   "photo": "photos/KEN_SPATES_MARY_2026-00006767.jpg"
+  },
+  {
    "key": "KEN_SOBOTKA_BRYAN_2026-00006772",
    "name": "Bryan G Sobotka",
    "age": "55",
@@ -614,8 +691,8 @@
    "age": "36",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 5,
    "ts": 1796927251,
    "photo": null
   },
@@ -647,8 +724,8 @@
    "age": "73",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 4,
    "ts": 1796927245,
    "photo": null
   },
@@ -771,7 +848,7 @@
    "charge": "Possession of Firearm - Convicted Felon in this State",
    "more": 1,
    "ts": 1796923656,
-   "photo": null
+   "photo": "photos/MKE_PRUITT_ERIC_303363.jpg"
   },
   {
    "key": "MKE_LEWIS_CHRISTINA_415562",
@@ -782,7 +859,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796923654,
-   "photo": null
+   "photo": "photos/MKE_LEWIS_CHRISTINA_415562.jpg"
   },
   {
    "key": "MKE_VEST_ANTHONY_537864",
@@ -3881,7 +3958,7 @@
    "age": "32",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "Extradition-Arrest Prior to Requisition",
    "more": 0,
    "ts": 1796707650,
    "photo": "photos/MKE_ESPRIELLA_SANTIAGO_648698.jpg"
@@ -4776,39 +4853,6 @@
    "more": 2,
    "ts": 1796670472,
    "photo": null
-  },
-  {
-   "key": "MKE_SZMAGALSKI_MATTHEW_268008",
-   "name": "Matthew Sutton Szmagalski",
-   "age": "49",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "OWI (3rd)",
-   "more": 0,
-   "ts": 1796669921,
-   "photo": "photos/MKE_SZMAGALSKI_MATTHEW_268008.jpg"
-  },
-  {
-   "key": "MKE_JACKSON_RANDELL_510742",
-   "name": "Randell Tequan Jackson",
-   "age": "34",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796669915,
-   "photo": "photos/MKE_JACKSON_RANDELL_510742.jpg"
-  },
-  {
-   "key": "MKE_SANCHEZPEROZO_ENDER_648692",
-   "name": "Ender Javier Sanchez Perozo",
-   "age": "43",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796669911,
-   "photo": "photos/MKE_SANCHEZPEROZO_ENDER_648692.jpg"
   },
   {
    "key": "FEYEN_ADAM_2026-11-30",
