@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-10T19:38:11+00:00",
+ "updated": "2026-12-10T20:38:45+00:00",
  "items": [
+  {
+   "key": "MAR_KASAT_ARIEL_2026-12-10_11298502",
+   "name": "Ariel Kilee Kasat",
+   "age": "19",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Neglecting a Child - Necessary Care (Consequence Great Bodil",
+   "more": 1,
+   "ts": 1796934599,
+   "photo": null
+  },
+  {
+   "key": "MKE_LASKOWSKI_AYDEN_641653",
+   "name": "Ayden Richard Laskowski",
+   "age": "21",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (2nd)",
+   "more": 0,
+   "ts": 1796934471,
+   "photo": "photos/MKE_LASKOWSKI_AYDEN_641653.jpg"
+  },
+  {
+   "key": "MKE_MARTINEZ_GISELL_648738",
+   "name": "Gisell Martinez",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796934469,
+   "photo": null
+  },
+  {
+   "key": "MAR_RATTANASACK_KHAM_2026-12-10",
+   "name": "Kham Rattanasack",
+   "age": "24",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 3,
+   "ts": 1796934445,
+   "photo": "photos/MAR_RATTANASACK_KHAM_2026-12-10.jpg"
+  },
+  {
+   "key": "MAR_ALSOWITI_AMIR_2026-12-10_1519",
+   "name": "Amir Mohammed Alsowiti",
+   "age": "46",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796934171,
+   "photo": null
+  },
+  {
+   "key": "KEN_ORTEGA_NAYELI_2026-00006773",
+   "name": "Nayeli Yadira Ortega",
+   "age": "31",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Resisting or Obstructing an Officer",
+   "more": 3,
+   "ts": 1796933730,
+   "photo": "photos/KEN_ORTEGA_NAYELI_2026-00006773.jpg"
+  },
   {
    "key": "MAR_SENORACKI_SAMANTHA_2026-12-10_3432506",
    "name": "Samantha Rae Senoracki",
@@ -84,7 +150,7 @@
    "age": "55",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Probation and Parole - Felony",
    "more": 0,
    "ts": 1796927912,
    "photo": "photos/KEN_SOBOTKA_BRYAN_2026-00006772.jpg"
@@ -154,39 +220,6 @@
    "more": 5,
    "ts": 1796927308,
    "photo": "photos/KEN_GUTIERREZ_ANTOINETTE_2026-00006764.jpg"
-  },
-  {
-   "key": "MKE_LEE_JERRY_349948",
-   "name": "Jerry Lee Lee",
-   "age": "36",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 5,
-   "ts": 1796927251,
-   "photo": null
-  },
-  {
-   "key": "MKE_SOTO_SAUL_606543",
-   "name": "Saul Soto",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "OWI (2nd)",
-   "more": 0,
-   "ts": 1796927248,
-   "photo": "photos/MKE_SOTO_SAUL_606543.jpg"
-  },
-  {
-   "key": "MKE_TENCLEMURILLO_ANDRES_648736",
-   "name": "Andres Tenclemurillo",
-   "age": "28",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Operate w/o Valid License (2nd w/in 3 Yrs)",
-   "more": 0,
-   "ts": 1796927246,
-   "photo": null
   },
   {
    "key": "MAR_KASAT_ARIEL_2026-12-10",
@@ -332,28 +365,6 @@
    "photo": "photos/MAR_RATTANASACK_KHAM_2026-12-09.jpg"
   },
   {
-   "key": "MAR_SMITH_KYLE_2026-12-09",
-   "name": "Kyle Alan Smith",
-   "age": "35",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1796919656,
-   "photo": "photos/MAR_SMITH_KYLE_2026-12-09.jpg"
-  },
-  {
-   "key": "MAR_SENORACKI_SAMANTHA_2026-12-10",
-   "name": "Samantha Rae Senoracki",
-   "age": "30",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796919588,
-   "photo": "photos/MAR_SENORACKI_SAMANTHA_2026-12-10.jpg"
-  },
-  {
    "key": "TREM_JOHNSON_SKYMARIE_3276",
    "name": "Skymarie Ann Johnson",
    "age": "31",
@@ -385,17 +396,6 @@
    "more": 0,
    "ts": 1796918633,
    "photo": "photos/TREM_MAGARO_MERRYSA_6238.jpg"
-  },
-  {
-   "key": "DOU_FONTAINE_JOSEPH_2026-12-09",
-   "name": "Joseph R Fontaine",
-   "age": "28",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Warrant Arrest",
-   "more": 1,
-   "ts": 1796883409,
-   "photo": "photos/DOU_FONTAINE_JOSEPH_2026-12-09.jpg"
   },
   {
    "key": "FDL_PETERSON_KENNETH_2026-12-09",
@@ -532,6 +532,72 @@
  ],
  "all_items": [
   {
+   "key": "MAR_KASAT_ARIEL_2026-12-10_11298502",
+   "name": "Ariel Kilee Kasat",
+   "age": "19",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Neglecting a Child - Necessary Care (Consequence Great Bodil",
+   "more": 1,
+   "ts": 1796934599,
+   "photo": null
+  },
+  {
+   "key": "MKE_LASKOWSKI_AYDEN_641653",
+   "name": "Ayden Richard Laskowski",
+   "age": "21",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (2nd)",
+   "more": 0,
+   "ts": 1796934471,
+   "photo": "photos/MKE_LASKOWSKI_AYDEN_641653.jpg"
+  },
+  {
+   "key": "MKE_MARTINEZ_GISELL_648738",
+   "name": "Gisell Martinez",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796934469,
+   "photo": null
+  },
+  {
+   "key": "MAR_RATTANASACK_KHAM_2026-12-10",
+   "name": "Kham Rattanasack",
+   "age": "24",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 3,
+   "ts": 1796934445,
+   "photo": "photos/MAR_RATTANASACK_KHAM_2026-12-10.jpg"
+  },
+  {
+   "key": "MAR_ALSOWITI_AMIR_2026-12-10_1519",
+   "name": "Amir Mohammed Alsowiti",
+   "age": "46",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796934171,
+   "photo": null
+  },
+  {
+   "key": "KEN_ORTEGA_NAYELI_2026-00006773",
+   "name": "Nayeli Yadira Ortega",
+   "age": "31",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Resisting or Obstructing an Officer",
+   "more": 3,
+   "ts": 1796933730,
+   "photo": "photos/KEN_ORTEGA_NAYELI_2026-00006773.jpg"
+  },
+  {
    "key": "MAR_SENORACKI_SAMANTHA_2026-12-10_3432506",
    "name": "Samantha Rae Senoracki",
    "age": "30",
@@ -614,7 +680,7 @@
    "age": "55",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Probation and Parole - Felony",
    "more": 0,
    "ts": 1796927912,
    "photo": "photos/KEN_SOBOTKA_BRYAN_2026-00006772.jpg"
@@ -716,7 +782,7 @@
    "charge": "Operate w/o Valid License (2nd w/in 3 Yrs)",
    "more": 0,
    "ts": 1796927246,
-   "photo": null
+   "photo": "photos/MKE_TENCLEMURILLO_ANDRES_648736.jpg"
   },
   {
    "key": "MKE_WILLIAMS_JAMES_648737",
@@ -812,10 +878,10 @@
    "age": "38",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 1,
    "ts": 1796926662,
-   "photo": null
+   "photo": "photos/KEN_CASTROCRUZ_WILMER_2026-00006771.jpg"
   },
   {
    "key": "KEN_BRYANT_DEREK_2026-00006769",
@@ -4767,17 +4833,6 @@
    "photo": "photos/RC_HARPER_JOSHUA_120011076946175.jpg"
   },
   {
-   "key": "MKE_LICHTY_ALYSSA_648693",
-   "name": "Alyssa Lauren Lichty",
-   "age": "33",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "OWI (2nd)",
-   "more": 1,
-   "ts": 1796675286,
-   "photo": "photos/MKE_LICHTY_ALYSSA_648693.jpg"
-  },
-  {
    "key": "KEN_WILLIAMS_JAMES_2026-00006703",
    "name": "JAMES SYNATRA Senior WILLIAMS",
    "age": "52",
@@ -4787,50 +4842,6 @@
    "more": 1,
    "ts": 1796674294,
    "photo": "photos/KEN_WILLIAMS_JAMES_2026-00006703.jpg"
-  },
-  {
-   "key": "KEN_MAYS_MARCEL_2026-00006702",
-   "name": "Marcel Mays",
-   "age": "57",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Felony",
-   "more": 0,
-   "ts": 1796674222,
-   "photo": "photos/KEN_MAYS_MARCEL_2026-00006702.jpg"
-  },
-  {
-   "key": "MKE_RHODES_OLU_386312",
-   "name": "Olu A Rhodes",
-   "age": "42",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Possession of Firearm - Convicted Felon in this State",
-   "more": 2,
-   "ts": 1796674132,
-   "photo": "photos/MKE_RHODES_OLU_386312.jpg"
-  },
-  {
-   "key": "MKE_DAVIS_JADEAN_639186",
-   "name": "Ja-Dean C Davis",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Habitual Criminality",
-   "more": 9,
-   "ts": 1796674124,
-   "photo": "photos/MKE_DAVIS_JADEAN_639186.jpg"
-  },
-  {
-   "key": "MKE_HUBBERT_NATALIA_646729",
-   "name": "Natalia S Hubbert",
-   "age": "23",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796674122,
-   "photo": "photos/MKE_HUBBERT_NATALIA_646729.jpg"
   },
   {
    "key": "GLONINGER_PHILIP_2026-12-05",
