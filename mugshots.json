@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-10T05:38:42+00:00",
+ "updated": "2026-12-10T06:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_LISCHEFSKI_JAMES_261615",
+   "name": "James Orlando Lischefski",
+   "age": "51",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796884045,
+   "photo": null
+  },
+  {
+   "key": "MKE_GROVER_DIANE_605103",
+   "name": "Diane Grover",
+   "age": "69",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796884044,
+   "photo": null
+  },
+  {
+   "key": "MKE_HARRISONMCMILLIAN_LANAY_648727",
+   "name": "Lanay A Harrison McMillian",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796884042,
+   "photo": null
+  },
+  {
+   "key": "DOU_FONTAINE_JOSEPH_2026-12-09",
+   "name": "Joseph R Fontaine",
+   "age": "28",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Warrant Arrest",
+   "more": 1,
+   "ts": 1796883409,
+   "photo": "photos/DOU_FONTAINE_JOSEPH_2026-12-09.jpg"
+  },
+  {
+   "key": "FDL_PETERSON_KENNETH_2026-12-09",
+   "name": "Kenneth Michael Peterson",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796883389,
+   "photo": "photos/FDL_PETERSON_KENNETH_2026-12-09.jpg"
+  },
   {
    "key": "MKE_JOHNSON_IMANI_519143",
    "name": "Imani I Johnson",
@@ -255,39 +310,6 @@
    "photo": "photos/FDL_BENZING_NICHOLAS_2026-12-09.jpg"
   },
   {
-   "key": "MKE_WOOTEN_ISAIAH_411605",
-   "name": "Isaiah Dajuan Wooten",
-   "age": "30",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Possess w/Intent-Cocaine (>5-15g)",
-   "more": 6,
-   "ts": 1796853456,
-   "photo": "photos/MKE_WOOTEN_ISAIAH_411605.jpg"
-  },
-  {
-   "key": "MKE_HARRIS_KATRAWN_535895",
-   "name": "Katrawn Deshawn Harris",
-   "age": "30",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Possession of Firearm - Convicted Felon in this State",
-   "more": 1,
-   "ts": 1796853454,
-   "photo": "photos/MKE_HARRIS_KATRAWN_535895.jpg"
-  },
-  {
-   "key": "MKE_TREADWAY_MONTREAL_404110",
-   "name": "Montreal Deshawn Treadway",
-   "age": "31",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 5,
-   "ts": 1796851671,
-   "photo": null
-  },
-  {
    "key": "WHITE_MICHAEL_2026-12-09",
    "name": "Michael A White",
    "age": "46",
@@ -506,31 +528,64 @@
    "more": 0,
    "ts": 1796797062,
    "photo": "photos/FDL_SCHELLINGER_WILLIAM_2026-12-08.jpg"
-  },
-  {
-   "key": "DOU_HENZE_MICHELE_2026-12-08",
-   "name": "Michele K Henze",
-   "age": "53",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "OWI Alcohol or Drugs",
-   "more": 0,
-   "ts": 1796793994,
-   "photo": "photos/DOU_HENZE_MICHELE_2026-12-08.jpg"
-  },
-  {
-   "key": "FDL_LEWIS_GERALD_2026-12-08",
-   "name": "Gerald Lee Lewis",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Resisting or Obstructing Officer",
-   "more": 1,
-   "ts": 1796789778,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_LISCHEFSKI_JAMES_261615",
+   "name": "James Orlando Lischefski",
+   "age": "51",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796884045,
+   "photo": null
+  },
+  {
+   "key": "MKE_GROVER_DIANE_605103",
+   "name": "Diane Grover",
+   "age": "69",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796884044,
+   "photo": null
+  },
+  {
+   "key": "MKE_HARRISONMCMILLIAN_LANAY_648727",
+   "name": "Lanay A Harrison McMillian",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796884042,
+   "photo": null
+  },
+  {
+   "key": "DOU_FONTAINE_JOSEPH_2026-12-09",
+   "name": "Joseph R Fontaine",
+   "age": "28",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Warrant Arrest",
+   "more": 1,
+   "ts": 1796883409,
+   "photo": "photos/DOU_FONTAINE_JOSEPH_2026-12-09.jpg"
+  },
+  {
+   "key": "FDL_PETERSON_KENNETH_2026-12-09",
+   "name": "Kenneth Michael Peterson",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1796883389,
+   "photo": "photos/FDL_PETERSON_KENNETH_2026-12-09.jpg"
+  },
   {
    "key": "MKE_JOHNSON_IMANI_519143",
    "name": "Imani I Johnson",
@@ -4646,17 +4701,6 @@
    "photo": null
   },
   {
-   "key": "KEN_LEWIS_CARL_2026-00006598",
-   "name": "CARL ALLEN Junior LEWIS",
-   "age": "36",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Felony",
-   "more": 0,
-   "ts": 1796625050,
-   "photo": "photos/KEN_LEWIS_CARL_2026-00006598.jpg"
-  },
-  {
    "key": "KEN_IRVIN_JOSHUA_2026-00006623",
    "name": "Joshua Lee Irvin",
    "age": "35",
@@ -4666,28 +4710,6 @@
    "more": 10,
    "ts": 1796624969,
    "photo": "photos/KEN_IRVIN_JOSHUA_2026-00006623.jpg"
-  },
-  {
-   "key": "KEN_HEARTON_TABIEST_2026-00006603",
-   "name": "Tabiest Arontes Hearton",
-   "age": "26",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 2,
-   "ts": 1796624888,
-   "photo": "photos/KEN_HEARTON_TABIEST_2026-00006603.jpg"
-  },
-  {
-   "key": "KEN_HALE_BRIAN_2026-00006600",
-   "name": "Brian Allen Hale",
-   "age": "58",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Warrant Other Agency - Out of County",
-   "more": 0,
-   "ts": 1796624802,
-   "photo": "photos/KEN_HALE_BRIAN_2026-00006600.jpg"
   },
   {
    "key": "KEN_GREENWOOD_JOSHUA_2026-00006618",
@@ -4701,50 +4723,6 @@
    "photo": "photos/KEN_GREENWOOD_JOSHUA_2026-00006618.jpg"
   },
   {
-   "key": "KEN_GLASS_MARTINEZ_2026-00006614",
-   "name": "Martinez Marcus Glass",
-   "age": "50",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Contempt of Court - Disobey Order",
-   "more": 0,
-   "ts": 1796624633,
-   "photo": "photos/KEN_GLASS_MARTINEZ_2026-00006614.jpg"
-  },
-  {
-   "key": "KEN_FORD_TREMAR_2026-00006576",
-   "name": "Tremar Latwoine Ford",
-   "age": "30",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Felony",
-   "more": 0,
-   "ts": 1796624541,
-   "photo": "photos/KEN_FORD_TREMAR_2026-00006576.jpg"
-  },
-  {
-   "key": "KEN_COLEMAN_WILLUM_2026-00006615",
-   "name": "Willum Jalee Coleman",
-   "age": "31",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Felony",
-   "more": 0,
-   "ts": 1796624448,
-   "photo": "photos/KEN_COLEMAN_WILLUM_2026-00006615.jpg"
-  },
-  {
-   "key": "KEN_BILGER_TIMOTHY_2026-00006586",
-   "name": "Timothy Michael Bilger",
-   "age": "47",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Possession of Child Pornography Ptac",
-   "more": 0,
-   "ts": 1796624365,
-   "photo": "photos/KEN_BILGER_TIMOTHY_2026-00006586.jpg"
-  },
-  {
    "key": "KEN_ANDREWS_VELMA_2026-00006627",
    "name": "Velma Delores Andrews",
    "age": "40",
@@ -4754,17 +4732,6 @@
    "more": 9,
    "ts": 1796624276,
    "photo": "photos/KEN_ANDREWS_VELMA_2026-00006627.jpg"
-  },
-  {
-   "key": "FDL_MILLER_MATTHEW_2026-12-06",
-   "name": "Matthew H Miller",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Battery",
-   "more": 2,
-   "ts": 1796624241,
-   "photo": "photos/FDL_MILLER_MATTHEW_2026-12-06.jpg"
   },
   {
    "key": "RC_TOLENTINOSANCHEZ_JOSE_120011076924823",
@@ -7064,6 +7031,17 @@
    "more": 1,
    "ts": 1796175396,
    "photo": "photos/KEN_FIGUEROAPEREZ_YAKELIN_2026-00006579.jpg"
+  },
+  {
+   "key": "KEN_BILGER_TIMOTHY_2026-00006586",
+   "name": "Timothy Michael Bilger",
+   "age": "47",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Possession of Child Pornography Ptac",
+   "more": 0,
+   "ts": 1796175322,
+   "photo": "photos/KEN_BILGER_TIMOTHY_2026-00006586.jpg"
   },
   {
    "key": "KEN_ALKHATIB_RANA_2026-00006580",
