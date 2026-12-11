@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-11T02:37:49+00:00",
+ "updated": "2026-12-11T03:38:45+00:00",
  "items": [
+  {
+   "key": "MKE_FULTON_ERIC_391035",
+   "name": "Eric D Fulton",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796959647,
+   "photo": null
+  },
+  {
+   "key": "KEN_OHARA_JOHN_2026-00006783",
+   "name": "John Ohara",
+   "age": "64",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796958600,
+   "photo": "photos/KEN_OHARA_JOHN_2026-00006783.jpg"
+  },
   {
    "key": "MKE_DAUDEN_ANTOINE_404377",
    "name": "Antoine L Dauden",
@@ -219,28 +241,6 @@
    "charge": "Probation Violation",
    "more": 1,
    "ts": 1796947429,
-   "photo": null
-  },
-  {
-   "key": "MKE_JETT_GAVIN_646372",
-   "name": "Gavin R Jett",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Resist Officer-Failure To Stop Vehicle",
-   "more": 0,
-   "ts": 1796945251,
-   "photo": "photos/MKE_JETT_GAVIN_646372.jpg"
-  },
-  {
-   "key": "MKE_EPPS_PRINCETON_648744",
-   "name": "Princeton M Epps",
-   "age": "18",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Armed Robbery",
-   "more": 0,
-   "ts": 1796945250,
    "photo": null
   },
   {
@@ -532,6 +532,28 @@
  ],
  "all_items": [
   {
+   "key": "MKE_FULTON_ERIC_391035",
+   "name": "Eric D Fulton",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796959647,
+   "photo": null
+  },
+  {
+   "key": "KEN_OHARA_JOHN_2026-00006783",
+   "name": "John Ohara",
+   "age": "64",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796958600,
+   "photo": "photos/KEN_OHARA_JOHN_2026-00006783.jpg"
+  },
+  {
    "key": "MKE_DAUDEN_ANTOINE_404377",
    "name": "Antoine L Dauden",
    "age": "45",
@@ -812,7 +834,7 @@
    "age": "57",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Unlawful Phone Use - Threatens Harm",
    "more": 0,
    "ts": 1796944577,
    "photo": "photos/KEN_DUNNINGTON_MATTHEW_2026-00006777.jpg"
@@ -834,10 +856,10 @@
    "age": "18",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Resisting or Obstructing an Officer",
+   "more": 2,
    "ts": 1796944480,
-   "photo": null
+   "photo": "photos/KEN_BOREN_COLIN_2026-00006776.jpg"
   },
   {
    "key": "MKE_PARKS_LAWRENCE_516579",
