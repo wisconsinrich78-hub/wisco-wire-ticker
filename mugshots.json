@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-10T23:38:44+00:00",
+ "updated": "2026-12-11T00:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_RIVERS_DEVETO_288864",
+   "name": "Deveto Antwan Rivers",
+   "age": "47",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796948850,
+   "photo": null
+  },
+  {
+   "key": "MKE_HENDERSON_KELLY_420853",
+   "name": "Kelly M Henderson",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (1st w/ Passenger < 16 Yrs Old)",
+   "more": 0,
+   "ts": 1796948847,
+   "photo": "photos/MKE_HENDERSON_KELLY_420853.jpg"
+  },
+  {
+   "key": "MKE_AGUILAR_GUSTAVO_641801",
+   "name": "Gustavo Aguilar",
+   "age": "34",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796948845,
+   "photo": null
+  },
+  {
+   "key": "MKE_ROSENBERG_AARON_2067643",
+   "name": "Aaron Michael Rosenberg",
+   "age": "47",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796948843,
+   "photo": null
+  },
+  {
+   "key": "KEN_RIVERA_CARLOS_2026-00006780",
+   "name": "Carlos Rivera",
+   "age": "44",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796947820,
+   "photo": "photos/KEN_RIVERA_CARLOS_2026-00006780.jpg"
+  },
+  {
+   "key": "FRITZ_KEITH_2026-12-10",
+   "name": "Keith A Fritz",
+   "age": "40",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 1,
+   "ts": 1796947429,
+   "photo": null
+  },
   {
    "key": "MKE_JETT_GAVIN_646372",
    "name": "Gavin R Jett",
@@ -29,8 +95,8 @@
    "age": "30",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Burglary-Building or Dwelling",
+   "more": 1,
    "ts": 1796945248,
    "photo": null
   },
@@ -98,7 +164,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796943451,
-   "photo": null
+   "photo": "photos/MKE_PARKS_LAWRENCE_516579.jpg"
   },
   {
    "key": "MKE_MARKS_ANGELICA_638043",
@@ -131,7 +197,7 @@
    "charge": "Disorderly Conduct",
    "more": 0,
    "ts": 1796943447,
-   "photo": null
+   "photo": "photos/MKE_HAWTHORNE_KAIERRA_648743.jpg"
   },
   {
    "key": "HANKEL_MALACHI_2026-12-10",
@@ -156,17 +222,6 @@
    "photo": "photos/MAR_WHITE_CODY_2026-12-10.jpg"
   },
   {
-   "key": "KEN_WICKLINETAYLOR_BRITTANY_2026-00006774",
-   "name": "Brittany Amber Wickline-Taylor",
-   "age": "36",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796941039,
-   "photo": "photos/KEN_WICKLINETAYLOR_BRITTANY_2026-00006774.jpg"
-  },
-  {
    "key": "DOU_HOULE_DAVID_2026-12-10",
    "name": "David R Houle",
    "age": "65",
@@ -187,50 +242,6 @@
    "more": 0,
    "ts": 1796940962,
    "photo": "photos/FDL_BALDERAS_MARTINA_2026-12-10.jpg"
-  },
-  {
-   "key": "MKE_TORRES_CHRISTIAN_633007",
-   "name": "Christian M Torres",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Vehicle Operator Flee/Elude Officer",
-   "more": 2,
-   "ts": 1796939864,
-   "photo": null
-  },
-  {
-   "key": "MKE_MILLS_JAVON_648740",
-   "name": "Javon L Mills",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Resisting or Obstructing an Officer",
-   "more": 0,
-   "ts": 1796939862,
-   "photo": null
-  },
-  {
-   "key": "MKE_GRIFFIN_JAMARE_644994",
-   "name": "Jamare R Griffin",
-   "age": "31",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796938050,
-   "photo": "photos/MKE_GRIFFIN_JAMARE_644994.jpg"
-  },
-  {
-   "key": "MKE_PEREZ_YALESIA_648739",
-   "name": "Yalesia Perez",
-   "age": "18",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796938049,
-   "photo": "photos/MKE_PEREZ_YALESIA_648739.jpg"
   },
   {
    "key": "FDL_FITZSIMMONS_KILIAN_2026-12-10",
@@ -517,20 +528,75 @@
    "more": 0,
    "ts": 1796857431,
    "photo": null
-  },
-  {
-   "key": "FDL_BENZING_NICHOLAS_2026-12-09",
-   "name": "Nicholas James Benzing",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796854565,
-   "photo": "photos/FDL_BENZING_NICHOLAS_2026-12-09.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_RIVERS_DEVETO_288864",
+   "name": "Deveto Antwan Rivers",
+   "age": "47",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796948850,
+   "photo": null
+  },
+  {
+   "key": "MKE_HENDERSON_KELLY_420853",
+   "name": "Kelly M Henderson",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (1st w/ Passenger < 16 Yrs Old)",
+   "more": 0,
+   "ts": 1796948847,
+   "photo": "photos/MKE_HENDERSON_KELLY_420853.jpg"
+  },
+  {
+   "key": "MKE_AGUILAR_GUSTAVO_641801",
+   "name": "Gustavo Aguilar",
+   "age": "34",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796948845,
+   "photo": null
+  },
+  {
+   "key": "MKE_ROSENBERG_AARON_2067643",
+   "name": "Aaron Michael Rosenberg",
+   "age": "47",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796948843,
+   "photo": null
+  },
+  {
+   "key": "KEN_RIVERA_CARLOS_2026-00006780",
+   "name": "Carlos Rivera",
+   "age": "44",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796947820,
+   "photo": "photos/KEN_RIVERA_CARLOS_2026-00006780.jpg"
+  },
+  {
+   "key": "FRITZ_KEITH_2026-12-10",
+   "name": "Keith A Fritz",
+   "age": "40",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 1,
+   "ts": 1796947429,
+   "photo": null
+  },
   {
    "key": "MKE_JETT_GAVIN_646372",
    "name": "Gavin R Jett",
@@ -559,8 +625,8 @@
    "age": "30",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Burglary-Building or Dwelling",
+   "more": 1,
    "ts": 1796945248,
    "photo": null
   },
@@ -628,7 +694,7 @@
    "charge": "",
    "more": 0,
    "ts": 1796943451,
-   "photo": null
+   "photo": "photos/MKE_PARKS_LAWRENCE_516579.jpg"
   },
   {
    "key": "MKE_MARKS_ANGELICA_638043",
@@ -661,7 +727,7 @@
    "charge": "Disorderly Conduct",
    "more": 0,
    "ts": 1796943447,
-   "photo": null
+   "photo": "photos/MKE_HAWTHORNE_KAIERRA_648743.jpg"
   },
   {
    "key": "HANKEL_MALACHI_2026-12-10",
@@ -2363,7 +2429,7 @@
    "age": "28",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "Resisting or Obstructing an Officer",
    "more": 1,
    "ts": 1796833839,
    "photo": "photos/MKE_CEJA_OSCAR_519448.jpg"
@@ -4250,17 +4316,6 @@
    "photo": null
   },
   {
-   "key": "MKE_BENTLEY_LEROY_395028",
-   "name": "Leroy Bentley",
-   "age": "35",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796707652,
-   "photo": "photos/MKE_BENTLEY_LEROY_395028.jpg"
-  },
-  {
    "key": "MKE_ESPRIELLA_SANTIAGO_648698",
    "name": "Santiago D Espriella",
    "age": "32",
@@ -4270,17 +4325,6 @@
    "more": 0,
    "ts": 1796707650,
    "photo": "photos/MKE_ESPRIELLA_SANTIAGO_648698.jpg"
-  },
-  {
-   "key": "MKE_AZIDARAHMAN_MOHAMAD_648699",
-   "name": "Mohamad Salim Bin Azida Rahman",
-   "age": "44",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796707649,
-   "photo": "photos/MKE_AZIDARAHMAN_MOHAMAD_648699.jpg"
   },
   {
    "key": "MKE_THOMAS_MAKAYLA_648700",
@@ -4305,17 +4349,6 @@
    "photo": null
   },
   {
-   "key": "KEN_NORDNESS_JAMES_2026-00006713",
-   "name": "James Walter Nordness",
-   "age": "38",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Contempt of Court - Disobey Order",
-   "more": 0,
-   "ts": 1796707372,
-   "photo": "photos/KEN_NORDNESS_JAMES_2026-00006713.jpg"
-  },
-  {
    "key": "MAR_NASH_WALTER_2026-12-07",
    "name": "Walter Lucas Nash",
    "age": "54",
@@ -4325,28 +4358,6 @@
    "more": 1,
    "ts": 1796707306,
    "photo": "photos/MAR_NASH_WALTER_2026-12-07.jpg"
-  },
-  {
-   "key": "FDL_BENZINE_TYLER_2026-12-07",
-   "name": "Tyler Scott Benzine",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Disorderly Conduct",
-   "more": 4,
-   "ts": 1796706966,
-   "photo": "photos/FDL_BENZINE_TYLER_2026-12-07.jpg"
-  },
-  {
-   "key": "RC_HERNANDEZ_MICHAEL_120011076962029",
-   "name": "Michael William Hernandez",
-   "age": "23",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Contempt Of Court - Child Support Commitment & Other Sanctions\u2026",
-   "more": 0,
-   "ts": 1796706284,
-   "photo": "photos/RC_HERNANDEZ_MICHAEL_120011076962029.jpg"
   },
   {
    "key": "RC_HOOTSELL_JEARLEAN_120011076962774",
@@ -4369,17 +4380,6 @@
    "more": 1,
    "ts": 1796706230,
    "photo": null
-  },
-  {
-   "key": "MKE_TURNER_KEELAY_543453",
-   "name": "Keelay Harold Turner",
-   "age": "27",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796705850,
-   "photo": "photos/MKE_TURNER_KEELAY_543453.jpg"
   },
   {
    "key": "MKE_LEE_ANTONIO_610650",
@@ -4437,17 +4437,6 @@
    "photo": "photos/MKE_SMITH_RAYMOND_407185.jpg"
   },
   {
-   "key": "MKE_TATE_JOHN_648697",
-   "name": "John Willie Tate",
-   "age": "54",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796702260,
-   "photo": "photos/MKE_TATE_JOHN_648697.jpg"
-  },
-  {
    "key": "MKE_MCLEAN_TERRY_252124",
    "name": "Terry Patrick McLean",
    "age": "50",
@@ -4479,17 +4468,6 @@
    "more": 6,
    "ts": 1796700470,
    "photo": "photos/MKE_BOLDEN_KENDRON_618914.jpg"
-  },
-  {
-   "key": "FDL_BUREK_GEORGE_2026-12-07",
-   "name": "George R Burek",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Transport - Writ",
-   "more": 0,
-   "ts": 1796699766,
-   "photo": "photos/FDL_BUREK_GEORGE_2026-12-07.jpg"
   },
   {
    "key": "KEN_PEREZESQUIVEL_ALYSSA_2026-00006711",
@@ -4536,17 +4514,6 @@
    "photo": "photos/RC_PAGE_KEVIN_120011076960598.jpg"
   },
   {
-   "key": "MKE_FLAKES_TANYA_185665",
-   "name": "Tanya Marie Flakes",
-   "age": "57",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 5,
-   "ts": 1796696880,
-   "photo": "photos/MKE_FLAKES_TANYA_185665.jpg"
-  },
-  {
    "key": "MKE_BODY_CHARLES_290688",
    "name": "Charles Body",
    "age": "45",
@@ -4580,17 +4547,6 @@
    "photo": "photos/MAR_WOLLER_JACOB_2026-12-07.jpg"
   },
   {
-   "key": "FDL_GUELL_JACKSON_2026-12-07",
-   "name": "Jackson Jay Guell",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1796696177,
-   "photo": "photos/FDL_GUELL_JACKSON_2026-12-07.jpg"
-  },
-  {
    "key": "MKE_WHEELER_KIMBLE_420809",
    "name": "Kimble B Wheeler",
    "age": "29",
@@ -4600,50 +4556,6 @@
    "more": 1,
    "ts": 1796695077,
    "photo": "photos/MKE_WHEELER_KIMBLE_420809.jpg"
-  },
-  {
-   "key": "MURRAY_MATTHEW_2026-12-07",
-   "name": "Matthew T Murray",
-   "age": "57",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Out of County Warrant",
-   "more": 0,
-   "ts": 1796693002,
-   "photo": null
-  },
-  {
-   "key": "FDL_MONCADAVASQUEZ_OSNEYDER_2026-12-07",
-   "name": "Osneyder J Moncada Vasquez",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "OWI - 2nd Offense",
-   "more": 1,
-   "ts": 1796692613,
-   "photo": "photos/FDL_MONCADAVASQUEZ_OSNEYDER_2026-12-07.jpg"
-  },
-  {
-   "key": "FDL_BROEDERS_JAMES_2026-12-07",
-   "name": "James Joseph Broeders",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796692568,
-   "photo": "photos/FDL_BROEDERS_JAMES_2026-12-07.jpg"
-  },
-  {
-   "key": "KEN_PEREZ_ALYSSA_2026-00006708",
-   "name": "Alyssa Perez",
-   "age": "28",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796692256,
-   "photo": null
   },
   {
    "key": "KEN_PEREZRIVERA_RUFINO_2026-00006709",
