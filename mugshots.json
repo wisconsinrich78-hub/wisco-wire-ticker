@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-11T20:38:44+00:00",
+ "updated": "2026-12-11T21:39:06+00:00",
  "items": [
+  {
+   "key": "MKE_WILKINS_JERROD_633081",
+   "name": "Jerrod K Wilkins",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Failure to Support",
+   "more": 0,
+   "ts": 1797024443,
+   "photo": null
+  },
+  {
+   "key": "KEN_COOPER_CINDY_2026-00006800",
+   "name": "Cindy Lee Cooper",
+   "age": "55",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Probation and Parole - Felony",
+   "more": 0,
+   "ts": 1797023552,
+   "photo": null
+  },
+  {
+   "key": "LANZEL_DEDRA_2026-12-11",
+   "name": "Dedra L Lanzel",
+   "age": "51",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Hit and Run",
+   "more": 0,
+   "ts": 1797023041,
+   "photo": null
+  },
   {
    "key": "MKE_WASHINGTON_DARREN_609875",
    "name": "Darren Basil Washington",
@@ -183,10 +216,10 @@
    "age": "35",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Ignition Interlock Device Tampering/Fail to Install/Violate Court\u2026",
+   "more": 2,
    "ts": 1797012778,
-   "photo": null
+   "photo": "photos/KEN_SCHWECHEL_JUSTIN_2026-00006798.jpg"
   },
   {
    "key": "KEN_HUNTER_REGINALD_2026-00006797",
@@ -205,10 +238,10 @@
    "age": "67",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Warrant Other Agency - Out of County",
    "more": 0,
    "ts": 1797012671,
-   "photo": null
+   "photo": "photos/KEN_CHRISTERSON_JAMES_2026-00006799.jpg"
   },
   {
    "key": "GREENGRASS_JACKSON_2026-12-11",
@@ -253,28 +286,6 @@
    "more": 5,
    "ts": 1797010066,
    "photo": "photos/MKE_PACHECORIVERA_LUIS_250220.jpg"
-  },
-  {
-   "key": "MKE_SZABO_THADDEUS_648757",
-   "name": "Thaddeus Jerome Szabo",
-   "age": "34",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1797008288,
-   "photo": "photos/MKE_SZABO_THADDEUS_648757.jpg"
-  },
-  {
-   "key": "MKE_WEISMAN_CHRISTINA_648760",
-   "name": "Christina Marie Weisman",
-   "age": "42",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797008283,
-   "photo": "photos/MKE_WEISMAN_CHRISTINA_648760.jpg"
   },
   {
    "key": "MAR_RIVERS_JEFFREY_2026-12-11",
@@ -517,20 +528,42 @@
    "more": 0,
    "ts": 1796940963,
    "photo": "photos/DOU_HOULE_DAVID_2026-12-10.jpg"
-  },
-  {
-   "key": "FDL_BALDERAS_MARTINA_2026-12-10",
-   "name": "Martina Marie Balderas",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1796940962,
-   "photo": "photos/FDL_BALDERAS_MARTINA_2026-12-10.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_WILKINS_JERROD_633081",
+   "name": "Jerrod K Wilkins",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Failure to Support",
+   "more": 0,
+   "ts": 1797024443,
+   "photo": null
+  },
+  {
+   "key": "KEN_COOPER_CINDY_2026-00006800",
+   "name": "Cindy Lee Cooper",
+   "age": "55",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Probation and Parole - Felony",
+   "more": 0,
+   "ts": 1797023552,
+   "photo": null
+  },
+  {
+   "key": "LANZEL_DEDRA_2026-12-11",
+   "name": "Dedra L Lanzel",
+   "age": "51",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Hit and Run",
+   "more": 0,
+   "ts": 1797023041,
+   "photo": null
+  },
   {
    "key": "MKE_WASHINGTON_DARREN_609875",
    "name": "Darren Basil Washington",
@@ -713,10 +746,10 @@
    "age": "35",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Ignition Interlock Device Tampering/Fail to Install/Violate Court\u2026",
+   "more": 2,
    "ts": 1797012778,
-   "photo": null
+   "photo": "photos/KEN_SCHWECHEL_JUSTIN_2026-00006798.jpg"
   },
   {
    "key": "KEN_HUNTER_REGINALD_2026-00006797",
@@ -735,10 +768,10 @@
    "age": "67",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Warrant Other Agency - Out of County",
    "more": 0,
    "ts": 1797012671,
-   "photo": null
+   "photo": "photos/KEN_CHRISTERSON_JAMES_2026-00006799.jpg"
   },
   {
    "key": "GREENGRASS_JACKSON_2026-12-11",
@@ -1153,7 +1186,7 @@
    "age": "33",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "1st-Degree Reckless Homicide",
    "more": 0,
    "ts": 1796977648,
    "photo": "photos/MKE_VANG_NENG_401550.jpg"
@@ -4457,61 +4490,6 @@
    "more": 0,
    "ts": 1796767051,
    "photo": "photos/MKE_HERNANDEZ_JUAN_214322.jpg"
-  },
-  {
-   "key": "MKE_PERRY_MACKENZIE_643309",
-   "name": "Mackenzie Star Perry",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Operate with Restricted Controlled Substance (2nd)",
-   "more": 1,
-   "ts": 1796765249,
-   "photo": "photos/MKE_PERRY_MACKENZIE_643309.jpg"
-  },
-  {
-   "key": "MAR_SUTCH_DOUGLAS_2026-12-08",
-   "name": "Douglas Andrew Sutch",
-   "age": "53",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Bail Jumping-Felony",
-   "more": 6,
-   "ts": 1796764759,
-   "photo": "photos/MAR_SUTCH_DOUGLAS_2026-12-08.jpg"
-  },
-  {
-   "key": "DOU_PAUL_CHISTOPHER_2026-12-08",
-   "name": "Chistopher G Paul",
-   "age": "53",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Housed for Other Agency",
-   "more": 0,
-   "ts": 1796764609,
-   "photo": "photos/DOU_PAUL_CHISTOPHER_2026-12-08.jpg"
-  },
-  {
-   "key": "KEN_BURRIS_ZACHERY_2026-00006728",
-   "name": "Zachery Burris",
-   "age": "58",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1796764374,
-   "photo": "photos/KEN_BURRIS_ZACHERY_2026-00006728.jpg"
-  },
-  {
-   "key": "KEN_ANDERSON_ZACHARIAH_2026-00006729",
-   "name": "Zachariah Joseph Anderson",
-   "age": "46",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Return on Writ",
-   "more": 0,
-   "ts": 1796764316,
-   "photo": "photos/KEN_ANDERSON_ZACHARIAH_2026-00006729.jpg"
   },
   {
    "key": "RC_JONES_MATTHEW_120011076987140",
