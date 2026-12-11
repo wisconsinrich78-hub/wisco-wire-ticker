@@ -1,14 +1,58 @@
 {
- "updated": "2026-12-11T22:05:15+00:00",
+ "updated": "2026-12-11T22:38:47+00:00",
  "items": [
+  {
+   "key": "MAR_SPENCER_KATHRYN_2026-12-11",
+   "name": "Kathryn A Spencer",
+   "age": "59",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Retail Theft-Intentionally Take",
+   "more": 0,
+   "ts": 1797027618,
+   "photo": "photos/MAR_SPENCER_KATHRYN_2026-12-11.jpg"
+  },
+  {
+   "key": "MAR_WHITE_CODY_2026-12-11",
+   "name": "Cody Michael White",
+   "age": "34",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 6,
+   "ts": 1797027557,
+   "photo": "photos/MAR_WHITE_CODY_2026-12-11.jpg"
+  },
+  {
+   "key": "FDL_LEWIS_MAESYN_2026-12-11",
+   "name": "Maesyn Richard Lewis",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Warrant",
+   "more": 0,
+   "ts": 1797027383,
+   "photo": "photos/FDL_LEWIS_MAESYN_2026-12-11.jpg"
+  },
+  {
+   "key": "DOU_ANDERSON_SCOTT_2026-12-11",
+   "name": "Scott L Anderson",
+   "age": "71",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "OWI Alcohol or Drugs",
+   "more": 1,
+   "ts": 1797027359,
+   "photo": "photos/DOU_ANDERSON_SCOTT_2026-12-11.jpg"
+  },
   {
    "key": "MKE_EUBANKS_SHAWN_295673",
    "name": "Shawn Lavelle Eubanks",
    "age": "43",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possession of Firearm - Convicted Felon in this State",
-   "more": 3,
+   "charge": "Battery",
+   "more": 6,
    "ts": 1797026259,
    "photo": null
   },
@@ -128,7 +172,7 @@
    "age": "44",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Endanger Safety/Reckless Use of Firearm",
+   "charge": "Possession of Firearm - Convicted Felon in this State",
    "more": 2,
    "ts": 1797019109,
    "photo": null
@@ -197,7 +241,7 @@
    "charge": "OWI (3rd)",
    "more": 0,
    "ts": 1797015445,
-   "photo": null
+   "photo": "photos/MKE_STANTON_KENNETH_311559.jpg"
   },
   {
    "key": "MKE_FITZGERALD_LINUS_298626",
@@ -484,61 +528,61 @@
    "more": 1,
    "ts": 1796947429,
    "photo": null
-  },
+  }
+ ],
+ "all_items": [
   {
-   "key": "DOU_EMMONS_CALEN_2026-12-10",
-   "name": "Calen O Emmons",
-   "age": "38",
-   "county": "Douglas County",
+   "key": "MAR_SPENCER_KATHRYN_2026-12-11",
+   "name": "Kathryn A Spencer",
+   "age": "59",
+   "county": "Marathon County",
    "region": "northwest",
-   "charge": "Child Abuse or Neglect",
-   "more": 1,
-   "ts": 1796944561,
-   "photo": "photos/DOU_EMMONS_CALEN_2026-12-10.jpg"
-  },
-  {
-   "key": "HANKEL_MALACHI_2026-12-10",
-   "name": "Malachi C Hankel",
-   "age": "41",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Misdemeanor",
+   "charge": "Retail Theft-Intentionally Take",
    "more": 0,
-   "ts": 1796941406,
-   "photo": null
+   "ts": 1797027618,
+   "photo": "photos/MAR_SPENCER_KATHRYN_2026-12-11.jpg"
   },
   {
-   "key": "MAR_WHITE_CODY_2026-12-10",
+   "key": "MAR_WHITE_CODY_2026-12-11",
    "name": "Cody Michael White",
    "age": "34",
    "county": "Marathon County",
    "region": "northwest",
-   "charge": "Possession of THC",
-   "more": 3,
-   "ts": 1796941120,
-   "photo": "photos/MAR_WHITE_CODY_2026-12-10.jpg"
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 6,
+   "ts": 1797027557,
+   "photo": "photos/MAR_WHITE_CODY_2026-12-11.jpg"
   },
   {
-   "key": "DOU_HOULE_DAVID_2026-12-10",
-   "name": "David R Houle",
-   "age": "65",
+   "key": "FDL_LEWIS_MAESYN_2026-12-11",
+   "name": "Maesyn Richard Lewis",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Warrant",
+   "more": 0,
+   "ts": 1797027383,
+   "photo": "photos/FDL_LEWIS_MAESYN_2026-12-11.jpg"
+  },
+  {
+   "key": "DOU_ANDERSON_SCOTT_2026-12-11",
+   "name": "Scott L Anderson",
+   "age": "71",
    "county": "Douglas County",
    "region": "northwest",
-   "charge": "Probation/Parole Violation",
-   "more": 0,
-   "ts": 1796940963,
-   "photo": "photos/DOU_HOULE_DAVID_2026-12-10.jpg"
-  }
- ],
- "all_items": [
+   "charge": "OWI Alcohol or Drugs",
+   "more": 1,
+   "ts": 1797027359,
+   "photo": "photos/DOU_ANDERSON_SCOTT_2026-12-11.jpg"
+  },
   {
    "key": "MKE_EUBANKS_SHAWN_295673",
    "name": "Shawn Lavelle Eubanks",
    "age": "43",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possession of Firearm - Convicted Felon in this State",
-   "more": 3,
+   "charge": "Battery",
+   "more": 6,
    "ts": 1797026259,
    "photo": null
   },
@@ -658,7 +702,7 @@
    "age": "44",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Endanger Safety/Reckless Use of Firearm",
+   "charge": "Possession of Firearm - Convicted Felon in this State",
    "more": 2,
    "ts": 1797019109,
    "photo": null
@@ -727,7 +771,7 @@
    "charge": "OWI (3rd)",
    "more": 0,
    "ts": 1797015445,
-   "photo": null
+   "photo": "photos/MKE_STANTON_KENNETH_311559.jpg"
   },
   {
    "key": "MKE_FITZGERALD_LINUS_298626",
@@ -4457,50 +4501,6 @@
    "more": 0,
    "ts": 1796772447,
    "photo": "photos/MKE_BRZOSTOWICZ_LAURA_648713.jpg"
-  },
-  {
-   "key": "KEN_ROSALES_ALFREDO_2026-00006732",
-   "name": "Alfredo Rosales",
-   "age": "31",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Operating While Intox (3rd)",
-   "more": 0,
-   "ts": 1796768124,
-   "photo": "photos/KEN_ROSALES_ALFREDO_2026-00006732.jpg"
-  },
-  {
-   "key": "KEN_MOORE_GEORGE_2026-00006734",
-   "name": "George Moore",
-   "age": "42",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Operate W/O Valid D/L",
-   "more": 2,
-   "ts": 1796767974,
-   "photo": null
-  },
-  {
-   "key": "KEN_KIRK_STEVEN_2026-00006730",
-   "name": "STEVEN CURTIS Junior KIRK",
-   "age": "56",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Bail Jumping-Felony",
-   "more": 1,
-   "ts": 1796767923,
-   "photo": "photos/KEN_KIRK_STEVEN_2026-00006730.jpg"
-  },
-  {
-   "key": "KEN_ANGE_PHILIP_2026-00006731",
-   "name": "Philip Ange",
-   "age": "55",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Warrant Other Agency - Out of County",
-   "more": 0,
-   "ts": 1796767800,
-   "photo": null
   },
   {
    "key": "MKE_HERNANDEZ_JUAN_214322",
