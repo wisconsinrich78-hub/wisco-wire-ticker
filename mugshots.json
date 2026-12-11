@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-11T05:07:40+00:00",
+ "updated": "2026-12-11T05:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_TUCKER_STEVEN_153815",
+   "name": "Steven Allen Tucker",
+   "age": "66",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796966862,
+   "photo": null
+  },
+  {
+   "key": "MKE_MCDANIELS_CHARLES_286341",
+   "name": "Charles Darnell Mcdaniels",
+   "age": "45",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796966860,
+   "photo": null
+  },
+  {
+   "key": "MKE_ROGERS_JAMARION_648751",
+   "name": "Jamarion K Rogers",
+   "age": "17",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796966857,
+   "photo": null
+  },
+  {
+   "key": "MKE_BROWN_SHANIKA_648752",
+   "name": "Shanika Q Brown",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796966855,
+   "photo": null
+  },
   {
    "key": "MKE_DOWDY_DONALD_321552",
    "name": "Donald L Dowdy",
@@ -134,17 +178,6 @@
    "photo": null
   },
   {
-   "key": "MKE_SANDERS_NOAH_648748",
-   "name": "Noah Tyrone Sanders",
-   "age": "18",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796956041,
-   "photo": null
-  },
-  {
    "key": "MAR_DENYS_CASIMIR_2026-12-10",
    "name": "Casimir Paul Denys",
    "age": "50",
@@ -197,39 +230,6 @@
    "charge": "Probation Violation",
    "more": 0,
    "ts": 1796951776,
-   "photo": null
-  },
-  {
-   "key": "KEN_DIXON_WAYNE_2026-00006781",
-   "name": "Wayne Leonardo Dixon",
-   "age": "49",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796951419,
-   "photo": "photos/KEN_DIXON_WAYNE_2026-00006781.jpg"
-  },
-  {
-   "key": "MKE_JOHNSON_ANITA_268236",
-   "name": "Anita Denise Johnson",
-   "age": "58",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Battery",
-   "more": 2,
-   "ts": 1796950649,
-   "photo": null
-  },
-  {
-   "key": "MKE_WHALLEY_DANIEL_648745",
-   "name": "Daniel A Whalley",
-   "age": "49",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796950647,
    "photo": null
   },
   {
@@ -532,6 +532,50 @@
  ],
  "all_items": [
   {
+   "key": "MKE_TUCKER_STEVEN_153815",
+   "name": "Steven Allen Tucker",
+   "age": "66",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1796966862,
+   "photo": null
+  },
+  {
+   "key": "MKE_MCDANIELS_CHARLES_286341",
+   "name": "Charles Darnell Mcdaniels",
+   "age": "45",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796966860,
+   "photo": null
+  },
+  {
+   "key": "MKE_ROGERS_JAMARION_648751",
+   "name": "Jamarion K Rogers",
+   "age": "17",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796966857,
+   "photo": null
+  },
+  {
+   "key": "MKE_BROWN_SHANIKA_648752",
+   "name": "Shanika Q Brown",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796966855,
+   "photo": null
+  },
+  {
    "key": "MKE_DOWDY_DONALD_321552",
    "name": "Donald L Dowdy",
    "age": "47",
@@ -735,7 +779,7 @@
    "age": "49",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Bail Jumping-Misdemeanor",
    "more": 0,
    "ts": 1796951419,
    "photo": "photos/KEN_DIXON_WAYNE_2026-00006781.jpg"
@@ -782,7 +826,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796948850,
-   "photo": null
+   "photo": "photos/MKE_RIVERS_DEVETO_288864.jpg"
   },
   {
    "key": "MKE_HENDERSON_KELLY_420853",
@@ -823,7 +867,7 @@
    "age": "44",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Warrant Other Agency - Out of County",
    "more": 0,
    "ts": 1796947820,
    "photo": "photos/KEN_RIVERA_CARLOS_2026-00006780.jpg"
@@ -859,7 +903,7 @@
    "charge": "Armed Robbery",
    "more": 0,
    "ts": 1796945250,
-   "photo": null
+   "photo": "photos/MKE_EPPS_PRINCETON_648744.jpg"
   },
   {
    "key": "MKE_PETERSON_JORDAN_2056823",
