@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-11T05:38:43+00:00",
+ "updated": "2026-12-11T06:19:26+00:00",
  "items": [
+  {
+   "key": "KEN_CHAIREZ_ALEX_2026-00006786",
+   "name": "Alex Chairez",
+   "age": "33",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796969940,
+   "photo": "photos/KEN_CHAIREZ_ALEX_2026-00006786.jpg"
+  },
   {
    "key": "MKE_TUCKER_STEVEN_153815",
    "name": "Steven Allen Tucker",
@@ -18,8 +29,8 @@
    "age": "45",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 8,
    "ts": 1796966860,
    "photo": null
   },
@@ -165,17 +176,6 @@
    "more": 0,
    "ts": 1796956045,
    "photo": "photos/MKE_HAWTHORNE_KIERRA_648743.jpg"
-  },
-  {
-   "key": "MKE_RODRIGUEZGUTIERREZ_JESUS_648747",
-   "name": "Jesus O Rodriguez Gutierrez",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796956043,
-   "photo": null
   },
   {
    "key": "MAR_DENYS_CASIMIR_2026-12-10",
@@ -532,6 +532,17 @@
  ],
  "all_items": [
   {
+   "key": "KEN_CHAIREZ_ALEX_2026-00006786",
+   "name": "Alex Chairez",
+   "age": "33",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796969940,
+   "photo": "photos/KEN_CHAIREZ_ALEX_2026-00006786.jpg"
+  },
+  {
    "key": "MKE_TUCKER_STEVEN_153815",
    "name": "Steven Allen Tucker",
    "age": "66",
@@ -548,8 +559,8 @@
    "age": "45",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 8,
    "ts": 1796966860,
    "photo": null
   },
@@ -705,7 +716,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1796956043,
-   "photo": null
+   "photo": "photos/MKE_RODRIGUEZGUTIERREZ_JESUS_648747.jpg"
   },
   {
    "key": "MKE_SANDERS_NOAH_648748",
@@ -790,10 +801,10 @@
    "age": "58",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Battery",
+   "charge": "Resisting or Obstructing an Officer",
    "more": 2,
    "ts": 1796950649,
-   "photo": null
+   "photo": "photos/MKE_JOHNSON_ANITA_268236.jpg"
   },
   {
    "key": "MKE_WHALLEY_DANIEL_648745",
@@ -804,7 +815,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1796950647,
-   "photo": null
+   "photo": "photos/MKE_WHALLEY_DANIEL_648745.jpg"
   },
   {
    "key": "MKE_RAMSEUR_KEISHA_648746",
@@ -815,7 +826,7 @@
    "charge": "Charges Pending",
    "more": 5,
    "ts": 1796950646,
-   "photo": null
+   "photo": "photos/MKE_RAMSEUR_KEISHA_648746.jpg"
   },
   {
    "key": "MKE_RIVERS_DEVETO_288864",
