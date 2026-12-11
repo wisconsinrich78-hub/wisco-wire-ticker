@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-11T22:38:47+00:00",
+ "updated": "2026-12-11T23:23:42+00:00",
  "items": [
+  {
+   "key": "MAR_HAMER_TANNER_2026-12-11",
+   "name": "Tanner Joseph Hamer",
+   "age": "20",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possession of Child Pornography",
+   "more": 0,
+   "ts": 1797031206,
+   "photo": "photos/MAR_HAMER_TANNER_2026-12-11.jpg"
+  },
+  {
+   "key": "FDL_ANDERSON_DAVID_2026-12-11",
+   "name": "David Christopher Anderson",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Warrant",
+   "more": 0,
+   "ts": 1797030956,
+   "photo": "photos/FDL_ANDERSON_DAVID_2026-12-11.jpg"
+  },
+  {
+   "key": "KEN_DAVISON_DARIUS_2026-00006802",
+   "name": "Darius Elmery Davison",
+   "age": "30",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797030752,
+   "photo": "photos/KEN_DAVISON_DARIUS_2026-00006802.jpg"
+  },
+  {
+   "key": "MKE_RIVERA_NATANAEL_332839",
+   "name": "Natanael Rivera",
+   "age": "47",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797029852,
+   "photo": null
+  },
+  {
+   "key": "MKE_WILLIAMS_COREY_611159",
+   "name": "Corey Gabriel Williams",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Material Witness (Prisoner)",
+   "more": 0,
+   "ts": 1797029851,
+   "photo": null
+  },
   {
    "key": "MAR_SPENCER_KATHRYN_2026-12-11",
    "name": "Kathryn A Spencer",
@@ -266,39 +321,6 @@
    "photo": "photos/MKE_KEY_DESTINY_360081.jpg"
   },
   {
-   "key": "KEN_ULRICH_CHARLES_2026-00006796",
-   "name": "Charles Donald Ulrich",
-   "age": "48",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Retail Theft-Intentionally Take (<=$500) Ptac",
-   "more": 0,
-   "ts": 1797012943,
-   "photo": "photos/KEN_ULRICH_CHARLES_2026-00006796.jpg"
-  },
-  {
-   "key": "KEN_SCHWECHEL_JUSTIN_2026-00006798",
-   "name": "Justin Jerome Schwechel",
-   "age": "35",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Ignition Interlock Device Tampering/Fail to Install/Violate Court\u2026",
-   "more": 2,
-   "ts": 1797012778,
-   "photo": "photos/KEN_SCHWECHEL_JUSTIN_2026-00006798.jpg"
-  },
-  {
-   "key": "KEN_HUNTER_REGINALD_2026-00006797",
-   "name": "Reginald Daniel Hunter",
-   "age": "47",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Return on Writ",
-   "more": 0,
-   "ts": 1797012746,
-   "photo": "photos/KEN_HUNTER_REGINALD_2026-00006797.jpg"
-  },
-  {
    "key": "GREENGRASS_JACKSON_2026-12-11",
    "name": "Jackson Avery Greengrass",
    "age": "22",
@@ -506,31 +528,64 @@
    "more": 0,
    "ts": 1796954634,
    "photo": "photos/HOU_JORE_BREEANNAMARIE_6350.jpg"
-  },
-  {
-   "key": "FDL_KOEPPEN_JONATHAN_2026-12-10",
-   "name": "Jonathan Roy Koeppen",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796951776,
-   "photo": null
-  },
-  {
-   "key": "FRITZ_KEITH_2026-12-10",
-   "name": "Keith A Fritz",
-   "age": "40",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 1,
-   "ts": 1796947429,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MAR_HAMER_TANNER_2026-12-11",
+   "name": "Tanner Joseph Hamer",
+   "age": "20",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possession of Child Pornography",
+   "more": 0,
+   "ts": 1797031206,
+   "photo": "photos/MAR_HAMER_TANNER_2026-12-11.jpg"
+  },
+  {
+   "key": "FDL_ANDERSON_DAVID_2026-12-11",
+   "name": "David Christopher Anderson",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Warrant",
+   "more": 0,
+   "ts": 1797030956,
+   "photo": "photos/FDL_ANDERSON_DAVID_2026-12-11.jpg"
+  },
+  {
+   "key": "KEN_DAVISON_DARIUS_2026-00006802",
+   "name": "Darius Elmery Davison",
+   "age": "30",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797030752,
+   "photo": "photos/KEN_DAVISON_DARIUS_2026-00006802.jpg"
+  },
+  {
+   "key": "MKE_RIVERA_NATANAEL_332839",
+   "name": "Natanael Rivera",
+   "age": "47",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797029852,
+   "photo": null
+  },
+  {
+   "key": "MKE_WILLIAMS_COREY_611159",
+   "name": "Corey Gabriel Williams",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Material Witness (Prisoner)",
+   "more": 0,
+   "ts": 1797029851,
+   "photo": null
+  },
   {
    "key": "MAR_SPENCER_KATHRYN_2026-12-11",
    "name": "Kathryn A Spencer",
