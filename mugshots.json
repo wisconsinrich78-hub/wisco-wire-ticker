@@ -1,6 +1,105 @@
 {
- "updated": "2026-12-11T19:38:49+00:00",
+ "updated": "2026-12-11T20:38:44+00:00",
  "items": [
+  {
+   "key": "MKE_WASHINGTON_DARREN_609875",
+   "name": "Darren Basil Washington",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Carry Concealed Weapon",
+   "more": 1,
+   "ts": 1797020899,
+   "photo": null
+  },
+  {
+   "key": "MKE_MAIER_BRIAR_645329",
+   "name": "Briar Jacob Maier",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Human Trafficking",
+   "more": 0,
+   "ts": 1797020894,
+   "photo": null
+  },
+  {
+   "key": "MKE_HILL_MONYAE_648761",
+   "name": "Monyae Hill",
+   "age": "17",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797020889,
+   "photo": null
+  },
+  {
+   "key": "FDL_LETTMAN_CORY_2026-12-11",
+   "name": "Cory D Lettman",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Failure to Appear / Warrants",
+   "more": 0,
+   "ts": 1797020198,
+   "photo": "photos/FDL_LETTMAN_CORY_2026-12-11.jpg"
+  },
+  {
+   "key": "FDL_KELLEY_JAMES_2026-12-11",
+   "name": "James D Kelley",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Warrant",
+   "more": 0,
+   "ts": 1797020196,
+   "photo": "photos/FDL_KELLEY_JAMES_2026-12-11.jpg"
+  },
+  {
+   "key": "FDL_GILL_ERIN_2026-12-11",
+   "name": "Erin Kay Gill",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797020183,
+   "photo": "photos/FDL_GILL_ERIN_2026-12-11.jpg"
+  },
+  {
+   "key": "MKE_WEATHERSPOON_ANTHONY_299146",
+   "name": "Anthony Austin Weatherspoon",
+   "age": "44",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Endanger Safety/Reckless Use of Firearm",
+   "more": 2,
+   "ts": 1797019109,
+   "photo": null
+  },
+  {
+   "key": "MKE_JACKSON_SAUNTE_417036",
+   "name": "Saunte L Jackson",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1797019105,
+   "photo": null
+  },
+  {
+   "key": "MKE_PEREZCARRILLO_JOSE_637448",
+   "name": "Jose Manuel Perez-Carrillo",
+   "age": "64",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (3rd)",
+   "more": 1,
+   "ts": 1797019103,
+   "photo": null
+  },
   {
    "key": "MAR_LAMBERT_JAMES_2026-12-11",
    "name": "James Alexander Lambert",
@@ -176,72 +275,6 @@
    "more": 0,
    "ts": 1797008283,
    "photo": "photos/MKE_WEISMAN_CHRISTINA_648760.jpg"
-  },
-  {
-   "key": "MKE_ZANOW_AMI_257914",
-   "name": "Ami Jane Zanow",
-   "age": "49",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797006725,
-   "photo": "photos/MKE_ZANOW_AMI_257914.jpg"
-  },
-  {
-   "key": "MKE_JACKSON_HARI_284372",
-   "name": "Hari Keian Jackson",
-   "age": "49",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797006721,
-   "photo": "photos/MKE_JACKSON_HARI_284372.jpg"
-  },
-  {
-   "key": "MKE_FAIR_MARLON_347114",
-   "name": "Marlon Hernandez Fair",
-   "age": "42",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Possession of Cocaine/Coca (2nd+)",
-   "more": 1,
-   "ts": 1797006707,
-   "photo": "photos/MKE_FAIR_MARLON_347114.jpg"
-  },
-  {
-   "key": "MKE_WOODS_JUSTIN_358463",
-   "name": "Justin Aaron Woods",
-   "age": "40",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Domestic Abuse Surcharges",
-   "more": 3,
-   "ts": 1797006698,
-   "photo": "photos/MKE_WOODS_JUSTIN_358463.jpg"
-  },
-  {
-   "key": "MKE_LEWIS_JERRELL_414791",
-   "name": "Jerrell Lovell Lewis",
-   "age": "34",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1797006693,
-   "photo": "photos/MKE_LEWIS_JERRELL_414791.jpg"
-  },
-  {
-   "key": "MKE_OROZCOLOPEZ_FRANCISCO_605563",
-   "name": "Francisco Orozco Lopez",
-   "age": "31",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797006684,
-   "photo": "photos/MKE_OROZCOLOPEZ_FRANCISCO_605563.jpg"
   },
   {
    "key": "MAR_RIVERS_JEFFREY_2026-12-11",
@@ -495,42 +528,108 @@
    "more": 0,
    "ts": 1796940962,
    "photo": "photos/FDL_BALDERAS_MARTINA_2026-12-10.jpg"
-  },
-  {
-   "key": "FDL_FITZSIMMONS_KILIAN_2026-12-10",
-   "name": "Kilian Michael Fitzsimmons",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796937366,
-   "photo": "photos/FDL_FITZSIMMONS_KILIAN_2026-12-10.jpg"
-  },
-  {
-   "key": "MAR_KASAT_ARIEL_2026-12-10_11298502",
-   "name": "Ariel Kilee Kasat",
-   "age": "19",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Neglecting a Child - Necessary Care (Consequence Great Bodil",
-   "more": 1,
-   "ts": 1796934599,
-   "photo": "photos/MAR_KASAT_ARIEL_2026-12-10_11298502.jpg"
-  },
-  {
-   "key": "ISBELL_JAMES_2026-12-10",
-   "name": "James E Isbell",
-   "age": "60",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1796919798,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_WASHINGTON_DARREN_609875",
+   "name": "Darren Basil Washington",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Carry Concealed Weapon",
+   "more": 1,
+   "ts": 1797020899,
+   "photo": null
+  },
+  {
+   "key": "MKE_MAIER_BRIAR_645329",
+   "name": "Briar Jacob Maier",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Human Trafficking",
+   "more": 0,
+   "ts": 1797020894,
+   "photo": null
+  },
+  {
+   "key": "MKE_HILL_MONYAE_648761",
+   "name": "Monyae Hill",
+   "age": "17",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797020889,
+   "photo": null
+  },
+  {
+   "key": "FDL_LETTMAN_CORY_2026-12-11",
+   "name": "Cory D Lettman",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Failure to Appear / Warrants",
+   "more": 0,
+   "ts": 1797020198,
+   "photo": "photos/FDL_LETTMAN_CORY_2026-12-11.jpg"
+  },
+  {
+   "key": "FDL_KELLEY_JAMES_2026-12-11",
+   "name": "James D Kelley",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Warrant",
+   "more": 0,
+   "ts": 1797020196,
+   "photo": "photos/FDL_KELLEY_JAMES_2026-12-11.jpg"
+  },
+  {
+   "key": "FDL_GILL_ERIN_2026-12-11",
+   "name": "Erin Kay Gill",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797020183,
+   "photo": "photos/FDL_GILL_ERIN_2026-12-11.jpg"
+  },
+  {
+   "key": "MKE_WEATHERSPOON_ANTHONY_299146",
+   "name": "Anthony Austin Weatherspoon",
+   "age": "44",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Endanger Safety/Reckless Use of Firearm",
+   "more": 2,
+   "ts": 1797019109,
+   "photo": null
+  },
+  {
+   "key": "MKE_JACKSON_SAUNTE_417036",
+   "name": "Saunte L Jackson",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1797019105,
+   "photo": null
+  },
+  {
+   "key": "MKE_PEREZCARRILLO_JOSE_637448",
+   "name": "Jose Manuel Perez-Carrillo",
+   "age": "64",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (3rd)",
+   "more": 1,
+   "ts": 1797019103,
+   "photo": null
+  },
   {
    "key": "MAR_LAMBERT_JAMES_2026-12-11",
    "name": "James Alexander Lambert",
@@ -4459,17 +4558,6 @@
    "photo": "photos/RC_SHELBY_CYDAZIA_120011076988161.jpg"
   },
   {
-   "key": "MKE_PHILLIPS_AISHA_648710",
-   "name": "Aisha A Phillips",
-   "age": "20",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796761649,
-   "photo": "photos/MKE_PHILLIPS_AISHA_648710.jpg"
-  },
-  {
    "key": "MKE_DEAN_NADEN_648711",
    "name": "Naden Howard Dean",
    "age": "18",
@@ -4479,39 +4567,6 @@
    "more": 5,
    "ts": 1796761648,
    "photo": "photos/MKE_DEAN_NADEN_648711.jpg"
-  },
-  {
-   "key": "DOU_THOMAS_AMANDA_2026-12-08",
-   "name": "Amanda S Thomas",
-   "age": "34",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Child Abuse or Neglect",
-   "more": 0,
-   "ts": 1796760957,
-   "photo": null
-  },
-  {
-   "key": "KEN_MUKKA_RYAN_2026-00006725",
-   "name": "Ryan Luther Mukka",
-   "age": "39",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Felony",
-   "more": 0,
-   "ts": 1796760843,
-   "photo": "photos/KEN_MUKKA_RYAN_2026-00006725.jpg"
-  },
-  {
-   "key": "KEN_HENDRICKS_SCOTT_2026-00006727",
-   "name": "Scott Christian Hendricks",
-   "age": "55",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "OWI (4th)",
-   "more": 0,
-   "ts": 1796760698,
-   "photo": "photos/KEN_HENDRICKS_SCOTT_2026-00006727.jpg"
   },
   {
    "key": "RC_NUNOCORONA_CRISTIAN_120011076986223",
@@ -4556,28 +4611,6 @@
    "more": 0,
    "ts": 1796760276,
    "photo": "photos/RC_CZYSZ_NIKOLAS_120011076986772.jpg"
-  },
-  {
-   "key": "MKE_WILLIAMS_DEVONTAIE_648708",
-   "name": "Devontaie J Williams",
-   "age": "18",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796759906,
-   "photo": "photos/MKE_WILLIAMS_DEVONTAIE_648708.jpg"
-  },
-  {
-   "key": "MKE_HOLLIMAN_ALEXANDER_648709",
-   "name": "Alexander Lamar Holliman",
-   "age": "23",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796759904,
-   "photo": "photos/MKE_HOLLIMAN_ALEXANDER_648709.jpg"
   },
   {
    "key": "RC_DAVIS_QUINTIN_120011076982746",
