@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-11T02:08:14+00:00",
+ "updated": "2026-12-11T02:37:49+00:00",
  "items": [
+  {
+   "key": "MKE_DAUDEN_ANTOINE_404377",
+   "name": "Antoine L Dauden",
+   "age": "45",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possession of Methamphetamine",
+   "more": 1,
+   "ts": 1796956050,
+   "photo": null
+  },
+  {
+   "key": "MKE_ROSEMOND_ELIJAH_644899",
+   "name": "Elijah N Rosemond",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Carry Concealed Weapon",
+   "more": 0,
+   "ts": 1796956048,
+   "photo": null
+  },
+  {
+   "key": "MKE_HAWTHORNE_KIERRA_648743",
+   "name": "Kierra U Hawthorne",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1796956045,
+   "photo": "photos/MKE_HAWTHORNE_KIERRA_648743.jpg"
+  },
+  {
+   "key": "MKE_RODRIGUEZGUTIERREZ_JESUS_648747",
+   "name": "Jesus O Rodriguez Gutierrez",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796956043,
+   "photo": null
+  },
+  {
+   "key": "MKE_SANDERS_NOAH_648748",
+   "name": "Noah Tyrone Sanders",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796956041,
+   "photo": null
+  },
+  {
+   "key": "MAR_DENYS_CASIMIR_2026-12-10",
+   "name": "Casimir Paul Denys",
+   "age": "50",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Intentionally Point Firearm at Person",
+   "more": 0,
+   "ts": 1796955679,
+   "photo": null
+  },
+  {
+   "key": "MAR_COOK_DOROTHY_2026-12-10",
+   "name": "Dorothy Jo Cook",
+   "age": "35",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Retail Theft-Intentionally Take",
+   "more": 0,
+   "ts": 1796955611,
+   "photo": null
+  },
+  {
+   "key": "MAR_WHITE_CODY_2026-12-10_17517",
+   "name": "Cody Michael White",
+   "age": "34",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possession of THC",
+   "more": 3,
+   "ts": 1796955549,
+   "photo": "photos/MAR_WHITE_CODY_2026-12-10_17517.jpg"
+  },
   {
    "key": "HOU_JORE_BREEANNAMARIE_6350",
    "name": "Bree Annamarie Jore",
@@ -156,50 +244,6 @@
    "photo": null
   },
   {
-   "key": "MKE_PETERSON_JORDAN_2056823",
-   "name": "Jordan L Peterson",
-   "age": "30",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Burglary-Building or Dwelling",
-   "more": 1,
-   "ts": 1796945248,
-   "photo": null
-  },
-  {
-   "key": "KEN_MAJID_ABDUL_2026-00006778",
-   "name": "Abdul Majid",
-   "age": "47",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796944818,
-   "photo": null
-  },
-  {
-   "key": "KEN_JOHNSON_MICHAEL_2026-00006775",
-   "name": "MICHAEL ANTHONY Junior JOHNSON",
-   "age": "24",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796944742,
-   "photo": "photos/KEN_JOHNSON_MICHAEL_2026-00006775.jpg"
-  },
-  {
-   "key": "KEN_DUNNINGTON_MATTHEW_2026-00006777",
-   "name": "Matthew Aaron Dunnington",
-   "age": "57",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796944577,
-   "photo": "photos/KEN_DUNNINGTON_MATTHEW_2026-00006777.jpg"
-  },
-  {
    "key": "DOU_EMMONS_CALEN_2026-12-10",
    "name": "Calen O Emmons",
    "age": "38",
@@ -209,17 +253,6 @@
    "more": 1,
    "ts": 1796944561,
    "photo": "photos/DOU_EMMONS_CALEN_2026-12-10.jpg"
-  },
-  {
-   "key": "KEN_BOREN_COLIN_2026-00006776",
-   "name": "Colin Boren",
-   "age": "18",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796944480,
-   "photo": null
   },
   {
    "key": "HANKEL_MALACHI_2026-12-10",
@@ -387,39 +420,6 @@
    "photo": "photos/MAR_CHAMPINE_ALEXANDER_2026-12-09_13123002.jpg"
   },
   {
-   "key": "MAR_ANDREWS_SCOTT_2026-12-09",
-   "name": "Scott Alan Andrews",
-   "age": "53",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Battery - Simple Assault",
-   "more": 1,
-   "ts": 1796920149,
-   "photo": "photos/MAR_ANDREWS_SCOTT_2026-12-09.jpg"
-  },
-  {
-   "key": "MAR_CHITIYO_DON_2026-12-09",
-   "name": "Don Masimba Chitiyo",
-   "age": "37",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796920034,
-   "photo": "photos/MAR_CHITIYO_DON_2026-12-09.jpg"
-  },
-  {
-   "key": "MAR_DRAKE_BRANDON_2026-12-09",
-   "name": "Brandon Lee Drake",
-   "age": "37",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796919961,
-   "photo": "photos/MAR_DRAKE_BRANDON_2026-12-09.jpg"
-  },
-  {
    "key": "ISBELL_JAMES_2026-12-10",
    "name": "James E Isbell",
    "age": "60",
@@ -531,6 +531,94 @@
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_DAUDEN_ANTOINE_404377",
+   "name": "Antoine L Dauden",
+   "age": "45",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possession of Methamphetamine",
+   "more": 1,
+   "ts": 1796956050,
+   "photo": null
+  },
+  {
+   "key": "MKE_ROSEMOND_ELIJAH_644899",
+   "name": "Elijah N Rosemond",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Carry Concealed Weapon",
+   "more": 0,
+   "ts": 1796956048,
+   "photo": null
+  },
+  {
+   "key": "MKE_HAWTHORNE_KIERRA_648743",
+   "name": "Kierra U Hawthorne",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1796956045,
+   "photo": "photos/MKE_HAWTHORNE_KIERRA_648743.jpg"
+  },
+  {
+   "key": "MKE_RODRIGUEZGUTIERREZ_JESUS_648747",
+   "name": "Jesus O Rodriguez Gutierrez",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796956043,
+   "photo": null
+  },
+  {
+   "key": "MKE_SANDERS_NOAH_648748",
+   "name": "Noah Tyrone Sanders",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1796956041,
+   "photo": null
+  },
+  {
+   "key": "MAR_DENYS_CASIMIR_2026-12-10",
+   "name": "Casimir Paul Denys",
+   "age": "50",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Intentionally Point Firearm at Person",
+   "more": 0,
+   "ts": 1796955679,
+   "photo": null
+  },
+  {
+   "key": "MAR_COOK_DOROTHY_2026-12-10",
+   "name": "Dorothy Jo Cook",
+   "age": "35",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Retail Theft-Intentionally Take",
+   "more": 0,
+   "ts": 1796955611,
+   "photo": null
+  },
+  {
+   "key": "MAR_WHITE_CODY_2026-12-10_17517",
+   "name": "Cody Michael White",
+   "age": "34",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possession of THC",
+   "more": 3,
+   "ts": 1796955549,
+   "photo": "photos/MAR_WHITE_CODY_2026-12-10_17517.jpg"
+  },
   {
    "key": "HOU_JORE_BREEANNAMARIE_6350",
    "name": "Bree Annamarie Jore",
@@ -694,7 +782,7 @@
    "charge": "Burglary-Building or Dwelling",
    "more": 1,
    "ts": 1796945248,
-   "photo": null
+   "photo": "photos/MKE_PETERSON_JORDAN_2056823.jpg"
   },
   {
    "key": "KEN_MAJID_ABDUL_2026-00006778",
@@ -713,7 +801,7 @@
    "age": "24",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Warrant Other Agency - Out of County",
    "more": 0,
    "ts": 1796944742,
    "photo": "photos/KEN_JOHNSON_MICHAEL_2026-00006775.jpg"
@@ -859,7 +947,7 @@
    "charge": "Vehicle Operator Flee/Elude Officer",
    "more": 2,
    "ts": 1796939864,
-   "photo": null
+   "photo": "photos/MKE_TORRES_CHRISTIAN_633007.jpg"
   },
   {
    "key": "MKE_MILLS_JAVON_648740",
@@ -870,7 +958,7 @@
    "charge": "Resisting or Obstructing an Officer",
    "more": 0,
    "ts": 1796939862,
-   "photo": null
+   "photo": "photos/MKE_MILLS_JAVON_648740.jpg"
   },
   {
    "key": "MKE_GRIFFIN_JAMARE_644994",
