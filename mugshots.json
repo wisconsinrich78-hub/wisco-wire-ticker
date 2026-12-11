@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-11T08:38:42+00:00",
+ "updated": "2026-12-11T09:38:43+00:00",
  "items": [
+  {
+   "key": "MAR_LANE_TYRONE_2026-12-11",
+   "name": "Tyrone James Lane",
+   "age": "65",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1796980892,
+   "photo": "photos/MAR_LANE_TYRONE_2026-12-11.jpg"
+  },
+  {
+   "key": "MAR_TRINH_LAUREN_2026-12-11",
+   "name": "Lauren Sue Trinh",
+   "age": "39",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1796980814,
+   "photo": "photos/MAR_TRINH_LAUREN_2026-12-11.jpg"
+  },
+  {
+   "key": "KEN_SALASLIPP_ELI_2026-00006788",
+   "name": "Eli Jacob Salas-Lipp",
+   "age": "22",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1796980248,
+   "photo": null
+  },
   {
    "key": "MKE_ADAMS_MAURICE_162085",
    "name": "Maurice Adams",
@@ -186,18 +219,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1796966855,
-   "photo": null
-  },
-  {
-   "key": "MKE_DOWDY_DONALD_321552",
-   "name": "Donald L Dowdy",
-   "age": "47",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796965043,
-   "photo": "photos/MKE_DOWDY_DONALD_321552.jpg"
+   "photo": "photos/MKE_BROWN_SHANIKA_648752.jpg"
   },
   {
    "key": "MAR_DENYS_CASIMIR_2026-12-10",
@@ -398,28 +420,6 @@
    "photo": "photos/MAR_JONES_JERMEL_2026-12-10_8667307.jpg"
   },
   {
-   "key": "MAR_JONES_JERMEL_2026-12-10",
-   "name": "Jermel Jones",
-   "age": "32",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Writ Ad Prosequendum",
-   "more": 0,
-   "ts": 1796923302,
-   "photo": "photos/MAR_JONES_JERMEL_2026-12-10.jpg"
-  },
-  {
-   "key": "MAR_ALSOWITI_AMIR_2026-12-10",
-   "name": "Amir Mohammed Alsowiti",
-   "age": "46",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796923227,
-   "photo": "photos/MAR_ALSOWITI_AMIR_2026-12-10.jpg"
-  },
-  {
    "key": "ISBELL_JAMES_2026-12-10",
    "name": "James E Isbell",
    "age": "60",
@@ -531,6 +531,39 @@
   }
  ],
  "all_items": [
+  {
+   "key": "MAR_LANE_TYRONE_2026-12-11",
+   "name": "Tyrone James Lane",
+   "age": "65",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1796980892,
+   "photo": "photos/MAR_LANE_TYRONE_2026-12-11.jpg"
+  },
+  {
+   "key": "MAR_TRINH_LAUREN_2026-12-11",
+   "name": "Lauren Sue Trinh",
+   "age": "39",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1796980814,
+   "photo": "photos/MAR_TRINH_LAUREN_2026-12-11.jpg"
+  },
+  {
+   "key": "KEN_SALASLIPP_ELI_2026-00006788",
+   "name": "Eli Jacob Salas-Lipp",
+   "age": "22",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1796980248,
+   "photo": null
+  },
   {
    "key": "MKE_ADAMS_MAURICE_162085",
    "name": "Maurice Adams",
@@ -716,7 +749,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1796966855,
-   "photo": null
+   "photo": "photos/MKE_BROWN_SHANIKA_648752.jpg"
   },
   {
    "key": "MKE_DOWDY_DONALD_321552",
@@ -4534,28 +4567,6 @@
    "more": 3,
    "ts": 1796722697,
    "photo": "photos/KEN_MILLSAPS_GAGE_2026-00006628.jpg"
-  },
-  {
-   "key": "KEN_HOWEN_RYAN_2026-00006704",
-   "name": "Ryan Jermaine Howen",
-   "age": "40",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Felony",
-   "more": 0,
-   "ts": 1796722268,
-   "photo": "photos/KEN_HOWEN_RYAN_2026-00006704.jpg"
-  },
-  {
-   "key": "KEN_COMPAN_KAVOENDREA_2026-00006714",
-   "name": "Kavoendrea Mellikjorge Compan",
-   "age": "21",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Felony",
-   "more": 0,
-   "ts": 1796722162,
-   "photo": "photos/KEN_COMPAN_KAVOENDREA_2026-00006714.jpg"
   },
   {
    "key": "KEN_BAXTER_BRETT_2026-00006715",
