@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-11T06:19:26+00:00",
+ "updated": "2026-12-11T06:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_WHITLOW_STEVEN_211567",
+   "name": "Steven Danielle Whitlow",
+   "age": "58",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "1st-Degree Reckless Homicide",
+   "more": 1,
+   "ts": 1796970459,
+   "photo": null
+  },
+  {
+   "key": "MKE_PAYNE_ANTONIO_296597",
+   "name": "Antonio Darnell Payne",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796970454,
+   "photo": null
+  },
+  {
+   "key": "MKE_COATS_SAMANTHA_396875",
+   "name": "Samantha Ann Coats",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796970451,
+   "photo": null
+  },
+  {
+   "key": "KEN_MOYE_BREON_2026-00006770",
+   "name": "Breon Khalil Moye",
+   "age": "21",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Bail Jumping-Felony",
+   "more": 1,
+   "ts": 1796970204,
+   "photo": "photos/KEN_MOYE_BREON_2026-00006770.jpg"
+  },
+  {
+   "key": "KEN_MARTINEZ_JESSE_2026-00006756",
+   "name": "Jesse Hernandez Martinez",
+   "age": "43",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Probation and Parole - Felony",
+   "more": 0,
+   "ts": 1796970127,
+   "photo": "photos/KEN_MARTINEZ_JESSE_2026-00006756.jpg"
+  },
+  {
+   "key": "MAR_RATTANASACK_KODI_2026-12-10",
+   "name": "Kodi Rai Rattanasack",
+   "age": "27",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possession of Cocaine/Coca - 2nd",
+   "more": 1,
+   "ts": 1796969953,
+   "photo": "photos/MAR_RATTANASACK_KODI_2026-12-10.jpg"
+  },
   {
    "key": "KEN_CHAIREZ_ALEX_2026-00006786",
    "name": "Alex Chairez",
@@ -84,10 +150,10 @@
    "age": "20",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Retail Theft-Intentionally Take (<=$500)",
+   "more": 1,
    "ts": 1796962245,
-   "photo": null
+   "photo": "photos/KEN_ROY_HAROMY_2026-00006785.jpg"
   },
   {
    "key": "KEN_OHARA_JOHN_2026-00006783",
@@ -95,8 +161,8 @@
    "age": "64",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Automobile Following Too Closely",
+   "more": 2,
    "ts": 1796962210,
    "photo": "photos/KEN_OHARA_JOHN_2026-00006783.jpg"
   },
@@ -121,61 +187,6 @@
    "more": 0,
    "ts": 1796961446,
    "photo": null
-  },
-  {
-   "key": "MKE_PETERSON_AALIYAH_648749",
-   "name": "Aaliyah Q Peterson",
-   "age": "22",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796961444,
-   "photo": null
-  },
-  {
-   "key": "MKE_FULTON_ERIC_391035",
-   "name": "Eric D Fulton",
-   "age": "33",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796959647,
-   "photo": null
-  },
-  {
-   "key": "MKE_DAUDEN_ANTOINE_404377",
-   "name": "Antoine L Dauden",
-   "age": "45",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Possession of Methamphetamine",
-   "more": 1,
-   "ts": 1796956050,
-   "photo": null
-  },
-  {
-   "key": "MKE_ROSEMOND_ELIJAH_644899",
-   "name": "Elijah N Rosemond",
-   "age": "18",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Carry Concealed Weapon",
-   "more": 0,
-   "ts": 1796956048,
-   "photo": null
-  },
-  {
-   "key": "MKE_HAWTHORNE_KIERRA_648743",
-   "name": "Kierra U Hawthorne",
-   "age": "35",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1796956045,
-   "photo": "photos/MKE_HAWTHORNE_KIERRA_648743.jpg"
   },
   {
    "key": "MAR_DENYS_CASIMIR_2026-12-10",
@@ -409,17 +420,6 @@
    "photo": "photos/MAR_LUTHER_TRISTIAN_2026-12-09.jpg"
   },
   {
-   "key": "MAR_CHAMPINE_ALEXANDER_2026-12-09_13123002",
-   "name": "Alexander John Champine",
-   "age": "32",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Possession of Methamphetamine",
-   "more": 1,
-   "ts": 1796920217,
-   "photo": "photos/MAR_CHAMPINE_ALEXANDER_2026-12-09_13123002.jpg"
-  },
-  {
    "key": "ISBELL_JAMES_2026-12-10",
    "name": "James E Isbell",
    "age": "60",
@@ -532,6 +532,72 @@
  ],
  "all_items": [
   {
+   "key": "MKE_WHITLOW_STEVEN_211567",
+   "name": "Steven Danielle Whitlow",
+   "age": "58",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "1st-Degree Reckless Homicide",
+   "more": 1,
+   "ts": 1796970459,
+   "photo": null
+  },
+  {
+   "key": "MKE_PAYNE_ANTONIO_296597",
+   "name": "Antonio Darnell Payne",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1796970454,
+   "photo": null
+  },
+  {
+   "key": "MKE_COATS_SAMANTHA_396875",
+   "name": "Samantha Ann Coats",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796970451,
+   "photo": null
+  },
+  {
+   "key": "KEN_MOYE_BREON_2026-00006770",
+   "name": "Breon Khalil Moye",
+   "age": "21",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Bail Jumping-Felony",
+   "more": 1,
+   "ts": 1796970204,
+   "photo": "photos/KEN_MOYE_BREON_2026-00006770.jpg"
+  },
+  {
+   "key": "KEN_MARTINEZ_JESSE_2026-00006756",
+   "name": "Jesse Hernandez Martinez",
+   "age": "43",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Probation and Parole - Felony",
+   "more": 0,
+   "ts": 1796970127,
+   "photo": "photos/KEN_MARTINEZ_JESSE_2026-00006756.jpg"
+  },
+  {
+   "key": "MAR_RATTANASACK_KODI_2026-12-10",
+   "name": "Kodi Rai Rattanasack",
+   "age": "27",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possession of Cocaine/Coca - 2nd",
+   "more": 1,
+   "ts": 1796969953,
+   "photo": "photos/MAR_RATTANASACK_KODI_2026-12-10.jpg"
+  },
+  {
    "key": "KEN_CHAIREZ_ALEX_2026-00006786",
    "name": "Alex Chairez",
    "age": "33",
@@ -614,10 +680,10 @@
    "age": "20",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Retail Theft-Intentionally Take (<=$500)",
+   "more": 1,
    "ts": 1796962245,
-   "photo": null
+   "photo": "photos/KEN_ROY_HAROMY_2026-00006785.jpg"
   },
   {
    "key": "KEN_OHARA_JOHN_2026-00006783",
@@ -625,8 +691,8 @@
    "age": "64",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Automobile Following Too Closely",
+   "more": 2,
    "ts": 1796962210,
    "photo": "photos/KEN_OHARA_JOHN_2026-00006783.jpg"
   },
@@ -4589,28 +4655,6 @@
    "more": 2,
    "ts": 1796711243,
    "photo": "photos/MKE_COTTON_JAMEKIA_619309.jpg"
-  },
-  {
-   "key": "MKE_BRASH_DERIK_648701",
-   "name": "Derik Brash",
-   "age": "45",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1796711241,
-   "photo": "photos/MKE_BRASH_DERIK_648701.jpg"
-  },
-  {
-   "key": "SIEVERT_CHRISTINA_2026-12-08",
-   "name": "Christina M Sievert",
-   "age": "46",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1796710997,
-   "photo": null
   },
   {
    "key": "MKE_ESPRIELLA_SANTIAGO_648698",
