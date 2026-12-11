@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-11T04:08:49+00:00",
+ "updated": "2026-12-11T04:38:43+00:00",
  "items": [
+  {
+   "key": "KEN_ROY_HAROMY_2026-00006785",
+   "name": "Haromy Roy",
+   "age": "20",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796962245,
+   "photo": null
+  },
+  {
+   "key": "KEN_OHARA_JOHN_2026-00006783",
+   "name": "John Ohara",
+   "age": "64",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796962210,
+   "photo": "photos/KEN_OHARA_JOHN_2026-00006783.jpg"
+  },
   {
    "key": "MKE_MCCRAYCLARK_KIMANZI_614370",
    "name": "Kimanzi Kelsey McCray-Clark",
@@ -44,17 +66,6 @@
    "more": 0,
    "ts": 1796959647,
    "photo": null
-  },
-  {
-   "key": "KEN_OHARA_JOHN_2026-00006783",
-   "name": "John Ohara",
-   "age": "64",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796958600,
-   "photo": "photos/KEN_OHARA_JOHN_2026-00006783.jpg"
   },
   {
    "key": "MKE_DAUDEN_ANTOINE_404377",
@@ -220,17 +231,6 @@
    "more": 1,
    "ts": 1796948850,
    "photo": null
-  },
-  {
-   "key": "MKE_HENDERSON_KELLY_420853",
-   "name": "Kelly M Henderson",
-   "age": "35",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "OWI (1st w/ Passenger < 16 Yrs Old)",
-   "more": 0,
-   "ts": 1796948847,
-   "photo": "photos/MKE_HENDERSON_KELLY_420853.jpg"
   },
   {
    "key": "FRITZ_KEITH_2026-12-10",
@@ -532,6 +532,28 @@
  ],
  "all_items": [
   {
+   "key": "KEN_ROY_HAROMY_2026-00006785",
+   "name": "Haromy Roy",
+   "age": "20",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796962245,
+   "photo": null
+  },
+  {
+   "key": "KEN_OHARA_JOHN_2026-00006783",
+   "name": "John Ohara",
+   "age": "64",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796962210,
+   "photo": "photos/KEN_OHARA_JOHN_2026-00006783.jpg"
+  },
+  {
    "key": "MKE_MCCRAYCLARK_KIMANZI_614370",
    "name": "Kimanzi Kelsey McCray-Clark",
    "age": "27",
@@ -574,17 +596,6 @@
    "more": 0,
    "ts": 1796959647,
    "photo": null
-  },
-  {
-   "key": "KEN_OHARA_JOHN_2026-00006783",
-   "name": "John Ohara",
-   "age": "64",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796958600,
-   "photo": "photos/KEN_OHARA_JOHN_2026-00006783.jpg"
   },
   {
    "key": "MKE_DAUDEN_ANTOINE_404377",
@@ -845,10 +856,10 @@
    "age": "47",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Federal Agency Hold",
    "more": 0,
    "ts": 1796944818,
-   "photo": null
+   "photo": "photos/KEN_MAJID_ABDUL_2026-00006778.jpg"
   },
   {
    "key": "KEN_JOHNSON_MICHAEL_2026-00006775",
