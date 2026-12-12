@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-12T04:38:01+00:00",
+ "updated": "2026-12-12T05:38:42+00:00",
  "items": [
+  {
+   "key": "MAR_ADDISON_ANGELINE_2026-12-11",
+   "name": "Angeline Marie Addison",
+   "age": "21",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 2,
+   "ts": 1797052773,
+   "photo": "photos/MAR_ADDISON_ANGELINE_2026-12-11.jpg"
+  },
+  {
+   "key": "KEN_JUNG_PETRA_2026-00006807",
+   "name": "Petra K Jung",
+   "age": "43",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1797052173,
+   "photo": null
+  },
+  {
+   "key": "MKE_WILLIAMS_DETERION_622026",
+   "name": "Deterion Nicholas Williams",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797051447,
+   "photo": null
+  },
   {
    "key": "DOU_WICKLUND_APRIL_2026-12-11",
    "name": "April M Wicklund",
@@ -150,7 +183,7 @@
    "age": "25",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Habitual Criminality",
+   "charge": "Possession of Firearm - Found Guilty Not of a Felony by Reason of\u2026",
    "more": 5,
    "ts": 1797040649,
    "photo": null
@@ -209,28 +242,6 @@
    "more": 2,
    "ts": 1797037057,
    "photo": "photos/MKE_WATSON_ADAM_370737.jpg"
-  },
-  {
-   "key": "MKE_REESE_DEVONTE_504217",
-   "name": "Devonte H Reese",
-   "age": "33",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Possession of Firearm - Convicted Felon in this State",
-   "more": 0,
-   "ts": 1797037054,
-   "photo": "photos/MKE_REESE_DEVONTE_504217.jpg"
-  },
-  {
-   "key": "MKE_NOBLE_TERRY_296964",
-   "name": "Terry Noble",
-   "age": "42",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "OWI (2nd)",
-   "more": 0,
-   "ts": 1797035252,
-   "photo": "photos/MKE_NOBLE_TERRY_296964.jpg"
   },
   {
    "key": "YOUNG_DEONTAE_2026-12-11",
@@ -517,20 +528,42 @@
    "more": 2,
    "ts": 1797005039,
    "photo": null
-  },
-  {
-   "key": "MAR_LANE_TYRONE_2026-12-11",
-   "name": "Tyrone James Lane",
-   "age": "65",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1796980892,
-   "photo": "photos/MAR_LANE_TYRONE_2026-12-11.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAR_ADDISON_ANGELINE_2026-12-11",
+   "name": "Angeline Marie Addison",
+   "age": "21",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 2,
+   "ts": 1797052773,
+   "photo": "photos/MAR_ADDISON_ANGELINE_2026-12-11.jpg"
+  },
+  {
+   "key": "KEN_JUNG_PETRA_2026-00006807",
+   "name": "Petra K Jung",
+   "age": "43",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1797052173,
+   "photo": null
+  },
+  {
+   "key": "MKE_WILLIAMS_DETERION_622026",
+   "name": "Deterion Nicholas Williams",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797051447,
+   "photo": null
+  },
   {
    "key": "DOU_WICKLUND_APRIL_2026-12-11",
    "name": "April M Wicklund",
@@ -680,7 +713,7 @@
    "age": "25",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Habitual Criminality",
+   "charge": "Possession of Firearm - Found Guilty Not of a Felony by Reason of\u2026",
    "more": 5,
    "ts": 1797040649,
    "photo": null
