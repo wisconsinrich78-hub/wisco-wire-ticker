@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-12T00:38:45+00:00",
+ "updated": "2026-12-12T01:38:43+00:00",
  "items": [
+  {
+   "key": "FDL_WILSON_JOHN_2026-12-11",
+   "name": "John Charles Wilson",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Warrant",
+   "more": 0,
+   "ts": 1797038201,
+   "photo": "photos/FDL_WILSON_JOHN_2026-12-11.jpg"
+  },
+  {
+   "key": "FDL_MOORE_CHRISTOPHER_2026-12-11",
+   "name": "Christopher L Moore",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797038185,
+   "photo": "photos/FDL_MOORE_CHRISTOPHER_2026-12-11.jpg"
+  },
+  {
+   "key": "MKE_WATSON_ADAM_370737",
+   "name": "Adam Ali Watson",
+   "age": "45",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Domestic Abuse Surcharges",
+   "more": 2,
+   "ts": 1797037057,
+   "photo": null
+  },
+  {
+   "key": "MKE_REESE_DEVONTE_504217",
+   "name": "Devonte H Reese",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "more": 0,
+   "ts": 1797037054,
+   "photo": "photos/MKE_REESE_DEVONTE_504217.jpg"
+  },
   {
    "key": "MKE_NOBLE_TERRY_296964",
    "name": "Terry Noble",
@@ -21,7 +65,7 @@
    "charge": "County/Muni. Retail Theft-Intentionally Take",
    "more": 0,
    "ts": 1797035251,
-   "photo": null
+   "photo": "photos/MKE_DAVIS_QUINTIN_361237.jpg"
   },
   {
    "key": "MKE_DANFORTH_JOSEPH_384500",
@@ -32,7 +76,7 @@
    "charge": "OWI (5th or 6th)",
    "more": 0,
    "ts": 1797035249,
-   "photo": null
+   "photo": "photos/MKE_DANFORTH_JOSEPH_384500.jpg"
   },
   {
    "key": "MKE_REYNOLDSRAINEY_DEVON_648762",
@@ -43,7 +87,7 @@
    "charge": "",
    "more": 0,
    "ts": 1797035248,
-   "photo": null
+   "photo": "photos/MKE_REYNOLDSRAINEY_DEVON_648762.jpg"
   },
   {
    "key": "YOUNG_DEONTAE_2026-12-11",
@@ -139,7 +183,7 @@
    "age": "47",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "charge": "Battery",
    "more": 13,
    "ts": 1797029852,
    "photo": null
@@ -230,7 +274,7 @@
    "charge": "Failure to Support",
    "more": 0,
    "ts": 1797024443,
-   "photo": null
+   "photo": "photos/MKE_WILKINS_JERROD_633081.jpg"
   },
   {
    "key": "KEN_COOPER_CINDY_2026-00006800",
@@ -253,28 +297,6 @@
    "more": 0,
    "ts": 1797023041,
    "photo": null
-  },
-  {
-   "key": "MKE_WASHINGTON_DARREN_609875",
-   "name": "Darren Basil Washington",
-   "age": "33",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Carry Concealed Weapon",
-   "more": 1,
-   "ts": 1797020899,
-   "photo": "photos/MKE_WASHINGTON_DARREN_609875.jpg"
-  },
-  {
-   "key": "MKE_MAIER_BRIAR_645329",
-   "name": "Briar Jacob Maier",
-   "age": "23",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Human Trafficking",
-   "more": 0,
-   "ts": 1797020894,
-   "photo": "photos/MKE_MAIER_BRIAR_645329.jpg"
   },
   {
    "key": "FDL_LETTMAN_CORY_2026-12-11",
@@ -506,31 +528,53 @@
    "more": 1,
    "ts": 1796969953,
    "photo": "photos/MAR_RATTANASACK_KODI_2026-12-10.jpg"
-  },
-  {
-   "key": "MAR_DENYS_CASIMIR_2026-12-10",
-   "name": "Casimir Paul Denys",
-   "age": "50",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Intentionally Point Firearm at Person",
-   "more": 0,
-   "ts": 1796955679,
-   "photo": null
-  },
-  {
-   "key": "MAR_COOK_DOROTHY_2026-12-10",
-   "name": "Dorothy Jo Cook",
-   "age": "35",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Retail Theft-Intentionally Take",
-   "more": 0,
-   "ts": 1796955611,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "FDL_WILSON_JOHN_2026-12-11",
+   "name": "John Charles Wilson",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Warrant",
+   "more": 0,
+   "ts": 1797038201,
+   "photo": "photos/FDL_WILSON_JOHN_2026-12-11.jpg"
+  },
+  {
+   "key": "FDL_MOORE_CHRISTOPHER_2026-12-11",
+   "name": "Christopher L Moore",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797038185,
+   "photo": "photos/FDL_MOORE_CHRISTOPHER_2026-12-11.jpg"
+  },
+  {
+   "key": "MKE_WATSON_ADAM_370737",
+   "name": "Adam Ali Watson",
+   "age": "45",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Domestic Abuse Surcharges",
+   "more": 2,
+   "ts": 1797037057,
+   "photo": null
+  },
+  {
+   "key": "MKE_REESE_DEVONTE_504217",
+   "name": "Devonte H Reese",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "more": 0,
+   "ts": 1797037054,
+   "photo": "photos/MKE_REESE_DEVONTE_504217.jpg"
+  },
   {
    "key": "MKE_NOBLE_TERRY_296964",
    "name": "Terry Noble",
@@ -551,7 +595,7 @@
    "charge": "County/Muni. Retail Theft-Intentionally Take",
    "more": 0,
    "ts": 1797035251,
-   "photo": null
+   "photo": "photos/MKE_DAVIS_QUINTIN_361237.jpg"
   },
   {
    "key": "MKE_DANFORTH_JOSEPH_384500",
@@ -562,7 +606,7 @@
    "charge": "OWI (5th or 6th)",
    "more": 0,
    "ts": 1797035249,
-   "photo": null
+   "photo": "photos/MKE_DANFORTH_JOSEPH_384500.jpg"
   },
   {
    "key": "MKE_REYNOLDSRAINEY_DEVON_648762",
@@ -573,7 +617,7 @@
    "charge": "",
    "more": 0,
    "ts": 1797035248,
-   "photo": null
+   "photo": "photos/MKE_REYNOLDSRAINEY_DEVON_648762.jpg"
   },
   {
    "key": "YOUNG_DEONTAE_2026-12-11",
@@ -669,7 +713,7 @@
    "age": "47",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "charge": "Battery",
    "more": 13,
    "ts": 1797029852,
    "photo": null
@@ -760,7 +804,7 @@
    "charge": "Failure to Support",
    "more": 0,
    "ts": 1797024443,
-   "photo": null
+   "photo": "photos/MKE_WILKINS_JERROD_633081.jpg"
   },
   {
    "key": "KEN_COOPER_CINDY_2026-00006800",
@@ -815,7 +859,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797020889,
-   "photo": null
+   "photo": "photos/MKE_HILL_MONYAE_648761.jpg"
   },
   {
    "key": "FDL_LETTMAN_CORY_2026-12-11",
@@ -870,7 +914,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1797019105,
-   "photo": null
+   "photo": "photos/MKE_JACKSON_SAUNTE_417036.jpg"
   },
   {
    "key": "MKE_PEREZCARRILLO_JOSE_637448",
@@ -2220,8 +2264,8 @@
    "age": "26",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
+   "charge": "Domestic Abuse Surcharges",
+   "more": 13,
    "ts": 1796929051,
    "photo": "photos/MKE_CONN_DAYVON_611795.jpg"
   },
