@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-12T01:38:43+00:00",
+ "updated": "2026-12-12T02:38:42+00:00",
  "items": [
+  {
+   "key": "MKE_HARDINGHOOD_DEVION_641627",
+   "name": "Devion M Harding Hood",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1797042442,
+   "photo": null
+  },
+  {
+   "key": "MKE_SCOTT_TODD_648763",
+   "name": "Todd Alan Scott",
+   "age": "54",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1797042440,
+   "photo": null
+  },
+  {
+   "key": "HOU_KOUNTKOFSKY_BRANDON_6351",
+   "name": "Brandon Kountkofsky",
+   "age": "41",
+   "county": "Houston County, MN",
+   "region": "southwest",
+   "charge": "Traffic - DWI - Operate Motor Vehicle Under I (Sentenced)",
+   "more": 0,
+   "ts": 1797041034,
+   "photo": "photos/HOU_KOUNTKOFSKY_BRANDON_6351.jpg"
+  },
+  {
+   "key": "MKE_WICKS_JOSHUA_610153",
+   "name": "Joshua Demond Wicks",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possess w/Intent-Cocaine (>15-40g)",
+   "more": 0,
+   "ts": 1797040651,
+   "photo": null
+  },
+  {
+   "key": "MKE_BUSH_TREVON_625132",
+   "name": "Trevon Arlando Bush",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possession of Firearm - Found Guilty Not of a Felony by Reason of\u2026",
+   "more": 5,
+   "ts": 1797040649,
+   "photo": null
+  },
+  {
+   "key": "MKE_WYCHESIT_ANGELINA_645304",
+   "name": "Angelina S Wychesit",
+   "age": "17",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operator Flee/Elude Officer-Bodily Harm or Property Damage",
+   "more": 0,
+   "ts": 1797040647,
+   "photo": null
+  },
+  {
+   "key": "MKE_GARCIAGIBBS_COREY_646491",
+   "name": "Corey Michael Garcia-Gibbs",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operate w/o Valid License (3rd+ w/in 3Yrs)",
+   "more": 0,
+   "ts": 1797040645,
+   "photo": null
+  },
   {
    "key": "FDL_WILSON_JOHN_2026-12-11",
    "name": "John Charles Wilson",
@@ -178,28 +255,6 @@
    "photo": "photos/KEN_DAVISON_DARIUS_2026-00006802.jpg"
   },
   {
-   "key": "MKE_RIVERA_NATANAEL_332839",
-   "name": "Natanael Rivera",
-   "age": "47",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Battery",
-   "more": 13,
-   "ts": 1797029852,
-   "photo": null
-  },
-  {
-   "key": "MKE_WILLIAMS_COREY_611159",
-   "name": "Corey Gabriel Williams",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Material Witness (Prisoner)",
-   "more": 0,
-   "ts": 1797029851,
-   "photo": null
-  },
-  {
    "key": "MAR_SPENCER_KATHRYN_2026-12-11",
    "name": "Kathryn A Spencer",
    "age": "59",
@@ -242,50 +297,6 @@
    "more": 1,
    "ts": 1797027359,
    "photo": "photos/DOU_ANDERSON_SCOTT_2026-12-11.jpg"
-  },
-  {
-   "key": "MKE_EUBANKS_SHAWN_295673",
-   "name": "Shawn Lavelle Eubanks",
-   "age": "43",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Battery",
-   "more": 6,
-   "ts": 1797026259,
-   "photo": "photos/MKE_EUBANKS_SHAWN_295673.jpg"
-  },
-  {
-   "key": "MKE_TORRESANTONIO_JORGE_647037",
-   "name": "Jorge Torres Antonio",
-   "age": "20",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Operate w/o Valid License (3rd+ w/in 3Yrs)",
-   "more": 0,
-   "ts": 1797026257,
-   "photo": "photos/MKE_TORRESANTONIO_JORGE_647037.jpg"
-  },
-  {
-   "key": "MKE_WILKINS_JERROD_633081",
-   "name": "Jerrod K Wilkins",
-   "age": "30",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Failure to Support",
-   "more": 0,
-   "ts": 1797024443,
-   "photo": "photos/MKE_WILKINS_JERROD_633081.jpg"
-  },
-  {
-   "key": "KEN_COOPER_CINDY_2026-00006800",
-   "name": "Cindy Lee Cooper",
-   "age": "55",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Felony",
-   "more": 0,
-   "ts": 1797023552,
-   "photo": null
   },
   {
    "key": "LANZEL_DEDRA_2026-12-11",
@@ -517,20 +528,86 @@
    "more": 1,
    "ts": 1796973603,
    "photo": "photos/MAR_RATTANASACK_KODI_2026-12-10_1232203.jpg"
-  },
-  {
-   "key": "MAR_RATTANASACK_KODI_2026-12-10",
-   "name": "Kodi Rai Rattanasack",
-   "age": "27",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Possession of Cocaine/Coca - 2nd",
-   "more": 1,
-   "ts": 1796969953,
-   "photo": "photos/MAR_RATTANASACK_KODI_2026-12-10.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_HARDINGHOOD_DEVION_641627",
+   "name": "Devion M Harding Hood",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1797042442,
+   "photo": null
+  },
+  {
+   "key": "MKE_SCOTT_TODD_648763",
+   "name": "Todd Alan Scott",
+   "age": "54",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1797042440,
+   "photo": null
+  },
+  {
+   "key": "HOU_KOUNTKOFSKY_BRANDON_6351",
+   "name": "Brandon Kountkofsky",
+   "age": "41",
+   "county": "Houston County, MN",
+   "region": "southwest",
+   "charge": "Traffic - DWI - Operate Motor Vehicle Under I (Sentenced)",
+   "more": 0,
+   "ts": 1797041034,
+   "photo": "photos/HOU_KOUNTKOFSKY_BRANDON_6351.jpg"
+  },
+  {
+   "key": "MKE_WICKS_JOSHUA_610153",
+   "name": "Joshua Demond Wicks",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possess w/Intent-Cocaine (>15-40g)",
+   "more": 0,
+   "ts": 1797040651,
+   "photo": null
+  },
+  {
+   "key": "MKE_BUSH_TREVON_625132",
+   "name": "Trevon Arlando Bush",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possession of Firearm - Found Guilty Not of a Felony by Reason of\u2026",
+   "more": 5,
+   "ts": 1797040649,
+   "photo": null
+  },
+  {
+   "key": "MKE_WYCHESIT_ANGELINA_645304",
+   "name": "Angelina S Wychesit",
+   "age": "17",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operator Flee/Elude Officer-Bodily Harm or Property Damage",
+   "more": 0,
+   "ts": 1797040647,
+   "photo": null
+  },
+  {
+   "key": "MKE_GARCIAGIBBS_COREY_646491",
+   "name": "Corey Michael Garcia-Gibbs",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operate w/o Valid License (3rd+ w/in 3Yrs)",
+   "more": 0,
+   "ts": 1797040645,
+   "photo": null
+  },
   {
    "key": "FDL_WILSON_JOHN_2026-12-11",
    "name": "John Charles Wilson",
@@ -713,7 +790,7 @@
    "age": "47",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Battery",
+   "charge": "Possession of Firearm - Convicted Felon in this State",
    "more": 13,
    "ts": 1797029852,
    "photo": null
@@ -727,7 +804,7 @@
    "charge": "Material Witness (Prisoner)",
    "more": 0,
    "ts": 1797029851,
-   "photo": null
+   "photo": "photos/MKE_WILLIAMS_COREY_611159.jpg"
   },
   {
    "key": "MAR_SPENCER_KATHRYN_2026-12-11",
@@ -3056,7 +3133,7 @@
    "age": "23",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "Extradition-Arrest Prior to Requisition",
    "more": 0,
    "ts": 1796885846,
    "photo": "photos/MKE_BARNER_KEYMONI_648728.jpg"
@@ -3287,7 +3364,7 @@
    "age": "27",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "Extradition-Arrest Prior to Requisition",
    "more": 0,
    "ts": 1796858846,
    "photo": "photos/MKE_CLARK_JOURNEY_603876.jpg"
@@ -3815,8 +3892,8 @@
    "age": "25",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 7,
+   "charge": "Habitual Criminality",
+   "more": 5,
    "ts": 1796833828,
    "photo": "photos/MKE_GARCIAALLEN_TRAYVION_648720.jpg"
   },
