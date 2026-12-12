@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-12T08:38:42+00:00",
+ "updated": "2026-12-12T09:38:42+00:00",
  "items": [
+  {
+   "key": "MKE_FIKE_SASHA_631015",
+   "name": "Sasha Elizabeth Fike",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797067647,
+   "photo": null
+  },
+  {
+   "key": "MKE_STEVENS_DONNA_2031756",
+   "name": "Donna Stevens",
+   "age": "51",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Retail Theft - Intentionally Take (<=$500)",
+   "more": 0,
+   "ts": 1797067646,
+   "photo": null
+  },
+  {
+   "key": "DOU_FRINK_ALYSHA_2026-12-12",
+   "name": "Alysha L Frink",
+   "age": "34",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Probation/Parole Violation",
+   "more": 0,
+   "ts": 1797067004,
+   "photo": "photos/DOU_FRINK_ALYSHA_2026-12-12.jpg"
+  },
+  {
+   "key": "KEN_WATES_DWAYNE_2026-00006809",
+   "name": "DWAYNE EDDIE Second WATES",
+   "age": "36",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797066731,
+   "photo": "photos/KEN_WATES_DWAYNE_2026-00006809.jpg"
+  },
+  {
+   "key": "KEN_GARRETT_ALANIS_2026-00006811",
+   "name": "Alanis Mashanna Garrett",
+   "age": "22",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797066660,
+   "photo": "photos/KEN_GARRETT_ALANIS_2026-00006811.jpg"
+  },
+  {
+   "key": "KEN_APPLEGATE_JACQUELINE_2026-00006810",
+   "name": "Jacqueline Nicole Applegate",
+   "age": "33",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797066585,
+   "photo": null
+  },
+  {
+   "key": "INDERBERG_TOREK_2026-12-12",
+   "name": "Torek C Inderberg",
+   "age": "47",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Felony",
+   "more": 1,
+   "ts": 1797066230,
+   "photo": null
+  },
   {
    "key": "MKE_SANTANA_JORGE_648770",
    "name": "Jorge A Santana",
@@ -150,8 +227,8 @@
    "age": "28",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Exceeding Speed Zones (11-15 Mph)",
+   "more": 4,
    "ts": 1797056704,
    "photo": "photos/KEN_PIVOVAR_TYLER_2026-00006808.jpg"
   },
@@ -241,7 +318,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797051447,
-   "photo": null
+   "photo": "photos/MKE_WILLIAMS_DETERION_622026.jpg"
   },
   {
    "key": "DOU_WICKLUND_APRIL_2026-12-11",
@@ -264,61 +341,6 @@
    "more": 3,
    "ts": 1797048573,
    "photo": "photos/KEN_JENNING_JERON_2026-00006806.jpg"
-  },
-  {
-   "key": "MKE_STANDRIDGE_NAOMIE_643094",
-   "name": "Naomie Standridge",
-   "age": "21",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797047848,
-   "photo": null
-  },
-  {
-   "key": "MKE_BICKHAM_AUSTIN_648766",
-   "name": "Austin Myles Bickham",
-   "age": "22",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1797047846,
-   "photo": null
-  },
-  {
-   "key": "MKE_LAWSON_SHARDEE_648767",
-   "name": "Shardee Renee Lawson",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797047844,
-   "photo": null
-  },
-  {
-   "key": "MKE_MERRIWEATHER_EBONIE_641613",
-   "name": "Ebonie A Merriweather",
-   "age": "40",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1797046047,
-   "photo": "photos/MKE_MERRIWEATHER_EBONIE_641613.jpg"
-  },
-  {
-   "key": "MKE_MARINOHERNANDEZ_JAVIER_648764",
-   "name": "Javier J Marino Hernandez",
-   "age": "28",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797046045,
-   "photo": "photos/MKE_MARINOHERNANDEZ_JAVIER_648764.jpg"
   },
   {
    "key": "MAR_WEBSTER_JEFFREY_2026-12-11",
@@ -506,31 +528,86 @@
    "more": 0,
    "ts": 1797016852,
    "photo": null
+  }
+ ],
+ "all_items": [
+  {
+   "key": "MKE_FIKE_SASHA_631015",
+   "name": "Sasha Elizabeth Fike",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797067647,
+   "photo": null
   },
   {
-   "key": "DOU_ENDSLEY_KACEY_2026-12-11",
-   "name": "Kacey E Endsley",
+   "key": "MKE_STEVENS_DONNA_2031756",
+   "name": "Donna Stevens",
    "age": "51",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Retail Theft - Intentionally Take (<=$500)",
+   "more": 0,
+   "ts": 1797067646,
+   "photo": null
+  },
+  {
+   "key": "DOU_FRINK_ALYSHA_2026-12-12",
+   "name": "Alysha L Frink",
+   "age": "34",
    "county": "Douglas County",
    "region": "northwest",
    "charge": "Probation/Parole Violation",
    "more": 0,
-   "ts": 1797016560,
-   "photo": "photos/DOU_ENDSLEY_KACEY_2026-12-11.jpg"
+   "ts": 1797067004,
+   "photo": "photos/DOU_FRINK_ALYSHA_2026-12-12.jpg"
   },
   {
-   "key": "GREENGRASS_JACKSON_2026-12-11",
-   "name": "Jackson Avery Greengrass",
+   "key": "KEN_WATES_DWAYNE_2026-00006809",
+   "name": "DWAYNE EDDIE Second WATES",
+   "age": "36",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797066731,
+   "photo": "photos/KEN_WATES_DWAYNE_2026-00006809.jpg"
+  },
+  {
+   "key": "KEN_GARRETT_ALANIS_2026-00006811",
+   "name": "Alanis Mashanna Garrett",
    "age": "22",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797066660,
+   "photo": "photos/KEN_GARRETT_ALANIS_2026-00006811.jpg"
+  },
+  {
+   "key": "KEN_APPLEGATE_JACQUELINE_2026-00006810",
+   "name": "Jacqueline Nicole Applegate",
+   "age": "33",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797066585,
+   "photo": null
+  },
+  {
+   "key": "INDERBERG_TOREK_2026-12-12",
+   "name": "Torek C Inderberg",
+   "age": "47",
    "county": "La Crosse County",
    "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1797012230,
+   "charge": "Bail Jumping-Felony",
+   "more": 1,
+   "ts": 1797066230,
    "photo": null
-  }
- ],
- "all_items": [
+  },
   {
    "key": "MKE_SANTANA_JORGE_648770",
    "name": "Jorge A Santana",
@@ -680,8 +757,8 @@
    "age": "28",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Exceeding Speed Zones (11-15 Mph)",
+   "more": 4,
    "ts": 1797056704,
    "photo": "photos/KEN_PIVOVAR_TYLER_2026-00006808.jpg"
   },
@@ -771,7 +848,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797051447,
-   "photo": null
+   "photo": "photos/MKE_WILLIAMS_DETERION_622026.jpg"
   },
   {
    "key": "DOU_WICKLUND_APRIL_2026-12-11",
@@ -804,7 +881,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797047848,
-   "photo": null
+   "photo": "photos/MKE_STANDRIDGE_NAOMIE_643094.jpg"
   },
   {
    "key": "MKE_BICKHAM_AUSTIN_648766",
@@ -826,7 +903,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797047844,
-   "photo": null
+   "photo": "photos/MKE_LAWSON_SHARDEE_648767.jpg"
   },
   {
    "key": "MKE_MERRIWEATHER_EBONIE_641613",
@@ -859,7 +936,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797046043,
-   "photo": null
+   "photo": "photos/MKE_WHITMORE_LASHONDA_648765.jpg"
   },
   {
    "key": "MAR_WEBSTER_JEFFREY_2026-12-11",
@@ -4424,50 +4501,6 @@
    "more": 1,
    "ts": 1796808443,
    "photo": "photos/MKE_GUENETTE_EVAN_648717.jpg"
-  },
-  {
-   "key": "KEN_DICKERSON_JORDON_2026-00006745",
-   "name": "Jordon Namone Dickerson",
-   "age": "23",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Resisting or Obstructing an Officer",
-   "more": 3,
-   "ts": 1796808412,
-   "photo": "photos/KEN_DICKERSON_JORDON_2026-00006745.jpg"
-  },
-  {
-   "key": "KEN_CLARK_KATELYNN_2026-00006735",
-   "name": "Katelynn Cole Clark",
-   "age": "28",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Return on Writ",
-   "more": 0,
-   "ts": 1796808182,
-   "photo": "photos/KEN_CLARK_KATELYNN_2026-00006735.jpg"
-  },
-  {
-   "key": "KEN_CARDENAS_MELISSA_2026-00006736",
-   "name": "Melissa Roxanne Cardenas",
-   "age": "47",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Return on Writ",
-   "more": 0,
-   "ts": 1796808031,
-   "photo": "photos/KEN_CARDENAS_MELISSA_2026-00006736.jpg"
-  },
-  {
-   "key": "KEN_BUTLER_RYAN_2026-00006722",
-   "name": "Ryan Casadian Butler",
-   "age": "45",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Warrant Other Agency - Out of County",
-   "more": 0,
-   "ts": 1796807865,
-   "photo": "photos/KEN_BUTLER_RYAN_2026-00006722.jpg"
   },
   {
    "key": "RC_OLSON_DAVID_120011077004562",
