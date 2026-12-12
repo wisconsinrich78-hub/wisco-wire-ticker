@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-12T02:38:42+00:00",
+ "updated": "2026-12-12T03:38:12+00:00",
  "items": [
+  {
+   "key": "MKE_MERRIWEATHER_EBONIE_641613",
+   "name": "Ebonie A Merriweather",
+   "age": "40",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1797046047,
+   "photo": null
+  },
+  {
+   "key": "MKE_MARINOHERNANDEZ_JAVIER_648764",
+   "name": "Javier J Marino Hernandez",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797046045,
+   "photo": null
+  },
+  {
+   "key": "MKE_WHITMORE_LASHONDA_648765",
+   "name": "Lashonda M Whitmore",
+   "age": "50",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797046043,
+   "photo": null
+  },
+  {
+   "key": "MAR_WEBSTER_JEFFREY_2026-12-11",
+   "name": "Jeffrey Ross Webster",
+   "age": "44",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Operating While Under the Influence 2nd",
+   "more": 0,
+   "ts": 1797045674,
+   "photo": "photos/MAR_WEBSTER_JEFFREY_2026-12-11.jpg"
+  },
   {
    "key": "MKE_HARDINGHOOD_DEVION_641627",
    "name": "Devion M Harding Hood",
@@ -51,7 +95,7 @@
    "age": "25",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possession of Firearm - Found Guilty Not of a Felony by Reason of\u2026",
+   "charge": "1st Degree Reckless Injury",
    "more": 5,
    "ts": 1797040649,
    "photo": null
@@ -65,7 +109,7 @@
    "charge": "Operator Flee/Elude Officer-Bodily Harm or Property Damage",
    "more": 0,
    "ts": 1797040647,
-   "photo": null
+   "photo": "photos/MKE_WYCHESIT_ANGELINA_645304.jpg"
   },
   {
    "key": "MKE_GARCIAGIBBS_COREY_646491",
@@ -109,7 +153,7 @@
    "charge": "Domestic Abuse Surcharges",
    "more": 2,
    "ts": 1797037057,
-   "photo": null
+   "photo": "photos/MKE_WATSON_ADAM_370737.jpg"
   },
   {
    "key": "MKE_REESE_DEVONTE_504217",
@@ -194,32 +238,10 @@
    "age": "35",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 1,
    "ts": 1797034319,
    "photo": "photos/KEN_WESLEY_DRAVAIL_2026-00006803.jpg"
-  },
-  {
-   "key": "MKE_ONUKWUGHA_STANLEY_417391",
-   "name": "Stanley A Onukwugha",
-   "age": "32",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Domestic Abuse Surcharges",
-   "more": 13,
-   "ts": 1797031646,
-   "photo": null
-  },
-  {
-   "key": "MKE_RAMOS_ALINA_645567",
-   "name": "Alina Lidia Ramos",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "OWI (2nd)",
-   "more": 0,
-   "ts": 1797031645,
-   "photo": "photos/MKE_RAMOS_ALINA_645567.jpg"
   },
   {
    "key": "MAR_HAMER_TANNER_2026-12-11",
@@ -242,17 +264,6 @@
    "more": 0,
    "ts": 1797030956,
    "photo": "photos/FDL_ANDERSON_DAVID_2026-12-11.jpg"
-  },
-  {
-   "key": "KEN_DAVISON_DARIUS_2026-00006802",
-   "name": "Darius Elmery Davison",
-   "age": "30",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797030752,
-   "photo": "photos/KEN_DAVISON_DARIUS_2026-00006802.jpg"
   },
   {
    "key": "MAR_SPENCER_KATHRYN_2026-12-11",
@@ -517,20 +528,53 @@
    "more": 0,
    "ts": 1796980814,
    "photo": "photos/MAR_TRINH_LAUREN_2026-12-11.jpg"
-  },
-  {
-   "key": "MAR_RATTANASACK_KODI_2026-12-10_1232203",
-   "name": "Kodi Rai Rattanasack",
-   "age": "27",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Possession of Cocaine/Coca - 2nd",
-   "more": 1,
-   "ts": 1796973603,
-   "photo": "photos/MAR_RATTANASACK_KODI_2026-12-10_1232203.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_MERRIWEATHER_EBONIE_641613",
+   "name": "Ebonie A Merriweather",
+   "age": "40",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1797046047,
+   "photo": null
+  },
+  {
+   "key": "MKE_MARINOHERNANDEZ_JAVIER_648764",
+   "name": "Javier J Marino Hernandez",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797046045,
+   "photo": null
+  },
+  {
+   "key": "MKE_WHITMORE_LASHONDA_648765",
+   "name": "Lashonda M Whitmore",
+   "age": "50",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797046043,
+   "photo": null
+  },
+  {
+   "key": "MAR_WEBSTER_JEFFREY_2026-12-11",
+   "name": "Jeffrey Ross Webster",
+   "age": "44",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Operating While Under the Influence 2nd",
+   "more": 0,
+   "ts": 1797045674,
+   "photo": "photos/MAR_WEBSTER_JEFFREY_2026-12-11.jpg"
+  },
   {
    "key": "MKE_HARDINGHOOD_DEVION_641627",
    "name": "Devion M Harding Hood",
@@ -581,7 +625,7 @@
    "age": "25",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possession of Firearm - Found Guilty Not of a Felony by Reason of\u2026",
+   "charge": "1st Degree Reckless Injury",
    "more": 5,
    "ts": 1797040649,
    "photo": null
@@ -595,7 +639,7 @@
    "charge": "Operator Flee/Elude Officer-Bodily Harm or Property Damage",
    "more": 0,
    "ts": 1797040647,
-   "photo": null
+   "photo": "photos/MKE_WYCHESIT_ANGELINA_645304.jpg"
   },
   {
    "key": "MKE_GARCIAGIBBS_COREY_646491",
@@ -639,7 +683,7 @@
    "charge": "Domestic Abuse Surcharges",
    "more": 2,
    "ts": 1797037057,
-   "photo": null
+   "photo": "photos/MKE_WATSON_ADAM_370737.jpg"
   },
   {
    "key": "MKE_REESE_DEVONTE_504217",
@@ -724,8 +768,8 @@
    "age": "35",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 1,
    "ts": 1797034319,
    "photo": "photos/KEN_WESLEY_DRAVAIL_2026-00006803.jpg"
   },
@@ -735,10 +779,10 @@
    "age": "32",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Domestic Abuse Surcharges",
+   "charge": "Stalking",
    "more": 13,
    "ts": 1797031646,
-   "photo": null
+   "photo": "photos/MKE_ONUKWUGHA_STANLEY_417391.jpg"
   },
   {
    "key": "MKE_RAMOS_ALINA_645567",
@@ -779,8 +823,8 @@
    "age": "30",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Resisting or Obstructing an Officer",
+   "more": 1,
    "ts": 1797030752,
    "photo": "photos/KEN_DAVISON_DARIUS_2026-00006802.jpg"
   },
@@ -790,7 +834,7 @@
    "age": "47",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "charge": "Domestic Abuse Surcharges",
    "more": 13,
    "ts": 1797029852,
    "photo": null
