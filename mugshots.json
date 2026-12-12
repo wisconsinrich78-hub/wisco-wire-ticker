@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-12T22:38:44+00:00",
+ "updated": "2026-12-12T23:38:46+00:00",
  "items": [
+  {
+   "key": "MKE_JOHNSON_LONNELL_504498",
+   "name": "Lonnell Detric Johnson",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1797118061,
+   "photo": null
+  },
+  {
+   "key": "FDL_NORDQUIST_MICHAEL_2026-12-12",
+   "name": "Michael John Nordquist",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Warrant",
+   "more": 1,
+   "ts": 1797117399,
+   "photo": "photos/FDL_NORDQUIST_MICHAEL_2026-12-12.jpg"
+  },
   {
    "key": "MKE_DEMMITH_MALLORY_648776",
    "name": "Mallory Santina Demmith",
@@ -10,7 +32,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1797110845,
-   "photo": null
+   "photo": "photos/MKE_DEMMITH_MALLORY_648776.jpg"
   },
   {
    "key": "MKE_NYASANI_JORDAN_648777",
@@ -186,7 +208,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1797092861,
-   "photo": null
+   "photo": "photos/MKE_WILLIAMS_THOMAS_610488.jpg"
   },
   {
    "key": "MKE_BECK_RAFEEQ_613331",
@@ -220,17 +242,6 @@
    "more": 2,
    "ts": 1797092856,
    "photo": "photos/MKE_CARTER_DONNELL_629569.jpg"
-  },
-  {
-   "key": "MKE_TORRESMARRERO_DARIELYS_640534",
-   "name": "Darielys Nicole Torres Marrero",
-   "age": "20",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797092854,
-   "photo": "photos/MKE_TORRESMARRERO_DARIELYS_640534.jpg"
   },
   {
    "key": "MAR_JOHNSON_BRIAN_2026-12-11_641804",
@@ -517,20 +528,31 @@
    "more": 0,
    "ts": 1797041034,
    "photo": "photos/HOU_KOUNTKOFSKY_BRANDON_6351.jpg"
+  }
+ ],
+ "all_items": [
+  {
+   "key": "MKE_JOHNSON_LONNELL_504498",
+   "name": "Lonnell Detric Johnson",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1797118061,
+   "photo": null
   },
   {
-   "key": "FDL_WILSON_JOHN_2026-12-11",
-   "name": "John Charles Wilson",
+   "key": "FDL_NORDQUIST_MICHAEL_2026-12-12",
+   "name": "Michael John Nordquist",
    "age": "",
    "county": "Fond du Lac County",
    "region": "northeast",
    "charge": "Transport - Warrant",
-   "more": 0,
-   "ts": 1797038201,
-   "photo": "photos/FDL_WILSON_JOHN_2026-12-11.jpg"
-  }
- ],
- "all_items": [
+   "more": 1,
+   "ts": 1797117399,
+   "photo": "photos/FDL_NORDQUIST_MICHAEL_2026-12-12.jpg"
+  },
   {
    "key": "MKE_DEMMITH_MALLORY_648776",
    "name": "Mallory Santina Demmith",
@@ -540,7 +562,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1797110845,
-   "photo": null
+   "photo": "photos/MKE_DEMMITH_MALLORY_648776.jpg"
   },
   {
    "key": "MKE_NYASANI_JORDAN_648777",
@@ -716,7 +738,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1797092861,
-   "photo": null
+   "photo": "photos/MKE_WILLIAMS_THOMAS_610488.jpg"
   },
   {
    "key": "MKE_BECK_RAFEEQ_613331",
@@ -2770,8 +2792,8 @@
    "age": "49",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
+   "charge": "Extradition-Arrest Prior to Requisition",
+   "more": 0,
    "ts": 1796950647,
    "photo": "photos/MKE_WHALLEY_DANIEL_648745.jpg"
   },
@@ -4217,39 +4239,6 @@
    "photo": "photos/MKE_CLARK_JOURNEY_603876.jpg"
   },
   {
-   "key": "FDL_CLEVELAND_CURTIS_2026-12-09",
-   "name": "Curtis David Cleveland",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Felony Intimidation of a Victim",
-   "more": 4,
-   "ts": 1796858164,
-   "photo": "photos/FDL_CLEVELAND_CURTIS_2026-12-09.jpg"
-  },
-  {
-   "key": "DOU_ROYER_BARRY_2026-12-09",
-   "name": "Barry K Royer",
-   "age": "69",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1796858159,
-   "photo": "photos/DOU_ROYER_BARRY_2026-12-09.jpg"
-  },
-  {
-   "key": "RC_JABS_JOSHUA_120011077026924",
-   "name": "Joshua T Jabs",
-   "age": "46",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796857485,
-   "photo": "photos/RC_JABS_JOSHUA_120011077026924.jpg"
-  },
-  {
    "key": "DAVIDS_KELLY_2026-12-09",
    "name": "Kelly M Davids",
    "age": "40",
@@ -4259,17 +4248,6 @@
    "more": 0,
    "ts": 1796857431,
    "photo": null
-  },
-  {
-   "key": "MKE_ROGERS_COREY_527511",
-   "name": "Corey Martino Rogers",
-   "age": "30",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Threat to Cause Bodily Harm to Certain Individuals Involved with a\u2026",
-   "more": 1,
-   "ts": 1796857047,
-   "photo": "photos/MKE_ROGERS_COREY_527511.jpg"
   },
   {
    "key": "MKE_HIRSHMAN_JOSEPH_611036",
@@ -5051,17 +5029,6 @@
    "more": 1,
    "ts": 1796747259,
    "photo": "photos/MKE_JACKSON_DOMINIQUE_401836.jpg"
-  },
-  {
-   "key": "MKE_JAMES_JAMES_504090",
-   "name": "James Edward James",
-   "age": "28",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796747257,
-   "photo": "photos/MKE_JAMES_JAMES_504090.jpg"
   },
   {
    "key": "MKE_HOWARD_EMONI_522450",
