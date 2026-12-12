@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-12T06:16:31+00:00",
+ "updated": "2026-12-12T06:38:43+00:00",
  "items": [
+  {
+   "key": "KEN_RENTERIASOTO_EMILIO_2026-00006779",
+   "name": "Emilio Renteria-Soto",
+   "age": "44",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 3,
+   "ts": 1797056776,
+   "photo": "photos/KEN_RENTERIASOTO_EMILIO_2026-00006779.jpg"
+  },
+  {
+   "key": "KEN_PIVOVAR_TYLER_2026-00006808",
+   "name": "Tyler James Pivovar",
+   "age": "28",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797056704,
+   "photo": "photos/KEN_PIVOVAR_TYLER_2026-00006808.jpg"
+  },
+  {
+   "key": "KEN_KAPPENMAN_KYDEN_2026-00006795",
+   "name": "Kyden Janae Kappenman",
+   "age": "23",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Probation and Parole - Felony",
+   "more": 0,
+   "ts": 1797056634,
+   "photo": "photos/KEN_KAPPENMAN_KYDEN_2026-00006795.jpg"
+  },
+  {
+   "key": "MAR_JOHNSON_BRIAN_2026-12-11",
+   "name": "Brian David Johnson",
+   "age": "58",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1797056357,
+   "photo": "photos/MAR_JOHNSON_BRIAN_2026-12-11.jpg"
+  },
   {
    "key": "FDL_GUSTAFSON_CRAIG_2026-12-11",
    "name": "Craig Andrew Gustafson",
@@ -84,10 +128,10 @@
    "age": "38",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Ride in Vehicle W/O Wearing Seat Belt",
+   "more": 3,
    "ts": 1797048573,
-   "photo": null
+   "photo": "photos/KEN_JENNING_JERON_2026-00006806.jpg"
   },
   {
    "key": "MKE_STANDRIDGE_NAOMIE_643094",
@@ -222,28 +266,6 @@
    "photo": null
   },
   {
-   "key": "MKE_WYCHESIT_ANGELINA_645304",
-   "name": "Angelina S Wychesit",
-   "age": "17",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Operator Flee/Elude Officer-Bodily Harm or Property Damage",
-   "more": 0,
-   "ts": 1797040647,
-   "photo": "photos/MKE_WYCHESIT_ANGELINA_645304.jpg"
-  },
-  {
-   "key": "MKE_GARCIAGIBBS_COREY_646491",
-   "name": "Corey Michael Garcia-Gibbs",
-   "age": "22",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Operate w/o Valid License (3rd+ w/in 3Yrs)",
-   "more": 0,
-   "ts": 1797040645,
-   "photo": null
-  },
-  {
    "key": "FDL_WILSON_JOHN_2026-12-11",
    "name": "John Charles Wilson",
    "age": "",
@@ -264,17 +286,6 @@
    "more": 0,
    "ts": 1797038185,
    "photo": "photos/FDL_MOORE_CHRISTOPHER_2026-12-11.jpg"
-  },
-  {
-   "key": "MKE_WATSON_ADAM_370737",
-   "name": "Adam Ali Watson",
-   "age": "45",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Domestic Abuse Surcharges",
-   "more": 2,
-   "ts": 1797037057,
-   "photo": "photos/MKE_WATSON_ADAM_370737.jpg"
   },
   {
    "key": "YOUNG_DEONTAE_2026-12-11",
@@ -517,20 +528,53 @@
    "more": 0,
    "ts": 1797005859,
    "photo": "photos/FDL_ROXBURY_DANIEL_2026-12-11.jpg"
-  },
-  {
-   "key": "HOU_SOMMERFELDT_AUSTINGLENN_6352",
-   "name": "Austin Glenn Sommerfeldt",
-   "age": "30",
-   "county": "Houston County, MN",
-   "region": "southwest",
-   "charge": "Traffic - DWI - Third-Degree Driving While Im (1-Court Pending)",
-   "more": 1,
-   "ts": 1797005066,
-   "photo": "photos/HOU_SOMMERFELDT_AUSTINGLENN_6352.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "KEN_RENTERIASOTO_EMILIO_2026-00006779",
+   "name": "Emilio Renteria-Soto",
+   "age": "44",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 3,
+   "ts": 1797056776,
+   "photo": "photos/KEN_RENTERIASOTO_EMILIO_2026-00006779.jpg"
+  },
+  {
+   "key": "KEN_PIVOVAR_TYLER_2026-00006808",
+   "name": "Tyler James Pivovar",
+   "age": "28",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797056704,
+   "photo": "photos/KEN_PIVOVAR_TYLER_2026-00006808.jpg"
+  },
+  {
+   "key": "KEN_KAPPENMAN_KYDEN_2026-00006795",
+   "name": "Kyden Janae Kappenman",
+   "age": "23",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Probation and Parole - Felony",
+   "more": 0,
+   "ts": 1797056634,
+   "photo": "photos/KEN_KAPPENMAN_KYDEN_2026-00006795.jpg"
+  },
+  {
+   "key": "MAR_JOHNSON_BRIAN_2026-12-11",
+   "name": "Brian David Johnson",
+   "age": "58",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1797056357,
+   "photo": "photos/MAR_JOHNSON_BRIAN_2026-12-11.jpg"
+  },
   {
    "key": "FDL_GUSTAFSON_CRAIG_2026-12-11",
    "name": "Craig Andrew Gustafson",
@@ -614,10 +658,10 @@
    "age": "38",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Ride in Vehicle W/O Wearing Seat Belt",
+   "more": 3,
    "ts": 1797048573,
-   "photo": null
+   "photo": "photos/KEN_JENNING_JERON_2026-00006806.jpg"
   },
   {
    "key": "MKE_STANDRIDGE_NAOMIE_643094",
@@ -771,7 +815,7 @@
    "charge": "Operate w/o Valid License (3rd+ w/in 3Yrs)",
    "more": 0,
    "ts": 1797040645,
-   "photo": null
+   "photo": "photos/MKE_GARCIAGIBBS_COREY_646491.jpg"
   },
   {
    "key": "FDL_WILSON_JOHN_2026-12-11",
@@ -4369,28 +4413,6 @@
    "more": 3,
    "ts": 1796799441,
    "photo": "photos/MKE_BRAVO_YESSENIA_648716.jpg"
-  },
-  {
-   "key": "MKE_BEAMON_JAYDEN_617799",
-   "name": "Jayden Duane Beamon",
-   "age": "27",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796797643,
-   "photo": "photos/MKE_BEAMON_JAYDEN_617799.jpg"
-  },
-  {
-   "key": "FDL_SCHELLINGER_WILLIAM_2026-12-08",
-   "name": "William T Schellinger",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796797062,
-   "photo": "photos/FDL_SCHELLINGER_WILLIAM_2026-12-08.jpg"
   },
   {
    "key": "RC_MALDONADO_ANTHONY_120011077001269",
