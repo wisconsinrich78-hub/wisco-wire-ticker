@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-12T19:12:44+00:00",
+ "updated": "2026-12-12T19:38:42+00:00",
  "items": [
+  {
+   "key": "DOU_WEED_VALARIE_2026-12-12",
+   "name": "Valarie M Weed",
+   "age": "39",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Cont Subst/Possess Synthetics",
+   "more": 1,
+   "ts": 1797103029,
+   "photo": "photos/DOU_WEED_VALARIE_2026-12-12.jpg"
+  },
   {
    "key": "MKE_VANKONINGSVELD_JOHN_635071",
    "name": "John C Vankoningsveld",
@@ -40,7 +51,7 @@
    "age": "33",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Battery",
+   "charge": "Domestic Abuse Surcharges",
    "more": 5,
    "ts": 1797096665,
    "photo": null
@@ -87,7 +98,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797092865,
-   "photo": null
+   "photo": "photos/MKE_GROVES_PETER_380511.jpg"
   },
   {
    "key": "MKE_SINGH_SUKHJINDER_389967",
@@ -517,20 +528,20 @@
    "more": 0,
    "ts": 1797034755,
    "photo": "photos/MAR_HAMER_TANNER_2026-12-11_4107202.jpg"
-  },
-  {
-   "key": "MAR_HAMER_TANNER_2026-12-11",
-   "name": "Tanner Joseph Hamer",
-   "age": "20",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Possession of Child Pornography",
-   "more": 0,
-   "ts": 1797031206,
-   "photo": "photos/MAR_HAMER_TANNER_2026-12-11.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "DOU_WEED_VALARIE_2026-12-12",
+   "name": "Valarie M Weed",
+   "age": "39",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Cont Subst/Possess Synthetics",
+   "more": 1,
+   "ts": 1797103029,
+   "photo": "photos/DOU_WEED_VALARIE_2026-12-12.jpg"
+  },
   {
    "key": "MKE_VANKONINGSVELD_JOHN_635071",
    "name": "John C Vankoningsveld",
@@ -570,7 +581,7 @@
    "age": "33",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Battery",
+   "charge": "Domestic Abuse Surcharges",
    "more": 5,
    "ts": 1797096665,
    "photo": null
@@ -617,7 +628,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797092865,
-   "photo": null
+   "photo": "photos/MKE_GROVES_PETER_380511.jpg"
   },
   {
    "key": "MKE_SINGH_SUKHJINDER_389967",
@@ -4402,17 +4413,6 @@
    "more": 0,
    "ts": 1796846277,
    "photo": "photos/MKE_ALLEN_MARK_408044.jpg"
-  },
-  {
-   "key": "SMITH_JOSEPH_2026-12-09",
-   "name": "Joseph Ryan Smith",
-   "age": "43",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Hold for Court",
-   "more": 0,
-   "ts": 1796844202,
-   "photo": null
   },
   {
    "key": "MKE_MOORE_DAVONTE_398157",
