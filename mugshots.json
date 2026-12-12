@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-12T20:38:44+00:00",
+ "updated": "2026-12-12T21:38:45+00:00",
  "items": [
+  {
+   "key": "MKE_DEMMITH_MALLORY_648776",
+   "name": "Mallory Santina Demmith",
+   "age": "38",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1797110845,
+   "photo": null
+  },
+  {
+   "key": "MKE_NYASANI_JORDAN_648777",
+   "name": "Jordan Markel Nyasani",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797110843,
+   "photo": null
+  },
+  {
+   "key": "ALI_JOMANA_2026-12-12",
+   "name": "Jomana H M A Ali",
+   "age": "23",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 0,
+   "ts": 1797110598,
+   "photo": null
+  },
+  {
+   "key": "WORTHINGTON_LAWRENCE_2026-12-12",
+   "name": "Lawrence A Worthington",
+   "age": "55",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1797109429,
+   "photo": null
+  },
   {
    "key": "TYSON_AARON_2026-12-12",
    "name": "Aaron M Tyson",
@@ -73,10 +117,10 @@
    "age": "33",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Domestic Abuse Surcharges",
+   "charge": "Battery",
    "more": 5,
    "ts": 1797096665,
-   "photo": null
+   "photo": "photos/MKE_GUERRA_DILLON_522017.jpg"
   },
   {
    "key": "MKE_MORRIS_BIANCA_629770",
@@ -187,28 +231,6 @@
    "more": 0,
    "ts": 1797092854,
    "photo": "photos/MKE_TORRESMARRERO_DARIELYS_640534.jpg"
-  },
-  {
-   "key": "MKE_EDWARDS_LAMONTE_640712",
-   "name": "Lamonte DaSolo Edwards",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1797092852,
-   "photo": "photos/MKE_EDWARDS_LAMONTE_640712.jpg"
-  },
-  {
-   "key": "MKE_FAISONJOHNSON_DEVEON_648771",
-   "name": "Deveon D Faison Johnson",
-   "age": "30",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1797092851,
-   "photo": "photos/MKE_FAISONJOHNSON_DEVEON_648771.jpg"
   },
   {
    "key": "MAR_JOHNSON_BRIAN_2026-12-11_641804",
@@ -506,31 +528,53 @@
    "more": 0,
    "ts": 1797038201,
    "photo": "photos/FDL_WILSON_JOHN_2026-12-11.jpg"
-  },
-  {
-   "key": "FDL_MOORE_CHRISTOPHER_2026-12-11",
-   "name": "Christopher L Moore",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797038185,
-   "photo": "photos/FDL_MOORE_CHRISTOPHER_2026-12-11.jpg"
-  },
-  {
-   "key": "YOUNG_DEONTAE_2026-12-11",
-   "name": "Deontae D Young",
-   "age": "34",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1797035001,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_DEMMITH_MALLORY_648776",
+   "name": "Mallory Santina Demmith",
+   "age": "38",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1797110845,
+   "photo": null
+  },
+  {
+   "key": "MKE_NYASANI_JORDAN_648777",
+   "name": "Jordan Markel Nyasani",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797110843,
+   "photo": null
+  },
+  {
+   "key": "ALI_JOMANA_2026-12-12",
+   "name": "Jomana H M A Ali",
+   "age": "23",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 0,
+   "ts": 1797110598,
+   "photo": null
+  },
+  {
+   "key": "WORTHINGTON_LAWRENCE_2026-12-12",
+   "name": "Lawrence A Worthington",
+   "age": "55",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1797109429,
+   "photo": null
+  },
   {
    "key": "TYSON_AARON_2026-12-12",
    "name": "Aaron M Tyson",
@@ -603,10 +647,10 @@
    "age": "33",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Domestic Abuse Surcharges",
+   "charge": "Battery",
    "more": 5,
    "ts": 1797096665,
-   "photo": null
+   "photo": "photos/MKE_GUERRA_DILLON_522017.jpg"
   },
   {
    "key": "MKE_MORRIS_BIANCA_629770",
@@ -3276,8 +3320,8 @@
    "age": "36",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 5,
+   "charge": "Criminal Damage to Property",
+   "more": 3,
    "ts": 1796927251,
    "photo": "photos/MKE_LEE_JERRY_349948.jpg"
   },
@@ -4222,8 +4266,8 @@
    "age": "30",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 4,
+   "charge": "Threat to Cause Bodily Harm to Certain Individuals Involved with a\u2026",
+   "more": 1,
    "ts": 1796857047,
    "photo": "photos/MKE_ROGERS_COREY_527511.jpg"
   },
@@ -4292,28 +4336,6 @@
    "more": 6,
    "ts": 1796851399,
    "photo": null
-  },
-  {
-   "key": "DOU_BRANNAN_TRAVIS_2026-12-09",
-   "name": "Travis W Brannan",
-   "age": "33",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Probation/Parole Violation",
-   "more": 0,
-   "ts": 1796851015,
-   "photo": "photos/DOU_BRANNAN_TRAVIS_2026-12-09.jpg"
-  },
-  {
-   "key": "FDL_MELVILLE_DEVAN_2026-12-09",
-   "name": "Devan Thomas Melville",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796850986,
-   "photo": "photos/FDL_MELVILLE_DEVAN_2026-12-09.jpg"
   },
   {
    "key": "RC_MOSLEY_CHYANN_120011077021754",
