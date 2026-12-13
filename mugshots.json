@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-13T04:21:23+00:00",
+ "updated": "2026-12-13T05:21:04+00:00",
  "items": [
+  {
+   "key": "KEN_SMITH_MARISSA_2026-00006824",
+   "name": "Marissa Nicole Smith",
+   "age": "21",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1797138726,
+   "photo": null
+  },
+  {
+   "key": "KEN_KNIGHT_ELLA_2026-00006825",
+   "name": "Ella J Knight",
+   "age": "22",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797138666,
+   "photo": null
+  },
+  {
+   "key": "MKE_HARRIS_RAYMOND_422025",
+   "name": "Raymond John Harris",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1797137854,
+   "photo": null
+  },
+  {
+   "key": "MKE_ROALEAL_KEIBER_648780",
+   "name": "Keiber Antonio Roa-Leal",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operate w/o Valid License (3rd+ w/in 3Yrs)",
+   "more": 0,
+   "ts": 1797137852,
+   "photo": null
+  },
   {
    "key": "MAR_FEHR_ROXANNE_2026-12-12",
    "name": "Roxanne Lee Fehr",
@@ -266,17 +310,6 @@
    "photo": "photos/MKE_DEMMITH_MALLORY_648776.jpg"
   },
   {
-   "key": "MKE_NYASANI_JORDAN_648777",
-   "name": "Jordan Markel Nyasani",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Domestic Abuse Assessments (TRO/IN JCT)",
-   "more": 5,
-   "ts": 1797110843,
-   "photo": "photos/MKE_NYASANI_JORDAN_648777.jpg"
-  },
-  {
    "key": "ALI_JOMANA_2026-12-12",
    "name": "Jomana H M A Ali",
    "age": "23",
@@ -310,17 +343,6 @@
    "photo": null
   },
   {
-   "key": "MKE_MILLER_TERRY_648775",
-   "name": "Terry Lee Miller",
-   "age": "22",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797105448,
-   "photo": "photos/MKE_MILLER_TERRY_648775.jpg"
-  },
-  {
    "key": "DOU_WEED_VALARIE_2026-12-12",
    "name": "Valarie M Weed",
    "age": "39",
@@ -330,28 +352,6 @@
    "more": 1,
    "ts": 1797103029,
    "photo": "photos/DOU_WEED_VALARIE_2026-12-12.jpg"
-  },
-  {
-   "key": "MKE_VANKONINGSVELD_JOHN_635071",
-   "name": "John C Vankoningsveld",
-   "age": "53",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Burglary-Building or Dwelling",
-   "more": 0,
-   "ts": 1797100048,
-   "photo": "photos/MKE_VANKONINGSVELD_JOHN_635071.jpg"
-  },
-  {
-   "key": "MKE_MAZARIEGOSRODAS_IVAN_648774",
-   "name": "Ivan A Mazariegos Rodas",
-   "age": "38",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797100046,
-   "photo": "photos/MKE_MAZARIEGOSRODAS_IVAN_648774.jpg"
   },
   {
    "key": "RILEY_SEQOUYIA_2026-12-12",
@@ -531,6 +531,50 @@
   }
  ],
  "all_items": [
+  {
+   "key": "KEN_SMITH_MARISSA_2026-00006824",
+   "name": "Marissa Nicole Smith",
+   "age": "21",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1797138726,
+   "photo": null
+  },
+  {
+   "key": "KEN_KNIGHT_ELLA_2026-00006825",
+   "name": "Ella J Knight",
+   "age": "22",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797138666,
+   "photo": null
+  },
+  {
+   "key": "MKE_HARRIS_RAYMOND_422025",
+   "name": "Raymond John Harris",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1797137854,
+   "photo": null
+  },
+  {
+   "key": "MKE_ROALEAL_KEIBER_648780",
+   "name": "Keiber Antonio Roa-Leal",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operate w/o Valid License (3rd+ w/in 3Yrs)",
+   "more": 0,
+   "ts": 1797137852,
+   "photo": null
+  },
   {
    "key": "MAR_FEHR_ROXANNE_2026-12-12",
    "name": "Roxanne Lee Fehr",
