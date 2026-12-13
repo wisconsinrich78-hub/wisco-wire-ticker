@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-13T03:38:48+00:00",
+ "updated": "2026-12-13T04:21:23+00:00",
  "items": [
+  {
+   "key": "MAR_FEHR_ROXANNE_2026-12-12",
+   "name": "Roxanne Lee Fehr",
+   "age": "40",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Operating While Under the Influence 5th",
+   "more": 0,
+   "ts": 1797135558,
+   "photo": "photos/MAR_FEHR_ROXANNE_2026-12-12.jpg"
+  },
+  {
+   "key": "FDL_JENKINS_ADAM_2026-12-12",
+   "name": "Adam Jeffrey Jenkins",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Physical Abuse of a Child",
+   "more": 0,
+   "ts": 1797135391,
+   "photo": "photos/FDL_JENKINS_ADAM_2026-12-12.jpg"
+  },
+  {
+   "key": "KEN_WESTER_DEMERICK_2026-00006822",
+   "name": "Demerick Dion Wester",
+   "age": "27",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797135115,
+   "photo": "photos/KEN_WESTER_DEMERICK_2026-00006822.jpg"
+  },
+  {
+   "key": "MKE_FISHER_TIMOTHY_128736",
+   "name": "Timothy Fisher",
+   "age": "68",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1797134262,
+   "photo": null
+  },
   {
    "key": "MKE_JOHNSON_AMEER_611899",
    "name": "Ameer Johnson",
@@ -120,7 +164,7 @@
    "charge": "Charges Pending",
    "more": 10,
    "ts": 1797121660,
-   "photo": null
+   "photo": "photos/MKE_BLISE_DANIAL_628436.jpg"
   },
   {
    "key": "MAR_HAMER_TANNER_2026-12-11_4107202",
@@ -321,28 +365,6 @@
    "photo": null
   },
   {
-   "key": "MKE_GUERRA_DILLON_522017",
-   "name": "Dillon Dean Guerra",
-   "age": "33",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Battery",
-   "more": 5,
-   "ts": 1797096665,
-   "photo": "photos/MKE_GUERRA_DILLON_522017.jpg"
-  },
-  {
-   "key": "MKE_MORRIS_BIANCA_629770",
-   "name": "Bianca T Morris",
-   "age": "30",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797094646,
-   "photo": "photos/MKE_MORRIS_BIANCA_629770.jpg"
-  },
-  {
    "key": "MAR_JOHNSON_BRIAN_2026-12-11_641804",
    "name": "Brian David Johnson",
    "age": "58",
@@ -506,31 +528,53 @@
    "more": 0,
    "ts": 1797063551,
    "photo": null
-  },
-  {
-   "key": "FDL_ELLIS_TRENTON_2026-12-12",
-   "name": "Trenton Jhamal Ellis",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Felony Bail Jumping",
-   "more": 2,
-   "ts": 1797063371,
-   "photo": "photos/FDL_ELLIS_TRENTON_2026-12-12.jpg"
-  },
-  {
-   "key": "PETROWITZ_NICHOLAS_2026-12-12",
-   "name": "Nicholas Charles Petrowitz",
-   "age": "19",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Battery",
-   "more": 1,
-   "ts": 1797062631,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MAR_FEHR_ROXANNE_2026-12-12",
+   "name": "Roxanne Lee Fehr",
+   "age": "40",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Operating While Under the Influence 5th",
+   "more": 0,
+   "ts": 1797135558,
+   "photo": "photos/MAR_FEHR_ROXANNE_2026-12-12.jpg"
+  },
+  {
+   "key": "FDL_JENKINS_ADAM_2026-12-12",
+   "name": "Adam Jeffrey Jenkins",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Physical Abuse of a Child",
+   "more": 0,
+   "ts": 1797135391,
+   "photo": "photos/FDL_JENKINS_ADAM_2026-12-12.jpg"
+  },
+  {
+   "key": "KEN_WESTER_DEMERICK_2026-00006822",
+   "name": "Demerick Dion Wester",
+   "age": "27",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797135115,
+   "photo": "photos/KEN_WESTER_DEMERICK_2026-00006822.jpg"
+  },
+  {
+   "key": "MKE_FISHER_TIMOTHY_128736",
+   "name": "Timothy Fisher",
+   "age": "68",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1797134262,
+   "photo": null
+  },
   {
    "key": "MKE_JOHNSON_AMEER_611899",
    "name": "Ameer Johnson",
@@ -650,7 +694,7 @@
    "charge": "Charges Pending",
    "more": 10,
    "ts": 1797121660,
-   "photo": null
+   "photo": "photos/MKE_BLISE_DANIAL_628436.jpg"
   },
   {
    "key": "MAR_HAMER_TANNER_2026-12-11_4107202",
