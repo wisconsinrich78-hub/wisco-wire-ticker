@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-13T00:10:53+00:00",
+ "updated": "2026-12-13T00:38:44+00:00",
  "items": [
+  {
+   "key": "MKE_BLISE_DANIAL_628436",
+   "name": "Danial Charles Blise",
+   "age": "60",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 9,
+   "ts": 1797121660,
+   "photo": null
+  },
+  {
+   "key": "MAR_HAMER_TANNER_2026-12-11_4107202",
+   "name": "Tanner J Hamer",
+   "age": "20",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possession of Child Pornography",
+   "more": 0,
+   "ts": 1797121235,
+   "photo": "photos/MAR_HAMER_TANNER_2026-12-11_4107202.jpg"
+  },
+  {
+   "key": "MAR_CAUTHEN_TRISHA_2026-12-12_8460014",
+   "name": "Trisha Lynn Cauthen",
+   "age": "40",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 1,
+   "ts": 1797121197,
+   "photo": "photos/MAR_CAUTHEN_TRISHA_2026-12-12_8460014.jpg"
+  },
+  {
+   "key": "MAR_HAWN_ROBERT_2026-12-12",
+   "name": "Robert Eugene Hawn",
+   "age": "52",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 1,
+   "ts": 1797121161,
+   "photo": "photos/MAR_HAWN_ROBERT_2026-12-12.jpg"
+  },
+  {
+   "key": "FDL_REH_HEATHER_2026-12-12",
+   "name": "Heather Linn Reh",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Strangulation and Suffocation",
+   "more": 0,
+   "ts": 1797121002,
+   "photo": "photos/FDL_REH_HEATHER_2026-12-12.jpg"
+  },
+  {
+   "key": "FDL_REH_JUSTIN_2026-12-12",
+   "name": "Justin A Reh",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "False Imprisonment",
+   "more": 1,
+   "ts": 1797121002,
+   "photo": null
+  },
   {
    "key": "KEN_QUADE_HAYLIN_2026-00006820",
    "name": "Haylin James Quade",
@@ -233,17 +299,6 @@
    "photo": "photos/MKE_BECK_RAFEEQ_613331.jpg"
   },
   {
-   "key": "MKE_JACKSON_CLIFFORD_622235",
-   "name": "Clifford Jackson",
-   "age": "47",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1797092857,
-   "photo": "photos/MKE_JACKSON_CLIFFORD_622235.jpg"
-  },
-  {
    "key": "MAR_JOHNSON_BRIAN_2026-12-11_641804",
    "name": "Brian David Johnson",
    "age": "58",
@@ -473,64 +528,75 @@
    "more": 1,
    "ts": 1797056165,
    "photo": null
-  },
-  {
-   "key": "HOU_TRAYLOR_TERRANCEVASHANE_6353",
-   "name": "Terrance Vashane Traylor",
-   "age": "51",
-   "county": "Houston County, MN",
-   "region": "southwest",
-   "charge": "Tampering w/a Witness-Aggravated First Degree (Hold for Another\u2026",
-   "more": 1,
-   "ts": 1797055432,
-   "photo": "photos/HOU_TRAYLOR_TERRANCEVASHANE_6353.jpg"
-  },
-  {
-   "key": "MAR_ADDISON_ANGELINE_2026-12-11",
-   "name": "Angeline Marie Addison",
-   "age": "21",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Disorderly Conduct",
-   "more": 2,
-   "ts": 1797052773,
-   "photo": "photos/MAR_ADDISON_ANGELINE_2026-12-11.jpg"
-  },
-  {
-   "key": "DOU_WICKLUND_APRIL_2026-12-11",
-   "name": "April M Wicklund",
-   "age": "42",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Contempt of Court",
-   "more": 0,
-   "ts": 1797048998,
-   "photo": "photos/DOU_WICKLUND_APRIL_2026-12-11.jpg"
-  },
-  {
-   "key": "MAR_WEBSTER_JEFFREY_2026-12-11",
-   "name": "Jeffrey Ross Webster",
-   "age": "44",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Operating While Under the Influence 2nd",
-   "more": 0,
-   "ts": 1797045674,
-   "photo": "photos/MAR_WEBSTER_JEFFREY_2026-12-11.jpg"
-  },
-  {
-   "key": "HOU_KOUNTKOFSKY_BRANDON_6351",
-   "name": "Brandon Kountkofsky",
-   "age": "41",
-   "county": "Houston County, MN",
-   "region": "southwest",
-   "charge": "Traffic - DWI - Operate Motor Vehicle Under I (Sentenced)",
-   "more": 0,
-   "ts": 1797041034,
-   "photo": "photos/HOU_KOUNTKOFSKY_BRANDON_6351.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_BLISE_DANIAL_628436",
+   "name": "Danial Charles Blise",
+   "age": "60",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 9,
+   "ts": 1797121660,
+   "photo": null
+  },
+  {
+   "key": "MAR_HAMER_TANNER_2026-12-11_4107202",
+   "name": "Tanner J Hamer",
+   "age": "20",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possession of Child Pornography",
+   "more": 0,
+   "ts": 1797121235,
+   "photo": "photos/MAR_HAMER_TANNER_2026-12-11_4107202.jpg"
+  },
+  {
+   "key": "MAR_CAUTHEN_TRISHA_2026-12-12_8460014",
+   "name": "Trisha Lynn Cauthen",
+   "age": "40",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 1,
+   "ts": 1797121197,
+   "photo": "photos/MAR_CAUTHEN_TRISHA_2026-12-12_8460014.jpg"
+  },
+  {
+   "key": "MAR_HAWN_ROBERT_2026-12-12",
+   "name": "Robert Eugene Hawn",
+   "age": "52",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 1,
+   "ts": 1797121161,
+   "photo": "photos/MAR_HAWN_ROBERT_2026-12-12.jpg"
+  },
+  {
+   "key": "FDL_REH_HEATHER_2026-12-12",
+   "name": "Heather Linn Reh",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Strangulation and Suffocation",
+   "more": 0,
+   "ts": 1797121002,
+   "photo": "photos/FDL_REH_HEATHER_2026-12-12.jpg"
+  },
+  {
+   "key": "FDL_REH_JUSTIN_2026-12-12",
+   "name": "Justin A Reh",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "False Imprisonment",
+   "more": 1,
+   "ts": 1797121002,
+   "photo": null
+  },
   {
    "key": "KEN_QUADE_HAYLIN_2026-00006820",
    "name": "Haylin James Quade",
@@ -1586,17 +1652,6 @@
    "more": 0,
    "ts": 1797035001,
    "photo": null
-  },
-  {
-   "key": "MAR_HAMER_TANNER_2026-12-11_4107202",
-   "name": "Tanner Joseph Hamer",
-   "age": "20",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Possession of Child Pornography",
-   "more": 0,
-   "ts": 1797034755,
-   "photo": "photos/MAR_HAMER_TANNER_2026-12-11_4107202.jpg"
   },
   {
    "key": "KEN_WESLEY_DRAVAIL_2026-00006803",
