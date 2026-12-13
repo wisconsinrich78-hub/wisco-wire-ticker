@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-13T21:38:45+00:00",
+ "updated": "2026-12-13T22:38:55+00:00",
  "items": [
+  {
+   "key": "FDL_LUND_RICHARD_2026-12-13",
+   "name": "Richard Lee Lund",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1797200201,
+   "photo": "photos/FDL_LUND_RICHARD_2026-12-13.jpg"
+  },
+  {
+   "key": "KEN_HERMAN_CHANCE_2026-00006842",
+   "name": "Chance Terrell Herman",
+   "age": "34",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797199825,
+   "photo": "photos/KEN_HERMAN_CHANCE_2026-00006842.jpg"
+  },
+  {
+   "key": "MKE_ALIHUSSAIN_SADIK_648791",
+   "name": "Sadik Hussein Bin Ali Hussain",
+   "age": "16",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1797199047,
+   "photo": null
+  },
   {
    "key": "MAR_JUANJIMENEZ_MARCOS_2026-12-13_17220201",
    "name": "Marcos Michel Juanjimenez",
@@ -40,7 +73,7 @@
    "age": "57",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Retail Theft - Intentionally Take >$500 - $5000)",
    "more": 0,
    "ts": 1797195737,
    "photo": null
@@ -54,7 +87,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1797195734,
-   "photo": null
+   "photo": "photos/MKE_JONES_LOVE_648789.jpg"
   },
   {
    "key": "MKE_RIVERAVILLAMIZAR_BRAYAN_648790",
@@ -87,7 +120,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797193645,
-   "photo": null
+   "photo": "photos/MKE_ESCOBAR_RICARDO_625213.jpg"
   },
   {
    "key": "MKE_MAYFIELD_JONNIE_648787",
@@ -98,7 +131,7 @@
    "charge": "Ignition Interlock Device Tampering/Failure to Install/Violate Court\u2026",
    "more": 4,
    "ts": 1797191910,
-   "photo": null
+   "photo": "photos/MKE_MAYFIELD_JONNIE_648787.jpg"
   },
   {
    "key": "MKE_DIBELLA_KYLIE_648788",
@@ -198,28 +231,6 @@
    "more": 1,
    "ts": 1797186635,
    "photo": "photos/MKE_COLLINS_LORI_620479.jpg"
-  },
-  {
-   "key": "MKE_DIOSODADO_NICOLAS_620651",
-   "name": "Nicolas C Diosodado",
-   "age": "33",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797186626,
-   "photo": "photos/MKE_DIOSODADO_NICOLAS_620651.jpg"
-  },
-  {
-   "key": "MKE_THOMAS_LONDON_627343",
-   "name": "London Earl Thomas",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797186616,
-   "photo": "photos/MKE_THOMAS_LONDON_627343.jpg"
   },
   {
    "key": "MAR_JUANJIMENEZ_MARCOS_2026-12-13",
@@ -517,20 +528,42 @@
    "more": 0,
    "ts": 1797110598,
    "photo": null
-  },
-  {
-   "key": "WORTHINGTON_LAWRENCE_2026-12-12",
-   "name": "Lawrence A Worthington",
-   "age": "55",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1797109429,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "FDL_LUND_RICHARD_2026-12-13",
+   "name": "Richard Lee Lund",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1797200201,
+   "photo": "photos/FDL_LUND_RICHARD_2026-12-13.jpg"
+  },
+  {
+   "key": "KEN_HERMAN_CHANCE_2026-00006842",
+   "name": "Chance Terrell Herman",
+   "age": "34",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797199825,
+   "photo": "photos/KEN_HERMAN_CHANCE_2026-00006842.jpg"
+  },
+  {
+   "key": "MKE_ALIHUSSAIN_SADIK_648791",
+   "name": "Sadik Hussein Bin Ali Hussain",
+   "age": "16",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1797199047,
+   "photo": null
+  },
   {
    "key": "MAR_JUANJIMENEZ_MARCOS_2026-12-13_17220201",
    "name": "Marcos Michel Juanjimenez",
@@ -570,7 +603,7 @@
    "age": "57",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Retail Theft - Intentionally Take >$500 - $5000)",
    "more": 0,
    "ts": 1797195737,
    "photo": null
@@ -584,7 +617,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1797195734,
-   "photo": null
+   "photo": "photos/MKE_JONES_LOVE_648789.jpg"
   },
   {
    "key": "MKE_RIVERAVILLAMIZAR_BRAYAN_648790",
@@ -617,7 +650,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797193645,
-   "photo": null
+   "photo": "photos/MKE_ESCOBAR_RICARDO_625213.jpg"
   },
   {
    "key": "MKE_MAYFIELD_JONNIE_648787",
@@ -628,7 +661,7 @@
    "charge": "Ignition Interlock Device Tampering/Failure to Install/Violate Court\u2026",
    "more": 4,
    "ts": 1797191910,
-   "photo": null
+   "photo": "photos/MKE_MAYFIELD_JONNIE_648787.jpg"
   },
   {
    "key": "MKE_DIBELLA_KYLIE_648788",
@@ -2352,8 +2385,8 @@
    "age": "18",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
+   "charge": "Operating While Suspended",
+   "more": 1,
    "ts": 1797042442,
    "photo": "photos/MKE_HARDINGHOOD_DEVION_641627.jpg"
   },
@@ -3100,7 +3133,7 @@
    "age": "20",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "Possess w/Intent-THC (<=200 grams)",
    "more": 3,
    "ts": 1797006634,
    "photo": "photos/MKE_BRYANT_DARYELL_648756.jpg"
@@ -3940,61 +3973,6 @@
    "more": 0,
    "ts": 1796943447,
    "photo": "photos/MKE_HAWTHORNE_KAIERRA_648743.jpg"
-  },
-  {
-   "key": "HANKEL_MALACHI_2026-12-10",
-   "name": "Malachi C Hankel",
-   "age": "41",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 0,
-   "ts": 1796941406,
-   "photo": null
-  },
-  {
-   "key": "MAR_WHITE_CODY_2026-12-10",
-   "name": "Cody Michael White",
-   "age": "34",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Possession of THC",
-   "more": 3,
-   "ts": 1796941120,
-   "photo": "photos/MAR_WHITE_CODY_2026-12-10.jpg"
-  },
-  {
-   "key": "KEN_WICKLINETAYLOR_BRITTANY_2026-00006774",
-   "name": "Brittany Amber Wickline-Taylor",
-   "age": "36",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 3,
-   "ts": 1796941039,
-   "photo": "photos/KEN_WICKLINETAYLOR_BRITTANY_2026-00006774.jpg"
-  },
-  {
-   "key": "DOU_HOULE_DAVID_2026-12-10",
-   "name": "David R Houle",
-   "age": "65",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Probation/Parole Violation",
-   "more": 0,
-   "ts": 1796940963,
-   "photo": "photos/DOU_HOULE_DAVID_2026-12-10.jpg"
-  },
-  {
-   "key": "FDL_BALDERAS_MARTINA_2026-12-10",
-   "name": "Martina Marie Balderas",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1796940962,
-   "photo": "photos/FDL_BALDERAS_MARTINA_2026-12-10.jpg"
   },
   {
    "key": "MKE_TORRES_CHRISTIAN_633007",
