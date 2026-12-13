@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-13T08:38:44+00:00",
+ "updated": "2026-12-13T09:21:39+00:00",
  "items": [
+  {
+   "key": "KEN_CLAVIJOMARTINEZ_RUBEN_2026-00006832",
+   "name": "Ruben Clavijo-Martinez",
+   "age": "35",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797153336,
+   "photo": null
+  },
+  {
+   "key": "GUNTER_JOSEF_2026-12-13",
+   "name": "Josef Gunter",
+   "age": "28",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Battery",
+   "more": 1,
+   "ts": 1797152632,
+   "photo": null
+  },
   {
    "key": "MKE_MARTINEZ_CRISTINO_648782",
    "name": "Cristino M Martinez",
@@ -21,7 +43,7 @@
    "charge": "Arson of Property Other Than Building",
    "more": 1,
    "ts": 1797148666,
-   "photo": null
+   "photo": "photos/MKE_HERNANDEZ_EDUARDO_367516.jpg"
   },
   {
    "key": "MKE_PEREZ_ABELARDO_623610",
@@ -187,17 +209,6 @@
    "more": 0,
    "ts": 1797135115,
    "photo": "photos/KEN_WESTER_DEMERICK_2026-00006822.jpg"
-  },
-  {
-   "key": "MKE_FISHER_TIMOTHY_128736",
-   "name": "Timothy Fisher",
-   "age": "68",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1797134262,
-   "photo": null
   },
   {
    "key": "TILLMAN_JUSTIN_2026-12-12",
@@ -517,20 +528,31 @@
    "more": 2,
    "ts": 1797063603,
    "photo": "photos/MAR_ADDISON_ANGELINE_2026-12-11_13796403.jpg"
-  },
-  {
-   "key": "MAR_MEDRANO_HIRAM_2026-12-11",
-   "name": "Hiram Medrano",
-   "age": "33",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Operating While Under the Influence 2nd",
-   "more": 0,
-   "ts": 1797063551,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "KEN_CLAVIJOMARTINEZ_RUBEN_2026-00006832",
+   "name": "Ruben Clavijo-Martinez",
+   "age": "35",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797153336,
+   "photo": null
+  },
+  {
+   "key": "GUNTER_JOSEF_2026-12-13",
+   "name": "Josef Gunter",
+   "age": "28",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Battery",
+   "more": 1,
+   "ts": 1797152632,
+   "photo": null
+  },
   {
    "key": "MKE_MARTINEZ_CRISTINO_648782",
    "name": "Cristino M Martinez",
@@ -551,7 +573,7 @@
    "charge": "Arson of Property Other Than Building",
    "more": 1,
    "ts": 1797148666,
-   "photo": null
+   "photo": "photos/MKE_HERNANDEZ_EDUARDO_367516.jpg"
   },
   {
    "key": "MKE_PEREZ_ABELARDO_623610",
