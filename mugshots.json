@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-13T19:38:46+00:00",
+ "updated": "2026-12-13T20:38:47+00:00",
  "items": [
+  {
+   "key": "MKE_BROWN_KARIEONA_621319",
+   "name": "Karieona Shaney Brown",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1797193647,
+   "photo": null
+  },
+  {
+   "key": "MKE_ESCOBAR_RICARDO_625213",
+   "name": "Ricardo Escobar",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797193645,
+   "photo": null
+  },
+  {
+   "key": "MKE_MAYFIELD_JONNIE_648787",
+   "name": "Jonnie Mayfield",
+   "age": "38",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Ignition Interlock Device Tampering/Failure to Install/Violate Court\u2026",
+   "more": 4,
+   "ts": 1797191910,
+   "photo": null
+  },
+  {
+   "key": "MKE_DIBELLA_KYLIE_648788",
+   "name": "Kylie D Dibella",
+   "age": "21",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1797191907,
+   "photo": null
+  },
   {
    "key": "DOU_WATTS_FREDERICK_2026-12-13",
    "name": "Frederick D Watts",
@@ -156,28 +200,6 @@
    "photo": "photos/MKE_CRUZ_VANESSA_648784.jpg"
   },
   {
-   "key": "MKE_STALLION_IMANI_648785",
-   "name": "Imani N Stallion",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1797186550,
-   "photo": "photos/MKE_STALLION_IMANI_648785.jpg"
-  },
-  {
-   "key": "MKE_DELEON_SHARICE_648786",
-   "name": "Sharice Joelany Deleon",
-   "age": "22",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1797186539,
-   "photo": "photos/MKE_DELEON_SHARICE_648786.jpg"
-  },
-  {
    "key": "MAR_JUANJIMENEZ_MARCOS_2026-12-13",
    "name": "Marcos Juanjimenez",
    "age": "23",
@@ -233,17 +255,6 @@
    "photo": "photos/MAR_WHITE_ALYSSA_2026-12-13_11491001.jpg"
   },
   {
-   "key": "KEN_WILLIAMS_ISAIAH_2026-00006836",
-   "name": "Isaiah Deshawn Williams",
-   "age": "29",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1797178700,
-   "photo": "photos/KEN_WILLIAMS_ISAIAH_2026-00006836.jpg"
-  },
-  {
    "key": "FDL_KRAEMER_DESHAWN_2026-12-13",
    "name": "Deshawn Scott Kraemer",
    "age": "",
@@ -253,17 +264,6 @@
    "more": 0,
    "ts": 1797178626,
    "photo": "photos/FDL_KRAEMER_DESHAWN_2026-12-13.jpg"
-  },
-  {
-   "key": "KEN_LANDRY_TIMOTHY_2026-00006834",
-   "name": "TIMOTHY LEROY Senior LANDRY",
-   "age": "43",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1797178617,
-   "photo": "photos/KEN_LANDRY_TIMOTHY_2026-00006834.jpg"
   },
   {
    "key": "TREM_WALZ_ZACHARY_2385",
@@ -531,6 +531,50 @@
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_BROWN_KARIEONA_621319",
+   "name": "Karieona Shaney Brown",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1797193647,
+   "photo": null
+  },
+  {
+   "key": "MKE_ESCOBAR_RICARDO_625213",
+   "name": "Ricardo Escobar",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797193645,
+   "photo": null
+  },
+  {
+   "key": "MKE_MAYFIELD_JONNIE_648787",
+   "name": "Jonnie Mayfield",
+   "age": "38",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Ignition Interlock Device Tampering/Failure to Install/Violate Court\u2026",
+   "more": 4,
+   "ts": 1797191910,
+   "photo": null
+  },
+  {
+   "key": "MKE_DIBELLA_KYLIE_648788",
+   "name": "Kylie D Dibella",
+   "age": "21",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1797191907,
+   "photo": null
+  },
   {
    "key": "DOU_WATTS_FREDERICK_2026-12-13",
    "name": "Frederick D Watts",
@@ -3397,8 +3441,8 @@
    "age": "47",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
+   "charge": "Domestic Abuse Repeater - Dom Abuse Surcharge/10 Years",
+   "more": 7,
    "ts": 1796965043,
    "photo": "photos/MKE_DOWDY_DONALD_321552.jpg"
   },
@@ -3629,7 +3673,7 @@
    "county": "Milwaukee County",
    "region": "southeast",
    "charge": "Charges Pending",
-   "more": 5,
+   "more": 13,
    "ts": 1796950646,
    "photo": "photos/MKE_RAMSEUR_KEISHA_648746.jpg"
   },
@@ -3942,17 +3986,6 @@
    "photo": "photos/FDL_FITZSIMMONS_KILIAN_2026-12-10.jpg"
   },
   {
-   "key": "MAR_KASAT_ARIEL_2026-12-10_11298502",
-   "name": "Ariel Kilee Kasat",
-   "age": "19",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Neglecting a Child - Necessary Care (Consequence Great Bodil",
-   "more": 1,
-   "ts": 1796934599,
-   "photo": "photos/MAR_KASAT_ARIEL_2026-12-10_11298502.jpg"
-  },
-  {
    "key": "MKE_LASKOWSKI_AYDEN_641653",
    "name": "Ayden Richard Laskowski",
    "age": "21",
@@ -3973,39 +4006,6 @@
    "more": 0,
    "ts": 1796934469,
    "photo": "photos/MKE_MARTINEZ_GISELL_648738.jpg"
-  },
-  {
-   "key": "MAR_RATTANASACK_KHAM_2026-12-10",
-   "name": "Kham Rattanasack",
-   "age": "24",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 3,
-   "ts": 1796934445,
-   "photo": "photos/MAR_RATTANASACK_KHAM_2026-12-10.jpg"
-  },
-  {
-   "key": "MAR_ALSOWITI_AMIR_2026-12-10_1519",
-   "name": "Amir Mohammed Alsowiti",
-   "age": "46",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796934171,
-   "photo": null
-  },
-  {
-   "key": "KEN_ORTEGA_NAYELI_2026-00006773",
-   "name": "Nayeli Yadira Ortega",
-   "age": "31",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Resisting or Obstructing an Officer",
-   "more": 3,
-   "ts": 1796933730,
-   "photo": "photos/KEN_ORTEGA_NAYELI_2026-00006773.jpg"
   },
   {
    "key": "MKE_SPEARS_SAMUEL_259471",
@@ -4699,17 +4699,6 @@
    "more": 4,
    "ts": 1796785493,
    "photo": "photos/RC_AVILA_LUKAS_120011076997703.jpg"
-  },
-  {
-   "key": "MKE_WILKERSON_DESHAWN_614656",
-   "name": "Deshawn Marquez Wilkerson",
-   "age": "29",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1796783246,
-   "photo": "photos/MKE_WILKERSON_DESHAWN_614656.jpg"
   },
   {
    "key": "MKE_POWELL_JOEDIC_643194",
