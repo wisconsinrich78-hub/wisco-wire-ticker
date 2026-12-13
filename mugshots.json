@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-13T01:38:43+00:00",
+ "updated": "2026-12-13T02:38:44+00:00",
  "items": [
+  {
+   "key": "MKE_COVINGTON_CHRISTOPHER_256976",
+   "name": "Christopher Wesley Covington",
+   "age": "50",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797128867,
+   "photo": null
+  },
+  {
+   "key": "MKE_SWAN_DAESHAWN_614204",
+   "name": "Daeshawn Swan",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operate w/o Valid License (2nd w/in 3 Yrs)",
+   "more": 0,
+   "ts": 1797128863,
+   "photo": null
+  },
+  {
+   "key": "JENSEN_DUSTIN_2026-12-12",
+   "name": "Dustin F Jensen",
+   "age": "27",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Burglary-Building or Dwelling",
+   "more": 1,
+   "ts": 1797128603,
+   "photo": null
+  },
+  {
+   "key": "FDL_FRENN_BONYEN_2026-12-12",
+   "name": "Bonyen D Frenn",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1797128182,
+   "photo": "photos/FDL_FRENN_BONYEN_2026-12-12.jpg"
+  },
   {
    "key": "FDL_GRACE_TODD_2026-12-12",
    "name": "Todd J Grace",
@@ -288,28 +332,6 @@
    "photo": "photos/MKE_SINGH_SUKHJINDER_389967.jpg"
   },
   {
-   "key": "MKE_WILLIAMS_THOMAS_610488",
-   "name": "Thomas Abdullah Williams",
-   "age": "28",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1797092861,
-   "photo": "photos/MKE_WILLIAMS_THOMAS_610488.jpg"
-  },
-  {
-   "key": "MKE_BECK_RAFEEQ_613331",
-   "name": "Rafeeq Beck",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797092860,
-   "photo": "photos/MKE_BECK_RAFEEQ_613331.jpg"
-  },
-  {
    "key": "MAR_JOHNSON_BRIAN_2026-12-11_641804",
    "name": "Brian David Johnson",
    "age": "58",
@@ -506,31 +528,53 @@
    "more": 0,
    "ts": 1797059801,
    "photo": "photos/DOU_DAHL_JENNIFER_2026-12-12.jpg"
+  }
+ ],
+ "all_items": [
+  {
+   "key": "MKE_COVINGTON_CHRISTOPHER_256976",
+   "name": "Christopher Wesley Covington",
+   "age": "50",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797128867,
+   "photo": null
   },
   {
-   "key": "MAR_JOHNSON_BRIAN_2026-12-11",
-   "name": "Brian David Johnson",
-   "age": "58",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
+   "key": "MKE_SWAN_DAESHAWN_614204",
+   "name": "Daeshawn Swan",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operate w/o Valid License (2nd w/in 3 Yrs)",
    "more": 0,
-   "ts": 1797056357,
-   "photo": "photos/MAR_JOHNSON_BRIAN_2026-12-11.jpg"
+   "ts": 1797128863,
+   "photo": null
   },
   {
-   "key": "FDL_GUSTAFSON_CRAIG_2026-12-11",
-   "name": "Craig Andrew Gustafson",
+   "key": "JENSEN_DUSTIN_2026-12-12",
+   "name": "Dustin F Jensen",
+   "age": "27",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Burglary-Building or Dwelling",
+   "more": 1,
+   "ts": 1797128603,
+   "photo": null
+  },
+  {
+   "key": "FDL_FRENN_BONYEN_2026-12-12",
+   "name": "Bonyen D Frenn",
    "age": "",
    "county": "Fond du Lac County",
    "region": "northeast",
    "charge": "Disorderly Conduct",
-   "more": 2,
-   "ts": 1797056169,
-   "photo": null
-  }
- ],
- "all_items": [
+   "more": 1,
+   "ts": 1797128182,
+   "photo": "photos/FDL_FRENN_BONYEN_2026-12-12.jpg"
+  },
   {
    "key": "FDL_GRACE_TODD_2026-12-12",
    "name": "Todd J Grace",
