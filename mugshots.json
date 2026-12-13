@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-13T05:38:46+00:00",
+ "updated": "2026-12-13T06:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_GLADNEYETAL_AUNDREY_541988",
+   "name": "Aundrey Z Gladney ET AL",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797143253,
+   "photo": null
+  },
+  {
+   "key": "MKE_HEUN_SARAH_2045863",
+   "name": "Sarah L Heun",
+   "age": "44",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1797143251,
+   "photo": null
+  },
+  {
+   "key": "KEN_STODALLWHEELER_ALEX_2026-00006826",
+   "name": "Alex James Stodall-Wheeler",
+   "age": "37",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 2,
+   "ts": 1797142878,
+   "photo": null
+  },
+  {
+   "key": "KEN_RIGNEY_GAVIN_2026-00006823",
+   "name": "Gavin Michael Rigney",
+   "age": "29",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Unreasonable and Imprudent Speed",
+   "more": 2,
+   "ts": 1797142806,
+   "photo": "photos/KEN_RIGNEY_GAVIN_2026-00006823.jpg"
+  },
+  {
+   "key": "KEN_JONES_DAQUANTAY_2026-00006812",
+   "name": "Daquantay Lashawn Jones",
+   "age": "21",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Criminal Damage to Property",
+   "more": 3,
+   "ts": 1797142590,
+   "photo": "photos/KEN_JONES_DAQUANTAY_2026-00006812.jpg"
+  },
   {
    "key": "MKE_HOLLINS_TAREDIOUS_648781",
    "name": "Taredious L Hollins",
@@ -139,10 +194,10 @@
    "age": "20",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Resist or Obstruct an Officer",
+   "more": 3,
    "ts": 1797131371,
-   "photo": null
+   "photo": "photos/KEN_RAMOS_AYLIN_2026-00006821.jpg"
   },
   {
    "key": "TILLMAN_JUSTIN_2026-12-12",
@@ -153,28 +208,6 @@
    "charge": "Bail Jumping-Misdemeanor",
    "more": 1,
    "ts": 1797131029,
-   "photo": null
-  },
-  {
-   "key": "MKE_COVINGTON_CHRISTOPHER_256976",
-   "name": "Christopher Wesley Covington",
-   "age": "50",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797128867,
-   "photo": null
-  },
-  {
-   "key": "MKE_SWAN_DAESHAWN_614204",
-   "name": "Daeshawn Swan",
-   "age": "28",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Operate w/o Valid License (2nd w/in 3 Yrs)",
-   "more": 0,
-   "ts": 1797128863,
    "photo": null
   },
   {
@@ -209,17 +242,6 @@
    "more": 3,
    "ts": 1797124583,
    "photo": "photos/FDL_GRACE_TODD_2026-12-12.jpg"
-  },
-  {
-   "key": "MKE_BLISE_DANIAL_628436",
-   "name": "Danial Charles Blise",
-   "age": "60",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 10,
-   "ts": 1797121660,
-   "photo": "photos/MKE_BLISE_DANIAL_628436.jpg"
   },
   {
    "key": "MAR_HAMER_TANNER_2026-12-11_4107202",
@@ -275,28 +297,6 @@
    "more": 1,
    "ts": 1797121002,
    "photo": null
-  },
-  {
-   "key": "KEN_QUADE_HAYLIN_2026-00006820",
-   "name": "Haylin James Quade",
-   "age": "23",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 2,
-   "ts": 1797120593,
-   "photo": null
-  },
-  {
-   "key": "MKE_JOHNSON_LONNELL_504498",
-   "name": "Lonnell Detric Johnson",
-   "age": "42",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1797119901,
-   "photo": "photos/MKE_JOHNSON_LONNELL_504498.jpg"
   },
   {
    "key": "FDL_NORDQUIST_MICHAEL_2026-12-12",
@@ -532,6 +532,61 @@
  ],
  "all_items": [
   {
+   "key": "MKE_GLADNEYETAL_AUNDREY_541988",
+   "name": "Aundrey Z Gladney ET AL",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797143253,
+   "photo": null
+  },
+  {
+   "key": "MKE_HEUN_SARAH_2045863",
+   "name": "Sarah L Heun",
+   "age": "44",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1797143251,
+   "photo": null
+  },
+  {
+   "key": "KEN_STODALLWHEELER_ALEX_2026-00006826",
+   "name": "Alex James Stodall-Wheeler",
+   "age": "37",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 2,
+   "ts": 1797142878,
+   "photo": null
+  },
+  {
+   "key": "KEN_RIGNEY_GAVIN_2026-00006823",
+   "name": "Gavin Michael Rigney",
+   "age": "29",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Unreasonable and Imprudent Speed",
+   "more": 2,
+   "ts": 1797142806,
+   "photo": "photos/KEN_RIGNEY_GAVIN_2026-00006823.jpg"
+  },
+  {
+   "key": "KEN_JONES_DAQUANTAY_2026-00006812",
+   "name": "Daquantay Lashawn Jones",
+   "age": "21",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Criminal Damage to Property",
+   "more": 3,
+   "ts": 1797142590,
+   "photo": "photos/KEN_JONES_DAQUANTAY_2026-00006812.jpg"
+  },
+  {
    "key": "MKE_HOLLINS_TAREDIOUS_648781",
    "name": "Taredious L Hollins",
    "age": "26",
@@ -669,10 +724,10 @@
    "age": "20",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Resist or Obstruct an Officer",
+   "more": 3,
    "ts": 1797131371,
-   "photo": null
+   "photo": "photos/KEN_RAMOS_AYLIN_2026-00006821.jpg"
   },
   {
    "key": "TILLMAN_JUSTIN_2026-12-12",
@@ -4281,61 +4336,6 @@
    "more": 0,
    "ts": 1796885846,
    "photo": "photos/MKE_BARNER_KEYMONI_648728.jpg"
-  },
-  {
-   "key": "MKE_LISCHEFSKI_JAMES_261615",
-   "name": "James Orlando Lischefski",
-   "age": "51",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796884045,
-   "photo": "photos/MKE_LISCHEFSKI_JAMES_261615.jpg"
-  },
-  {
-   "key": "MKE_GROVER_DIANE_605103",
-   "name": "Diane Grover",
-   "age": "69",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796884044,
-   "photo": "photos/MKE_GROVER_DIANE_605103.jpg"
-  },
-  {
-   "key": "MKE_HARRISONMCMILLIAN_LANAY_648727",
-   "name": "Lanay A Harrison McMillian",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796884042,
-   "photo": "photos/MKE_HARRISONMCMILLIAN_LANAY_648727.jpg"
-  },
-  {
-   "key": "DOU_FONTAINE_JOSEPH_2026-12-09",
-   "name": "Joseph R Fontaine",
-   "age": "28",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Warrant Arrest",
-   "more": 1,
-   "ts": 1796883409,
-   "photo": "photos/DOU_FONTAINE_JOSEPH_2026-12-09.jpg"
-  },
-  {
-   "key": "FDL_PETERSON_KENNETH_2026-12-09",
-   "name": "Kenneth Michael Peterson",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796883389,
-   "photo": "photos/FDL_PETERSON_KENNETH_2026-12-09.jpg"
   },
   {
    "key": "MKE_GRANT_KEYON_420474",
