@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-13T10:09:20+00:00",
+ "updated": "2026-12-13T16:09:28+00:00",
  "items": [
+  {
+   "key": "TREM_WALZ_ZACHARY_2385",
+   "name": "Zachary John Walz",
+   "age": "29",
+   "county": "Trempealeau County",
+   "region": "southwest",
+   "charge": "Possession of THC (Tetrahydrocannabinols)",
+   "more": 1,
+   "ts": 1797177876,
+   "photo": "photos/TREM_WALZ_ZACHARY_2385.jpg"
+  },
+  {
+   "key": "TREM_WALZ_LISA_4482",
+   "name": "Lisa Marie Walz",
+   "age": "60",
+   "county": "Trempealeau County",
+   "region": "southwest",
+   "charge": "Maintain Drug Trafficking Place",
+   "more": 0,
+   "ts": 1797177869,
+   "photo": "photos/TREM_WALZ_LISA_4482.jpg"
+  },
+  {
+   "key": "TREM_WALZ_TODD_6241",
+   "name": "Todd Allan Walz",
+   "age": "64",
+   "county": "Trempealeau County",
+   "region": "southwest",
+   "charge": "Possession of THC (Tetrahydrocannabinols)",
+   "more": 2,
+   "ts": 1797177857,
+   "photo": "photos/TREM_WALZ_TODD_6241.jpg"
+  },
+  {
+   "key": "FISHER_TIMOTHY_2026-12-13",
+   "name": "Timothy Keith Fisher",
+   "age": "59",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Felony",
+   "more": 2,
+   "ts": 1797177844,
+   "photo": null
+  },
+  {
+   "key": "SAAL_JEFFREY_2026-12-13",
+   "name": "Jeffrey S Saal",
+   "age": "34",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 1,
+   "ts": 1797177842,
+   "photo": null
+  },
   {
    "key": "MKE_WOODS_JUNIUS_287348",
    "name": "Junius Hampton Woods",
@@ -473,64 +528,64 @@
    "more": 4,
    "ts": 1797092161,
    "photo": "photos/FDL_BINDERT_LISA_2026-12-12.jpg"
-  },
-  {
-   "key": "TREM_RAND_SCOTT_5393",
-   "name": "Scott Leslie Rand",
-   "age": "52",
-   "county": "Trempealeau County",
-   "region": "southwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1797091435,
-   "photo": "photos/TREM_RAND_SCOTT_5393.jpg"
-  },
-  {
-   "key": "STARK_ERIC_2026-12-12",
-   "name": "Eric J Stark",
-   "age": "43",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Operating While Under Influence (5th or 6th)",
-   "more": 0,
-   "ts": 1797091431,
-   "photo": null
-  },
-  {
-   "key": "DOU_FRINK_ALYSHA_2026-12-12",
-   "name": "Alysha L Frink",
-   "age": "34",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Probation/Parole Violation",
-   "more": 0,
-   "ts": 1797067004,
-   "photo": "photos/DOU_FRINK_ALYSHA_2026-12-12.jpg"
-  },
-  {
-   "key": "INDERBERG_TOREK_2026-12-12",
-   "name": "Torek C Inderberg",
-   "age": "47",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Felony",
-   "more": 1,
-   "ts": 1797066230,
-   "photo": null
-  },
-  {
-   "key": "MAR_RICHARDSON_JOHN_2026-12-11",
-   "name": "John Rodney Richardson",
-   "age": "50",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Operating While Under the Influence 3rd",
-   "more": 0,
-   "ts": 1797063837,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "TREM_WALZ_ZACHARY_2385",
+   "name": "Zachary John Walz",
+   "age": "29",
+   "county": "Trempealeau County",
+   "region": "southwest",
+   "charge": "Possession of THC (Tetrahydrocannabinols)",
+   "more": 1,
+   "ts": 1797177876,
+   "photo": "photos/TREM_WALZ_ZACHARY_2385.jpg"
+  },
+  {
+   "key": "TREM_WALZ_LISA_4482",
+   "name": "Lisa Marie Walz",
+   "age": "60",
+   "county": "Trempealeau County",
+   "region": "southwest",
+   "charge": "Maintain Drug Trafficking Place",
+   "more": 0,
+   "ts": 1797177869,
+   "photo": "photos/TREM_WALZ_LISA_4482.jpg"
+  },
+  {
+   "key": "TREM_WALZ_TODD_6241",
+   "name": "Todd Allan Walz",
+   "age": "64",
+   "county": "Trempealeau County",
+   "region": "southwest",
+   "charge": "Possession of THC (Tetrahydrocannabinols)",
+   "more": 2,
+   "ts": 1797177857,
+   "photo": "photos/TREM_WALZ_TODD_6241.jpg"
+  },
+  {
+   "key": "FISHER_TIMOTHY_2026-12-13",
+   "name": "Timothy Keith Fisher",
+   "age": "59",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Felony",
+   "more": 2,
+   "ts": 1797177844,
+   "photo": null
+  },
+  {
+   "key": "SAAL_JEFFREY_2026-12-13",
+   "name": "Jeffrey S Saal",
+   "age": "34",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 1,
+   "ts": 1797177842,
+   "photo": null
+  },
   {
    "key": "MKE_WOODS_JUNIUS_287348",
    "name": "Junius Hampton Woods",
@@ -4303,17 +4358,6 @@
    "more": 0,
    "ts": 1796919588,
    "photo": "photos/MAR_SENORACKI_SAMANTHA_2026-12-10.jpg"
-  },
-  {
-   "key": "TREM_JOHNSON_SKYMARIE_3276",
-   "name": "Skymarie Ann Johnson",
-   "age": "31",
-   "county": "Trempealeau County",
-   "region": "southwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1796918637,
-   "photo": "photos/TREM_JOHNSON_SKYMARIE_3276.jpg"
   },
   {
    "key": "TREM_DAHL_CHRISTIAN_5737",
