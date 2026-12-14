@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-14T18:38:42+00:00",
+ "updated": "2026-12-14T19:38:52+00:00",
  "items": [
+  {
+   "key": "VUE_MEE_2026-12-14",
+   "name": "Mee Vue",
+   "age": "43",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1797276198,
+   "photo": null
+  },
+  {
+   "key": "MKE_TAYLOR_CHAD_289251",
+   "name": "Chad Alan Taylor",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797274660,
+   "photo": null
+  },
+  {
+   "key": "MKE_TAYLOR_MARCO_392026",
+   "name": "Marco Xavier Taylor",
+   "age": "39",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Habitual Criminality",
+   "more": 3,
+   "ts": 1797274658,
+   "photo": null
+  },
+  {
+   "key": "MKE_JONES_DARRIS_394415",
+   "name": "Darris Murshun Jones",
+   "age": "39",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operating w/PAC >= .02 Under IID Order (3rd)",
+   "more": 0,
+   "ts": 1797274657,
+   "photo": null
+  },
+  {
+   "key": "MKE_KIRK_JAMES_648808",
+   "name": "James H Kirk",
+   "age": "36",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (2nd)",
+   "more": 0,
+   "ts": 1797274654,
+   "photo": "photos/MKE_KIRK_JAMES_648808.jpg"
+  },
+  {
+   "key": "MKE_TAYLOR_CHAD_648809",
+   "name": "Chad A Taylor",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1797274653,
+   "photo": null
+  },
+  {
+   "key": "MKE_RUEDINGER_MARSHALL_648810",
+   "name": "Marshall Daniel Ruedinger",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797274651,
+   "photo": null
+  },
+  {
+   "key": "MKE_SERI_ANGEL_2053786",
+   "name": "Angel Lynn Seri",
+   "age": "45",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797274649,
+   "photo": null
+  },
   {
    "key": "MKE_VELAZQUEZ_RICARDO_214611",
    "name": "Ricardo Velazquez",
@@ -110,83 +198,6 @@
    "more": 2,
    "ts": 1797269251,
    "photo": null
-  },
-  {
-   "key": "MKE_MANN_JEROME_648805",
-   "name": "Jerome G Mann",
-   "age": "16",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1797269249,
-   "photo": null
-  },
-  {
-   "key": "MKE_VALLESGALINDO_JUAN_648806",
-   "name": "Juan Valles Galindo",
-   "age": "43",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797269248,
-   "photo": null
-  },
-  {
-   "key": "KEN_JOHNSON_JOHN_2026-00006860",
-   "name": "John Anthony Johnson",
-   "age": "55",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797268411,
-   "photo": "photos/KEN_JOHNSON_JOHN_2026-00006860.jpg"
-  },
-  {
-   "key": "KEN_HICKS_MESSIAH_2026-00006858",
-   "name": "Messiah M Hicks",
-   "age": "33",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797268304,
-   "photo": null
-  },
-  {
-   "key": "MKE_FINCH_JOSHUA_371287",
-   "name": "Joshua David Finch",
-   "age": "37",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1797267450,
-   "photo": "photos/MKE_FINCH_JOSHUA_371287.jpg"
-  },
-  {
-   "key": "MKE_MCADORY_JERMAINE_284819",
-   "name": "Jermaine A McAdory",
-   "age": "50",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Material Witness (Prisoner)",
-   "more": 0,
-   "ts": 1797265664,
-   "photo": "photos/MKE_MCADORY_JERMAINE_284819.jpg"
-  },
-  {
-   "key": "MKE_SHELTON_DARRIUS_298870",
-   "name": "Darrius Donte Shelton",
-   "age": "42",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Domestic Abuse Surcharges",
-   "more": 7,
-   "ts": 1797265662,
-   "photo": "photos/MKE_SHELTON_DARRIUS_298870.jpg"
   },
   {
    "key": "MAR_WOYAK_JEFFREY_2026-12-14_5117501",
@@ -517,20 +528,97 @@
    "more": 0,
    "ts": 1797196628,
    "photo": "photos/FDL_UECKER_TIMOTHY_2026-12-13.jpg"
-  },
-  {
-   "key": "FDL_RITZ_JASON_2026-12-13",
-   "name": "Jason R Ritz",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Possession of Cocaine",
-   "more": 1,
-   "ts": 1797185914,
-   "photo": "photos/FDL_RITZ_JASON_2026-12-13.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VUE_MEE_2026-12-14",
+   "name": "Mee Vue",
+   "age": "43",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1797276198,
+   "photo": null
+  },
+  {
+   "key": "MKE_TAYLOR_CHAD_289251",
+   "name": "Chad Alan Taylor",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797274660,
+   "photo": null
+  },
+  {
+   "key": "MKE_TAYLOR_MARCO_392026",
+   "name": "Marco Xavier Taylor",
+   "age": "39",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Habitual Criminality",
+   "more": 3,
+   "ts": 1797274658,
+   "photo": null
+  },
+  {
+   "key": "MKE_JONES_DARRIS_394415",
+   "name": "Darris Murshun Jones",
+   "age": "39",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operating w/PAC >= .02 Under IID Order (3rd)",
+   "more": 0,
+   "ts": 1797274657,
+   "photo": null
+  },
+  {
+   "key": "MKE_KIRK_JAMES_648808",
+   "name": "James H Kirk",
+   "age": "36",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (2nd)",
+   "more": 0,
+   "ts": 1797274654,
+   "photo": "photos/MKE_KIRK_JAMES_648808.jpg"
+  },
+  {
+   "key": "MKE_TAYLOR_CHAD_648809",
+   "name": "Chad A Taylor",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1797274653,
+   "photo": null
+  },
+  {
+   "key": "MKE_RUEDINGER_MARSHALL_648810",
+   "name": "Marshall Daniel Ruedinger",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797274651,
+   "photo": null
+  },
+  {
+   "key": "MKE_SERI_ANGEL_2053786",
+   "name": "Angel Lynn Seri",
+   "age": "45",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797274649,
+   "photo": null
+  },
   {
    "key": "MKE_VELAZQUEZ_RICARDO_214611",
    "name": "Ricardo Velazquez",
@@ -3720,39 +3808,6 @@
    "more": 1,
    "ts": 1797019103,
    "photo": "photos/MKE_PEREZCARRILLO_JOSE_637448.jpg"
-  },
-  {
-   "key": "MAR_LAMBERT_JAMES_2026-12-11",
-   "name": "James Alexander Lambert",
-   "age": "18",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 0,
-   "ts": 1797016852,
-   "photo": null
-  },
-  {
-   "key": "DOU_ENDSLEY_KACEY_2026-12-11",
-   "name": "Kacey E Endsley",
-   "age": "51",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Probation/Parole Violation",
-   "more": 0,
-   "ts": 1797016560,
-   "photo": "photos/DOU_ENDSLEY_KACEY_2026-12-11.jpg"
-  },
-  {
-   "key": "DOU_SHORT_MICHAEL_2026-12-11",
-   "name": "Michael J Short",
-   "age": "39",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Probation/Parole Violation",
-   "more": 0,
-   "ts": 1797016559,
-   "photo": "photos/DOU_SHORT_MICHAEL_2026-12-11.jpg"
   },
   {
    "key": "MKE_STANTON_KENNETH_311559",
