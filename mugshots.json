@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-13T23:38:43+00:00",
+ "updated": "2026-12-14T00:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_PIERSON_LEIARRA_648794",
+   "name": "Leiarra Oshea Pierson",
+   "age": "34",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1797208059,
+   "photo": null
+  },
   {
    "key": "MKE_DAVIS_DARRELL_633178",
    "name": "Darrell W Davis",
@@ -10,7 +21,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1797204451,
-   "photo": null
+   "photo": "photos/MKE_DAVIS_DARRELL_633178.jpg"
   },
   {
    "key": "MKE_TEAGUE_JADEN_648793",
@@ -43,7 +54,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797202712,
-   "photo": null
+   "photo": "photos/MKE_MONTOYAMACIAS_JUAN_648792.jpg"
   },
   {
    "key": "FDL_LUND_RICHARD_2026-12-13",
@@ -142,7 +153,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797195733,
-   "photo": null
+   "photo": "photos/MKE_RIVERAVILLAMIZAR_BRAYAN_648790.jpg"
   },
   {
    "key": "MKE_BROWN_KARIEONA_621319",
@@ -220,17 +231,6 @@
    "more": 0,
    "ts": 1797188295,
    "photo": "photos/MKE_CROWLEY_JOHN_385827.jpg"
-  },
-  {
-   "key": "MKE_RODGERS_KEVIN_343759",
-   "name": "Kevin J Rodgers",
-   "age": "47",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797186691,
-   "photo": "photos/MKE_RODGERS_KEVIN_343759.jpg"
   },
   {
    "key": "MAR_JUANJIMENEZ_MARCOS_2026-12-13",
@@ -532,6 +532,17 @@
  ],
  "all_items": [
   {
+   "key": "MKE_PIERSON_LEIARRA_648794",
+   "name": "Leiarra Oshea Pierson",
+   "age": "34",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1797208059,
+   "photo": null
+  },
+  {
    "key": "MKE_DAVIS_DARRELL_633178",
    "name": "Darrell W Davis",
    "age": "20",
@@ -540,7 +551,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1797204451,
-   "photo": null
+   "photo": "photos/MKE_DAVIS_DARRELL_633178.jpg"
   },
   {
    "key": "MKE_TEAGUE_JADEN_648793",
@@ -573,7 +584,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797202712,
-   "photo": null
+   "photo": "photos/MKE_MONTOYAMACIAS_JUAN_648792.jpg"
   },
   {
    "key": "FDL_LUND_RICHARD_2026-12-13",
@@ -672,7 +683,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797195733,
-   "photo": null
+   "photo": "photos/MKE_RIVERAVILLAMIZAR_BRAYAN_648790.jpg"
   },
   {
    "key": "MKE_BROWN_KARIEONA_621319",
@@ -3535,39 +3546,6 @@
    "photo": "photos/KEN_CHAIREZ_ALEX_2026-00006786.jpg"
   },
   {
-   "key": "MKE_TUCKER_STEVEN_153815",
-   "name": "Steven Allen Tucker",
-   "age": "66",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1796966862,
-   "photo": "photos/MKE_TUCKER_STEVEN_153815.jpg"
-  },
-  {
-   "key": "MKE_MCDANIELS_CHARLES_286341",
-   "name": "Charles Darnell Mcdaniels",
-   "age": "45",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 13,
-   "ts": 1796966860,
-   "photo": "photos/MKE_MCDANIELS_CHARLES_286341.jpg"
-  },
-  {
-   "key": "MKE_ROGERS_JAMARION_648751",
-   "name": "Jamarion K Rogers",
-   "age": "17",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796966857,
-   "photo": "photos/MKE_ROGERS_JAMARION_648751.jpg"
-  },
-  {
    "key": "MKE_BROWN_SHANIKA_648752",
    "name": "Shanika Q Brown",
    "age": "35",
@@ -3579,17 +3557,6 @@
    "photo": "photos/MKE_BROWN_SHANIKA_648752.jpg"
   },
   {
-   "key": "MKE_DOWDY_DONALD_321552",
-   "name": "Donald L Dowdy",
-   "age": "47",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Domestic Abuse Repeater - Dom Abuse Surcharge/10 Years",
-   "more": 7,
-   "ts": 1796965043,
-   "photo": "photos/MKE_DOWDY_DONALD_321552.jpg"
-  },
-  {
    "key": "MKE_WHITE_LANCE_648750",
    "name": "Lance R White",
    "age": "24",
@@ -3599,72 +3566,6 @@
    "more": 2,
    "ts": 1796965041,
    "photo": "photos/MKE_WHITE_LANCE_648750.jpg"
-  },
-  {
-   "key": "KEN_ROY_HAROMY_2026-00006785",
-   "name": "Haromy Roy",
-   "age": "20",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Retail Theft-Intentionally Take (<=$500)",
-   "more": 1,
-   "ts": 1796962245,
-   "photo": "photos/KEN_ROY_HAROMY_2026-00006785.jpg"
-  },
-  {
-   "key": "KEN_OHARA_JOHN_2026-00006783",
-   "name": "John Ohara",
-   "age": "64",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Automobile Following Too Closely",
-   "more": 2,
-   "ts": 1796962210,
-   "photo": "photos/KEN_OHARA_JOHN_2026-00006783.jpg"
-  },
-  {
-   "key": "MKE_MCCRAYCLARK_KIMANZI_614370",
-   "name": "Kimanzi Kelsey McCray-Clark",
-   "age": "27",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1796961447,
-   "photo": "photos/MKE_MCCRAYCLARK_KIMANZI_614370.jpg"
-  },
-  {
-   "key": "MKE_BRIEN_MARIAH_639535",
-   "name": "Mariah H Brien",
-   "age": "31",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796961446,
-   "photo": "photos/MKE_BRIEN_MARIAH_639535.jpg"
-  },
-  {
-   "key": "MKE_PETERSON_AALIYAH_648749",
-   "name": "Aaliyah Q Peterson",
-   "age": "22",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796961444,
-   "photo": "photos/MKE_PETERSON_AALIYAH_648749.jpg"
-  },
-  {
-   "key": "MKE_FULTON_ERIC_391035",
-   "name": "Eric D Fulton",
-   "age": "33",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796959647,
-   "photo": "photos/MKE_FULTON_ERIC_391035.jpg"
   },
   {
    "key": "MKE_DAUDEN_ANTOINE_404377",
@@ -3689,28 +3590,6 @@
    "photo": "photos/MKE_ROSEMOND_ELIJAH_644899.jpg"
   },
   {
-   "key": "MKE_HAWTHORNE_KIERRA_648743",
-   "name": "Kierra U Hawthorne",
-   "age": "35",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1796956045,
-   "photo": "photos/MKE_HAWTHORNE_KIERRA_648743.jpg"
-  },
-  {
-   "key": "MKE_RODRIGUEZGUTIERREZ_JESUS_648747",
-   "name": "Jesus O Rodriguez Gutierrez",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1796956043,
-   "photo": "photos/MKE_RODRIGUEZGUTIERREZ_JESUS_648747.jpg"
-  },
-  {
    "key": "MKE_SANDERS_NOAH_648748",
    "name": "Noah Tyrone Sanders",
    "age": "18",
@@ -3722,39 +3601,6 @@
    "photo": "photos/MKE_SANDERS_NOAH_648748.jpg"
   },
   {
-   "key": "MAR_DENYS_CASIMIR_2026-12-10",
-   "name": "Casimir Paul Denys",
-   "age": "50",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Intentionally Point Firearm at Person",
-   "more": 0,
-   "ts": 1796955679,
-   "photo": null
-  },
-  {
-   "key": "MAR_COOK_DOROTHY_2026-12-10",
-   "name": "Dorothy Jo Cook",
-   "age": "35",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Retail Theft-Intentionally Take",
-   "more": 0,
-   "ts": 1796955611,
-   "photo": null
-  },
-  {
-   "key": "MAR_WHITE_CODY_2026-12-10_17517",
-   "name": "Cody Michael White",
-   "age": "34",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Possession of THC",
-   "more": 3,
-   "ts": 1796955549,
-   "photo": "photos/MAR_WHITE_CODY_2026-12-10_17517.jpg"
-  },
-  {
    "key": "HOU_JORE_BREEANNAMARIE_6350",
    "name": "Bree Annamarie Jore",
    "age": "26",
@@ -3764,28 +3610,6 @@
    "more": 0,
    "ts": 1796954634,
    "photo": "photos/HOU_JORE_BREEANNAMARIE_6350.jpg"
-  },
-  {
-   "key": "FDL_KOEPPEN_JONATHAN_2026-12-10",
-   "name": "Jonathan Roy Koeppen",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796951776,
-   "photo": null
-  },
-  {
-   "key": "KEN_DIXON_WAYNE_2026-00006781",
-   "name": "Wayne Leonardo Dixon",
-   "age": "49",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 0,
-   "ts": 1796951419,
-   "photo": "photos/KEN_DIXON_WAYNE_2026-00006781.jpg"
   },
   {
    "key": "MKE_JOHNSON_ANITA_268236",
@@ -3808,17 +3632,6 @@
    "more": 0,
    "ts": 1796950647,
    "photo": "photos/MKE_WHALLEY_DANIEL_648745.jpg"
-  },
-  {
-   "key": "MKE_RAMSEUR_KEISHA_648746",
-   "name": "Keisha D Ramseur",
-   "age": "39",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 13,
-   "ts": 1796950646,
-   "photo": "photos/MKE_RAMSEUR_KEISHA_648746.jpg"
   },
   {
    "key": "MKE_RIVERS_DEVETO_288864",
@@ -3863,28 +3676,6 @@
    "more": 0,
    "ts": 1796948843,
    "photo": "photos/MKE_ROSENBERG_AARON_2067643.jpg"
-  },
-  {
-   "key": "KEN_RIVERA_CARLOS_2026-00006780",
-   "name": "Carlos Rivera",
-   "age": "44",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Warrant Other Agency - Out of County",
-   "more": 0,
-   "ts": 1796947820,
-   "photo": "photos/KEN_RIVERA_CARLOS_2026-00006780.jpg"
-  },
-  {
-   "key": "FRITZ_KEITH_2026-12-10",
-   "name": "Keith A Fritz",
-   "age": "40",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 1,
-   "ts": 1796947429,
-   "photo": null
   },
   {
    "key": "MKE_JETT_GAVIN_646372",
