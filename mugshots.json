@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-14T00:38:43+00:00",
+ "updated": "2026-12-14T01:38:48+00:00",
  "items": [
+  {
+   "key": "MKE_BATES_DESIRE_530507",
+   "name": "Desire A Bates",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797210083,
+   "photo": null
+  },
+  {
+   "key": "MKE_GUELTERAN_STEPHANIE_648795",
+   "name": "Stephanie F Guel Teran",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797210082,
+   "photo": null
+  },
   {
    "key": "MKE_PIERSON_LEIARRA_648794",
    "name": "Leiarra Oshea Pierson",
@@ -189,17 +211,6 @@
    "photo": "photos/MKE_MAYFIELD_JONNIE_648787.jpg"
   },
   {
-   "key": "MKE_DIBELLA_KYLIE_648788",
-   "name": "Kylie D Dibella",
-   "age": "21",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1797191907,
-   "photo": "photos/MKE_DIBELLA_KYLIE_648788.jpg"
-  },
-  {
    "key": "DOU_WATTS_FREDERICK_2026-12-13",
    "name": "Frederick D Watts",
    "age": "50",
@@ -220,17 +231,6 @@
    "more": 4,
    "ts": 1797189503,
    "photo": "photos/DOU_ADAMS_BRANDON_2026-12-13.jpg"
-  },
-  {
-   "key": "MKE_CROWLEY_JOHN_385827",
-   "name": "John L Crowley",
-   "age": "36",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Failure to Support",
-   "more": 0,
-   "ts": 1797188295,
-   "photo": "photos/MKE_CROWLEY_JOHN_385827.jpg"
   },
   {
    "key": "MAR_JUANJIMENEZ_MARCOS_2026-12-13",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_BATES_DESIRE_530507",
+   "name": "Desire A Bates",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797210083,
+   "photo": null
+  },
+  {
+   "key": "MKE_GUELTERAN_STEPHANIE_648795",
+   "name": "Stephanie F Guel Teran",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797210082,
+   "photo": null
+  },
   {
    "key": "MKE_PIERSON_LEIARRA_648794",
    "name": "Leiarra Oshea Pierson",
