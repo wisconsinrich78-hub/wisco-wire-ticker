@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-14T08:30:32+00:00",
+ "updated": "2026-12-14T09:27:36+00:00",
  "items": [
+  {
+   "key": "MKE_BETTS_CHASSIYA_639151",
+   "name": "Chassiya N Betts",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1797240447,
+   "photo": null
+  },
+  {
+   "key": "MAR_WESTER_JUSTIN_2026-12-13_791101",
+   "name": "Justin Aven Wester",
+   "age": "41",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Operating While Under the Influence 2nd",
+   "more": 0,
+   "ts": 1797240110,
+   "photo": "photos/MAR_WESTER_JUSTIN_2026-12-13_791101.jpg"
+  },
+  {
+   "key": "MAR_DEICHER_MADELYN_2026-12-14",
+   "name": "Madelyn May Deicher",
+   "age": "24",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1797239972,
+   "photo": null
+  },
+  {
+   "key": "KEN_VARGAS_NICHOLAS_2026-00006845",
+   "name": "Nicholas Joseph Vargas",
+   "age": "19",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797239561,
+   "photo": null
+  },
+  {
+   "key": "KEN_CADE_STEFANIA_2026-00006846",
+   "name": "Stefania Takee Cade",
+   "age": "30",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797239494,
+   "photo": null
+  },
   {
    "key": "MKE_HARRIS_DAISY_321750",
    "name": "Daisy Mae Harris",
@@ -277,39 +332,6 @@
    "photo": "photos/MKE_REYNA_DALLAS_648797.jpg"
   },
   {
-   "key": "MKE_JONES_MAURICE_196299",
-   "name": "Maurice Lavelle Jones",
-   "age": "56",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Domestic Abuse Surcharges",
-   "more": 11,
-   "ts": 1797213446,
-   "photo": "photos/MKE_JONES_MAURICE_196299.jpg"
-  },
-  {
-   "key": "MKE_BELL_BRITANY_648796",
-   "name": "Britany Shaniece Bell",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1797213444,
-   "photo": "photos/MKE_BELL_BRITANY_648796.jpg"
-  },
-  {
-   "key": "MKE_BATES_DESIRE_530507",
-   "name": "Desire A Bates",
-   "age": "29",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797210083,
-   "photo": "photos/MKE_BATES_DESIRE_530507.jpg"
-  },
-  {
    "key": "FDL_LUND_RICHARD_2026-12-13",
    "name": "Richard Lee Lund",
    "age": "",
@@ -486,28 +508,6 @@
    "photo": null
   },
   {
-   "key": "MAR_HAWN_ROBERT_2026-12-12_698013",
-   "name": "Robert Eugene Hawn",
-   "age": "52",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 1,
-   "ts": 1797153875,
-   "photo": "photos/MAR_HAWN_ROBERT_2026-12-12_698013.jpg"
-  },
-  {
-   "key": "MAR_WHITE_ALYSSA_2026-12-13",
-   "name": "Alyssa Marie White",
-   "age": "20",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Manufacture/Deliver Psilocin (<=100G)",
-   "more": 1,
-   "ts": 1797153704,
-   "photo": null
-  },
-  {
    "key": "GUNTER_JOSEF_2026-12-13",
    "name": "Josef Gunter",
    "age": "28",
@@ -531,6 +531,61 @@
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_BETTS_CHASSIYA_639151",
+   "name": "Chassiya N Betts",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1797240447,
+   "photo": null
+  },
+  {
+   "key": "MAR_WESTER_JUSTIN_2026-12-13_791101",
+   "name": "Justin Aven Wester",
+   "age": "41",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Operating While Under the Influence 2nd",
+   "more": 0,
+   "ts": 1797240110,
+   "photo": "photos/MAR_WESTER_JUSTIN_2026-12-13_791101.jpg"
+  },
+  {
+   "key": "MAR_DEICHER_MADELYN_2026-12-14",
+   "name": "Madelyn May Deicher",
+   "age": "24",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1797239972,
+   "photo": null
+  },
+  {
+   "key": "KEN_VARGAS_NICHOLAS_2026-00006845",
+   "name": "Nicholas Joseph Vargas",
+   "age": "19",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797239561,
+   "photo": null
+  },
+  {
+   "key": "KEN_CADE_STEFANIA_2026-00006846",
+   "name": "Stefania Takee Cade",
+   "age": "30",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797239494,
+   "photo": null
+  },
   {
    "key": "MKE_HARRIS_DAISY_321750",
    "name": "Daisy Mae Harris",
@@ -3687,39 +3742,6 @@
    "more": 0,
    "ts": 1796983049,
    "photo": "photos/MKE_BROOKS_AIDEN_648754.jpg"
-  },
-  {
-   "key": "MAR_LANE_TYRONE_2026-12-11",
-   "name": "Tyrone James Lane",
-   "age": "65",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1796980892,
-   "photo": "photos/MAR_LANE_TYRONE_2026-12-11.jpg"
-  },
-  {
-   "key": "MAR_TRINH_LAUREN_2026-12-11",
-   "name": "Lauren Sue Trinh",
-   "age": "39",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1796980814,
-   "photo": "photos/MAR_TRINH_LAUREN_2026-12-11.jpg"
-  },
-  {
-   "key": "KEN_SALASLIPP_ELI_2026-00006788",
-   "name": "Eli Jacob Salas-Lipp",
-   "age": "22",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1796980248,
-   "photo": null
   },
   {
    "key": "MKE_VANG_NENG_401550",
