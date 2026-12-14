@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-14T03:38:46+00:00",
+ "updated": "2026-12-14T04:38:43+00:00",
  "items": [
+  {
+   "key": "ESCOBAR_DIEGO_2026-12-13",
+   "name": "Diego Escobar",
+   "age": "31",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1797222199,
+   "photo": null
+  },
+  {
+   "key": "MAR_WESTER_JUSTIN_2026-12-13",
+   "name": "Justin Aven Wester",
+   "age": "41",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Operating While Under the Influence 2nd",
+   "more": 0,
+   "ts": 1797221991,
+   "photo": null
+  },
+  {
+   "key": "FDL_SCHAUER_JESSE_2026-12-13",
+   "name": "Jesse Gerald Schauer",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Veh Operator Flee/Elude Officer",
+   "more": 5,
+   "ts": 1797221787,
+   "photo": "photos/FDL_SCHAUER_JESSE_2026-12-13.jpg"
+  },
+  {
+   "key": "SIEMON_ROBERT_2026-12-13",
+   "name": "Robert P Siemon",
+   "age": "17",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1797221031,
+   "photo": null
+  },
+  {
+   "key": "MKE_CHAPMAN_IRA_292822",
+   "name": "Ira Joe Chapman",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797220648,
+   "photo": null
+  },
   {
    "key": "MKE_MAYS_SIMMONS_612555",
    "name": "Simmons L Mays",
@@ -54,7 +109,7 @@
    "charge": "",
    "more": 0,
    "ts": 1797215251,
-   "photo": null
+   "photo": "photos/MKE_REYNA_DALLAS_648797.jpg"
   },
   {
    "key": "MKE_JONES_MAURICE_196299",
@@ -76,7 +131,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1797213444,
-   "photo": null
+   "photo": "photos/MKE_BELL_BRITANY_648796.jpg"
   },
   {
    "key": "MKE_BATES_DESIRE_530507",
@@ -87,7 +142,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797210083,
-   "photo": null
+   "photo": "photos/MKE_BATES_DESIRE_530507.jpg"
   },
   {
    "key": "MKE_GUELTERAN_STEPHANIE_648795",
@@ -209,17 +264,6 @@
    "more": 0,
    "ts": 1797196628,
    "photo": "photos/FDL_UECKER_TIMOTHY_2026-12-13.jpg"
-  },
-  {
-   "key": "MKE_SESSOM_CECEILIA_414686",
-   "name": "Ceceilia K Sessom",
-   "age": "43",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797195738,
-   "photo": "photos/MKE_SESSOM_CECEILIA_414686.jpg"
   },
   {
    "key": "DOU_WATTS_FREDERICK_2026-12-13",
@@ -484,53 +528,64 @@
    "more": 1,
    "ts": 1797121197,
    "photo": "photos/MAR_CAUTHEN_TRISHA_2026-12-12_8460014.jpg"
-  },
-  {
-   "key": "MAR_HAWN_ROBERT_2026-12-12",
-   "name": "Robert Eugene Hawn",
-   "age": "52",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 1,
-   "ts": 1797121161,
-   "photo": "photos/MAR_HAWN_ROBERT_2026-12-12.jpg"
-  },
-  {
-   "key": "FDL_REH_HEATHER_2026-12-12",
-   "name": "Heather Linn Reh",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Strangulation and Suffocation",
-   "more": 0,
-   "ts": 1797121002,
-   "photo": "photos/FDL_REH_HEATHER_2026-12-12.jpg"
-  },
-  {
-   "key": "FDL_REH_JUSTIN_2026-12-12",
-   "name": "Justin A Reh",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "False Imprisonment",
-   "more": 1,
-   "ts": 1797121002,
-   "photo": null
-  },
-  {
-   "key": "FDL_NORDQUIST_MICHAEL_2026-12-12",
-   "name": "Michael John Nordquist",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Transport - Warrant",
-   "more": 1,
-   "ts": 1797117399,
-   "photo": "photos/FDL_NORDQUIST_MICHAEL_2026-12-12.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "ESCOBAR_DIEGO_2026-12-13",
+   "name": "Diego Escobar",
+   "age": "31",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1797222199,
+   "photo": null
+  },
+  {
+   "key": "MAR_WESTER_JUSTIN_2026-12-13",
+   "name": "Justin Aven Wester",
+   "age": "41",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Operating While Under the Influence 2nd",
+   "more": 0,
+   "ts": 1797221991,
+   "photo": null
+  },
+  {
+   "key": "FDL_SCHAUER_JESSE_2026-12-13",
+   "name": "Jesse Gerald Schauer",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Veh Operator Flee/Elude Officer",
+   "more": 5,
+   "ts": 1797221787,
+   "photo": "photos/FDL_SCHAUER_JESSE_2026-12-13.jpg"
+  },
+  {
+   "key": "SIEMON_ROBERT_2026-12-13",
+   "name": "Robert P Siemon",
+   "age": "17",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1797221031,
+   "photo": null
+  },
+  {
+   "key": "MKE_CHAPMAN_IRA_292822",
+   "name": "Ira Joe Chapman",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797220648,
+   "photo": null
+  },
   {
    "key": "MKE_MAYS_SIMMONS_612555",
    "name": "Simmons L Mays",
@@ -584,7 +639,7 @@
    "charge": "",
    "more": 0,
    "ts": 1797215251,
-   "photo": null
+   "photo": "photos/MKE_REYNA_DALLAS_648797.jpg"
   },
   {
    "key": "MKE_JONES_MAURICE_196299",
@@ -606,7 +661,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1797213444,
-   "photo": null
+   "photo": "photos/MKE_BELL_BRITANY_648796.jpg"
   },
   {
    "key": "MKE_BATES_DESIRE_530507",
@@ -617,7 +672,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797210083,
-   "photo": null
+   "photo": "photos/MKE_BATES_DESIRE_530507.jpg"
   },
   {
    "key": "MKE_GUELTERAN_STEPHANIE_648795",
