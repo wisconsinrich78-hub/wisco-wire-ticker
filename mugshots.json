@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-14T21:38:42+00:00",
+ "updated": "2026-12-14T22:38:48+00:00",
  "items": [
+  {
+   "key": "DOU_CARLSON_AMANDA_2026-12-14",
+   "name": "Amanda J Carlson",
+   "age": "46",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Traffic Complaint/Offense",
+   "more": 0,
+   "ts": 1797286624,
+   "photo": "photos/DOU_CARLSON_AMANDA_2026-12-14.jpg"
+  },
+  {
+   "key": "DOU_RHODES_BILLY_2026-12-14",
+   "name": "Billy J Rhodes",
+   "age": "34",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Probation/Parole Violation",
+   "more": 0,
+   "ts": 1797286622,
+   "photo": "photos/DOU_RHODES_BILLY_2026-12-14.jpg"
+  },
+  {
+   "key": "HUNTER_DANIELLE_2026-12-14",
+   "name": "Danielle Kay Hunter",
+   "age": "49",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Strangulation and Suffocation",
+   "more": 1,
+   "ts": 1797285837,
+   "photo": null
+  },
+  {
+   "key": "MKE_LANGSTON_THEORIAN_648814",
+   "name": "Theorian K Langston",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1797285451,
+   "photo": null
+  },
   {
    "key": "MKE_DYER_DETAJI_648813",
    "name": "Detaji S Dyer",
@@ -209,17 +253,6 @@
    "more": 0,
    "ts": 1797272857,
    "photo": null
-  },
-  {
-   "key": "MKE_SIZEMORE_DANIEL_633523",
-   "name": "Daniel Lee Sizemore",
-   "age": "54",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "OWI (3rd)",
-   "more": 0,
-   "ts": 1797272855,
-   "photo": "photos/MKE_SIZEMORE_DANIEL_633523.jpg"
   },
   {
    "key": "ERICKSON_WYLIE_2026-12-14",
@@ -495,42 +528,53 @@
    "more": 0,
    "ts": 1797221991,
    "photo": null
-  },
+  }
+ ],
+ "all_items": [
   {
-   "key": "FDL_SCHAUER_JESSE_2026-12-13",
-   "name": "Jesse Gerald Schauer",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Veh Operator Flee/Elude Officer",
-   "more": 5,
-   "ts": 1797221787,
-   "photo": "photos/FDL_SCHAUER_JESSE_2026-12-13.jpg"
-  },
-  {
-   "key": "SIEMON_ROBERT_2026-12-13",
-   "name": "Robert P Siemon",
-   "age": "17",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Disorderly Conduct",
+   "key": "DOU_CARLSON_AMANDA_2026-12-14",
+   "name": "Amanda J Carlson",
+   "age": "46",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Traffic Complaint/Offense",
    "more": 0,
-   "ts": 1797221031,
-   "photo": null
+   "ts": 1797286624,
+   "photo": "photos/DOU_CARLSON_AMANDA_2026-12-14.jpg"
   },
   {
-   "key": "DOU_BRADY_SHAWN_2026-12-13",
-   "name": "Shawn M Brady",
-   "age": "32",
+   "key": "DOU_RHODES_BILLY_2026-12-14",
+   "name": "Billy J Rhodes",
+   "age": "34",
    "county": "Douglas County",
    "region": "northwest",
    "charge": "Probation/Parole Violation",
    "more": 0,
-   "ts": 1797218203,
-   "photo": "photos/DOU_BRADY_SHAWN_2026-12-13.jpg"
-  }
- ],
- "all_items": [
+   "ts": 1797286622,
+   "photo": "photos/DOU_RHODES_BILLY_2026-12-14.jpg"
+  },
+  {
+   "key": "HUNTER_DANIELLE_2026-12-14",
+   "name": "Danielle Kay Hunter",
+   "age": "49",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Strangulation and Suffocation",
+   "more": 1,
+   "ts": 1797285837,
+   "photo": null
+  },
+  {
+   "key": "MKE_LANGSTON_THEORIAN_648814",
+   "name": "Theorian K Langston",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1797285451,
+   "photo": null
+  },
   {
    "key": "MKE_DYER_DETAJI_648813",
    "name": "Detaji S Dyer",
@@ -3698,50 +3742,6 @@
    "more": 0,
    "ts": 1797029851,
    "photo": "photos/MKE_WILLIAMS_COREY_611159.jpg"
-  },
-  {
-   "key": "MAR_SPENCER_KATHRYN_2026-12-11",
-   "name": "Kathryn A Spencer",
-   "age": "59",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Retail Theft-Intentionally Take",
-   "more": 0,
-   "ts": 1797027618,
-   "photo": "photos/MAR_SPENCER_KATHRYN_2026-12-11.jpg"
-  },
-  {
-   "key": "MAR_WHITE_CODY_2026-12-11",
-   "name": "Cody Michael White",
-   "age": "34",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 6,
-   "ts": 1797027557,
-   "photo": "photos/MAR_WHITE_CODY_2026-12-11.jpg"
-  },
-  {
-   "key": "FDL_LEWIS_MAESYN_2026-12-11",
-   "name": "Maesyn Richard Lewis",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Transport - Warrant",
-   "more": 0,
-   "ts": 1797027383,
-   "photo": "photos/FDL_LEWIS_MAESYN_2026-12-11.jpg"
-  },
-  {
-   "key": "DOU_ANDERSON_SCOTT_2026-12-11",
-   "name": "Scott L Anderson",
-   "age": "71",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "OWI Alcohol or Drugs",
-   "more": 1,
-   "ts": 1797027359,
-   "photo": "photos/DOU_ANDERSON_SCOTT_2026-12-11.jpg"
   },
   {
    "key": "MKE_EUBANKS_SHAWN_295673",
