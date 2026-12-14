@@ -1,14 +1,58 @@
 {
- "updated": "2026-12-14T01:38:48+00:00",
+ "updated": "2026-12-14T02:38:45+00:00",
  "items": [
+  {
+   "key": "MKE_WHITE_CARNELL_646751",
+   "name": "Carnell D White",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Domestic Abuse-Inflict Pain/Injury/Illness",
+   "more": 1,
+   "ts": 1797215253,
+   "photo": null
+  },
+  {
+   "key": "MKE_REYNA_DALLAS_648797",
+   "name": "Dallas Joseph Reyna",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797215251,
+   "photo": null
+  },
+  {
+   "key": "MKE_JONES_MAURICE_196299",
+   "name": "Maurice Lavelle Jones",
+   "age": "56",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Domestic Abuse Surcharges",
+   "more": 11,
+   "ts": 1797213446,
+   "photo": null
+  },
+  {
+   "key": "MKE_BELL_BRITANY_648796",
+   "name": "Britany Shaniece Bell",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1797213444,
+   "photo": null
+  },
   {
    "key": "MKE_BATES_DESIRE_530507",
    "name": "Desire A Bates",
    "age": "29",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 1,
    "ts": 1797210083,
    "photo": null
   },
@@ -54,7 +98,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1797204449,
-   "photo": null
+   "photo": "photos/MKE_TEAGUE_JADEN_648793.jpg"
   },
   {
    "key": "MKE_PITTS_JEREMIAH_640074",
@@ -165,50 +209,6 @@
    "more": 2,
    "ts": 1797195734,
    "photo": "photos/MKE_JONES_LOVE_648789.jpg"
-  },
-  {
-   "key": "MKE_RIVERAVILLAMIZAR_BRAYAN_648790",
-   "name": "Brayan Estiven Rivera Villamizar",
-   "age": "30",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797195733,
-   "photo": "photos/MKE_RIVERAVILLAMIZAR_BRAYAN_648790.jpg"
-  },
-  {
-   "key": "MKE_BROWN_KARIEONA_621319",
-   "name": "Karieona Shaney Brown",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1797193647,
-   "photo": "photos/MKE_BROWN_KARIEONA_621319.jpg"
-  },
-  {
-   "key": "MKE_ESCOBAR_RICARDO_625213",
-   "name": "Ricardo Escobar",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797193645,
-   "photo": "photos/MKE_ESCOBAR_RICARDO_625213.jpg"
-  },
-  {
-   "key": "MKE_MAYFIELD_JONNIE_648787",
-   "name": "Jonnie Mayfield",
-   "age": "38",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Ignition Interlock Device Tampering/Failure to Install/Violate Court\u2026",
-   "more": 4,
-   "ts": 1797191910,
-   "photo": "photos/MKE_MAYFIELD_JONNIE_648787.jpg"
   },
   {
    "key": "DOU_WATTS_FREDERICK_2026-12-13",
@@ -532,13 +532,57 @@
  ],
  "all_items": [
   {
+   "key": "MKE_WHITE_CARNELL_646751",
+   "name": "Carnell D White",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Domestic Abuse-Inflict Pain/Injury/Illness",
+   "more": 1,
+   "ts": 1797215253,
+   "photo": null
+  },
+  {
+   "key": "MKE_REYNA_DALLAS_648797",
+   "name": "Dallas Joseph Reyna",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797215251,
+   "photo": null
+  },
+  {
+   "key": "MKE_JONES_MAURICE_196299",
+   "name": "Maurice Lavelle Jones",
+   "age": "56",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Domestic Abuse Surcharges",
+   "more": 11,
+   "ts": 1797213446,
+   "photo": null
+  },
+  {
+   "key": "MKE_BELL_BRITANY_648796",
+   "name": "Britany Shaniece Bell",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1797213444,
+   "photo": null
+  },
+  {
    "key": "MKE_BATES_DESIRE_530507",
    "name": "Desire A Bates",
    "age": "29",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 1,
    "ts": 1797210083,
    "photo": null
   },
@@ -584,7 +628,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1797204449,
-   "photo": null
+   "photo": "photos/MKE_TEAGUE_JADEN_648793.jpg"
   },
   {
    "key": "MKE_PITTS_JEREMIAH_640074",
