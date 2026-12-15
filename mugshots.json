@@ -1,13 +1,35 @@
 {
- "updated": "2026-12-15T20:38:43+00:00",
+ "updated": "2026-12-15T21:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_BURKS_NATHAN_633805",
+   "name": "Nathan D Burks",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "2nd Degree Reckless Homicide",
+   "more": 9,
+   "ts": 1797370047,
+   "photo": null
+  },
+  {
+   "key": "ROESLER_MASON_2026-12-15",
+   "name": "Mason A Roesler",
+   "age": "21",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Criminal Trespass to Dwelling",
+   "more": 1,
+   "ts": 1797368636,
+   "photo": null
+  },
   {
    "key": "MKE_WILLIAMS_RAHEEM_627465",
    "name": "Raheem R Williams",
    "age": "33",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
+   "charge": "Possess w/ Intent-THC (>1000-2500 grams)",
    "more": 36,
    "ts": 1797364652,
    "photo": null
@@ -343,17 +365,6 @@
    "photo": "photos/MKE_ZAVALA_ANTONIO_342861.jpg"
   },
   {
-   "key": "MKE_WRIGHT_JASMIN_369280",
-   "name": "Jasmin Jovan Wright",
-   "age": "41",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 6,
-   "ts": 1797352084,
-   "photo": "photos/MKE_WRIGHT_JASMIN_369280.jpg"
-  },
-  {
    "key": "DOU_RUEDY_DALTON_2026-12-15",
    "name": "Dalton H Ruedy",
    "age": "21",
@@ -517,27 +528,38 @@
    "more": 1,
    "ts": 1797285837,
    "photo": null
-  },
-  {
-   "key": "FDL_HERNANDEZFERRERA_DEYVIN_2026-12-14",
-   "name": "Deyvin R Hernandez Ferrera",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Transport - Warrant",
-   "more": 0,
-   "ts": 1797282974,
-   "photo": "photos/FDL_HERNANDEZFERRERA_DEYVIN_2026-12-14.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_BURKS_NATHAN_633805",
+   "name": "Nathan D Burks",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "2nd Degree Reckless Homicide",
+   "more": 9,
+   "ts": 1797370047,
+   "photo": null
+  },
+  {
+   "key": "ROESLER_MASON_2026-12-15",
+   "name": "Mason A Roesler",
+   "age": "21",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Criminal Trespass to Dwelling",
+   "more": 1,
+   "ts": 1797368636,
+   "photo": null
+  },
   {
    "key": "MKE_WILLIAMS_RAHEEM_627465",
    "name": "Raheem R Williams",
    "age": "33",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
+   "charge": "Possess w/ Intent-THC (>1000-2500 grams)",
    "more": 36,
    "ts": 1797364652,
    "photo": null
@@ -3599,28 +3621,6 @@
    "more": 5,
    "ts": 1797110843,
    "photo": "photos/MKE_NYASANI_JORDAN_648777.jpg"
-  },
-  {
-   "key": "ALI_JOMANA_2026-12-12",
-   "name": "Jomana H M A Ali",
-   "age": "23",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 0,
-   "ts": 1797110598,
-   "photo": null
-  },
-  {
-   "key": "WORTHINGTON_LAWRENCE_2026-12-12",
-   "name": "Lawrence A Worthington",
-   "age": "55",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1797109429,
-   "photo": "photos/WORTHINGTON_LAWRENCE_2026-12-12.jpg"
   },
   {
    "key": "TYSON_AARON_2026-12-12",
