@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-15T22:38:43+00:00",
+ "updated": "2026-12-15T23:38:44+00:00",
  "items": [
+  {
+   "key": "MKE_BUSTOSRICO_JOSE_393535",
+   "name": "Jose R Bustos-rico",
+   "age": "49",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operating w/ PAC (3rd)",
+   "more": 1,
+   "ts": 1797377254,
+   "photo": null
+  },
+  {
+   "key": "MKE_MILLER_XAVIER_648835",
+   "name": "Xavier D Miller",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797377252,
+   "photo": null
+  },
+  {
+   "key": "MKE_RAMIREZ_DANIEL_648836",
+   "name": "Daniel Ramirez",
+   "age": "46",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operating While Revoked (Rev due to alc/contr subst/refusal)",
+   "more": 1,
+   "ts": 1797377250,
+   "photo": null
+  },
+  {
+   "key": "COLE_RICHARD_2026-12-15",
+   "name": "Richard Cole",
+   "age": "24",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Lacrosse County Arrest/Bench Warrant",
+   "more": 1,
+   "ts": 1797376999,
+   "photo": null
+  },
+  {
+   "key": "MKE_MALDONADOZABALETA_HILARY_648833",
+   "name": "Hilary Marie Maldonado-Zabaleta",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Resisting or Obstructing an Officer",
+   "more": 1,
+   "ts": 1797375463,
+   "photo": "photos/MKE_MALDONADOZABALETA_HILARY_648833.jpg"
+  },
+  {
+   "key": "MKE_FLORESHERNANDEZ_ALAN_648834",
+   "name": "Alan Flores-Hernandez",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797375461,
+   "photo": null
+  },
   {
    "key": "FDL_MILTON_JAMES_2026-12-15",
    "name": "James Clifford Milton",
@@ -54,7 +120,7 @@
    "charge": "Arson of Property Other Than Building",
    "more": 0,
    "ts": 1797371860,
-   "photo": null
+   "photo": "photos/MKE_LANGSTON_BOBBY_296867.jpg"
   },
   {
    "key": "MKE_MARTIN_TEVIN_405291",
@@ -62,8 +128,8 @@
    "age": "34",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Battery",
+   "more": 1,
    "ts": 1797371859,
    "photo": null
   },
@@ -95,8 +161,8 @@
    "age": "34",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "2nd-Degree Recklessly Endangering Safety",
-   "more": 1,
+   "charge": "Resisting or Obstructing an Officer",
+   "more": 4,
    "ts": 1797371854,
    "photo": null
   },
@@ -106,10 +172,10 @@
    "age": "19",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Resisting or Obstructing an Officer",
+   "charge": "Possess Dangerous Weapon-Person < 18",
    "more": 11,
    "ts": 1797370047,
-   "photo": null
+   "photo": "photos/MKE_BURKS_NATHAN_633805.jpg"
   },
   {
    "key": "ROESLER_MASON_2026-12-15",
@@ -128,7 +194,7 @@
    "age": "33",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possess w/ Intent-THC (>1000-2500 grams)",
+   "charge": "Party to a Crime",
    "more": 36,
    "ts": 1797364652,
    "photo": null
@@ -186,62 +252,7 @@
    "charge": "",
    "more": 0,
    "ts": 1797361071,
-   "photo": null
-  },
-  {
-   "key": "MKE_KALWITZ_JOSEPH_517411",
-   "name": "Joseph Craig Kalwitz",
-   "age": "38",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Possession of Cocaine/Coca",
-   "more": 0,
-   "ts": 1797361068,
-   "photo": "photos/MKE_KALWITZ_JOSEPH_517411.jpg"
-  },
-  {
-   "key": "MKE_NAVARRO_NOAH_631267",
-   "name": "Noah Patrick Navarro",
-   "age": "22",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797361066,
-   "photo": "photos/MKE_NAVARRO_NOAH_631267.jpg"
-  },
-  {
-   "key": "MKE_SMITH_JAVEON_2068020",
-   "name": "Javeon S Smith",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1797361064,
-   "photo": "photos/MKE_SMITH_JAVEON_2068020.jpg"
-  },
-  {
-   "key": "KEN_ENCARNACION_DEANGELO_2026-00006880",
-   "name": "Deangelo Rashad Encarnacion",
-   "age": "33",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Return on Writ",
-   "more": 0,
-   "ts": 1797360552,
-   "photo": "photos/KEN_ENCARNACION_DEANGELO_2026-00006880.jpg"
-  },
-  {
-   "key": "KEN_COLEMAN_MINOR_2026-00006881",
-   "name": "MINOR Fourth COLEMAN",
-   "age": "48",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Return on Writ",
-   "more": 0,
-   "ts": 1797360420,
-   "photo": "photos/KEN_COLEMAN_MINOR_2026-00006881.jpg"
+   "photo": "photos/MKE_HERNANDEZ_MARIO_378642.jpg"
   },
   {
    "key": "DOU_FRANIK_CORY_2026-12-15",
@@ -517,20 +528,75 @@
    "more": 0,
    "ts": 1797304598,
    "photo": null
-  },
-  {
-   "key": "DOU_CASTELLINI_MARK_2026-12-14",
-   "name": "Mark C Castellini",
-   "age": "46",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1797301002,
-   "photo": "photos/DOU_CASTELLINI_MARK_2026-12-14.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_BUSTOSRICO_JOSE_393535",
+   "name": "Jose R Bustos-rico",
+   "age": "49",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operating w/ PAC (3rd)",
+   "more": 1,
+   "ts": 1797377254,
+   "photo": null
+  },
+  {
+   "key": "MKE_MILLER_XAVIER_648835",
+   "name": "Xavier D Miller",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797377252,
+   "photo": null
+  },
+  {
+   "key": "MKE_RAMIREZ_DANIEL_648836",
+   "name": "Daniel Ramirez",
+   "age": "46",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operating While Revoked (Rev due to alc/contr subst/refusal)",
+   "more": 1,
+   "ts": 1797377250,
+   "photo": null
+  },
+  {
+   "key": "COLE_RICHARD_2026-12-15",
+   "name": "Richard Cole",
+   "age": "24",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Lacrosse County Arrest/Bench Warrant",
+   "more": 1,
+   "ts": 1797376999,
+   "photo": null
+  },
+  {
+   "key": "MKE_MALDONADOZABALETA_HILARY_648833",
+   "name": "Hilary Marie Maldonado-Zabaleta",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Resisting or Obstructing an Officer",
+   "more": 1,
+   "ts": 1797375463,
+   "photo": "photos/MKE_MALDONADOZABALETA_HILARY_648833.jpg"
+  },
+  {
+   "key": "MKE_FLORESHERNANDEZ_ALAN_648834",
+   "name": "Alan Flores-Hernandez",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797375461,
+   "photo": null
+  },
   {
    "key": "FDL_MILTON_JAMES_2026-12-15",
    "name": "James Clifford Milton",
@@ -584,7 +650,7 @@
    "charge": "Arson of Property Other Than Building",
    "more": 0,
    "ts": 1797371860,
-   "photo": null
+   "photo": "photos/MKE_LANGSTON_BOBBY_296867.jpg"
   },
   {
    "key": "MKE_MARTIN_TEVIN_405291",
@@ -592,8 +658,8 @@
    "age": "34",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Battery",
+   "more": 1,
    "ts": 1797371859,
    "photo": null
   },
@@ -625,8 +691,8 @@
    "age": "34",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "2nd-Degree Recklessly Endangering Safety",
-   "more": 1,
+   "charge": "Resisting or Obstructing an Officer",
+   "more": 4,
    "ts": 1797371854,
    "photo": null
   },
@@ -636,10 +702,10 @@
    "age": "19",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Resisting or Obstructing an Officer",
+   "charge": "Possess Dangerous Weapon-Person < 18",
    "more": 11,
    "ts": 1797370047,
-   "photo": null
+   "photo": "photos/MKE_BURKS_NATHAN_633805.jpg"
   },
   {
    "key": "ROESLER_MASON_2026-12-15",
@@ -658,7 +724,7 @@
    "age": "33",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possess w/ Intent-THC (>1000-2500 grams)",
+   "charge": "Party to a Crime",
    "more": 36,
    "ts": 1797364652,
    "photo": null
@@ -716,7 +782,7 @@
    "charge": "",
    "more": 0,
    "ts": 1797361071,
-   "photo": null
+   "photo": "photos/MKE_HERNANDEZ_MARIO_378642.jpg"
   },
   {
    "key": "MKE_KALWITZ_JOSEPH_517411",
@@ -3687,17 +3753,6 @@
    "more": 2,
    "ts": 1797119901,
    "photo": "photos/MKE_JOHNSON_LONNELL_504498.jpg"
-  },
-  {
-   "key": "FDL_NORDQUIST_MICHAEL_2026-12-12",
-   "name": "Michael John Nordquist",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Transport - Warrant",
-   "more": 1,
-   "ts": 1797117399,
-   "photo": "photos/FDL_NORDQUIST_MICHAEL_2026-12-12.jpg"
   },
   {
    "key": "MKE_DEMMITH_MALLORY_648776",
