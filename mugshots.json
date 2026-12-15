@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-15T04:38:54+00:00",
+ "updated": "2026-12-15T05:38:45+00:00",
  "items": [
+  {
+   "key": "MKE_WILLIAMS_DANNY_257179",
+   "name": "Danny Nmi Williams",
+   "age": "60",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797312444,
+   "photo": null
+  },
+  {
+   "key": "MKE_JOHNSONPASCAL_CHANCELLOR_642945",
+   "name": "Chancellor J Johnson-Pascal",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797310656,
+   "photo": null
+  },
+  {
+   "key": "MKE_ALEXANDER_JACOB_648819",
+   "name": "Jacob Kinlow Alexander",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Domestic Abuse Surcharges",
+   "more": 5,
+   "ts": 1797310654,
+   "photo": null
+  },
   {
    "key": "FDL_STROJNY_CLAYTON_2026-12-14",
    "name": "Clayton Douglas Strojny",
@@ -87,7 +120,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797301647,
-   "photo": null
+   "photo": "photos/MKE_HILLS_TERRANCE_629334.jpg"
   },
   {
    "key": "MKE_DAVIS_ADAVION_634792",
@@ -209,39 +242,6 @@
    "more": 0,
    "ts": 1797294452,
    "photo": "photos/MKE_SMITH_MONIQUE_602601.jpg"
-  },
-  {
-   "key": "MKE_BANKS_ELIJAH_608599",
-   "name": "Elijah Z Banks",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "2nd Deg. Sex. Assault/Unconscious Victim",
-   "more": 0,
-   "ts": 1797294450,
-   "photo": null
-  },
-  {
-   "key": "MKE_NOWAK_RICHARD_648816",
-   "name": "Richard A Nowak",
-   "age": "63",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797294448,
-   "photo": "photos/MKE_NOWAK_RICHARD_648816.jpg"
-  },
-  {
-   "key": "MKE_MASON_LINDSY_600829",
-   "name": "Lindsy Mason",
-   "age": "36",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Possession of Firearm - Convicted Felon in this State",
-   "more": 7,
-   "ts": 1797290854,
-   "photo": "photos/MKE_MASON_LINDSY_600829.jpg"
   },
   {
    "key": "DOU_CARLSON_AMANDA_2026-12-14",
@@ -532,6 +532,39 @@
  ],
  "all_items": [
   {
+   "key": "MKE_WILLIAMS_DANNY_257179",
+   "name": "Danny Nmi Williams",
+   "age": "60",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797312444,
+   "photo": null
+  },
+  {
+   "key": "MKE_JOHNSONPASCAL_CHANCELLOR_642945",
+   "name": "Chancellor J Johnson-Pascal",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797310656,
+   "photo": null
+  },
+  {
+   "key": "MKE_ALEXANDER_JACOB_648819",
+   "name": "Jacob Kinlow Alexander",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Domestic Abuse Surcharges",
+   "more": 5,
+   "ts": 1797310654,
+   "photo": null
+  },
+  {
    "key": "FDL_STROJNY_CLAYTON_2026-12-14",
    "name": "Clayton Douglas Strojny",
    "age": "",
@@ -617,7 +650,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797301647,
-   "photo": null
+   "photo": "photos/MKE_HILLS_TERRANCE_629334.jpg"
   },
   {
    "key": "MKE_DAVIS_ADAVION_634792",
@@ -749,7 +782,7 @@
    "charge": "2nd Deg. Sex. Assault/Unconscious Victim",
    "more": 0,
    "ts": 1797294450,
-   "photo": null
+   "photo": "photos/MKE_BANKS_ELIJAH_608599.jpg"
   },
   {
    "key": "MKE_NOWAK_RICHARD_648816",
@@ -1736,7 +1769,7 @@
    "age": "43",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Material Witness (Prisoner)",
    "more": 0,
    "ts": 1797220648,
    "photo": "photos/MKE_CHAPMAN_IRA_292822.jpg"
