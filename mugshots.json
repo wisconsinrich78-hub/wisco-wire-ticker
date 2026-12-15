@@ -1,16 +1,71 @@
 {
- "updated": "2026-12-15T00:38:42+00:00",
+ "updated": "2026-12-15T01:38:45+00:00",
  "items": [
+  {
+   "key": "KEN_JOHNSON_MICHAEL_2026-00006864",
+   "name": "Michael Anthony Johnson",
+   "age": "38",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797298309,
+   "photo": "photos/KEN_JOHNSON_MICHAEL_2026-00006864.jpg"
+  },
+  {
+   "key": "KEN_JOHNSON_JACOB_2026-00006865",
+   "name": "Jacob Jeremiah Johnson",
+   "age": "50",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797297293,
+   "photo": "photos/KEN_JOHNSON_JACOB_2026-00006865.jpg"
+  },
+  {
+   "key": "CLARK_ELIJAH_2026-12-14",
+   "name": "Elijah Matthew Clark",
+   "age": "18",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Hold for Justice Sanctions",
+   "more": 2,
+   "ts": 1797296631,
+   "photo": null
+  },
+  {
+   "key": "MKE_ANDERSON_EDWARD_201348",
+   "name": "Edward Darrell Anderson",
+   "age": "58",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Sex Registry Violation",
+   "more": 0,
+   "ts": 1797296253,
+   "photo": null
+  },
+  {
+   "key": "MKE_HUNTERWHITE_DASHAUN_632371",
+   "name": "Dashaun L Hunter-White",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797296251,
+   "photo": null
+  },
   {
    "key": "MKE_HILLS_DURAN_255730",
    "name": "Duran S Hills",
    "age": "51",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Intention. Imp.Animal Shelter-Sanitation",
+   "more": 1,
    "ts": 1797294453,
-   "photo": null
+   "photo": "photos/MKE_HILLS_DURAN_255730.jpg"
   },
   {
    "key": "MKE_SMITH_MONIQUE_602601",
@@ -18,10 +73,10 @@
    "age": "32",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Criminal Damage to Property",
    "more": 0,
    "ts": 1797294452,
-   "photo": null
+   "photo": "photos/MKE_SMITH_MONIQUE_602601.jpg"
   },
   {
    "key": "MKE_BANKS_ELIJAH_608599",
@@ -40,8 +95,8 @@
    "age": "63",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 1,
    "ts": 1797294448,
    "photo": null
   },
@@ -200,17 +255,6 @@
    "photo": null
   },
   {
-   "key": "MKE_CIONTOLOI_ANATOLIE_648811",
-   "name": "Anatolie Ciontoloi",
-   "age": "37",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Resisting or Obstructing an Officer",
-   "more": 0,
-   "ts": 1797278250,
-   "photo": "photos/MKE_CIONTOLOI_ANATOLIE_648811.jpg"
-  },
-  {
    "key": "VUE_MEE_2026-12-14",
    "name": "Mee Vue",
    "age": "43",
@@ -222,39 +266,6 @@
    "photo": null
   },
   {
-   "key": "MKE_TAYLOR_CHAD_289251",
-   "name": "Chad Alan Taylor",
-   "age": "43",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797274660,
-   "photo": null
-  },
-  {
-   "key": "MKE_TAYLOR_MARCO_392026",
-   "name": "Marco Xavier Taylor",
-   "age": "39",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Habitual Criminality",
-   "more": 3,
-   "ts": 1797274658,
-   "photo": "photos/MKE_TAYLOR_MARCO_392026.jpg"
-  },
-  {
-   "key": "MKE_JONES_DARRIS_394415",
-   "name": "Darris Murshun Jones",
-   "age": "39",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Operating w/PAC >= .02 Under IID Order (3rd)",
-   "more": 0,
-   "ts": 1797274657,
-   "photo": "photos/MKE_JONES_DARRIS_394415.jpg"
-  },
-  {
    "key": "ERICKSON_WYLIE_2026-12-14",
    "name": "Wylie L Erickson",
    "age": "30",
@@ -263,7 +274,7 @@
    "charge": "Bail Jumping-Misdemeanor",
    "more": 3,
    "ts": 1797271428,
-   "photo": null
+   "photo": "photos/ERICKSON_WYLIE_2026-12-14.jpg"
   },
   {
    "key": "MAR_WOYAK_JEFFREY_2026-12-14_5117501",
@@ -517,30 +528,74 @@
    "more": 0,
    "ts": 1797222199,
    "photo": null
-  },
-  {
-   "key": "MAR_WESTER_JUSTIN_2026-12-13",
-   "name": "Justin Aven Wester",
-   "age": "41",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Operating While Under the Influence 2nd",
-   "more": 0,
-   "ts": 1797221991,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "KEN_JOHNSON_MICHAEL_2026-00006864",
+   "name": "Michael Anthony Johnson",
+   "age": "38",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797298309,
+   "photo": "photos/KEN_JOHNSON_MICHAEL_2026-00006864.jpg"
+  },
+  {
+   "key": "KEN_JOHNSON_JACOB_2026-00006865",
+   "name": "Jacob Jeremiah Johnson",
+   "age": "50",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797297293,
+   "photo": "photos/KEN_JOHNSON_JACOB_2026-00006865.jpg"
+  },
+  {
+   "key": "CLARK_ELIJAH_2026-12-14",
+   "name": "Elijah Matthew Clark",
+   "age": "18",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Hold for Justice Sanctions",
+   "more": 2,
+   "ts": 1797296631,
+   "photo": null
+  },
+  {
+   "key": "MKE_ANDERSON_EDWARD_201348",
+   "name": "Edward Darrell Anderson",
+   "age": "58",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Sex Registry Violation",
+   "more": 0,
+   "ts": 1797296253,
+   "photo": null
+  },
+  {
+   "key": "MKE_HUNTERWHITE_DASHAUN_632371",
+   "name": "Dashaun L Hunter-White",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797296251,
+   "photo": null
+  },
   {
    "key": "MKE_HILLS_DURAN_255730",
    "name": "Duran S Hills",
    "age": "51",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Intention. Imp.Animal Shelter-Sanitation",
+   "more": 1,
    "ts": 1797294453,
-   "photo": null
+   "photo": "photos/MKE_HILLS_DURAN_255730.jpg"
   },
   {
    "key": "MKE_SMITH_MONIQUE_602601",
@@ -548,10 +603,10 @@
    "age": "32",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Criminal Damage to Property",
    "more": 0,
    "ts": 1797294452,
-   "photo": null
+   "photo": "photos/MKE_SMITH_MONIQUE_602601.jpg"
   },
   {
    "key": "MKE_BANKS_ELIJAH_608599",
@@ -570,8 +625,8 @@
    "age": "63",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 1,
    "ts": 1797294448,
    "photo": null
   },
@@ -804,7 +859,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1797274653,
-   "photo": null
+   "photo": "photos/MKE_TAYLOR_CHAD_648809.jpg"
   },
   {
    "key": "MKE_RUEDINGER_MARSHALL_648810",
@@ -903,7 +958,7 @@
    "charge": "Bail Jumping-Misdemeanor",
    "more": 3,
    "ts": 1797271428,
-   "photo": null
+   "photo": "photos/ERICKSON_WYLIE_2026-12-14.jpg"
   },
   {
    "key": "KEN_SOBBE_JASON_2026-00006857",
@@ -1494,7 +1549,7 @@
    "age": "34",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "Child Abuse - Intentionally Cause Great Bodily Harm",
    "more": 0,
    "ts": 1797224246,
    "photo": "photos/MKE_BATCHELOR_AJ_389815.jpg"
