@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-15T02:38:44+00:00",
+ "updated": "2026-12-15T03:38:42+00:00",
  "items": [
+  {
+   "key": "MKE_COOK_EMILY_2046352",
+   "name": "Emily Ann Cook",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797305244,
+   "photo": null
+  },
+  {
+   "key": "MKE_FIGUEROACAMACHO_JOSE_2060575",
+   "name": "Jose A Figueroa Camacho",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Ignition Interlock Device Tampering/Failure to Install/Violate Court\u2026",
+   "more": 1,
+   "ts": 1797305242,
+   "photo": null
+  },
+  {
+   "key": "FDL_SALDANA_KYRA_2026-12-14",
+   "name": "Kyra Lea Saldana",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "TRANSPORT - WARRANT (x3)",
+   "more": 0,
+   "ts": 1797304598,
+   "photo": null
+  },
   {
    "key": "MKE_HILLS_TERRANCE_629334",
    "name": "Terrance ONeil Hills",
@@ -21,7 +54,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797301646,
-   "photo": null
+   "photo": "photos/MKE_DAVIS_ADAVION_634792.jpg"
   },
   {
    "key": "DOU_CASTELLINI_MARK_2026-12-14",
@@ -153,7 +186,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797294448,
-   "photo": null
+   "photo": "photos/MKE_NOWAK_RICHARD_648816.jpg"
   },
   {
    "key": "MKE_MASON_LINDSY_600829",
@@ -220,28 +253,6 @@
    "more": 1,
    "ts": 1797285837,
    "photo": null
-  },
-  {
-   "key": "MKE_LANGSTON_THEORIAN_648814",
-   "name": "Theorian K Langston",
-   "age": "28",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1797285451,
-   "photo": "photos/MKE_LANGSTON_THEORIAN_648814.jpg"
-  },
-  {
-   "key": "MKE_DYER_DETAJI_648813",
-   "name": "Detaji S Dyer",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797283646,
-   "photo": "photos/MKE_DYER_DETAJI_648813.jpg"
   },
   {
    "key": "FDL_HERNANDEZFERRERA_DEYVIN_2026-12-14",
@@ -517,20 +528,42 @@
    "more": 1,
    "ts": 1797229559,
    "photo": null
-  },
-  {
-   "key": "MAR_HAMMOND_TALIA_2026-12-13",
-   "name": "Talia Rose Hammond",
-   "age": "19",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Manufacture/Deliver Psilocin (<=100G)",
-   "more": 0,
-   "ts": 1797229291,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_COOK_EMILY_2046352",
+   "name": "Emily Ann Cook",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797305244,
+   "photo": null
+  },
+  {
+   "key": "MKE_FIGUEROACAMACHO_JOSE_2060575",
+   "name": "Jose A Figueroa Camacho",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Ignition Interlock Device Tampering/Failure to Install/Violate Court\u2026",
+   "more": 1,
+   "ts": 1797305242,
+   "photo": null
+  },
+  {
+   "key": "FDL_SALDANA_KYRA_2026-12-14",
+   "name": "Kyra Lea Saldana",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "TRANSPORT - WARRANT (x3)",
+   "more": 0,
+   "ts": 1797304598,
+   "photo": null
+  },
   {
    "key": "MKE_HILLS_TERRANCE_629334",
    "name": "Terrance ONeil Hills",
@@ -551,7 +584,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797301646,
-   "photo": null
+   "photo": "photos/MKE_DAVIS_ADAVION_634792.jpg"
   },
   {
    "key": "DOU_CASTELLINI_MARK_2026-12-14",
@@ -683,7 +716,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797294448,
-   "photo": null
+   "photo": "photos/MKE_NOWAK_RICHARD_648816.jpg"
   },
   {
    "key": "MKE_MASON_LINDSY_600829",
