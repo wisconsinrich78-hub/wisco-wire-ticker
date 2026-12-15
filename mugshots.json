@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-15T01:38:45+00:00",
+ "updated": "2026-12-15T02:38:44+00:00",
  "items": [
+  {
+   "key": "MKE_HILLS_TERRANCE_629334",
+   "name": "Terrance ONeil Hills",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797301647,
+   "photo": null
+  },
+  {
+   "key": "MKE_DAVIS_ADAVION_634792",
+   "name": "Adavion A Davis",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797301646,
+   "photo": null
+  },
+  {
+   "key": "DOU_CASTELLINI_MARK_2026-12-14",
+   "name": "Mark C Castellini",
+   "age": "46",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1797301002,
+   "photo": "photos/DOU_CASTELLINI_MARK_2026-12-14.jpg"
+  },
+  {
+   "key": "KOTECKI_HEATHER_2026-12-14",
+   "name": "Heather J Kotecki",
+   "age": "42",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Lacrosse Municipal Warrant",
+   "more": 0,
+   "ts": 1797300229,
+   "photo": null
+  },
+  {
+   "key": "MKE_HARTMANN_DANIEL_648817",
+   "name": "Daniel C Hartmann",
+   "age": "68",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797299853,
+   "photo": null
+  },
   {
    "key": "KEN_JOHNSON_MICHAEL_2026-00006864",
    "name": "Michael Anthony Johnson",
@@ -43,7 +98,7 @@
    "charge": "Sex Registry Violation",
    "more": 0,
    "ts": 1797296253,
-   "photo": null
+   "photo": "photos/MKE_ANDERSON_EDWARD_201348.jpg"
   },
   {
    "key": "MKE_HUNTERWHITE_DASHAUN_632371",
@@ -54,7 +109,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797296251,
-   "photo": null
+   "photo": "photos/MKE_HUNTERWHITE_DASHAUN_632371.jpg"
   },
   {
    "key": "MKE_HILLS_DURAN_255730",
@@ -109,7 +164,7 @@
    "charge": "Possession of Firearm - Convicted Felon in this State",
    "more": 7,
    "ts": 1797290854,
-   "photo": null
+   "photo": "photos/MKE_MASON_LINDSY_600829.jpg"
   },
   {
    "key": "MKE_KUHN_REBECCA_630586",
@@ -120,7 +175,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797289058,
-   "photo": null
+   "photo": "photos/MKE_KUHN_REBECCA_630586.jpg"
   },
   {
    "key": "MKE_JOHNSON_JADEN_648815",
@@ -175,7 +230,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1797285451,
-   "photo": null
+   "photo": "photos/MKE_LANGSTON_THEORIAN_648814.jpg"
   },
   {
    "key": "MKE_DYER_DETAJI_648813",
@@ -219,39 +274,6 @@
    "charge": "Probation Violation",
    "more": 0,
    "ts": 1797278633,
-   "photo": null
-  },
-  {
-   "key": "MKE_MABEN_DEVAUGHN_401186",
-   "name": "Devaughn Donte Maben",
-   "age": "31",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
-   "more": 3,
-   "ts": 1797278256,
-   "photo": "photos/MKE_MABEN_DEVAUGHN_401186.jpg"
-  },
-  {
-   "key": "MKE_RIVERA_EDGARDO_513375",
-   "name": "Edgardo Sergio Rivera",
-   "age": "38",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "1st Degree Child Sex Assault - Sexual Contact with Person under Age\u2026",
-   "more": 0,
-   "ts": 1797278254,
-   "photo": null
-  },
-  {
-   "key": "MKE_WILLIAMS_SHAVON_622913",
-   "name": "Shavon Marie Williams",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Material Witness (Prisoner)",
-   "more": 0,
-   "ts": 1797278252,
    "photo": null
   },
   {
@@ -506,31 +528,64 @@
    "more": 0,
    "ts": 1797229291,
    "photo": null
-  },
-  {
-   "key": "SPEARS_TAKODA_2026-12-13",
-   "name": "Takoda Gene Spears",
-   "age": "25",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1797224631,
-   "photo": null
-  },
-  {
-   "key": "ESCOBAR_DIEGO_2026-12-13",
-   "name": "Diego Escobar",
-   "age": "31",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1797222199,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_HILLS_TERRANCE_629334",
+   "name": "Terrance ONeil Hills",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797301647,
+   "photo": null
+  },
+  {
+   "key": "MKE_DAVIS_ADAVION_634792",
+   "name": "Adavion A Davis",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797301646,
+   "photo": null
+  },
+  {
+   "key": "DOU_CASTELLINI_MARK_2026-12-14",
+   "name": "Mark C Castellini",
+   "age": "46",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1797301002,
+   "photo": "photos/DOU_CASTELLINI_MARK_2026-12-14.jpg"
+  },
+  {
+   "key": "KOTECKI_HEATHER_2026-12-14",
+   "name": "Heather J Kotecki",
+   "age": "42",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Lacrosse Municipal Warrant",
+   "more": 0,
+   "ts": 1797300229,
+   "photo": null
+  },
+  {
+   "key": "MKE_HARTMANN_DANIEL_648817",
+   "name": "Daniel C Hartmann",
+   "age": "68",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797299853,
+   "photo": null
+  },
   {
    "key": "KEN_JOHNSON_MICHAEL_2026-00006864",
    "name": "Michael Anthony Johnson",
@@ -573,7 +628,7 @@
    "charge": "Sex Registry Violation",
    "more": 0,
    "ts": 1797296253,
-   "photo": null
+   "photo": "photos/MKE_ANDERSON_EDWARD_201348.jpg"
   },
   {
    "key": "MKE_HUNTERWHITE_DASHAUN_632371",
@@ -584,7 +639,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797296251,
-   "photo": null
+   "photo": "photos/MKE_HUNTERWHITE_DASHAUN_632371.jpg"
   },
   {
    "key": "MKE_HILLS_DURAN_255730",
@@ -639,7 +694,7 @@
    "charge": "Possession of Firearm - Convicted Felon in this State",
    "more": 7,
    "ts": 1797290854,
-   "photo": null
+   "photo": "photos/MKE_MASON_LINDSY_600829.jpg"
   },
   {
    "key": "MKE_KUHN_REBECCA_630586",
@@ -650,7 +705,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797289058,
-   "photo": null
+   "photo": "photos/MKE_KUHN_REBECCA_630586.jpg"
   },
   {
    "key": "MKE_JOHNSON_JADEN_648815",
@@ -705,7 +760,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1797285451,
-   "photo": null
+   "photo": "photos/MKE_LANGSTON_THEORIAN_648814.jpg"
   },
   {
    "key": "MKE_DYER_DETAJI_648813",
@@ -771,7 +826,7 @@
    "charge": "1st Degree Child Sex Assault - Sexual Contact with Person under Age\u2026",
    "more": 0,
    "ts": 1797278254,
-   "photo": null
+   "photo": "photos/MKE_RIVERA_EDGARDO_513375.jpg"
   },
   {
    "key": "MKE_WILLIAMS_SHAVON_622913",
@@ -782,7 +837,7 @@
    "charge": "Material Witness (Prisoner)",
    "more": 0,
    "ts": 1797278252,
-   "photo": null
+   "photo": "photos/MKE_WILLIAMS_SHAVON_622913.jpg"
   },
   {
    "key": "MKE_CIONTOLOI_ANATOLIE_648811",
@@ -1032,8 +1087,8 @@
    "age": "33",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Capture Intimate Representation",
+   "more": 2,
    "ts": 1797268304,
    "photo": null
   },
@@ -1197,7 +1252,7 @@
    "age": "42",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Warrant Other Agency - Out of County",
    "more": 0,
    "ts": 1797264775,
    "photo": "photos/KEN_SHAW_CONSTANCE_2026-00006855.jpg"
@@ -1945,8 +2000,8 @@
    "age": "47",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
+   "charge": "Strangulation and Suffocation",
+   "more": 2,
    "ts": 1797186691,
    "photo": "photos/MKE_RODGERS_KEVIN_343759.jpg"
   },
