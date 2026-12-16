@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-16T21:09:49+00:00",
+ "updated": "2026-12-16T21:38:42+00:00",
  "items": [
+  {
+   "key": "MKE_STAGGER_JOSALYN_369696",
+   "name": "Josalyn Joanne Stagger",
+   "age": "39",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 4,
+   "ts": 1797456456,
+   "photo": null
+  },
+  {
+   "key": "DOU_ZAKOVEC_ROBERT_2026-12-16",
+   "name": "Robert J Zakovec",
+   "age": "47",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Probation/Parole Violation",
+   "more": 0,
+   "ts": 1797455762,
+   "photo": "photos/DOU_ZAKOVEC_ROBERT_2026-12-16.jpg"
+  },
   {
    "key": "MKE_PALMER_JAMES_123678",
    "name": "James Carl Palmer",
@@ -95,7 +117,7 @@
    "age": "49",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Operating While Revoked (Rev due to alc/contr subst/refusal)",
+   "charge": "Ignition Interlock Device Tampering/Failure to Install/Violate Court\u2026",
    "more": 1,
    "ts": 1797447448,
    "photo": null
@@ -209,17 +231,6 @@
    "more": 9,
    "ts": 1797438461,
    "photo": "photos/MKE_BROWN_TRAVON_401653.jpg"
-  },
-  {
-   "key": "MKE_WEBB_DONTAVION_618295",
-   "name": "Dontavion Marques Webb",
-   "age": "28",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797438458,
-   "photo": "photos/MKE_WEBB_DONTAVION_618295.jpg"
   },
   {
    "key": "MAR_JANECZKO_JOHN_2026-12-15_8402201",
@@ -420,17 +431,6 @@
    "photo": "photos/MAR_SIMPSON_JOHNATHON_2026-12-14.jpg"
   },
   {
-   "key": "MAR_WINDORSKI_JASON_2026-12-14",
-   "name": "Jason Jerome Windorski",
-   "age": "54",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Strangulation and Suffocation - Aggravated",
-   "more": 1,
-   "ts": 1797389235,
-   "photo": "photos/MAR_WINDORSKI_JASON_2026-12-14.jpg"
-  },
-  {
    "key": "POLUS_SAVANA_2026-12-15",
    "name": "Savana Rea Polus",
    "age": "20",
@@ -532,6 +532,28 @@
  ],
  "all_items": [
   {
+   "key": "MKE_STAGGER_JOSALYN_369696",
+   "name": "Josalyn Joanne Stagger",
+   "age": "39",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 4,
+   "ts": 1797456456,
+   "photo": null
+  },
+  {
+   "key": "DOU_ZAKOVEC_ROBERT_2026-12-16",
+   "name": "Robert J Zakovec",
+   "age": "47",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Probation/Parole Violation",
+   "more": 0,
+   "ts": 1797455762,
+   "photo": "photos/DOU_ZAKOVEC_ROBERT_2026-12-16.jpg"
+  },
+  {
    "key": "MKE_PALMER_JAMES_123678",
    "name": "James Carl Palmer",
    "age": "73",
@@ -625,7 +647,7 @@
    "age": "49",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Operating While Revoked (Rev due to alc/contr subst/refusal)",
+   "charge": "Ignition Interlock Device Tampering/Failure to Install/Violate Court\u2026",
    "more": 1,
    "ts": 1797447448,
    "photo": null
@@ -3797,28 +3819,6 @@
    "more": 0,
    "ts": 1797199047,
    "photo": "photos/MKE_ALIHUSSAIN_SADIK_648791.jpg"
-  },
-  {
-   "key": "MAR_JUANJIMENEZ_MARCOS_2026-12-13_17220201",
-   "name": "Marcos Michel Juanjimenez",
-   "age": "23",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Battery - Simple Assault",
-   "more": 1,
-   "ts": 1797196937,
-   "photo": null
-  },
-  {
-   "key": "FDL_UECKER_TIMOTHY_2026-12-13",
-   "name": "Timothy Mark Uecker",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Possession of a Firearm While Intoxicated",
-   "more": 0,
-   "ts": 1797196628,
-   "photo": "photos/FDL_UECKER_TIMOTHY_2026-12-13.jpg"
   },
   {
    "key": "KEN_WILLIAMS_ISAIAH_2026-00006836",
