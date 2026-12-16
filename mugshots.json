@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-15T23:38:44+00:00",
+ "updated": "2026-12-16T00:38:44+00:00",
  "items": [
+  {
+   "key": "MKE_WALKER_DEWON_296988",
+   "name": "Dewon Quartex Walker",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possess w/Intent-Cocaine (>15-40g)",
+   "more": 0,
+   "ts": 1797380853,
+   "photo": null
+  },
+  {
+   "key": "MKE_SANCHEZ_HECTOR_377716",
+   "name": "Hector Manuel Sanchez",
+   "age": "38",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Domestic Abuse Surcharges",
+   "more": 3,
+   "ts": 1797380852,
+   "photo": null
+  },
+  {
+   "key": "MKE_HOGAN_RAKIM_386956",
+   "name": "Rakim Jermain Hogan",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797380850,
+   "photo": null
+  },
+  {
+   "key": "MKE_BARNES_BRYSON_635235",
+   "name": "Bryson P Barnes",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (2nd)",
+   "more": 0,
+   "ts": 1797380847,
+   "photo": "photos/MKE_BARNES_BRYSON_635235.jpg"
+  },
+  {
+   "key": "MKE_LAY_JOSEPH_636483",
+   "name": "Joseph D Lay",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797380845,
+   "photo": null
+  },
+  {
+   "key": "DOU_GAY_EVERETT_2026-12-15",
+   "name": "Everett J Gay",
+   "age": "31",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Traffic Complaint/Offense",
+   "more": 1,
+   "ts": 1797380203,
+   "photo": "photos/DOU_GAY_EVERETT_2026-12-15.jpg"
+  },
+  {
+   "key": "EHLEN_CHRISTOPHER_2026-12-15",
+   "name": "Christopher J Ehlen",
+   "age": "32",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1797379430,
+   "photo": null
+  },
   {
    "key": "MKE_BUSTOSRICO_JOSE_393535",
    "name": "Jose R Bustos-rico",
@@ -21,7 +98,7 @@
    "charge": "",
    "more": 0,
    "ts": 1797377252,
-   "photo": null
+   "photo": "photos/MKE_MILLER_XAVIER_648835.jpg"
   },
   {
    "key": "MKE_RAMIREZ_DANIEL_648836",
@@ -128,7 +205,7 @@
    "age": "34",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Battery",
+   "charge": "Domestic Abuse Surcharges",
    "more": 1,
    "ts": 1797371859,
    "photo": null
@@ -189,17 +266,6 @@
    "photo": null
   },
   {
-   "key": "MKE_WILLIAMS_RAHEEM_627465",
-   "name": "Raheem R Williams",
-   "age": "33",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Party to a Crime",
-   "more": 36,
-   "ts": 1797364652,
-   "photo": null
-  },
-  {
    "key": "FDL_KING_LISA_2026-12-15",
    "name": "Lisa Ann King",
    "age": "",
@@ -209,50 +275,6 @@
    "more": 0,
    "ts": 1797362179,
    "photo": null
-  },
-  {
-   "key": "KEN_JAIMES_JOVANNI_2026-00006868",
-   "name": "Jovanni Alexis Jaimes",
-   "age": "29",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct (Elder Person Victim)",
-   "more": 0,
-   "ts": 1797362155,
-   "photo": "photos/KEN_JAIMES_JOVANNI_2026-00006868.jpg"
-  },
-  {
-   "key": "KEN_JACKSON_WILLIAM_2026-00006886",
-   "name": "William Carrington Jackson",
-   "age": "25",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Criminal Damage to Property",
-   "more": 2,
-   "ts": 1797362033,
-   "photo": null
-  },
-  {
-   "key": "KEN_HAUENSTEIN_DREW_2026-00006885",
-   "name": "Drew Alan Hauenstein",
-   "age": "29",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Bail Jumping-Felony",
-   "more": 3,
-   "ts": 1797361455,
-   "photo": "photos/KEN_HAUENSTEIN_DREW_2026-00006885.jpg"
-  },
-  {
-   "key": "MKE_HERNANDEZ_MARIO_378642",
-   "name": "Mario Adan Hernandez",
-   "age": "39",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797361071,
-   "photo": "photos/MKE_HERNANDEZ_MARIO_378642.jpg"
   },
   {
    "key": "DOU_FRANIK_CORY_2026-12-15",
@@ -506,31 +528,86 @@
    "more": 2,
    "ts": 1797308193,
    "photo": "photos/FDL_STROJNY_CLAYTON_2026-12-14.jpg"
-  },
-  {
-   "key": "FDL_GARRITY_DEMITRI_2026-12-14",
-   "name": "Demitri James Garrity",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Possession of Methamphetamine",
-   "more": 0,
-   "ts": 1797308168,
-   "photo": null
-  },
-  {
-   "key": "FDL_SALDANA_KYRA_2026-12-14",
-   "name": "Kyra Lea Saldana",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "TRANSPORT - WARRANT (x3)",
-   "more": 0,
-   "ts": 1797304598,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_WALKER_DEWON_296988",
+   "name": "Dewon Quartex Walker",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possess w/Intent-Cocaine (>15-40g)",
+   "more": 0,
+   "ts": 1797380853,
+   "photo": null
+  },
+  {
+   "key": "MKE_SANCHEZ_HECTOR_377716",
+   "name": "Hector Manuel Sanchez",
+   "age": "38",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Domestic Abuse Surcharges",
+   "more": 3,
+   "ts": 1797380852,
+   "photo": null
+  },
+  {
+   "key": "MKE_HOGAN_RAKIM_386956",
+   "name": "Rakim Jermain Hogan",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797380850,
+   "photo": null
+  },
+  {
+   "key": "MKE_BARNES_BRYSON_635235",
+   "name": "Bryson P Barnes",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (2nd)",
+   "more": 0,
+   "ts": 1797380847,
+   "photo": "photos/MKE_BARNES_BRYSON_635235.jpg"
+  },
+  {
+   "key": "MKE_LAY_JOSEPH_636483",
+   "name": "Joseph D Lay",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797380845,
+   "photo": null
+  },
+  {
+   "key": "DOU_GAY_EVERETT_2026-12-15",
+   "name": "Everett J Gay",
+   "age": "31",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Traffic Complaint/Offense",
+   "more": 1,
+   "ts": 1797380203,
+   "photo": "photos/DOU_GAY_EVERETT_2026-12-15.jpg"
+  },
+  {
+   "key": "EHLEN_CHRISTOPHER_2026-12-15",
+   "name": "Christopher J Ehlen",
+   "age": "32",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1797379430,
+   "photo": null
+  },
   {
    "key": "MKE_BUSTOSRICO_JOSE_393535",
    "name": "Jose R Bustos-rico",
@@ -551,7 +628,7 @@
    "charge": "",
    "more": 0,
    "ts": 1797377252,
-   "photo": null
+   "photo": "photos/MKE_MILLER_XAVIER_648835.jpg"
   },
   {
    "key": "MKE_RAMIREZ_DANIEL_648836",
@@ -658,7 +735,7 @@
    "age": "34",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Battery",
+   "charge": "Domestic Abuse Surcharges",
    "more": 1,
    "ts": 1797371859,
    "photo": null
@@ -724,10 +801,10 @@
    "age": "33",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Party to a Crime",
+   "charge": "Possession of Firearm - Convicted Felon in this State",
    "more": 36,
    "ts": 1797364652,
-   "photo": null
+   "photo": "photos/MKE_WILLIAMS_RAHEEM_627465.jpg"
   },
   {
    "key": "FDL_KING_LISA_2026-12-15",
@@ -2473,7 +2550,7 @@
    "age": "25",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "Disorderly Conduct - Domestic Abuse Repeater",
    "more": 1,
    "ts": 1797231464,
    "photo": "photos/MKE_HOLLINS_JOSHUA_637302.jpg"
@@ -3458,28 +3535,6 @@
    "photo": "photos/MKE_HOLLINS_TAREDIOUS_648781.jpg"
   },
   {
-   "key": "KEN_SMITH_MARISSA_2026-00006824",
-   "name": "Marissa Nicole Smith",
-   "age": "21",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1797138726,
-   "photo": null
-  },
-  {
-   "key": "KEN_KNIGHT_ELLA_2026-00006825",
-   "name": "Ella J Knight",
-   "age": "22",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1797138666,
-   "photo": "photos/KEN_KNIGHT_ELLA_2026-00006825.jpg"
-  },
-  {
    "key": "MKE_HARRIS_RAYMOND_422025",
    "name": "Raymond John Harris",
    "age": "35",
@@ -3502,39 +3557,6 @@
    "photo": "photos/MKE_ROALEAL_KEIBER_648780.jpg"
   },
   {
-   "key": "MAR_FEHR_ROXANNE_2026-12-12",
-   "name": "Roxanne Lee Fehr",
-   "age": "40",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Operating While Under the Influence 5th",
-   "more": 0,
-   "ts": 1797135558,
-   "photo": "photos/MAR_FEHR_ROXANNE_2026-12-12.jpg"
-  },
-  {
-   "key": "FDL_JENKINS_ADAM_2026-12-12",
-   "name": "Adam Jeffrey Jenkins",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Physical Abuse of a Child",
-   "more": 0,
-   "ts": 1797135391,
-   "photo": "photos/FDL_JENKINS_ADAM_2026-12-12.jpg"
-  },
-  {
-   "key": "KEN_WESTER_DEMERICK_2026-00006822",
-   "name": "Demerick Dion Wester",
-   "age": "27",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "OWI (1st)",
-   "more": 4,
-   "ts": 1797135115,
-   "photo": "photos/KEN_WESTER_DEMERICK_2026-00006822.jpg"
-  },
-  {
    "key": "MKE_FISHER_TIMOTHY_128736",
    "name": "Timothy Fisher",
    "age": "68",
@@ -3546,17 +3568,6 @@
    "photo": null
   },
   {
-   "key": "MKE_JOHNSON_AMEER_611899",
-   "name": "Ameer Johnson",
-   "age": "30",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Robbery with Use of Force",
-   "more": 0,
-   "ts": 1797132456,
-   "photo": "photos/MKE_JOHNSON_AMEER_611899.jpg"
-  },
-  {
    "key": "MKE_HEADE_NAKITA_648778",
    "name": "Nakita L Heade",
    "age": "36",
@@ -3566,61 +3577,6 @@
    "more": 6,
    "ts": 1797132454,
    "photo": "photos/MKE_HEADE_NAKITA_648778.jpg"
-  },
-  {
-   "key": "MKE_DORSEY_LUKE_648779",
-   "name": "Luke Dorsey",
-   "age": "15",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797132452,
-   "photo": null
-  },
-  {
-   "key": "KEN_RAMOS_AYLIN_2026-00006821",
-   "name": "Aylin Ramos",
-   "age": "20",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Resist or Obstruct an Officer",
-   "more": 3,
-   "ts": 1797131371,
-   "photo": "photos/KEN_RAMOS_AYLIN_2026-00006821.jpg"
-  },
-  {
-   "key": "TILLMAN_JUSTIN_2026-12-12",
-   "name": "Justin J Tillman",
-   "age": "36",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 1,
-   "ts": 1797131029,
-   "photo": null
-  },
-  {
-   "key": "MKE_COVINGTON_CHRISTOPHER_256976",
-   "name": "Christopher Wesley Covington",
-   "age": "50",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Possession of Firearm - Convicted Felon in this State",
-   "more": 0,
-   "ts": 1797128867,
-   "photo": "photos/MKE_COVINGTON_CHRISTOPHER_256976.jpg"
-  },
-  {
-   "key": "MKE_SWAN_DAESHAWN_614204",
-   "name": "Daeshawn Swan",
-   "age": "28",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Operate w/o Valid License (2nd w/in 3 Yrs)",
-   "more": 0,
-   "ts": 1797128863,
-   "photo": "photos/MKE_SWAN_DAESHAWN_614204.jpg"
   },
   {
    "key": "JENSEN_DUSTIN_2026-12-12",
@@ -3643,105 +3599,6 @@
    "more": 1,
    "ts": 1797128603,
    "photo": "photos/JENSEN_DUSTIN_2026-12-12_PHOTO_UPDATE.jpg"
-  },
-  {
-   "key": "FDL_FRENN_BONYEN_2026-12-12",
-   "name": "Bonyen D Frenn",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1797128182,
-   "photo": "photos/FDL_FRENN_BONYEN_2026-12-12.jpg"
-  },
-  {
-   "key": "FDL_GRACE_TODD_2026-12-12",
-   "name": "Todd J Grace",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Criminal Trespass - Dwelling",
-   "more": 3,
-   "ts": 1797124583,
-   "photo": "photos/FDL_GRACE_TODD_2026-12-12.jpg"
-  },
-  {
-   "key": "MKE_BLISE_DANIAL_628436",
-   "name": "Danial Charles Blise",
-   "age": "60",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 10,
-   "ts": 1797121660,
-   "photo": "photos/MKE_BLISE_DANIAL_628436.jpg"
-  },
-  {
-   "key": "MAR_HAMER_TANNER_2026-12-11_4107202",
-   "name": "Tanner J Hamer",
-   "age": "20",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Possession of Child Pornography",
-   "more": 0,
-   "ts": 1797121235,
-   "photo": "photos/MAR_HAMER_TANNER_2026-12-11_4107202.jpg"
-  },
-  {
-   "key": "MAR_CAUTHEN_TRISHA_2026-12-12_8460014",
-   "name": "Trisha Lynn Cauthen",
-   "age": "40",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 1,
-   "ts": 1797121197,
-   "photo": "photos/MAR_CAUTHEN_TRISHA_2026-12-12_8460014.jpg"
-  },
-  {
-   "key": "MAR_HAWN_ROBERT_2026-12-12",
-   "name": "Robert Eugene Hawn",
-   "age": "52",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 1,
-   "ts": 1797121161,
-   "photo": "photos/MAR_HAWN_ROBERT_2026-12-12.jpg"
-  },
-  {
-   "key": "FDL_REH_HEATHER_2026-12-12",
-   "name": "Heather Linn Reh",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Strangulation and Suffocation",
-   "more": 0,
-   "ts": 1797121002,
-   "photo": "photos/FDL_REH_HEATHER_2026-12-12.jpg"
-  },
-  {
-   "key": "FDL_REH_JUSTIN_2026-12-12",
-   "name": "Justin A Reh",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "False Imprisonment",
-   "more": 1,
-   "ts": 1797121002,
-   "photo": null
-  },
-  {
-   "key": "KEN_QUADE_HAYLIN_2026-00006820",
-   "name": "Haylin James Quade",
-   "age": "23",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 2,
-   "ts": 1797120593,
-   "photo": null
   },
   {
    "key": "MKE_JOHNSON_LONNELL_504498",
