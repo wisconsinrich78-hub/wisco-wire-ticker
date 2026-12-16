@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-16T16:29:24+00:00",
+ "updated": "2026-12-16T17:29:16+00:00",
  "items": [
+  {
+   "key": "MKE_LUKE_DAVID_627338",
+   "name": "David Jacob Luke",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797442059,
+   "photo": null
+  },
+  {
+   "key": "MKE_WRIGHT_TAYLOR_648844",
+   "name": "Taylor M Wright",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797442055,
+   "photo": null
+  },
+  {
+   "key": "KEN_STONE_AMERICA_2026-00006904",
+   "name": "America Arelis Stone",
+   "age": "53",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797441381,
+   "photo": "photos/KEN_STONE_AMERICA_2026-00006904.jpg"
+  },
+  {
+   "key": "KEN_NELSON_ERIK_2026-00006902",
+   "name": "Erik Lavelle Nelson",
+   "age": "49",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797441229,
+   "photo": "photos/KEN_NELSON_ERIK_2026-00006902.jpg"
+  },
   {
    "key": "MKE_BROWN_TRAVON_401653",
    "name": "Travon Q Brown",
@@ -209,50 +253,6 @@
    "more": 2,
    "ts": 1797412758,
    "photo": "photos/MAR_JOZWIAK_MASON_2026-12-15.jpg"
-  },
-  {
-   "key": "KEN_PRUITT_DOMINIC_2026-00006887",
-   "name": "Dominic Antone Pruitt",
-   "age": "41",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Return on Writ",
-   "more": 0,
-   "ts": 1797412675,
-   "photo": "photos/KEN_PRUITT_DOMINIC_2026-00006887.jpg"
-  },
-  {
-   "key": "KEN_NELSON_NICK_2026-00006867",
-   "name": "Nick Nelson",
-   "age": "63",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Felony",
-   "more": 0,
-   "ts": 1797412564,
-   "photo": "photos/KEN_NELSON_NICK_2026-00006867.jpg"
-  },
-  {
-   "key": "KEN_BROWN_RICHARD_2026-00006896",
-   "name": "RICHARD SHELDON Third BROWN",
-   "age": "47",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Felony",
-   "more": 0,
-   "ts": 1797412458,
-   "photo": "photos/KEN_BROWN_RICHARD_2026-00006896.jpg"
-  },
-  {
-   "key": "MKE_MOORE_ARTHUR_296377",
-   "name": "Arthur Hinds Moore",
-   "age": "44",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1797409655,
-   "photo": "photos/MKE_MOORE_ARTHUR_296377.jpg"
   },
   {
    "key": "MAR_MUELLER_BRAELYNN_2026-12-15",
@@ -531,6 +531,50 @@
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_LUKE_DAVID_627338",
+   "name": "David Jacob Luke",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797442059,
+   "photo": null
+  },
+  {
+   "key": "MKE_WRIGHT_TAYLOR_648844",
+   "name": "Taylor M Wright",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797442055,
+   "photo": null
+  },
+  {
+   "key": "KEN_STONE_AMERICA_2026-00006904",
+   "name": "America Arelis Stone",
+   "age": "53",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797441381,
+   "photo": "photos/KEN_STONE_AMERICA_2026-00006904.jpg"
+  },
+  {
+   "key": "KEN_NELSON_ERIK_2026-00006902",
+   "name": "Erik Lavelle Nelson",
+   "age": "49",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797441229,
+   "photo": "photos/KEN_NELSON_ERIK_2026-00006902.jpg"
+  },
   {
    "key": "MKE_BROWN_TRAVON_401653",
    "name": "Travon Q Brown",
