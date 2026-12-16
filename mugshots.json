@@ -1,13 +1,35 @@
 {
- "updated": "2026-12-16T18:38:53+00:00",
+ "updated": "2026-12-16T19:09:06+00:00",
  "items": [
+  {
+   "key": "MKE_VENZANT_MARSHAWN_648845",
+   "name": "Marshawn T Venzant",
+   "age": "49",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Ignition Interlock Device Tampering/Failure to Install/Violate Court\u2026",
+   "more": 1,
+   "ts": 1797447448,
+   "photo": null
+  },
+  {
+   "key": "MKE_BOWMAN_ZYKKERYIA_648846",
+   "name": "Zykkeryia Yasmeen Bowman",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Disobedient Witness",
+   "more": 0,
+   "ts": 1797447447,
+   "photo": null
+  },
   {
    "key": "MKE_HARRIS_ZECHARIAH_634366",
    "name": "Zechariah Touissaint Harris",
    "age": "19",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Possession of Firearm - Convicted Felon in this State",
    "more": 0,
    "ts": 1797445664,
    "photo": null
@@ -54,7 +76,7 @@
    "charge": "",
    "more": 0,
    "ts": 1797442059,
-   "photo": null
+   "photo": "photos/MKE_LUKE_DAVID_627338.jpg"
   },
   {
    "key": "MKE_WRIGHT_TAYLOR_648844",
@@ -198,28 +220,6 @@
    "more": 0,
    "ts": 1797437820,
    "photo": "photos/KEN_MACDONALD_IAN_2026-00006901.jpg"
-  },
-  {
-   "key": "KEN_LAMBERT_TIJAUNDA_2026-00006897",
-   "name": "Tijaunda Pearl Lambert",
-   "age": "25",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Operate After Rev/Susp of Registration",
-   "more": 4,
-   "ts": 1797437701,
-   "photo": "photos/KEN_LAMBERT_TIJAUNDA_2026-00006897.jpg"
-  },
-  {
-   "key": "KEN_CORNELIUS_GLINN_2026-00006898",
-   "name": "Glinn Kenron Cornelius",
-   "age": "18",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Oper W/O Required Lamp Lighted",
-   "more": 5,
-   "ts": 1797437556,
-   "photo": "photos/KEN_CORNELIUS_GLINN_2026-00006898.jpg"
   },
   {
    "key": "HOU_MAGNUSSON_CARLARTHUR_6359",
@@ -532,12 +532,34 @@
  ],
  "all_items": [
   {
+   "key": "MKE_VENZANT_MARSHAWN_648845",
+   "name": "Marshawn T Venzant",
+   "age": "49",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Ignition Interlock Device Tampering/Failure to Install/Violate Court\u2026",
+   "more": 1,
+   "ts": 1797447448,
+   "photo": null
+  },
+  {
+   "key": "MKE_BOWMAN_ZYKKERYIA_648846",
+   "name": "Zykkeryia Yasmeen Bowman",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Disobedient Witness",
+   "more": 0,
+   "ts": 1797447447,
+   "photo": null
+  },
+  {
    "key": "MKE_HARRIS_ZECHARIAH_634366",
    "name": "Zechariah Touissaint Harris",
    "age": "19",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Possession of Firearm - Convicted Felon in this State",
    "more": 0,
    "ts": 1797445664,
    "photo": null
@@ -584,7 +606,7 @@
    "charge": "",
    "more": 0,
    "ts": 1797442059,
-   "photo": null
+   "photo": "photos/MKE_LUKE_DAVID_627338.jpg"
   },
   {
    "key": "MKE_WRIGHT_TAYLOR_648844",
@@ -3819,17 +3841,6 @@
    "more": 4,
    "ts": 1797189503,
    "photo": "photos/DOU_ADAMS_BRANDON_2026-12-13.jpg"
-  },
-  {
-   "key": "MKE_CROWLEY_JOHN_385827",
-   "name": "John L Crowley",
-   "age": "36",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Failure to Support",
-   "more": 0,
-   "ts": 1797188295,
-   "photo": "photos/MKE_CROWLEY_JOHN_385827.jpg"
   },
   {
    "key": "KEN_WILLIAMS_ISAIAH_2026-00006836",
