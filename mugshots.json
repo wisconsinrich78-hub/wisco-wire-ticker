@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-16T21:38:42+00:00",
+ "updated": "2026-12-16T22:38:54+00:00",
  "items": [
+  {
+   "key": "FDL_SCHWARTZ_CHRISTOPHER_2026-12-16",
+   "name": "Christopher James Schwartz",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797459400,
+   "photo": "photos/FDL_SCHWARTZ_CHRISTOPHER_2026-12-16.jpg"
+  },
+  {
+   "key": "FDL_GRYER_ANTOINE_2026-12-16",
+   "name": "Antoine Jamal Gryer",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797459375,
+   "photo": "photos/FDL_GRYER_ANTOINE_2026-12-16.jpg"
+  },
+  {
+   "key": "MKE_WASHINGTON_KENYETTA_242836",
+   "name": "Kenyetta Francheska Washington",
+   "age": "51",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Carry Concealed Weapon",
+   "more": 0,
+   "ts": 1797458256,
+   "photo": null
+  },
+  {
+   "key": "MKE_WILLIAMS_DARTANJAL_390727",
+   "name": "Dartanjal V Williams",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Failure to Support",
+   "more": 3,
+   "ts": 1797458253,
+   "photo": null
+  },
   {
    "key": "MKE_STAGGER_JOSALYN_369696",
    "name": "Josalyn Joanne Stagger",
@@ -84,7 +128,7 @@
    "age": "23",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Habitual Criminality",
+   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
    "more": 6,
    "ts": 1797451057,
    "photo": null
@@ -153,7 +197,7 @@
    "charge": "Habitual Criminality",
    "more": 3,
    "ts": 1797445662,
-   "photo": null
+   "photo": "photos/MKE_WHITEHEAD_DEZION_635899.jpg"
   },
   {
    "key": "BEIRNE_LAURA_2026-12-16",
@@ -209,28 +253,6 @@
    "more": 0,
    "ts": 1797441381,
    "photo": "photos/KEN_STONE_AMERICA_2026-00006904.jpg"
-  },
-  {
-   "key": "KEN_NELSON_ERIK_2026-00006902",
-   "name": "Erik Lavelle Nelson",
-   "age": "49",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Theft-False Representation>$10000-$100000",
-   "more": 0,
-   "ts": 1797441229,
-   "photo": "photos/KEN_NELSON_ERIK_2026-00006902.jpg"
-  },
-  {
-   "key": "MKE_BROWN_TRAVON_401653",
-   "name": "Travon Q Brown",
-   "age": "31",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Habitual Criminality",
-   "more": 9,
-   "ts": 1797438461,
-   "photo": "photos/MKE_BROWN_TRAVON_401653.jpg"
   },
   {
    "key": "MAR_JANECZKO_JOHN_2026-12-15_8402201",
@@ -506,31 +528,53 @@
    "more": 0,
    "ts": 1797372234,
    "photo": null
-  },
-  {
-   "key": "WOWK_MICHELLE_2026-12-15",
-   "name": "Michelle L Wowk",
-   "age": "52",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1797372233,
-   "photo": null
-  },
-  {
-   "key": "ROESLER_MASON_2026-12-15",
-   "name": "Mason A Roesler",
-   "age": "21",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Criminal Trespass to Dwelling",
-   "more": 1,
-   "ts": 1797368636,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "FDL_SCHWARTZ_CHRISTOPHER_2026-12-16",
+   "name": "Christopher James Schwartz",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797459400,
+   "photo": "photos/FDL_SCHWARTZ_CHRISTOPHER_2026-12-16.jpg"
+  },
+  {
+   "key": "FDL_GRYER_ANTOINE_2026-12-16",
+   "name": "Antoine Jamal Gryer",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797459375,
+   "photo": "photos/FDL_GRYER_ANTOINE_2026-12-16.jpg"
+  },
+  {
+   "key": "MKE_WASHINGTON_KENYETTA_242836",
+   "name": "Kenyetta Francheska Washington",
+   "age": "51",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Carry Concealed Weapon",
+   "more": 0,
+   "ts": 1797458256,
+   "photo": null
+  },
+  {
+   "key": "MKE_WILLIAMS_DARTANJAL_390727",
+   "name": "Dartanjal V Williams",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Failure to Support",
+   "more": 3,
+   "ts": 1797458253,
+   "photo": null
+  },
   {
    "key": "MKE_STAGGER_JOSALYN_369696",
    "name": "Josalyn Joanne Stagger",
@@ -614,7 +658,7 @@
    "age": "23",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Habitual Criminality",
+   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
    "more": 6,
    "ts": 1797451057,
    "photo": null
@@ -683,7 +727,7 @@
    "charge": "Habitual Criminality",
    "more": 3,
    "ts": 1797445662,
-   "photo": null
+   "photo": "photos/MKE_WHITEHEAD_DEZION_635899.jpg"
   },
   {
    "key": "BEIRNE_LAURA_2026-12-16",
@@ -3788,17 +3832,6 @@
    "photo": "photos/MKE_MONTOYAMACIAS_JUAN_648792.jpg"
   },
   {
-   "key": "FDL_LUND_RICHARD_2026-12-13",
-   "name": "Richard Lee Lund",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1797200201,
-   "photo": "photos/FDL_LUND_RICHARD_2026-12-13.jpg"
-  },
-  {
    "key": "KEN_HERMAN_CHANCE_2026-00006842",
    "name": "Chance Terrell Herman",
    "age": "34",
@@ -3808,17 +3841,6 @@
    "more": 1,
    "ts": 1797199825,
    "photo": "photos/KEN_HERMAN_CHANCE_2026-00006842.jpg"
-  },
-  {
-   "key": "MKE_ALIHUSSAIN_SADIK_648791",
-   "name": "Sadik Hussein Bin Ali Hussain",
-   "age": "16",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1797199047,
-   "photo": "photos/MKE_ALIHUSSAIN_SADIK_648791.jpg"
   },
   {
    "key": "KEN_WILLIAMS_ISAIAH_2026-00006836",
