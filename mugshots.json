@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-16T07:38:42+00:00",
+ "updated": "2026-12-16T08:38:57+00:00",
  "items": [
+  {
+   "key": "MKE_MOORE_ARTHUR_296377",
+   "name": "Arthur Hinds Moore",
+   "age": "44",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1797409655,
+   "photo": null
+  },
+  {
+   "key": "MKE_PRUITT_DAVID_354474",
+   "name": "David Parnell Pruitt",
+   "age": "45",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1797409653,
+   "photo": null
+  },
+  {
+   "key": "MKE_TATE_BILAL_628552",
+   "name": "Bilal Jamel Tate",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1797407849,
+   "photo": null
+  },
   {
    "key": "MKE_BELENMARRERO_XAVIER_410132",
    "name": "Xavier Belen-Marrero",
@@ -21,7 +54,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797398851,
-   "photo": null
+   "photo": "photos/MKE_HUFF_TASAYBERT_358682.jpg"
   },
   {
    "key": "MKE_ALVAREZ_PARIS_642145",
@@ -120,7 +153,7 @@
    "charge": "1st-Degree Reckless Homicide",
    "more": 1,
    "ts": 1797393443,
-   "photo": null
+   "photo": "photos/MKE_SHELTON_DARRIUS_648840.jpg"
   },
   {
    "key": "KEN_WAKEFIELD_CHARLES_2026-00006890",
@@ -142,7 +175,7 @@
    "charge": "Reckless Driving-Endanger Safety (2nd+)",
    "more": 0,
    "ts": 1797391658,
-   "photo": null
+   "photo": "photos/MKE_STANDRIDGE_TYRONE_648838.jpg"
   },
   {
    "key": "MKE_CONNELLY_HANNAH_648839",
@@ -176,39 +209,6 @@
    "more": 1,
    "ts": 1797391376,
    "photo": "photos/KEN_SLATER_RAVEON_2026-00006891.jpg"
-  },
-  {
-   "key": "KEN_SEXTON_BILLY_2026-00006873",
-   "name": "BILLY JOE Junior SEXTON",
-   "age": "30",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Exceeding Speed Zones (11-15 Mph)",
-   "more": 6,
-   "ts": 1797391120,
-   "photo": "photos/KEN_SEXTON_BILLY_2026-00006873.jpg"
-  },
-  {
-   "key": "KEN_SCOTT_KHALIL_2026-00006869",
-   "name": "Khalil Jamal Scott",
-   "age": "31",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1797391048,
-   "photo": "photos/KEN_SCOTT_KHALIL_2026-00006869.jpg"
-  },
-  {
-   "key": "KEN_ROSOCHACKI_JONATHAN_2026-00006874",
-   "name": "Jonathan Brent Rosochacki",
-   "age": "42",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Possession of Drug Paraphernalia",
-   "more": 2,
-   "ts": 1797390977,
-   "photo": "photos/KEN_ROSOCHACKI_JONATHAN_2026-00006874.jpg"
   },
   {
    "key": "CLOUD_ARNOLD_2026-12-15",
@@ -532,6 +532,39 @@
  ],
  "all_items": [
   {
+   "key": "MKE_MOORE_ARTHUR_296377",
+   "name": "Arthur Hinds Moore",
+   "age": "44",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1797409655,
+   "photo": null
+  },
+  {
+   "key": "MKE_PRUITT_DAVID_354474",
+   "name": "David Parnell Pruitt",
+   "age": "45",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1797409653,
+   "photo": null
+  },
+  {
+   "key": "MKE_TATE_BILAL_628552",
+   "name": "Bilal Jamel Tate",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1797407849,
+   "photo": null
+  },
+  {
    "key": "MKE_BELENMARRERO_XAVIER_410132",
    "name": "Xavier Belen-Marrero",
    "age": "35",
@@ -551,7 +584,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797398851,
-   "photo": null
+   "photo": "photos/MKE_HUFF_TASAYBERT_358682.jpg"
   },
   {
    "key": "MKE_ALVAREZ_PARIS_642145",
@@ -650,7 +683,7 @@
    "charge": "1st-Degree Reckless Homicide",
    "more": 1,
    "ts": 1797393443,
-   "photo": null
+   "photo": "photos/MKE_SHELTON_DARRIUS_648840.jpg"
   },
   {
    "key": "KEN_WAKEFIELD_CHARLES_2026-00006890",
@@ -672,7 +705,7 @@
    "charge": "Reckless Driving-Endanger Safety (2nd+)",
    "more": 0,
    "ts": 1797391658,
-   "photo": null
+   "photo": "photos/MKE_STANDRIDGE_TYRONE_648838.jpg"
   },
   {
    "key": "MKE_CONNELLY_HANNAH_648839",
@@ -1065,10 +1098,10 @@
    "age": "35",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "2nd/Sub. Drug Offense-Class C/D Felony",
    "more": 10,
    "ts": 1797388052,
-   "photo": null
+   "photo": "photos/MKE_MANN_JIMMY_2041291.jpg"
   },
   {
    "key": "KEN_HERRERADUARTE_JOSE_2026-00006884",
@@ -3887,17 +3920,6 @@
    "photo": null
   },
   {
-   "key": "MKE_MARTINEZ_CRISTINO_648782",
-   "name": "Cristino M Martinez",
-   "age": "38",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1797150456,
-   "photo": "photos/MKE_MARTINEZ_CRISTINO_648782.jpg"
-  },
-  {
    "key": "MKE_HERNANDEZ_EDUARDO_367516",
    "name": "Eduardo Hernandez",
    "age": "40",
@@ -3907,17 +3929,6 @@
    "more": 1,
    "ts": 1797148666,
    "photo": "photos/MKE_HERNANDEZ_EDUARDO_367516.jpg"
-  },
-  {
-   "key": "MKE_PEREZ_ABELARDO_623610",
-   "name": "Abelardo Perez",
-   "age": "36",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797148664,
-   "photo": "photos/MKE_PEREZ_ABELARDO_623610.jpg"
   },
   {
    "key": "MKE_GLADNEY_AUNDREY_541988",
