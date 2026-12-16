@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-16T17:38:43+00:00",
+ "updated": "2026-12-16T18:30:26+00:00",
  "items": [
+  {
+   "key": "MKE_HARRIS_ZECHARIAH_634366",
+   "name": "Zechariah Touissaint Harris",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797445664,
+   "photo": null
+  },
+  {
+   "key": "MKE_WHITEHEAD_DEZION_635899",
+   "name": "Dezion Jakerry Whitehead",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Habitual Criminality",
+   "more": 3,
+   "ts": 1797445662,
+   "photo": null
+  },
+  {
+   "key": "BEIRNE_LAURA_2026-12-16",
+   "name": "Laura Mae Beirne",
+   "age": "45",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Hold for OWI Court",
+   "more": 0,
+   "ts": 1797444244,
+   "photo": null
+  },
   {
    "key": "KEN_WOODS_GARREN_2026-00006903",
    "name": "Garren Edmond Woods",
@@ -51,7 +84,7 @@
    "age": "49",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Theft-False Representation>$10000-$100000",
    "more": 0,
    "ts": 1797441229,
    "photo": "photos/KEN_NELSON_ERIK_2026-00006902.jpg"
@@ -161,7 +194,7 @@
    "age": "24",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Revocation Ord & Warr",
    "more": 0,
    "ts": 1797437820,
    "photo": "photos/KEN_MACDONALD_IAN_2026-00006901.jpg"
@@ -198,28 +231,6 @@
    "more": 0,
    "ts": 1797437036,
    "photo": "photos/HOU_MAGNUSSON_CARLARTHUR_6359.jpg"
-  },
-  {
-   "key": "MKE_MCMILLIAN_TYRONE_294951",
-   "name": "Tyrone Mcmillian",
-   "age": "45",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797415051,
-   "photo": "photos/MKE_MCMILLIAN_TYRONE_294951.jpg"
-  },
-  {
-   "key": "MKE_WILLIAMS_LATARYN_358829",
-   "name": "Lataryn Untunikia Williams",
-   "age": "48",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 4,
-   "ts": 1797415050,
-   "photo": "photos/MKE_WILLIAMS_LATARYN_358829.jpg"
   },
   {
    "key": "DOU_LEWIS_MALCOLM_2026-12-15",
@@ -517,20 +528,42 @@
    "more": 0,
    "ts": 1797357828,
    "photo": null
-  },
-  {
-   "key": "FDL_BOHANNON_DEVON_2026-12-15",
-   "name": "Devon Dwayne Bohannon",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Disorderly Conduct",
-   "more": 3,
-   "ts": 1797351361,
-   "photo": "photos/FDL_BOHANNON_DEVON_2026-12-15.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_HARRIS_ZECHARIAH_634366",
+   "name": "Zechariah Touissaint Harris",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797445664,
+   "photo": null
+  },
+  {
+   "key": "MKE_WHITEHEAD_DEZION_635899",
+   "name": "Dezion Jakerry Whitehead",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Habitual Criminality",
+   "more": 3,
+   "ts": 1797445662,
+   "photo": null
+  },
+  {
+   "key": "BEIRNE_LAURA_2026-12-16",
+   "name": "Laura Mae Beirne",
+   "age": "45",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Hold for OWI Court",
+   "more": 0,
+   "ts": 1797444244,
+   "photo": null
+  },
   {
    "key": "KEN_WOODS_GARREN_2026-00006903",
    "name": "Garren Edmond Woods",
@@ -581,7 +614,7 @@
    "age": "49",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Theft-False Representation>$10000-$100000",
    "more": 0,
    "ts": 1797441229,
    "photo": "photos/KEN_NELSON_ERIK_2026-00006902.jpg"
@@ -691,7 +724,7 @@
    "age": "24",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Revocation Ord & Warr",
    "more": 0,
    "ts": 1797437820,
    "photo": "photos/KEN_MACDONALD_IAN_2026-00006901.jpg"
@@ -3852,138 +3885,6 @@
    "more": 1,
    "ts": 1797186635,
    "photo": "photos/MKE_COLLINS_LORI_620479.jpg"
-  },
-  {
-   "key": "MKE_DIOSODADO_NICOLAS_620651",
-   "name": "Nicolas C Diosodado",
-   "age": "33",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797186626,
-   "photo": "photos/MKE_DIOSODADO_NICOLAS_620651.jpg"
-  },
-  {
-   "key": "MKE_THOMAS_LONDON_627343",
-   "name": "London Earl Thomas",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797186616,
-   "photo": "photos/MKE_THOMAS_LONDON_627343.jpg"
-  },
-  {
-   "key": "MKE_LENTZ_PARKER_629988",
-   "name": "Parker Robert Lentz",
-   "age": "23",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 13,
-   "ts": 1797186591,
-   "photo": "photos/MKE_LENTZ_PARKER_629988.jpg"
-  },
-  {
-   "key": "MKE_NELSON_SEPTEMBER_645333",
-   "name": "September Nelson",
-   "age": "28",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797186581,
-   "photo": "photos/MKE_NELSON_SEPTEMBER_645333.jpg"
-  },
-  {
-   "key": "MKE_RAY_NYLA_646257",
-   "name": "Nyla Cheyenne Ray",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1797186576,
-   "photo": "photos/MKE_RAY_NYLA_646257.jpg"
-  },
-  {
-   "key": "MKE_CRUZ_VANESSA_648784",
-   "name": "Vanessa R Cruz",
-   "age": "37",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797186569,
-   "photo": "photos/MKE_CRUZ_VANESSA_648784.jpg"
-  },
-  {
-   "key": "MKE_STALLION_IMANI_648785",
-   "name": "Imani N Stallion",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1797186550,
-   "photo": "photos/MKE_STALLION_IMANI_648785.jpg"
-  },
-  {
-   "key": "MKE_DELEON_SHARICE_648786",
-   "name": "Sharice Joelany Deleon",
-   "age": "22",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1797186539,
-   "photo": "photos/MKE_DELEON_SHARICE_648786.jpg"
-  },
-  {
-   "key": "MAR_JUANJIMENEZ_MARCOS_2026-12-13",
-   "name": "Marcos Juanjimenez",
-   "age": "23",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Battery - Simple Assault",
-   "more": 1,
-   "ts": 1797186033,
-   "photo": null
-  },
-  {
-   "key": "MAR_SANDERS_JASON_2026-12-13",
-   "name": "Jason Joseph Sanders",
-   "age": "50",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1797185983,
-   "photo": null
-  },
-  {
-   "key": "FDL_RITZ_JASON_2026-12-13",
-   "name": "Jason R Ritz",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Possession of Cocaine",
-   "more": 1,
-   "ts": 1797185914,
-   "photo": "photos/FDL_RITZ_JASON_2026-12-13.jpg"
-  },
-  {
-   "key": "XIONG_CHONG_2026-12-13",
-   "name": "Chong Xiong",
-   "age": "35",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Lacrosse County Arrest/Bench Warrant",
-   "more": 0,
-   "ts": 1797185064,
-   "photo": null
   },
   {
    "key": "KEN_WILLIAMS_ISAIAH_2026-00006836",
