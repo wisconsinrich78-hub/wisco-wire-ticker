@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-16T19:38:45+00:00",
+ "updated": "2026-12-16T20:38:45+00:00",
  "items": [
+  {
+   "key": "MKE_PALMER_JAMES_123678",
+   "name": "James Carl Palmer",
+   "age": "73",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Sex Registry Violation",
+   "more": 0,
+   "ts": 1797452859,
+   "photo": null
+  },
+  {
+   "key": "FDL_PATTERSON_MICHAEL_2026-12-16",
+   "name": "Michael Lee Patterson",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1797452194,
+   "photo": "photos/FDL_PATTERSON_MICHAEL_2026-12-16.jpg"
+  },
+  {
+   "key": "SARVER_RHETT_2026-12-16",
+   "name": "Rhett A Sarver",
+   "age": "29",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1797451431,
+   "photo": null
+  },
+  {
+   "key": "MKE_WARD_SHANNON_517832",
+   "name": "Shannon James Ward",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 6,
+   "ts": 1797451060,
+   "photo": null
+  },
+  {
+   "key": "MKE_GRAY_JIMMIE_604833",
+   "name": "Jimmie Douglas Gray",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "more": 1,
+   "ts": 1797451059,
+   "photo": null
+  },
+  {
+   "key": "MKE_GRANDBERRY_DAQUAN_618540",
+   "name": "Daquan D Grandberry",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Habitual Criminality",
+   "more": 6,
+   "ts": 1797451057,
+   "photo": null
+  },
+  {
+   "key": "MKE_MORRIS_SAMARIOUS_638199",
+   "name": "Samarious Lee Morris",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797451056,
+   "photo": null
+  },
   {
    "key": "FDL_SCHULTZ_RYAN_2026-12-16",
    "name": "Ryan Lee Schultz",
@@ -18,7 +95,7 @@
    "age": "49",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Ignition Interlock Device Tampering/Failure to Install/Violate Court\u2026",
+   "charge": "Operating While Revoked (Rev due to alc/contr subst/refusal)",
    "more": 1,
    "ts": 1797447448,
    "photo": null
@@ -41,9 +118,9 @@
    "county": "Milwaukee County",
    "region": "southeast",
    "charge": "Possession of Firearm - Convicted Felon in this State",
-   "more": 0,
+   "more": 1,
    "ts": 1797445664,
-   "photo": null
+   "photo": "photos/MKE_HARRIS_ZECHARIAH_634366.jpg"
   },
   {
    "key": "MKE_WHITEHEAD_DEZION_635899",
@@ -98,7 +175,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797442055,
-   "photo": null
+   "photo": "photos/MKE_WRIGHT_TAYLOR_648844.jpg"
   },
   {
    "key": "KEN_STONE_AMERICA_2026-00006904",
@@ -145,39 +222,6 @@
    "photo": "photos/MKE_WEBB_DONTAVION_618295.jpg"
   },
   {
-   "key": "MKE_LUNARUIZ_MARCO_622769",
-   "name": "Marco Luna Ruiz",
-   "age": "31",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797438456,
-   "photo": "photos/MKE_LUNARUIZ_MARCO_622769.jpg"
-  },
-  {
-   "key": "MKE_CAMPBELLNICHOLSON_SHAQUANDA_627532",
-   "name": "Shaquanda T Campbell Nicholson",
-   "age": "33",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Chronic Neglect of a Child (Specified Harm Did Not Occur)",
-   "more": 5,
-   "ts": 1797438452,
-   "photo": "photos/MKE_CAMPBELLNICHOLSON_SHAQUANDA_627532.jpg"
-  },
-  {
-   "key": "MKE_GOLDSBOROUGH_FAITH_648843",
-   "name": "Faith Goldsborough",
-   "age": "21",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797438450,
-   "photo": "photos/MKE_GOLDSBOROUGH_FAITH_648843.jpg"
-  },
-  {
    "key": "MAR_JANECZKO_JOHN_2026-12-15_8402201",
    "name": "John W Janeczko",
    "age": "41",
@@ -200,17 +244,6 @@
    "photo": "photos/MAR_JOZWIAK_MASON_2026-12-15_408303.jpg"
   },
   {
-   "key": "KEN_MITCHELL_TAJ_2026-00006899",
-   "name": "Taj X Mitchell",
-   "age": "31",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Ignition Interlock Device Tampering/Fail to Install/Violate Court\u2026",
-   "more": 4,
-   "ts": 1797437946,
-   "photo": "photos/KEN_MITCHELL_TAJ_2026-00006899.jpg"
-  },
-  {
    "key": "DOU_ANDERSON_VICTORIA_2026-12-16",
    "name": "Victoria B Anderson",
    "age": "35",
@@ -220,17 +253,6 @@
    "more": 0,
    "ts": 1797437890,
    "photo": "photos/DOU_ANDERSON_VICTORIA_2026-12-16.jpg"
-  },
-  {
-   "key": "KEN_MACDONALD_IAN_2026-00006901",
-   "name": "Ian Thomas Macdonald",
-   "age": "24",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Revocation Ord & Warr",
-   "more": 0,
-   "ts": 1797437820,
-   "photo": "photos/KEN_MACDONALD_IAN_2026-00006901.jpg"
   },
   {
    "key": "HOU_MAGNUSSON_CARLARTHUR_6359",
@@ -506,31 +528,86 @@
    "more": 1,
    "ts": 1797368636,
    "photo": null
-  },
-  {
-   "key": "FDL_KING_LISA_2026-12-15",
-   "name": "Lisa Ann King",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797362179,
-   "photo": null
-  },
-  {
-   "key": "ADAMS_BRANDON_2026-12-15",
-   "name": "Brandon Walter Adams",
-   "age": "33",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Felony Retail Theft >$500-$5,000",
-   "more": 2,
-   "ts": 1797358998,
-   "photo": "photos/ADAMS_BRANDON_2026-12-15.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_PALMER_JAMES_123678",
+   "name": "James Carl Palmer",
+   "age": "73",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Sex Registry Violation",
+   "more": 0,
+   "ts": 1797452859,
+   "photo": null
+  },
+  {
+   "key": "FDL_PATTERSON_MICHAEL_2026-12-16",
+   "name": "Michael Lee Patterson",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1797452194,
+   "photo": "photos/FDL_PATTERSON_MICHAEL_2026-12-16.jpg"
+  },
+  {
+   "key": "SARVER_RHETT_2026-12-16",
+   "name": "Rhett A Sarver",
+   "age": "29",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1797451431,
+   "photo": null
+  },
+  {
+   "key": "MKE_WARD_SHANNON_517832",
+   "name": "Shannon James Ward",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 6,
+   "ts": 1797451060,
+   "photo": null
+  },
+  {
+   "key": "MKE_GRAY_JIMMIE_604833",
+   "name": "Jimmie Douglas Gray",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "more": 1,
+   "ts": 1797451059,
+   "photo": null
+  },
+  {
+   "key": "MKE_GRANDBERRY_DAQUAN_618540",
+   "name": "Daquan D Grandberry",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Habitual Criminality",
+   "more": 6,
+   "ts": 1797451057,
+   "photo": null
+  },
+  {
+   "key": "MKE_MORRIS_SAMARIOUS_638199",
+   "name": "Samarious Lee Morris",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797451056,
+   "photo": null
+  },
   {
    "key": "FDL_SCHULTZ_RYAN_2026-12-16",
    "name": "Ryan Lee Schultz",
@@ -548,7 +625,7 @@
    "age": "49",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Ignition Interlock Device Tampering/Failure to Install/Violate Court\u2026",
+   "charge": "Operating While Revoked (Rev due to alc/contr subst/refusal)",
    "more": 1,
    "ts": 1797447448,
    "photo": null
@@ -571,9 +648,9 @@
    "county": "Milwaukee County",
    "region": "southeast",
    "charge": "Possession of Firearm - Convicted Felon in this State",
-   "more": 0,
+   "more": 1,
    "ts": 1797445664,
-   "photo": null
+   "photo": "photos/MKE_HARRIS_ZECHARIAH_634366.jpg"
   },
   {
    "key": "MKE_WHITEHEAD_DEZION_635899",
@@ -628,7 +705,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797442055,
-   "photo": null
+   "photo": "photos/MKE_WRIGHT_TAYLOR_648844.jpg"
   },
   {
    "key": "KEN_STONE_AMERICA_2026-00006904",
@@ -3023,8 +3100,8 @@
    "age": "37",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
+   "charge": "Possession of Narcotic Drugs",
+   "more": 0,
    "ts": 1797265655,
    "photo": "photos/MKE_RIVA_MARY_643934.jpg"
   },
@@ -3786,50 +3863,6 @@
    "more": 1,
    "ts": 1797195733,
    "photo": "photos/MKE_RIVERAVILLAMIZAR_BRAYAN_648790.jpg"
-  },
-  {
-   "key": "MKE_BROWN_KARIEONA_621319",
-   "name": "Karieona Shaney Brown",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1797193647,
-   "photo": "photos/MKE_BROWN_KARIEONA_621319.jpg"
-  },
-  {
-   "key": "MKE_ESCOBAR_RICARDO_625213",
-   "name": "Ricardo Escobar",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797193645,
-   "photo": "photos/MKE_ESCOBAR_RICARDO_625213.jpg"
-  },
-  {
-   "key": "MKE_MAYFIELD_JONNIE_648787",
-   "name": "Jonnie Mayfield",
-   "age": "38",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Ignition Interlock Device Tampering/Failure to Install/Violate Court\u2026",
-   "more": 4,
-   "ts": 1797191910,
-   "photo": "photos/MKE_MAYFIELD_JONNIE_648787.jpg"
-  },
-  {
-   "key": "MKE_DIBELLA_KYLIE_648788",
-   "name": "Kylie D Dibella",
-   "age": "21",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1797191907,
-   "photo": "photos/MKE_DIBELLA_KYLIE_648788.jpg"
   },
   {
    "key": "KEN_WILLIAMS_ISAIAH_2026-00006836",
