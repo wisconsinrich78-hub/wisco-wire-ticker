@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-16T05:38:43+00:00",
+ "updated": "2026-12-16T06:38:42+00:00",
  "items": [
+  {
+   "key": "MKE_BELENMARRERO_XAVIER_410132",
+   "name": "Xavier Belen-Marrero",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797402453,
+   "photo": null
+  },
   {
    "key": "MKE_HUFF_TASAYBERT_358682",
    "name": "Tasaybert L Huff",
@@ -106,7 +117,7 @@
    "age": "21",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
+   "charge": "1st-Degree Reckless Homicide",
    "more": 1,
    "ts": 1797393443,
    "photo": null
@@ -198,17 +209,6 @@
    "more": 2,
    "ts": 1797390977,
    "photo": "photos/KEN_ROSOCHACKI_JONATHAN_2026-00006874.jpg"
-  },
-  {
-   "key": "KEN_RIVAS_OLIVER_2026-00006871",
-   "name": "Oliver Rivas",
-   "age": "29",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 3,
-   "ts": 1797390874,
-   "photo": "photos/KEN_RIVAS_OLIVER_2026-00006871.jpg"
   },
   {
    "key": "CLOUD_ARNOLD_2026-12-15",
@@ -532,6 +532,17 @@
  ],
  "all_items": [
   {
+   "key": "MKE_BELENMARRERO_XAVIER_410132",
+   "name": "Xavier Belen-Marrero",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797402453,
+   "photo": null
+  },
+  {
    "key": "MKE_HUFF_TASAYBERT_358682",
    "name": "Tasaybert L Huff",
    "age": "42",
@@ -636,7 +647,7 @@
    "age": "21",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
+   "charge": "1st-Degree Reckless Homicide",
    "more": 1,
    "ts": 1797393443,
    "photo": null
@@ -1054,7 +1065,7 @@
    "age": "35",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "2nd/Sub. Drug Offense-Class C/D Felony",
+   "charge": "Charges Pending",
    "more": 10,
    "ts": 1797388052,
    "photo": null
@@ -1263,10 +1274,10 @@
    "age": "46",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Ignition Interlock Device Tampering/Failure to Install/Violate Court\u2026",
+   "charge": "Operating While Revoked (Rev due to alc/contr subst/refusal)",
    "more": 1,
    "ts": 1797377250,
-   "photo": null
+   "photo": "photos/MKE_RAMIREZ_DANIEL_648836.jpg"
   },
   {
    "key": "COLE_RICHARD_2026-12-15",
@@ -3920,17 +3931,6 @@
    "photo": "photos/MKE_GLADNEY_AUNDREY_541988.jpg"
   },
   {
-   "key": "MKE_GLADNEYETAL_AUNDREY_541988",
-   "name": "Aundrey Z Gladney ET AL",
-   "age": "32",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797143253,
-   "photo": null
-  },
-  {
    "key": "MKE_HEUN_SARAH_2045863",
    "name": "Sarah L Heun",
    "age": "44",
@@ -3940,39 +3940,6 @@
    "more": 0,
    "ts": 1797143251,
    "photo": "photos/MKE_HEUN_SARAH_2045863.jpg"
-  },
-  {
-   "key": "KEN_STODALLWHEELER_ALEX_2026-00006826",
-   "name": "Alex James Stodall-Wheeler",
-   "age": "37",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 2,
-   "ts": 1797142878,
-   "photo": null
-  },
-  {
-   "key": "KEN_RIGNEY_GAVIN_2026-00006823",
-   "name": "Gavin Michael Rigney",
-   "age": "29",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Unreasonable and Imprudent Speed",
-   "more": 2,
-   "ts": 1797142806,
-   "photo": "photos/KEN_RIGNEY_GAVIN_2026-00006823.jpg"
-  },
-  {
-   "key": "KEN_JONES_DAQUANTAY_2026-00006812",
-   "name": "Daquantay Lashawn Jones",
-   "age": "21",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Criminal Damage to Property",
-   "more": 3,
-   "ts": 1797142590,
-   "photo": "photos/KEN_JONES_DAQUANTAY_2026-00006812.jpg"
   },
   {
    "key": "MKE_HOLLINS_TAREDIOUS_648781",
