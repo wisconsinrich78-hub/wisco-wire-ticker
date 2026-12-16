@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-16T04:38:42+00:00",
+ "updated": "2026-12-16T05:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_HUFF_TASAYBERT_358682",
+   "name": "Tasaybert L Huff",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797398851,
+   "photo": null
+  },
+  {
+   "key": "MKE_ALVAREZ_PARIS_642145",
+   "name": "Paris Jade Alvarez",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operating While Revoked (Rev due to alc/contr subst/refusal)",
+   "more": 0,
+   "ts": 1797398849,
+   "photo": null
+  },
+  {
+   "key": "MKE_MAYFIELD_JEREMIAH_648842",
+   "name": "Jeremiah Lee Mayfield",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797398848,
+   "photo": null
+  },
+  {
+   "key": "MAR_MUELLER_BRAELYNN_2026-12-15",
+   "name": "Braelynn J Mueller",
+   "age": "19",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possession of Narcotic Drugs",
+   "more": 3,
+   "ts": 1797398572,
+   "photo": null
+  },
+  {
+   "key": "DOU_ZIEBELL_LAURA_2026-12-15",
+   "name": "Laura S Ziebell",
+   "age": "45",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Destruction/Damage/Vandalism",
+   "more": 2,
+   "ts": 1797398233,
+   "photo": "photos/DOU_ZIEBELL_LAURA_2026-12-15.jpg"
+  },
+  {
+   "key": "KEN_WALLACE_JOHN_2026-00006862",
+   "name": "John Edward Wallace",
+   "age": "55",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disturbance of Peace",
+   "more": 2,
+   "ts": 1797398093,
+   "photo": "photos/KEN_WALLACE_JOHN_2026-00006862.jpg"
+  },
+  {
+   "key": "BURZINSKI_DAVID_2026-12-15",
+   "name": "David E Burzinski",
+   "age": "61",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Battery/Threat to Officer of the Court/Le",
+   "more": 2,
+   "ts": 1797397442,
+   "photo": "photos/BURZINSKI_DAVID_2026-12-15.jpg"
+  },
+  {
+   "key": "KEN_YOUNG_DENZEL_2026-00006863",
+   "name": "Denzel Bruce Young",
+   "age": "31",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Probation and Parole - Felony",
+   "more": 0,
+   "ts": 1797396448,
+   "photo": "photos/KEN_YOUNG_DENZEL_2026-00006863.jpg"
+  },
   {
    "key": "MKE_CURTISBANKS_JARONE_646701",
    "name": "Jarone Daron Curtis Banks",
@@ -18,7 +106,7 @@
    "age": "21",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "1st-Degree Reckless Homicide",
+   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
    "more": 1,
    "ts": 1797393443,
    "photo": null
@@ -121,39 +209,6 @@
    "more": 3,
    "ts": 1797390874,
    "photo": "photos/KEN_RIVAS_OLIVER_2026-00006871.jpg"
-  },
-  {
-   "key": "KEN_RENNIX_JAHQUANE_2026-00006882",
-   "name": "Jahquane Rennix",
-   "age": "26",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Federal Agency Hold",
-   "more": 0,
-   "ts": 1797390766,
-   "photo": "photos/KEN_RENNIX_JAHQUANE_2026-00006882.jpg"
-  },
-  {
-   "key": "KEN_RAGLAND_ALAYAH_2026-00006892",
-   "name": "Alayah Renee Ragland",
-   "age": "19",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Criminal Damage to Property",
-   "more": 1,
-   "ts": 1797390694,
-   "photo": "photos/KEN_RAGLAND_ALAYAH_2026-00006892.jpg"
-  },
-  {
-   "key": "KEN_MCKENZIE_ANTWAN_2026-00006861",
-   "name": "Antwan Mickle Mckenzie",
-   "age": "27",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Lewd, Lascivious Behavior-Exposure",
-   "more": 0,
-   "ts": 1797390621,
-   "photo": "photos/KEN_MCKENZIE_ANTWAN_2026-00006861.jpg"
   },
   {
    "key": "CLOUD_ARNOLD_2026-12-15",
@@ -277,17 +332,6 @@
    "photo": "photos/MAR_KOPLITZ_DOUGLAS_2026-12-14.jpg"
   },
   {
-   "key": "KEN_JONES_DORSIE_2026-00006893",
-   "name": "DORSIE T Junior JONES",
-   "age": "54",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Warrant Other Agency - Out of County",
-   "more": 0,
-   "ts": 1797388984,
-   "photo": "photos/KEN_JONES_DORSIE_2026-00006893.jpg"
-  },
-  {
    "key": "MAR_PITTS_HARRY_2026-12-15",
    "name": "Harry Pitts",
    "age": "58",
@@ -310,17 +354,6 @@
    "photo": "photos/MAR_PARKS_BRITTANY_2026-12-15.jpg"
   },
   {
-   "key": "KEN_JOHNSON_MICHAEL_2026-00006864",
-   "name": "Michael Anthony Johnson",
-   "age": "38",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Operating While Suspended",
-   "more": 1,
-   "ts": 1797388915,
-   "photo": "photos/KEN_JOHNSON_MICHAEL_2026-00006864.jpg"
-  },
-  {
    "key": "MAR_WESTER_JUSTIN_2026-12-15",
    "name": "Justin D Wester",
    "age": "38",
@@ -341,28 +374,6 @@
    "more": 0,
    "ts": 1797388842,
    "photo": "photos/MAR_HARDYOPPER_AARON_2026-12-15.jpg"
-  },
-  {
-   "key": "MAR_ZEPEDA_JOJO_2026-12-15",
-   "name": "Jojo Manuel Zepeda",
-   "age": "23",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1797388807,
-   "photo": "photos/MAR_ZEPEDA_JOJO_2026-12-15.jpg"
-  },
-  {
-   "key": "MAR_KLEINSCHMIDT_KATHRYN_2026-12-15",
-   "name": "Kathryn Lynn Kleinschmidt",
-   "age": "43",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Failure to Appear Warrant - Misdemeanor",
-   "more": 0,
-   "ts": 1797388713,
-   "photo": "photos/MAR_KLEINSCHMIDT_KATHRYN_2026-12-15.jpg"
   },
   {
    "key": "POLUS_SAVANA_2026-12-15",
@@ -517,20 +528,97 @@
    "more": 0,
    "ts": 1797350641,
    "photo": "photos/HOU_CODY_KENNEDYVAUGHN_6356.jpg"
-  },
-  {
-   "key": "TREM_VELASQUEZ_EDWIN_4146",
-   "name": "Edwin Velasquez",
-   "age": "30",
-   "county": "Trempealeau County",
-   "region": "southwest",
-   "charge": "Failure to Appear Warrant",
-   "more": 1,
-   "ts": 1797350638,
-   "photo": "photos/TREM_VELASQUEZ_EDWIN_4146.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_HUFF_TASAYBERT_358682",
+   "name": "Tasaybert L Huff",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797398851,
+   "photo": null
+  },
+  {
+   "key": "MKE_ALVAREZ_PARIS_642145",
+   "name": "Paris Jade Alvarez",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operating While Revoked (Rev due to alc/contr subst/refusal)",
+   "more": 0,
+   "ts": 1797398849,
+   "photo": null
+  },
+  {
+   "key": "MKE_MAYFIELD_JEREMIAH_648842",
+   "name": "Jeremiah Lee Mayfield",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797398848,
+   "photo": null
+  },
+  {
+   "key": "MAR_MUELLER_BRAELYNN_2026-12-15",
+   "name": "Braelynn J Mueller",
+   "age": "19",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possession of Narcotic Drugs",
+   "more": 3,
+   "ts": 1797398572,
+   "photo": null
+  },
+  {
+   "key": "DOU_ZIEBELL_LAURA_2026-12-15",
+   "name": "Laura S Ziebell",
+   "age": "45",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Destruction/Damage/Vandalism",
+   "more": 2,
+   "ts": 1797398233,
+   "photo": "photos/DOU_ZIEBELL_LAURA_2026-12-15.jpg"
+  },
+  {
+   "key": "KEN_WALLACE_JOHN_2026-00006862",
+   "name": "John Edward Wallace",
+   "age": "55",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disturbance of Peace",
+   "more": 2,
+   "ts": 1797398093,
+   "photo": "photos/KEN_WALLACE_JOHN_2026-00006862.jpg"
+  },
+  {
+   "key": "BURZINSKI_DAVID_2026-12-15",
+   "name": "David E Burzinski",
+   "age": "61",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Battery/Threat to Officer of the Court/Le",
+   "more": 2,
+   "ts": 1797397442,
+   "photo": "photos/BURZINSKI_DAVID_2026-12-15.jpg"
+  },
+  {
+   "key": "KEN_YOUNG_DENZEL_2026-00006863",
+   "name": "Denzel Bruce Young",
+   "age": "31",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Probation and Parole - Felony",
+   "more": 0,
+   "ts": 1797396448,
+   "photo": "photos/KEN_YOUNG_DENZEL_2026-00006863.jpg"
+  },
   {
    "key": "MKE_CURTISBANKS_JARONE_646701",
    "name": "Jarone Daron Curtis Banks",
@@ -548,7 +636,7 @@
    "age": "21",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "1st-Degree Reckless Homicide",
+   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
    "more": 1,
    "ts": 1797393443,
    "photo": null
@@ -1211,7 +1299,7 @@
    "charge": "",
    "more": 0,
    "ts": 1797375461,
-   "photo": null
+   "photo": "photos/MKE_FLORESHERNANDEZ_ALAN_648834.jpg"
   },
   {
    "key": "FDL_MILTON_JAMES_2026-12-15",
