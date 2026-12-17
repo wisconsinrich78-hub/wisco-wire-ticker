@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-17T17:38:42+00:00",
+ "updated": "2026-12-17T18:38:42+00:00",
  "items": [
+  {
+   "key": "MKE_CALVIN_LATAUNJA_606987",
+   "name": "Lataunja Calvin",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797532056,
+   "photo": null
+  },
+  {
+   "key": "MKE_EASTERLY_DAVID_624649",
+   "name": "David Yuvonne Easterly",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possess w/Intent-Amphetamine (>50g)",
+   "more": 3,
+   "ts": 1797532054,
+   "photo": null
+  },
+  {
+   "key": "MKE_WEISS_RILEY_632766",
+   "name": "Riley Weiss",
+   "age": "27",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Armed Robbery with Threat of Force",
+   "more": 1,
+   "ts": 1797532053,
+   "photo": null
+  },
+  {
+   "key": "KEN_MEITZEN_JEFFREY_2026-00006927",
+   "name": "Jeffrey John Meitzen",
+   "age": "57",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797531449,
+   "photo": "photos/KEN_MEITZEN_JEFFREY_2026-00006927.jpg"
+  },
   {
    "key": "MKE_THOMPSON_WILLIAM_639519",
    "name": "William Thompson",
@@ -131,7 +175,7 @@
    "charge": "Charges Pending",
    "more": 11,
    "ts": 1797524862,
-   "photo": null
+   "photo": "photos/MKE_BOWERS_JONATHAN_379330.jpg"
   },
   {
    "key": "MKE_RIVERA_HAYDEELIZ_542016",
@@ -200,17 +244,6 @@
    "photo": "photos/MKE_GORDY_JABARI_648859.jpg"
   },
   {
-   "key": "MKE_ROTTMANN_MICHAEL_2059564",
-   "name": "Michael James Rottmann",
-   "age": "29",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797524850,
-   "photo": "photos/MKE_ROTTMANN_MICHAEL_2059564.jpg"
-  },
-  {
    "key": "MAR_BOSMA_ALEXIS_2026-12-16_10819103",
    "name": "Alexis Renee Bosma",
    "age": "30",
@@ -231,39 +264,6 @@
    "more": 0,
    "ts": 1797524483,
    "photo": "photos/MAR_WILSON_JANESSA_2026-12-17.jpg"
-  },
-  {
-   "key": "KEN_TAYLOR_ISOM_2026-00006922",
-   "name": "Isom Neal Taylor",
-   "age": "31",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Hit and Run - Unattended Vehicle",
-   "more": 4,
-   "ts": 1797523856,
-   "photo": "photos/KEN_TAYLOR_ISOM_2026-00006922.jpg"
-  },
-  {
-   "key": "KEN_ROBERTS_RICCO_2026-00006924",
-   "name": "Ricco Xavier Roberts",
-   "age": "38",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Return on Writ",
-   "more": 0,
-   "ts": 1797523668,
-   "photo": "photos/KEN_ROBERTS_RICCO_2026-00006924.jpg"
-  },
-  {
-   "key": "KEN_OWENS_MARCUS_2026-00006925",
-   "name": "Marcus Aaron Owens",
-   "age": "38",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Felony",
-   "more": 0,
-   "ts": 1797523593,
-   "photo": "photos/KEN_OWENS_MARCUS_2026-00006925.jpg"
   },
   {
    "key": "TREM_SKILLING_JUSTIN_2863",
@@ -532,6 +532,50 @@
  ],
  "all_items": [
   {
+   "key": "MKE_CALVIN_LATAUNJA_606987",
+   "name": "Lataunja Calvin",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797532056,
+   "photo": null
+  },
+  {
+   "key": "MKE_EASTERLY_DAVID_624649",
+   "name": "David Yuvonne Easterly",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possess w/Intent-Amphetamine (>50g)",
+   "more": 3,
+   "ts": 1797532054,
+   "photo": null
+  },
+  {
+   "key": "MKE_WEISS_RILEY_632766",
+   "name": "Riley Weiss",
+   "age": "27",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Armed Robbery with Threat of Force",
+   "more": 1,
+   "ts": 1797532053,
+   "photo": null
+  },
+  {
+   "key": "KEN_MEITZEN_JEFFREY_2026-00006927",
+   "name": "Jeffrey John Meitzen",
+   "age": "57",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797531449,
+   "photo": "photos/KEN_MEITZEN_JEFFREY_2026-00006927.jpg"
+  },
+  {
    "key": "MKE_THOMPSON_WILLIAM_639519",
    "name": "William Thompson",
    "age": "27",
@@ -661,7 +705,7 @@
    "charge": "Charges Pending",
    "more": 11,
    "ts": 1797524862,
-   "photo": null
+   "photo": "photos/MKE_BOWERS_JONATHAN_379330.jpg"
   },
   {
    "key": "MKE_RIVERA_HAYDEELIZ_542016",
@@ -3830,83 +3874,6 @@
    "more": 1,
    "ts": 1797274649,
    "photo": "photos/MKE_SERI_ANGEL_2053786.jpg"
-  },
-  {
-   "key": "MKE_VELAZQUEZ_RICARDO_214611",
-   "name": "Ricardo Velazquez",
-   "age": "60",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Retail Theft - Intentionally Take (<=$500)",
-   "more": 0,
-   "ts": 1797272859,
-   "photo": "photos/MKE_VELAZQUEZ_RICARDO_214611.jpg"
-  },
-  {
-   "key": "MKE_GARDNER_KEYVONTAY_396570",
-   "name": "Keyvontay R Gardner",
-   "age": "32",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797272858,
-   "photo": "photos/MKE_GARDNER_KEYVONTAY_396570.jpg"
-  },
-  {
-   "key": "MKE_PITTMAN_XAVIER_513646",
-   "name": "Xavier T Pittman",
-   "age": "31",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "1st Degree Child Sex Assault - Sexual Contact with Person under Age\u2026",
-   "more": 0,
-   "ts": 1797272857,
-   "photo": "photos/MKE_PITTMAN_XAVIER_513646.jpg"
-  },
-  {
-   "key": "MKE_SIZEMORE_DANIEL_633523",
-   "name": "Daniel Lee Sizemore",
-   "age": "54",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "OWI (3rd)",
-   "more": 0,
-   "ts": 1797272855,
-   "photo": "photos/MKE_SIZEMORE_DANIEL_633523.jpg"
-  },
-  {
-   "key": "MKE_KING_EMMANUEL_641980",
-   "name": "Emmanuel Lee King",
-   "age": "22",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Carry Concealed Weapon",
-   "more": 0,
-   "ts": 1797272853,
-   "photo": "photos/MKE_KING_EMMANUEL_641980.jpg"
-  },
-  {
-   "key": "MKE_GONZALEZ_KC_648807",
-   "name": "KC Dianna Gonzalez",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797272852,
-   "photo": "photos/MKE_GONZALEZ_KC_648807.jpg"
-  },
-  {
-   "key": "ERICKSON_WYLIE_2026-12-14",
-   "name": "Wylie L Erickson",
-   "age": "30",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 3,
-   "ts": 1797271428,
-   "photo": "photos/ERICKSON_WYLIE_2026-12-14.jpg"
   },
   {
    "key": "KEN_SOBBE_JASON_2026-00006857",
