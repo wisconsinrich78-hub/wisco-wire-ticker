@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-17T21:38:46+00:00",
+ "updated": "2026-12-17T22:38:44+00:00",
  "items": [
+  {
+   "key": "LOPEZCASTRO_ALEJANDRA_2026-12-17",
+   "name": "Alejandra Lopez Castro",
+   "age": "48",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Unauthorized Use of a Person\u2019S Indentifying Information or\u2026",
+   "more": 0,
+   "ts": 1797546199,
+   "photo": null
+  },
+  {
+   "key": "MKE_NOBLE_JUWAN_609801",
+   "name": "Juwan Aaron Noble",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Lewd, Lascivious Behavior-Exposure",
+   "more": 2,
+   "ts": 1797544659,
+   "photo": null
+  },
   {
    "key": "GARIBALDI_THOMAS_2026-12-17",
    "name": "Thomas L Garibaldi",
@@ -40,7 +62,7 @@
    "age": "41",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Disorderly Conduct",
+   "charge": "Charges Pending",
    "more": 11,
    "ts": 1797539244,
    "photo": null
@@ -95,7 +117,7 @@
    "age": "30",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Theft-False Representation >$10,000-$100,000",
+   "charge": "Maintain Drug Trafficking Place",
    "more": 1,
    "ts": 1797532056,
    "photo": null
@@ -241,7 +263,7 @@
    "charge": "",
    "more": 0,
    "ts": 1797524866,
-   "photo": null
+   "photo": "photos/MKE_JACKSON_MYKELL_349949.jpg"
   },
   {
    "key": "MKE_PORTER_KEITH_361051",
@@ -286,17 +308,6 @@
    "more": 2,
    "ts": 1797524858,
    "photo": "photos/MKE_TOLLIVER_MIRANDA_639907.jpg"
-  },
-  {
-   "key": "MKE_BUTLER_RAFEAL_648856",
-   "name": "Rafeal Butler",
-   "age": "29",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797524857,
-   "photo": "photos/MKE_BUTLER_RAFEAL_648856.jpg"
   },
   {
    "key": "MAR_BOSMA_ALEXIS_2026-12-16_10819103",
@@ -517,20 +528,31 @@
    "more": 2,
    "ts": 1797462234,
    "photo": null
-  },
-  {
-   "key": "FDL_SCHWARTZ_CHRISTOPHER_2026-12-16",
-   "name": "Christopher James Schwartz",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797459400,
-   "photo": "photos/FDL_SCHWARTZ_CHRISTOPHER_2026-12-16.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "LOPEZCASTRO_ALEJANDRA_2026-12-17",
+   "name": "Alejandra Lopez Castro",
+   "age": "48",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Unauthorized Use of a Person\u2019S Indentifying Information or\u2026",
+   "more": 0,
+   "ts": 1797546199,
+   "photo": null
+  },
+  {
+   "key": "MKE_NOBLE_JUWAN_609801",
+   "name": "Juwan Aaron Noble",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Lewd, Lascivious Behavior-Exposure",
+   "more": 2,
+   "ts": 1797544659,
+   "photo": null
+  },
   {
    "key": "GARIBALDI_THOMAS_2026-12-17",
    "name": "Thomas L Garibaldi",
@@ -570,7 +592,7 @@
    "age": "41",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Disorderly Conduct",
+   "charge": "Charges Pending",
    "more": 11,
    "ts": 1797539244,
    "photo": null
@@ -625,7 +647,7 @@
    "age": "30",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Theft-False Representation >$10,000-$100,000",
+   "charge": "Maintain Drug Trafficking Place",
    "more": 1,
    "ts": 1797532056,
    "photo": null
@@ -771,7 +793,7 @@
    "charge": "",
    "more": 0,
    "ts": 1797524866,
-   "photo": null
+   "photo": "photos/MKE_JACKSON_MYKELL_349949.jpg"
   },
   {
    "key": "MKE_PORTER_KEITH_361051",
@@ -3744,28 +3766,6 @@
    "photo": "photos/MKE_JOHNSON_JADEN_648815.jpg"
   },
   {
-   "key": "DOU_CARLSON_AMANDA_2026-12-14",
-   "name": "Amanda J Carlson",
-   "age": "46",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Traffic Complaint/Offense",
-   "more": 0,
-   "ts": 1797286624,
-   "photo": "photos/DOU_CARLSON_AMANDA_2026-12-14.jpg"
-  },
-  {
-   "key": "DOU_RHODES_BILLY_2026-12-14",
-   "name": "Billy J Rhodes",
-   "age": "34",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Probation/Parole Violation",
-   "more": 0,
-   "ts": 1797286622,
-   "photo": "photos/DOU_RHODES_BILLY_2026-12-14.jpg"
-  },
-  {
    "key": "HUNTER_DANIELLE_2026-12-14",
    "name": "Danielle Kay Hunter",
    "age": "49",
@@ -3775,17 +3775,6 @@
    "more": 1,
    "ts": 1797285837,
    "photo": null
-  },
-  {
-   "key": "MKE_LANGSTON_THEORIAN_648814",
-   "name": "Theorian K Langston",
-   "age": "28",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1797285451,
-   "photo": "photos/MKE_LANGSTON_THEORIAN_648814.jpg"
   },
   {
    "key": "KEN_SOBBE_JASON_2026-00006857",
