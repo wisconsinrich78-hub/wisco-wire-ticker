@@ -1,14 +1,25 @@
 {
- "updated": "2026-12-17T18:38:42+00:00",
+ "updated": "2026-12-17T19:38:44+00:00",
  "items": [
+  {
+   "key": "FDL_WEIMER_PAUL_2026-12-17",
+   "name": "Paul A Weimer",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Warrant",
+   "more": 0,
+   "ts": 1797534997,
+   "photo": null
+  },
   {
    "key": "MKE_CALVIN_LATAUNJA_606987",
    "name": "Lataunja Calvin",
    "age": "30",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Maintain Drug Trafficking Place",
+   "more": 1,
    "ts": 1797532056,
    "photo": null
   },
@@ -40,7 +51,7 @@
    "age": "57",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Probation and Parole - Felony",
    "more": 0,
    "ts": 1797531449,
    "photo": "photos/KEN_MEITZEN_JEFFREY_2026-00006927.jpg"
@@ -517,28 +528,28 @@
    "more": 0,
    "ts": 1797451431,
    "photo": null
-  },
-  {
-   "key": "FDL_SCHULTZ_RYAN_2026-12-16",
-   "name": "Ryan Lee Schultz",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "OWI - 3rd Offense",
-   "more": 2,
-   "ts": 1797448586,
-   "photo": "photos/FDL_SCHULTZ_RYAN_2026-12-16.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "FDL_WEIMER_PAUL_2026-12-17",
+   "name": "Paul A Weimer",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Warrant",
+   "more": 0,
+   "ts": 1797534997,
+   "photo": null
+  },
   {
    "key": "MKE_CALVIN_LATAUNJA_606987",
    "name": "Lataunja Calvin",
    "age": "30",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Maintain Drug Trafficking Place",
+   "more": 1,
    "ts": 1797532056,
    "photo": null
   },
@@ -570,7 +581,7 @@
    "age": "57",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Probation and Parole - Felony",
    "more": 0,
    "ts": 1797531449,
    "photo": "photos/KEN_MEITZEN_JEFFREY_2026-00006927.jpg"
@@ -3786,94 +3797,6 @@
    "more": 0,
    "ts": 1797278250,
    "photo": "photos/MKE_CIONTOLOI_ANATOLIE_648811.jpg"
-  },
-  {
-   "key": "VUE_MEE_2026-12-14",
-   "name": "Mee Vue",
-   "age": "43",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1797276198,
-   "photo": null
-  },
-  {
-   "key": "MKE_TAYLOR_CHAD_289251",
-   "name": "Chad Alan Taylor",
-   "age": "43",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797274660,
-   "photo": null
-  },
-  {
-   "key": "MKE_TAYLOR_MARCO_392026",
-   "name": "Marco Xavier Taylor",
-   "age": "39",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Habitual Criminality",
-   "more": 3,
-   "ts": 1797274658,
-   "photo": "photos/MKE_TAYLOR_MARCO_392026.jpg"
-  },
-  {
-   "key": "MKE_JONES_DARRIS_394415",
-   "name": "Darris Murshun Jones",
-   "age": "39",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Operating w/PAC >= .02 Under IID Order (3rd)",
-   "more": 0,
-   "ts": 1797274657,
-   "photo": "photos/MKE_JONES_DARRIS_394415.jpg"
-  },
-  {
-   "key": "MKE_KIRK_JAMES_648808",
-   "name": "James H Kirk",
-   "age": "36",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "OWI (2nd)",
-   "more": 0,
-   "ts": 1797274654,
-   "photo": "photos/MKE_KIRK_JAMES_648808.jpg"
-  },
-  {
-   "key": "MKE_TAYLOR_CHAD_648809",
-   "name": "Chad A Taylor",
-   "age": "43",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1797274653,
-   "photo": "photos/MKE_TAYLOR_CHAD_648809.jpg"
-  },
-  {
-   "key": "MKE_RUEDINGER_MARSHALL_648810",
-   "name": "Marshall Daniel Ruedinger",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797274651,
-   "photo": "photos/MKE_RUEDINGER_MARSHALL_648810.jpg"
-  },
-  {
-   "key": "MKE_SERI_ANGEL_2053786",
-   "name": "Angel Lynn Seri",
-   "age": "45",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797274649,
-   "photo": "photos/MKE_SERI_ANGEL_2053786.jpg"
   },
   {
    "key": "KEN_SOBBE_JASON_2026-00006857",
