@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-17T09:14:11+00:00",
+ "updated": "2026-12-17T09:38:42+00:00",
  "items": [
+  {
+   "key": "MKE_GLOSSON_JERMAINE_251001",
+   "name": "Jermaine Caprice Glosson",
+   "age": "54",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797499655,
+   "photo": null
+  },
+  {
+   "key": "MKE_GOODMAN_LUTHER_627265",
+   "name": "Luther Charles Goodman",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797499654,
+   "photo": null
+  },
+  {
+   "key": "HANDKE_WARREN_2026-12-17",
+   "name": "Warren B Handke",
+   "age": "44",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1797499399,
+   "photo": null
+  },
   {
    "key": "MAR_MUELLER_BRAELYNN_2026-12-15_13497602",
    "name": "Braelynn Joann Mueller",
@@ -21,7 +54,7 @@
    "charge": "",
    "more": 0,
    "ts": 1797496047,
-   "photo": null
+   "photo": "photos/MKE_ULIK_ANN_648854.jpg"
   },
   {
    "key": "MAR_KOHEL_DYLAN_2026-12-16",
@@ -230,28 +263,6 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797490655,
-   "photo": null
-  },
-  {
-   "key": "MKE_NELSON_REGINALD_277777",
-   "name": "Reginald Nelson",
-   "age": "60",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Failure to Appear",
-   "more": 0,
-   "ts": 1797483454,
-   "photo": null
-  },
-  {
-   "key": "MKE_PRICE_WAYNE_289683",
-   "name": "Wayne Price",
-   "age": "43",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Child Abuse-High Probability/Great Harm",
-   "more": 1,
-   "ts": 1797483453,
    "photo": null
   },
   {
@@ -517,20 +528,42 @@
    "more": 0,
    "ts": 1797390234,
    "photo": null
-  },
-  {
-   "key": "POLUS_SAVANA_2026-12-15",
-   "name": "Savana Rea Polus",
-   "age": "20",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Misdemeanor Retail Theft - Intentionally Take (<=$500)",
-   "more": 1,
-   "ts": 1797386629,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_GLOSSON_JERMAINE_251001",
+   "name": "Jermaine Caprice Glosson",
+   "age": "54",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797499655,
+   "photo": null
+  },
+  {
+   "key": "MKE_GOODMAN_LUTHER_627265",
+   "name": "Luther Charles Goodman",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797499654,
+   "photo": null
+  },
+  {
+   "key": "HANDKE_WARREN_2026-12-17",
+   "name": "Warren B Handke",
+   "age": "44",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1797499399,
+   "photo": null
+  },
   {
    "key": "MAR_MUELLER_BRAELYNN_2026-12-15_13497602",
    "name": "Braelynn Joann Mueller",
@@ -551,7 +584,7 @@
    "charge": "",
    "more": 0,
    "ts": 1797496047,
-   "photo": null
+   "photo": "photos/MKE_ULIK_ANN_648854.jpg"
   },
   {
    "key": "MAR_KOHEL_DYLAN_2026-12-16",
@@ -779,7 +812,7 @@
    "age": "43",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Child Abuse-High Probability/Great Harm",
+   "charge": "Charges Pending",
    "more": 1,
    "ts": 1797483453,
    "photo": null
@@ -3940,39 +3973,6 @@
    "more": 7,
    "ts": 1797242250,
    "photo": "photos/MKE_WILKEN_MICHAEL_648801.jpg"
-  },
-  {
-   "key": "MKE_BETTS_CHASSIYA_639151",
-   "name": "Chassiya N Betts",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1797240447,
-   "photo": "photos/MKE_BETTS_CHASSIYA_639151.jpg"
-  },
-  {
-   "key": "MAR_WESTER_JUSTIN_2026-12-13_791101",
-   "name": "Justin Aven Wester",
-   "age": "41",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Operating While Under the Influence 2nd",
-   "more": 0,
-   "ts": 1797240110,
-   "photo": "photos/MAR_WESTER_JUSTIN_2026-12-13_791101.jpg"
-  },
-  {
-   "key": "MAR_DEICHER_MADELYN_2026-12-14",
-   "name": "Madelyn May Deicher",
-   "age": "24",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1797239972,
-   "photo": null
   },
   {
    "key": "KEN_VARGAS_NICHOLAS_2026-00006845",
