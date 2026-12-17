@@ -1,13 +1,46 @@
 {
- "updated": "2026-12-17T20:38:44+00:00",
+ "updated": "2026-12-17T21:38:46+00:00",
  "items": [
+  {
+   "key": "GARIBALDI_THOMAS_2026-12-17",
+   "name": "Thomas L Garibaldi",
+   "age": "52",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Operating While Revoked",
+   "more": 0,
+   "ts": 1797542598,
+   "photo": null
+  },
+  {
+   "key": "DOU_STODOLA_THOMAS_2026-12-17",
+   "name": "Thomas G Stodola",
+   "age": "45",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Probation/Parole Violation",
+   "more": 0,
+   "ts": 1797542206,
+   "photo": "photos/DOU_STODOLA_THOMAS_2026-12-17.jpg"
+  },
+  {
+   "key": "JOHNSONLESTER_MATTHEW_2026-12-17",
+   "name": "Matthew S Johnson Lester",
+   "age": "27",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Battery",
+   "more": 1,
+   "ts": 1797541431,
+   "photo": null
+  },
   {
    "key": "MKE_STUBBS_CHARLES_295072",
    "name": "Charles Dewit Stubbs",
    "age": "41",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Battery",
+   "charge": "Disorderly Conduct",
    "more": 11,
    "ts": 1797539244,
    "photo": null
@@ -87,7 +120,7 @@
    "charge": "Armed Robbery with Threat of Force",
    "more": 1,
    "ts": 1797532053,
-   "photo": null
+   "photo": "photos/MKE_WEISS_RILEY_632766.jpg"
   },
   {
    "key": "KEN_MEITZEN_JEFFREY_2026-00006927",
@@ -495,49 +528,49 @@
    "more": 0,
    "ts": 1797459400,
    "photo": "photos/FDL_SCHWARTZ_CHRISTOPHER_2026-12-16.jpg"
-  },
+  }
+ ],
+ "all_items": [
   {
-   "key": "FDL_GRYER_ANTOINE_2026-12-16",
-   "name": "Antoine Jamal Gryer",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "",
+   "key": "GARIBALDI_THOMAS_2026-12-17",
+   "name": "Thomas L Garibaldi",
+   "age": "52",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Operating While Revoked",
    "more": 0,
-   "ts": 1797459375,
-   "photo": "photos/FDL_GRYER_ANTOINE_2026-12-16.jpg"
+   "ts": 1797542598,
+   "photo": null
   },
   {
-   "key": "DOU_ZAKOVEC_ROBERT_2026-12-16",
-   "name": "Robert J Zakovec",
-   "age": "47",
+   "key": "DOU_STODOLA_THOMAS_2026-12-17",
+   "name": "Thomas G Stodola",
+   "age": "45",
    "county": "Douglas County",
    "region": "northwest",
    "charge": "Probation/Parole Violation",
    "more": 0,
-   "ts": 1797455762,
-   "photo": "photos/DOU_ZAKOVEC_ROBERT_2026-12-16.jpg"
+   "ts": 1797542206,
+   "photo": "photos/DOU_STODOLA_THOMAS_2026-12-17.jpg"
   },
   {
-   "key": "FDL_PATTERSON_MICHAEL_2026-12-16",
-   "name": "Michael Lee Patterson",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1797452194,
-   "photo": "photos/FDL_PATTERSON_MICHAEL_2026-12-16.jpg"
-  }
- ],
- "all_items": [
+   "key": "JOHNSONLESTER_MATTHEW_2026-12-17",
+   "name": "Matthew S Johnson Lester",
+   "age": "27",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Battery",
+   "more": 1,
+   "ts": 1797541431,
+   "photo": null
+  },
   {
    "key": "MKE_STUBBS_CHARLES_295072",
    "name": "Charles Dewit Stubbs",
    "age": "41",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Battery",
+   "charge": "Disorderly Conduct",
    "more": 11,
    "ts": 1797539244,
    "photo": null
@@ -617,7 +650,7 @@
    "charge": "Armed Robbery with Threat of Force",
    "more": 1,
    "ts": 1797532053,
-   "photo": null
+   "photo": "photos/MKE_WEISS_RILEY_632766.jpg"
   },
   {
    "key": "KEN_MEITZEN_JEFFREY_2026-00006927",
@@ -3628,7 +3661,7 @@
    "age": "20",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "Party to a Crime",
    "more": 1,
    "ts": 1797296251,
    "photo": "photos/MKE_HUNTERWHITE_DASHAUN_632371.jpg"
@@ -3753,28 +3786,6 @@
    "more": 3,
    "ts": 1797285451,
    "photo": "photos/MKE_LANGSTON_THEORIAN_648814.jpg"
-  },
-  {
-   "key": "MKE_DYER_DETAJI_648813",
-   "name": "Detaji S Dyer",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797283646,
-   "photo": "photos/MKE_DYER_DETAJI_648813.jpg"
-  },
-  {
-   "key": "FDL_HERNANDEZFERRERA_DEYVIN_2026-12-14",
-   "name": "Deyvin R Hernandez Ferrera",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Transport - Warrant",
-   "more": 0,
-   "ts": 1797282974,
-   "photo": "photos/FDL_HERNANDEZFERRERA_DEYVIN_2026-12-14.jpg"
   },
   {
    "key": "KEN_SOBBE_JASON_2026-00006857",
