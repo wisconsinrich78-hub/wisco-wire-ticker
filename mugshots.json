@@ -1,14 +1,58 @@
 {
- "updated": "2026-12-17T00:38:44+00:00",
+ "updated": "2026-12-17T01:38:46+00:00",
  "items": [
+  {
+   "key": "FDL_LUNDBERG_THERESA_2026-12-16",
+   "name": "Theresa Marie Lundberg",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797470188,
+   "photo": "photos/FDL_LUNDBERG_THERESA_2026-12-16.jpg"
+  },
+  {
+   "key": "FDL_BROCK_FERNANDO_2026-12-16",
+   "name": "Fernando Delane Brock",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1797470164,
+   "photo": "photos/FDL_BROCK_FERNANDO_2026-12-16.jpg"
+  },
+  {
+   "key": "MKE_THAYER_ASHLEY_541213",
+   "name": "Ashley MoneLynn Thayer",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797469085,
+   "photo": null
+  },
+  {
+   "key": "MKE_MOORE_DEANDRE_645713",
+   "name": "Deandre Moore",
+   "age": "21",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1797469082,
+   "photo": null
+  },
   {
    "key": "MKE_HOLLIMAN_KESHAWN_622526",
    "name": "Keshawn Y Holliman",
    "age": "27",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 1,
    "ts": 1797467252,
    "photo": null
   },
@@ -98,7 +142,7 @@
    "charge": "Manuf/Deliver Schedule I, II Narcotics",
    "more": 2,
    "ts": 1797461859,
-   "photo": null
+   "photo": "photos/MKE_FOSTERTHORNTON_RICARDO_297069.jpg"
   },
   {
    "key": "MKE_LUNAMORALES_RAMIRO_619840",
@@ -164,7 +208,7 @@
    "charge": "Failure to Support",
    "more": 3,
    "ts": 1797458253,
-   "photo": null
+   "photo": "photos/MKE_WILLIAMS_DARTANJAL_390727.jpg"
   },
   {
    "key": "MKE_STAGGER_JOSALYN_369696",
@@ -175,7 +219,7 @@
    "charge": "Charges Pending",
    "more": 4,
    "ts": 1797456456,
-   "photo": null
+   "photo": "photos/MKE_STAGGER_JOSALYN_369696.jpg"
   },
   {
    "key": "DOU_ZAKOVEC_ROBERT_2026-12-16",
@@ -242,28 +286,6 @@
    "more": 1,
    "ts": 1797451059,
    "photo": "photos/MKE_GRAY_JIMMIE_604833.jpg"
-  },
-  {
-   "key": "MKE_GRANDBERRY_DAQUAN_618540",
-   "name": "Daquan D Grandberry",
-   "age": "23",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Habitual Criminality",
-   "more": 6,
-   "ts": 1797451057,
-   "photo": "photos/MKE_GRANDBERRY_DAQUAN_618540.jpg"
-  },
-  {
-   "key": "MKE_MORRIS_SAMARIOUS_638199",
-   "name": "Samarious Lee Morris",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797451056,
-   "photo": "photos/MKE_MORRIS_SAMARIOUS_638199.jpg"
   },
   {
    "key": "FDL_SCHULTZ_RYAN_2026-12-16",
@@ -506,39 +528,61 @@
    "more": 0,
    "ts": 1797379430,
    "photo": null
-  },
-  {
-   "key": "COLE_RICHARD_2026-12-15",
-   "name": "Richard Cole",
-   "age": "24",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Lacrosse County Arrest/Bench Warrant",
-   "more": 1,
-   "ts": 1797376999,
-   "photo": null
-  },
-  {
-   "key": "FDL_MILTON_JAMES_2026-12-15",
-   "name": "James Clifford Milton",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Transport - Warrant",
-   "more": 3,
-   "ts": 1797372985,
-   "photo": "photos/FDL_MILTON_JAMES_2026-12-15.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "FDL_LUNDBERG_THERESA_2026-12-16",
+   "name": "Theresa Marie Lundberg",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797470188,
+   "photo": "photos/FDL_LUNDBERG_THERESA_2026-12-16.jpg"
+  },
+  {
+   "key": "FDL_BROCK_FERNANDO_2026-12-16",
+   "name": "Fernando Delane Brock",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1797470164,
+   "photo": "photos/FDL_BROCK_FERNANDO_2026-12-16.jpg"
+  },
+  {
+   "key": "MKE_THAYER_ASHLEY_541213",
+   "name": "Ashley MoneLynn Thayer",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797469085,
+   "photo": null
+  },
+  {
+   "key": "MKE_MOORE_DEANDRE_645713",
+   "name": "Deandre Moore",
+   "age": "21",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1797469082,
+   "photo": null
+  },
   {
    "key": "MKE_HOLLIMAN_KESHAWN_622526",
    "name": "Keshawn Y Holliman",
    "age": "27",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 1,
    "ts": 1797467252,
    "photo": null
   },
@@ -628,7 +672,7 @@
    "charge": "Manuf/Deliver Schedule I, II Narcotics",
    "more": 2,
    "ts": 1797461859,
-   "photo": null
+   "photo": "photos/MKE_FOSTERTHORNTON_RICARDO_297069.jpg"
   },
   {
    "key": "MKE_LUNAMORALES_RAMIRO_619840",
@@ -694,7 +738,7 @@
    "charge": "Failure to Support",
    "more": 3,
    "ts": 1797458253,
-   "photo": null
+   "photo": "photos/MKE_WILLIAMS_DARTANJAL_390727.jpg"
   },
   {
    "key": "MKE_STAGGER_JOSALYN_369696",
@@ -705,7 +749,7 @@
    "charge": "Charges Pending",
    "more": 4,
    "ts": 1797456456,
-   "photo": null
+   "photo": "photos/MKE_STAGGER_JOSALYN_369696.jpg"
   },
   {
    "key": "DOU_ZAKOVEC_ROBERT_2026-12-16",
