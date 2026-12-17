@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-17T19:38:44+00:00",
+ "updated": "2026-12-17T20:38:44+00:00",
  "items": [
+  {
+   "key": "MKE_STUBBS_CHARLES_295072",
+   "name": "Charles Dewit Stubbs",
+   "age": "41",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Battery",
+   "more": 11,
+   "ts": 1797539244,
+   "photo": null
+  },
+  {
+   "key": "FDL_VANDESLUNT_BAILEY_2026-12-17",
+   "name": "Bailey Reed Vande Slunt",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797538602,
+   "photo": "photos/FDL_VANDESLUNT_BAILEY_2026-12-17.jpg"
+  },
+  {
+   "key": "MKE_PIERCE_REGINALD_343092",
+   "name": "Reginald Lamont Pierce",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 4,
+   "ts": 1797537447,
+   "photo": null
+  },
+  {
+   "key": "MKE_TAYLOR_ERIC_364947",
+   "name": "Eric My'Twain Taylor",
+   "age": "40",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 4,
+   "ts": 1797537445,
+   "photo": null
+  },
   {
    "key": "FDL_WEIMER_PAUL_2026-12-17",
    "name": "Paul A Weimer",
@@ -18,7 +62,7 @@
    "age": "30",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Maintain Drug Trafficking Place",
+   "charge": "Theft-False Representation >$10,000-$100,000",
    "more": 1,
    "ts": 1797532056,
    "photo": null
@@ -32,7 +76,7 @@
    "charge": "Possess w/Intent-Amphetamine (>50g)",
    "more": 3,
    "ts": 1797532054,
-   "photo": null
+   "photo": "photos/MKE_EASTERLY_DAVID_624649.jpg"
   },
   {
    "key": "MKE_WEISS_RILEY_632766",
@@ -65,7 +109,7 @@
    "charge": "",
    "more": 0,
    "ts": 1797528443,
-   "photo": null
+   "photo": "photos/MKE_THOMPSON_WILLIAM_639519.jpg"
   },
   {
    "key": "FDL_HOWARD_WILLIAM_2026-05-31",
@@ -131,7 +175,7 @@
    "charge": "Charges Pending",
    "more": 4,
    "ts": 1797526648,
-   "photo": null
+   "photo": "photos/MKE_JOHNSON_BRYAN_608680.jpg"
   },
   {
    "key": "DOU_ENDSLEY_MONTEZE_2026-12-17",
@@ -208,7 +252,7 @@
    "charge": "Battery",
    "more": 2,
    "ts": 1797524858,
-   "photo": null
+   "photo": "photos/MKE_TOLLIVER_MIRANDA_639907.jpg"
   },
   {
    "key": "MKE_BUTLER_RAFEAL_648856",
@@ -220,39 +264,6 @@
    "more": 1,
    "ts": 1797524857,
    "photo": "photos/MKE_BUTLER_RAFEAL_648856.jpg"
-  },
-  {
-   "key": "MKE_MEDINAARREDONDO_JOSE_648857",
-   "name": "Jose Antonio Medina Arredondo",
-   "age": "34",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797524855,
-   "photo": "photos/MKE_MEDINAARREDONDO_JOSE_648857.jpg"
-  },
-  {
-   "key": "MKE_SMITH_LEON_648858",
-   "name": "Leon Lavelle Smith",
-   "age": "29",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797524853,
-   "photo": "photos/MKE_SMITH_LEON_648858.jpg"
-  },
-  {
-   "key": "MKE_GORDY_JABARI_648859",
-   "name": "Jabari Nashaun Gordy",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Operating While Revoked (Rev due to alc/contr subst/refusal)",
-   "more": 0,
-   "ts": 1797524851,
-   "photo": "photos/MKE_GORDY_JABARI_648859.jpg"
   },
   {
    "key": "MAR_BOSMA_ALEXIS_2026-12-16_10819103",
@@ -517,20 +528,53 @@
    "more": 0,
    "ts": 1797452194,
    "photo": "photos/FDL_PATTERSON_MICHAEL_2026-12-16.jpg"
-  },
-  {
-   "key": "SARVER_RHETT_2026-12-16",
-   "name": "Rhett A Sarver",
-   "age": "29",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1797451431,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_STUBBS_CHARLES_295072",
+   "name": "Charles Dewit Stubbs",
+   "age": "41",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Battery",
+   "more": 11,
+   "ts": 1797539244,
+   "photo": null
+  },
+  {
+   "key": "FDL_VANDESLUNT_BAILEY_2026-12-17",
+   "name": "Bailey Reed Vande Slunt",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797538602,
+   "photo": "photos/FDL_VANDESLUNT_BAILEY_2026-12-17.jpg"
+  },
+  {
+   "key": "MKE_PIERCE_REGINALD_343092",
+   "name": "Reginald Lamont Pierce",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 4,
+   "ts": 1797537447,
+   "photo": null
+  },
+  {
+   "key": "MKE_TAYLOR_ERIC_364947",
+   "name": "Eric My'Twain Taylor",
+   "age": "40",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 4,
+   "ts": 1797537445,
+   "photo": null
+  },
   {
    "key": "FDL_WEIMER_PAUL_2026-12-17",
    "name": "Paul A Weimer",
@@ -548,7 +592,7 @@
    "age": "30",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Maintain Drug Trafficking Place",
+   "charge": "Theft-False Representation >$10,000-$100,000",
    "more": 1,
    "ts": 1797532056,
    "photo": null
@@ -562,7 +606,7 @@
    "charge": "Possess w/Intent-Amphetamine (>50g)",
    "more": 3,
    "ts": 1797532054,
-   "photo": null
+   "photo": "photos/MKE_EASTERLY_DAVID_624649.jpg"
   },
   {
    "key": "MKE_WEISS_RILEY_632766",
@@ -595,7 +639,7 @@
    "charge": "",
    "more": 0,
    "ts": 1797528443,
-   "photo": null
+   "photo": "photos/MKE_THOMPSON_WILLIAM_639519.jpg"
   },
   {
    "key": "FDL_HOWARD_WILLIAM_2026-05-31",
@@ -661,7 +705,7 @@
    "charge": "Charges Pending",
    "more": 4,
    "ts": 1797526648,
-   "photo": null
+   "photo": "photos/MKE_JOHNSON_BRYAN_608680.jpg"
   },
   {
    "key": "DOU_ENDSLEY_MONTEZE_2026-12-17",
@@ -738,7 +782,7 @@
    "charge": "Battery",
    "more": 2,
    "ts": 1797524858,
-   "photo": null
+   "photo": "photos/MKE_TOLLIVER_MIRANDA_639907.jpg"
   },
   {
    "key": "MKE_BUTLER_RAFEAL_648856",
@@ -3331,7 +3375,7 @@
    "age": "26",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "Domestic Abuse Surcharges",
    "more": 5,
    "ts": 1797328648,
    "photo": "photos/MKE_ISRAEL_SERVONTE_2063231.jpg"
@@ -3518,7 +3562,7 @@
    "age": "20",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "Sale/Possess/Use/Transport Machine Guns",
    "more": 1,
    "ts": 1797301646,
    "photo": "photos/MKE_DAVIS_ADAVION_634792.jpg"
@@ -3731,72 +3775,6 @@
    "more": 0,
    "ts": 1797282974,
    "photo": "photos/FDL_HERNANDEZFERRERA_DEYVIN_2026-12-14.jpg"
-  },
-  {
-   "key": "FDL_VALDEZ_ZACHARY_2026-12-14",
-   "name": "Zachary S Valdez",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797279405,
-   "photo": "photos/FDL_VALDEZ_ZACHARY_2026-12-14.jpg"
-  },
-  {
-   "key": "DICKEY_PHILLIP_2026-12-14",
-   "name": "Phillip L Dickey",
-   "age": "43",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1797278633,
-   "photo": null
-  },
-  {
-   "key": "MKE_MABEN_DEVAUGHN_401186",
-   "name": "Devaughn Donte Maben",
-   "age": "31",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
-   "more": 3,
-   "ts": 1797278256,
-   "photo": "photos/MKE_MABEN_DEVAUGHN_401186.jpg"
-  },
-  {
-   "key": "MKE_RIVERA_EDGARDO_513375",
-   "name": "Edgardo Sergio Rivera",
-   "age": "38",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "1st Degree Child Sex Assault - Sexual Contact with Person under Age\u2026",
-   "more": 0,
-   "ts": 1797278254,
-   "photo": "photos/MKE_RIVERA_EDGARDO_513375.jpg"
-  },
-  {
-   "key": "MKE_WILLIAMS_SHAVON_622913",
-   "name": "Shavon Marie Williams",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Material Witness (Prisoner)",
-   "more": 0,
-   "ts": 1797278252,
-   "photo": "photos/MKE_WILLIAMS_SHAVON_622913.jpg"
-  },
-  {
-   "key": "MKE_CIONTOLOI_ANATOLIE_648811",
-   "name": "Anatolie Ciontoloi",
-   "age": "37",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Resisting or Obstructing an Officer",
-   "more": 0,
-   "ts": 1797278250,
-   "photo": "photos/MKE_CIONTOLOI_ANATOLIE_648811.jpg"
   },
   {
    "key": "KEN_SOBBE_JASON_2026-00006857",
