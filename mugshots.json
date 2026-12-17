@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-16T23:38:49+00:00",
+ "updated": "2026-12-17T00:38:44+00:00",
  "items": [
+  {
+   "key": "MKE_HOLLIMAN_KESHAWN_622526",
+   "name": "Keshawn Y Holliman",
+   "age": "27",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797467252,
+   "photo": null
+  },
+  {
+   "key": "MKE_MURPHY_JABRILL_648848",
+   "name": "Jabrill Payton Murphy",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operator Flee/Elude Officer-Great Harm",
+   "more": 8,
+   "ts": 1797467250,
+   "photo": null
+  },
+  {
+   "key": "DOU_LOOKER_GERALD_2026-12-16",
+   "name": "Gerald W Looker",
+   "age": "63",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1797466563,
+   "photo": "photos/DOU_LOOKER_GERALD_2026-12-16.jpg"
+  },
+  {
+   "key": "DOMINGUEZ_JOSEPH_2026-12-16",
+   "name": "Joseph G Dominguez",
+   "age": "38",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Felony",
+   "more": 0,
+   "ts": 1797465830,
+   "photo": null
+  },
   {
    "key": "MKE_KUBERA_TODD_224808",
    "name": "Todd Travis Kubera",
@@ -186,7 +230,7 @@
    "charge": "Charges Pending",
    "more": 6,
    "ts": 1797451060,
-   "photo": null
+   "photo": "photos/MKE_WARD_SHANNON_517832.jpg"
   },
   {
    "key": "MKE_GRAY_JIMMIE_604833",
@@ -231,28 +275,6 @@
    "more": 2,
    "ts": 1797448586,
    "photo": "photos/FDL_SCHULTZ_RYAN_2026-12-16.jpg"
-  },
-  {
-   "key": "MKE_VENZANT_MARSHAWN_648845",
-   "name": "Marshawn T Venzant",
-   "age": "49",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Operating While Revoked (Rev due to alc/contr subst/refusal)",
-   "more": 1,
-   "ts": 1797447448,
-   "photo": "photos/MKE_VENZANT_MARSHAWN_648845.jpg"
-  },
-  {
-   "key": "MKE_BOWMAN_ZYKKERYIA_648846",
-   "name": "Zykkeryia Yasmeen Bowman",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Disobedient Witness",
-   "more": 0,
-   "ts": 1797447447,
-   "photo": "photos/MKE_BOWMAN_ZYKKERYIA_648846.jpg"
   },
   {
    "key": "BEIRNE_LAURA_2026-12-16",
@@ -453,17 +475,6 @@
    "photo": "photos/MAR_LEE_CHEE_2026-12-14.jpg"
   },
   {
-   "key": "MAR_SIMPSON_JOHNATHON_2026-12-14",
-   "name": "Johnathon Christopher Simpson",
-   "age": "34",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Child Enticement-Sexual Contact",
-   "more": 6,
-   "ts": 1797389270,
-   "photo": "photos/MAR_SIMPSON_JOHNATHON_2026-12-14.jpg"
-  },
-  {
    "key": "POLUS_SAVANA_2026-12-15",
    "name": "Savana Rea Polus",
    "age": "20",
@@ -517,20 +528,53 @@
    "more": 3,
    "ts": 1797372985,
    "photo": "photos/FDL_MILTON_JAMES_2026-12-15.jpg"
-  },
-  {
-   "key": "HOU_DEVENY_HARLEYBOGATOR_6357",
-   "name": "Harley Bogator Deveny",
-   "age": "46",
-   "county": "Houston County, MN",
-   "region": "southwest",
-   "charge": "Drugs - 1st Degree - Possess 50 grams or more (1-Court Pending)",
-   "more": 0,
-   "ts": 1797372239,
-   "photo": "photos/HOU_DEVENY_HARLEYBOGATOR_6357.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_HOLLIMAN_KESHAWN_622526",
+   "name": "Keshawn Y Holliman",
+   "age": "27",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797467252,
+   "photo": null
+  },
+  {
+   "key": "MKE_MURPHY_JABRILL_648848",
+   "name": "Jabrill Payton Murphy",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operator Flee/Elude Officer-Great Harm",
+   "more": 8,
+   "ts": 1797467250,
+   "photo": null
+  },
+  {
+   "key": "DOU_LOOKER_GERALD_2026-12-16",
+   "name": "Gerald W Looker",
+   "age": "63",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1797466563,
+   "photo": "photos/DOU_LOOKER_GERALD_2026-12-16.jpg"
+  },
+  {
+   "key": "DOMINGUEZ_JOSEPH_2026-12-16",
+   "name": "Joseph G Dominguez",
+   "age": "38",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Felony",
+   "more": 0,
+   "ts": 1797465830,
+   "photo": null
+  },
   {
    "key": "MKE_KUBERA_TODD_224808",
    "name": "Todd Travis Kubera",
@@ -716,7 +760,7 @@
    "charge": "Charges Pending",
    "more": 6,
    "ts": 1797451060,
-   "photo": null
+   "photo": "photos/MKE_WARD_SHANNON_517832.jpg"
   },
   {
    "key": "MKE_GRAY_JIMMIE_604833",
@@ -3665,204 +3709,6 @@
    "more": 0,
    "ts": 1797229291,
    "photo": null
-  },
-  {
-   "key": "MKE_TATUM_ASHLEY_648798",
-   "name": "Ashley Shardelle Tatum",
-   "age": "37",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797226047,
-   "photo": "photos/MKE_TATUM_ASHLEY_648798.jpg"
-  },
-  {
-   "key": "SPEARS_TAKODA_2026-12-13",
-   "name": "Takoda Gene Spears",
-   "age": "25",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1797224631,
-   "photo": null
-  },
-  {
-   "key": "MKE_BATCHELOR_AJ_389815",
-   "name": "AJ Deontay Batchelor",
-   "age": "34",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Child Abuse - Intentionally Cause Great Bodily Harm",
-   "more": 0,
-   "ts": 1797224246,
-   "photo": "photos/MKE_BATCHELOR_AJ_389815.jpg"
-  },
-  {
-   "key": "ESCOBAR_DIEGO_2026-12-13",
-   "name": "Diego Escobar",
-   "age": "31",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1797222199,
-   "photo": null
-  },
-  {
-   "key": "MAR_WESTER_JUSTIN_2026-12-13",
-   "name": "Justin Aven Wester",
-   "age": "41",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Operating While Under the Influence 2nd",
-   "more": 0,
-   "ts": 1797221991,
-   "photo": null
-  },
-  {
-   "key": "FDL_SCHAUER_JESSE_2026-12-13",
-   "name": "Jesse Gerald Schauer",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Veh Operator Flee/Elude Officer",
-   "more": 5,
-   "ts": 1797221787,
-   "photo": "photos/FDL_SCHAUER_JESSE_2026-12-13.jpg"
-  },
-  {
-   "key": "SIEMON_ROBERT_2026-12-13",
-   "name": "Robert P Siemon",
-   "age": "17",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1797221031,
-   "photo": null
-  },
-  {
-   "key": "MKE_CHAPMAN_IRA_292822",
-   "name": "Ira Joe Chapman",
-   "age": "43",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Material Witness (Prisoner)",
-   "more": 0,
-   "ts": 1797220648,
-   "photo": "photos/MKE_CHAPMAN_IRA_292822.jpg"
-  },
-  {
-   "key": "MKE_MAYS_SIMMONS_612555",
-   "name": "Simmons L Mays",
-   "age": "30",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797218847,
-   "photo": "photos/MKE_MAYS_SIMMONS_612555.jpg"
-  },
-  {
-   "key": "MKE_TAYLOR_JEREMIAH_635771",
-   "name": "Jeremiah Kim Taylor",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797218845,
-   "photo": "photos/MKE_TAYLOR_JEREMIAH_635771.jpg"
-  },
-  {
-   "key": "DOU_BRADY_SHAWN_2026-12-13",
-   "name": "Shawn M Brady",
-   "age": "32",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Probation/Parole Violation",
-   "more": 0,
-   "ts": 1797218203,
-   "photo": "photos/DOU_BRADY_SHAWN_2026-12-13.jpg"
-  },
-  {
-   "key": "MKE_WHITE_CARNELL_646751",
-   "name": "Carnell D White",
-   "age": "23",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Domestic Abuse-Inflict Pain/Injury/Illness",
-   "more": 1,
-   "ts": 1797215253,
-   "photo": "photos/MKE_WHITE_CARNELL_646751.jpg"
-  },
-  {
-   "key": "MKE_REYNA_DALLAS_648797",
-   "name": "Dallas Joseph Reyna",
-   "age": "30",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797215251,
-   "photo": "photos/MKE_REYNA_DALLAS_648797.jpg"
-  },
-  {
-   "key": "MKE_JONES_MAURICE_196299",
-   "name": "Maurice Lavelle Jones",
-   "age": "56",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Domestic Abuse Surcharges",
-   "more": 11,
-   "ts": 1797213446,
-   "photo": "photos/MKE_JONES_MAURICE_196299.jpg"
-  },
-  {
-   "key": "MKE_BELL_BRITANY_648796",
-   "name": "Britany Shaniece Bell",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1797213444,
-   "photo": "photos/MKE_BELL_BRITANY_648796.jpg"
-  },
-  {
-   "key": "MKE_BATES_DESIRE_530507",
-   "name": "Desire A Bates",
-   "age": "29",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797210083,
-   "photo": "photos/MKE_BATES_DESIRE_530507.jpg"
-  },
-  {
-   "key": "MKE_GUELTERAN_STEPHANIE_648795",
-   "name": "Stephanie F Guel Teran",
-   "age": "28",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797210082,
-   "photo": "photos/MKE_GUELTERAN_STEPHANIE_648795.jpg"
-  },
-  {
-   "key": "MKE_PIERSON_LEIARRA_648794",
-   "name": "Leiarra Oshea Pierson",
-   "age": "34",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1797208059,
-   "photo": "photos/MKE_PIERSON_LEIARRA_648794.jpg"
   },
   {
    "key": "KEN_HERMAN_CHANCE_2026-00006842",
