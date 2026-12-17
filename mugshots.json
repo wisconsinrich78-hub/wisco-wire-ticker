@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-17T01:38:46+00:00",
+ "updated": "2026-12-17T02:38:44+00:00",
  "items": [
+  {
+   "key": "MKE_WEST_DAVONTE_648851",
+   "name": "Davonte M West",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 5,
+   "ts": 1797474450,
+   "photo": null
+  },
+  {
+   "key": "MKE_GAGNONE_GIOVANNI_648852",
+   "name": "Giovanni Luciano Gagnone",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Party to a Crime",
+   "more": 1,
+   "ts": 1797474448,
+   "photo": null
+  },
+  {
+   "key": "HOU_PALMER_CHRISTOPHERRANDALL_6360",
+   "name": "Christopher Randall Palmer",
+   "age": "37",
+   "county": "Houston County, MN",
+   "region": "southwest",
+   "charge": "Domestic Assault-Misdemeanor-Commits Act to C (1-Court Pending)",
+   "more": 0,
+   "ts": 1797473062,
+   "photo": "photos/HOU_PALMER_CHRISTOPHERRANDALL_6360.jpg"
+  },
+  {
+   "key": "MKE_HENDRIX_DONAVIN_648849",
+   "name": "Donavin Hendrix",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797472677,
+   "photo": null
+  },
+  {
+   "key": "MKE_DONELSON_CHANELLE_648850",
+   "name": "Chanelle P Donelson",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1797472675,
+   "photo": null
+  },
   {
    "key": "FDL_LUNDBERG_THERESA_2026-12-16",
    "name": "Theresa Marie Lundberg",
@@ -29,8 +84,8 @@
    "age": "28",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 1,
    "ts": 1797469085,
    "photo": null
   },
@@ -109,7 +164,7 @@
    "charge": "Prostitution-Nonmarital Sexual Intercourse",
    "more": 0,
    "ts": 1797463655,
-   "photo": null
+   "photo": "photos/MKE_HENRY_MIA_638381.jpg"
   },
   {
    "key": "MKE_GONZALEZ_JOSE_2058441",
@@ -120,7 +175,7 @@
    "charge": "OWI (2nd)",
    "more": 2,
    "ts": 1797463653,
-   "photo": null
+   "photo": "photos/MKE_GONZALEZ_JOSE_2058441.jpg"
   },
   {
    "key": "BUCKLES_AUSTIN_2026-12-16",
@@ -153,7 +208,7 @@
    "charge": "Operating While Revoked (Rev due to alc/contr subst/refusal)",
    "more": 3,
    "ts": 1797461858,
-   "photo": null
+   "photo": "photos/MKE_LUNAMORALES_RAMIRO_619840.jpg"
   },
   {
    "key": "MKE_JIMENEZ_ANTONIO_648847",
@@ -197,7 +252,7 @@
    "charge": "Carry Concealed Weapon",
    "more": 0,
    "ts": 1797458256,
-   "photo": null
+   "photo": "photos/MKE_WASHINGTON_KENYETTA_242836.jpg"
   },
   {
    "key": "MKE_WILLIAMS_DARTANJAL_390727",
@@ -211,17 +266,6 @@
    "photo": "photos/MKE_WILLIAMS_DARTANJAL_390727.jpg"
   },
   {
-   "key": "MKE_STAGGER_JOSALYN_369696",
-   "name": "Josalyn Joanne Stagger",
-   "age": "39",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 4,
-   "ts": 1797456456,
-   "photo": "photos/MKE_STAGGER_JOSALYN_369696.jpg"
-  },
-  {
    "key": "DOU_ZAKOVEC_ROBERT_2026-12-16",
    "name": "Robert J Zakovec",
    "age": "47",
@@ -231,17 +275,6 @@
    "more": 0,
    "ts": 1797455762,
    "photo": "photos/DOU_ZAKOVEC_ROBERT_2026-12-16.jpg"
-  },
-  {
-   "key": "MKE_PALMER_JAMES_123678",
-   "name": "James Carl Palmer",
-   "age": "73",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Sex Registry Violation",
-   "more": 0,
-   "ts": 1797452859,
-   "photo": null
   },
   {
    "key": "FDL_PATTERSON_MICHAEL_2026-12-16",
@@ -264,28 +297,6 @@
    "more": 0,
    "ts": 1797451431,
    "photo": null
-  },
-  {
-   "key": "MKE_WARD_SHANNON_517832",
-   "name": "Shannon James Ward",
-   "age": "37",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 6,
-   "ts": 1797451060,
-   "photo": "photos/MKE_WARD_SHANNON_517832.jpg"
-  },
-  {
-   "key": "MKE_GRAY_JIMMIE_604833",
-   "name": "Jimmie Douglas Gray",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Possession of Firearm - Convicted Felon in this State",
-   "more": 1,
-   "ts": 1797451059,
-   "photo": "photos/MKE_GRAY_JIMMIE_604833.jpg"
   },
   {
    "key": "FDL_SCHULTZ_RYAN_2026-12-16",
@@ -517,20 +528,64 @@
    "more": 1,
    "ts": 1797384196,
    "photo": null
-  },
-  {
-   "key": "EHLEN_CHRISTOPHER_2026-12-15",
-   "name": "Christopher J Ehlen",
-   "age": "32",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1797379430,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_WEST_DAVONTE_648851",
+   "name": "Davonte M West",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 5,
+   "ts": 1797474450,
+   "photo": null
+  },
+  {
+   "key": "MKE_GAGNONE_GIOVANNI_648852",
+   "name": "Giovanni Luciano Gagnone",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Party to a Crime",
+   "more": 1,
+   "ts": 1797474448,
+   "photo": null
+  },
+  {
+   "key": "HOU_PALMER_CHRISTOPHERRANDALL_6360",
+   "name": "Christopher Randall Palmer",
+   "age": "37",
+   "county": "Houston County, MN",
+   "region": "southwest",
+   "charge": "Domestic Assault-Misdemeanor-Commits Act to C (1-Court Pending)",
+   "more": 0,
+   "ts": 1797473062,
+   "photo": "photos/HOU_PALMER_CHRISTOPHERRANDALL_6360.jpg"
+  },
+  {
+   "key": "MKE_HENDRIX_DONAVIN_648849",
+   "name": "Donavin Hendrix",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797472677,
+   "photo": null
+  },
+  {
+   "key": "MKE_DONELSON_CHANELLE_648850",
+   "name": "Chanelle P Donelson",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1797472675,
+   "photo": null
+  },
   {
    "key": "FDL_LUNDBERG_THERESA_2026-12-16",
    "name": "Theresa Marie Lundberg",
@@ -559,8 +614,8 @@
    "age": "28",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 1,
    "ts": 1797469085,
    "photo": null
   },
@@ -639,7 +694,7 @@
    "charge": "Prostitution-Nonmarital Sexual Intercourse",
    "more": 0,
    "ts": 1797463655,
-   "photo": null
+   "photo": "photos/MKE_HENRY_MIA_638381.jpg"
   },
   {
    "key": "MKE_GONZALEZ_JOSE_2058441",
@@ -650,7 +705,7 @@
    "charge": "OWI (2nd)",
    "more": 2,
    "ts": 1797463653,
-   "photo": null
+   "photo": "photos/MKE_GONZALEZ_JOSE_2058441.jpg"
   },
   {
    "key": "BUCKLES_AUSTIN_2026-12-16",
@@ -683,7 +738,7 @@
    "charge": "Operating While Revoked (Rev due to alc/contr subst/refusal)",
    "more": 3,
    "ts": 1797461858,
-   "photo": null
+   "photo": "photos/MKE_LUNAMORALES_RAMIRO_619840.jpg"
   },
   {
    "key": "MKE_JIMENEZ_ANTONIO_648847",
@@ -727,7 +782,7 @@
    "charge": "Carry Concealed Weapon",
    "more": 0,
    "ts": 1797458256,
-   "photo": null
+   "photo": "photos/MKE_WASHINGTON_KENYETTA_242836.jpg"
   },
   {
    "key": "MKE_WILLIAMS_DARTANJAL_390727",
@@ -771,7 +826,7 @@
    "charge": "Sex Registry Violation",
    "more": 0,
    "ts": 1797452859,
-   "photo": null
+   "photo": "photos/MKE_PALMER_JAMES_123678.jpg"
   },
   {
    "key": "FDL_PATTERSON_MICHAEL_2026-12-16",
