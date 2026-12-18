@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-18T21:38:42+00:00",
+ "updated": "2026-12-18T22:38:42+00:00",
  "items": [
+  {
+   "key": "FDL_ERDMANN_AARON_2026-12-18",
+   "name": "Aaron M Erdmann",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "TRANSPORT - WARRANT (x0)",
+   "more": 0,
+   "ts": 1797632165,
+   "photo": "photos/FDL_ERDMANN_AARON_2026-12-18.jpg"
+  },
+  {
+   "key": "FDL_DUFNER_STEPHANIE_2026-12-18",
+   "name": "Stephanie Marie Dufner",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "TRANSPORT - WARRANT (x0)",
+   "more": 0,
+   "ts": 1797632164,
+   "photo": "photos/FDL_DUFNER_STEPHANIE_2026-12-18.jpg"
+  },
+  {
+   "key": "KEN_WILLIAMS_ASHLEY_2026-00006955",
+   "name": "Ashley Cheray Williams",
+   "age": "30",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797632088,
+   "photo": "photos/KEN_WILLIAMS_ASHLEY_2026-00006955.jpg"
+  },
+  {
+   "key": "KEN_ROWNTREE_RYAN_2026-00006956",
+   "name": "Ryan Earl Rowntree",
+   "age": "41",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797632013,
+   "photo": "photos/KEN_ROWNTREE_RYAN_2026-00006956.jpg"
+  },
+  {
+   "key": "MKE_SCOTT_JEREMY_363819",
+   "name": "Jeremy Vershan Scott",
+   "age": "36",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1797631054,
+   "photo": null
+  },
+  {
+   "key": "MKE_BRISTER_TRIMETRIUS_646596",
+   "name": "Trimetrius Faith Brister",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797631052,
+   "photo": null
+  },
+  {
+   "key": "MKE_BROOKS_SHELTON_648878",
+   "name": "Shelton G Brooks",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797631050,
+   "photo": null
+  },
   {
    "key": "MKE_WHITTAKER_DEVELL_405092",
    "name": "Devell Demarcus Whittaker",
@@ -19,7 +96,7 @@
    "county": "Milwaukee County",
    "region": "southeast",
    "charge": "1st-Degree Recklessly Endangering Safety",
-   "more": 1,
+   "more": 4,
    "ts": 1797629247,
    "photo": null
   },
@@ -73,8 +150,8 @@
    "age": "48",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Theft-Business Setting >$2500-$5000",
+   "more": 2,
    "ts": 1797624946,
    "photo": null
   },
@@ -139,7 +216,7 @@
    "age": "21",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Habitual Criminality",
+   "charge": "Domestic Abuse Surcharges",
    "more": 6,
    "ts": 1797620256,
    "photo": null
@@ -167,28 +244,6 @@
    "photo": null
   },
   {
-   "key": "MKE_SANTIAGO_CORALIS_605461",
-   "name": "Coralis Santiago",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Operate w/o Valid License (2nd w/in 3 Yrs)",
-   "more": 0,
-   "ts": 1797614856,
-   "photo": "photos/MKE_SANTIAGO_CORALIS_605461.jpg"
-  },
-  {
-   "key": "MKE_SAMUELSCROSBY_JDEN_629436",
-   "name": "Jden Arlene Samuels-Crosby",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1797614853,
-   "photo": null
-  },
-  {
    "key": "RODGERS_LULU_2026-12-18",
    "name": "Lulu Tete Rodgers",
    "age": "53",
@@ -209,39 +264,6 @@
    "more": 0,
    "ts": 1797614353,
    "photo": "photos/MAR_SHIELDS_DERRICK_2026-12-18_12374108.jpg"
-  },
-  {
-   "key": "KEN_SALCEDO_EMANUEL_2026-00006948",
-   "name": "Emanuel Salcedo",
-   "age": "30",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Contempt of Court - Disobey Order",
-   "more": 0,
-   "ts": 1797614106,
-   "photo": null
-  },
-  {
-   "key": "KEN_GARCIATORRES_LOUIS_2026-00006947",
-   "name": "Louis Haziel Garcia-Torres",
-   "age": "30",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Misd",
-   "more": 0,
-   "ts": 1797614071,
-   "photo": "photos/KEN_GARCIATORRES_LOUIS_2026-00006947.jpg"
-  },
-  {
-   "key": "MKE_ABREU_MARIANNA_648874",
-   "name": "Marianna Cecilia Abreu",
-   "age": "23",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797613048,
-   "photo": null
   },
   {
    "key": "MAR_SHIELDS_DERRICK_2026-12-18",
@@ -506,31 +528,86 @@
    "more": 1,
    "ts": 1797555838,
    "photo": null
-  },
-  {
-   "key": "VANG_JOHN_2026-12-17",
-   "name": "John Vang",
-   "age": "30",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Operating While Revoked (Rev Due to Alc/Cont Subst/Refusal)",
-   "more": 3,
-   "ts": 1797555836,
-   "photo": null
-  },
-  {
-   "key": "DRUSCH_THOMAS_2026-12-17",
-   "name": "Thomas V Drusch",
-   "age": "71",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Hold for Court",
-   "more": 0,
-   "ts": 1797548631,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "FDL_ERDMANN_AARON_2026-12-18",
+   "name": "Aaron M Erdmann",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "TRANSPORT - WARRANT (x0)",
+   "more": 0,
+   "ts": 1797632165,
+   "photo": "photos/FDL_ERDMANN_AARON_2026-12-18.jpg"
+  },
+  {
+   "key": "FDL_DUFNER_STEPHANIE_2026-12-18",
+   "name": "Stephanie Marie Dufner",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "TRANSPORT - WARRANT (x0)",
+   "more": 0,
+   "ts": 1797632164,
+   "photo": "photos/FDL_DUFNER_STEPHANIE_2026-12-18.jpg"
+  },
+  {
+   "key": "KEN_WILLIAMS_ASHLEY_2026-00006955",
+   "name": "Ashley Cheray Williams",
+   "age": "30",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797632088,
+   "photo": "photos/KEN_WILLIAMS_ASHLEY_2026-00006955.jpg"
+  },
+  {
+   "key": "KEN_ROWNTREE_RYAN_2026-00006956",
+   "name": "Ryan Earl Rowntree",
+   "age": "41",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797632013,
+   "photo": "photos/KEN_ROWNTREE_RYAN_2026-00006956.jpg"
+  },
+  {
+   "key": "MKE_SCOTT_JEREMY_363819",
+   "name": "Jeremy Vershan Scott",
+   "age": "36",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1797631054,
+   "photo": null
+  },
+  {
+   "key": "MKE_BRISTER_TRIMETRIUS_646596",
+   "name": "Trimetrius Faith Brister",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797631052,
+   "photo": null
+  },
+  {
+   "key": "MKE_BROOKS_SHELTON_648878",
+   "name": "Shelton G Brooks",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797631050,
+   "photo": null
+  },
   {
    "key": "MKE_WHITTAKER_DEVELL_405092",
    "name": "Devell Demarcus Whittaker",
@@ -549,7 +626,7 @@
    "county": "Milwaukee County",
    "region": "southeast",
    "charge": "1st-Degree Recklessly Endangering Safety",
-   "more": 1,
+   "more": 4,
    "ts": 1797629247,
    "photo": null
   },
@@ -603,8 +680,8 @@
    "age": "48",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Theft-Business Setting >$2500-$5000",
+   "more": 2,
    "ts": 1797624946,
    "photo": null
   },
@@ -669,7 +746,7 @@
    "age": "21",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Habitual Criminality",
+   "charge": "Domestic Abuse Surcharges",
    "more": 6,
    "ts": 1797620256,
    "photo": null
@@ -837,7 +914,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1797611266,
-   "photo": null
+   "photo": "photos/MKE_MICHALAK_BRYAN_546284.jpg"
   },
   {
    "key": "MKE_MORENOCELIS_SAMUEL_627163",
@@ -881,7 +958,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1797611258,
-   "photo": null
+   "photo": "photos/MKE_ALLEN_GOVONNIE_642454.jpg"
   },
   {
    "key": "MKE_VELAZQUEZ_BRIAN_644799",
@@ -4030,50 +4107,6 @@
    "photo": "photos/MKE_FLORESHERNANDEZ_ALAN_648834.jpg"
   },
   {
-   "key": "FDL_MILTON_JAMES_2026-12-15",
-   "name": "James Clifford Milton",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Transport - Warrant",
-   "more": 3,
-   "ts": 1797372985,
-   "photo": "photos/FDL_MILTON_JAMES_2026-12-15.jpg"
-  },
-  {
-   "key": "HOU_DEVENY_HARLEYBOGATOR_6357",
-   "name": "Harley Bogator Deveny",
-   "age": "46",
-   "county": "Houston County, MN",
-   "region": "southwest",
-   "charge": "Drugs - 1st Degree - Possess 50 grams or more (1-Court Pending)",
-   "more": 0,
-   "ts": 1797372239,
-   "photo": "photos/HOU_DEVENY_HARLEYBOGATOR_6357.jpg"
-  },
-  {
-   "key": "DOYLE_KENNETH_2026-12-15",
-   "name": "Kenneth A Doyle",
-   "age": "70",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 0,
-   "ts": 1797372234,
-   "photo": null
-  },
-  {
-   "key": "WOWK_MICHELLE_2026-12-15",
-   "name": "Michelle L Wowk",
-   "age": "52",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1797372233,
-   "photo": null
-  },
-  {
    "key": "MKE_LANGSTON_BOBBY_296867",
    "name": "Bobby Langston",
    "age": "44",
@@ -4094,28 +4127,6 @@
    "more": 1,
    "ts": 1797371859,
    "photo": "photos/MKE_MARTIN_TEVIN_405291.jpg"
-  },
-  {
-   "key": "MKE_GOODLOW_PERVICE_543075",
-   "name": "Pervice C Goodlow",
-   "age": "29",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797371857,
-   "photo": "photos/MKE_GOODLOW_PERVICE_543075.jpg"
-  },
-  {
-   "key": "MKE_GUYTON_ONJUAN_648831",
-   "name": "Onjuan Corte Guyton",
-   "age": "21",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Failure to Support",
-   "more": 1,
-   "ts": 1797371856,
-   "photo": "photos/MKE_GUYTON_ONJUAN_648831.jpg"
   },
   {
    "key": "MKE_GOLDEN_ANTONIO_648832",
