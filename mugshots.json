@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-18T17:10:03+00:00",
+ "updated": "2026-12-18T17:38:42+00:00",
  "items": [
+  {
+   "key": "MKE_SANTIAGO_CORALIS_605461",
+   "name": "Coralis Santiago",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operate w/o Valid License (2nd w/in 3 Yrs)",
+   "more": 0,
+   "ts": 1797614856,
+   "photo": null
+  },
+  {
+   "key": "MKE_SAMUELSCROSBY_JDEN_629436",
+   "name": "Jden Arlene Samuels-Crosby",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1797614853,
+   "photo": null
+  },
+  {
+   "key": "RODGERS_LULU_2026-12-18",
+   "name": "Lulu Tete Rodgers",
+   "age": "53",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 0,
+   "ts": 1797614600,
+   "photo": null
+  },
+  {
+   "key": "MAR_SHIELDS_DERRICK_2026-12-18_12374108",
+   "name": "Derrick Alexander Shields",
+   "age": "41",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1797614353,
+   "photo": "photos/MAR_SHIELDS_DERRICK_2026-12-18_12374108.jpg"
+  },
+  {
+   "key": "KEN_SALCEDO_EMANUEL_2026-00006948",
+   "name": "Emanuel Salcedo",
+   "age": "30",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797614106,
+   "photo": null
+  },
+  {
+   "key": "KEN_GARCIATORRES_LOUIS_2026-00006947",
+   "name": "Louis Haziel Garcia-Torres",
+   "age": "30",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797614071,
+   "photo": "photos/KEN_GARCIATORRES_LOUIS_2026-00006947.jpg"
+  },
   {
    "key": "MKE_ABREU_MARIANNA_648874",
    "name": "Marianna Cecilia Abreu",
@@ -18,8 +84,8 @@
    "age": "36",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 2,
    "ts": 1797613046,
    "photo": null
   },
@@ -40,7 +106,7 @@
    "age": "36",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Contempt of Court - Disobey Order",
    "more": 0,
    "ts": 1797611711,
    "photo": "photos/KEN_ATKINS_DANIEL_2026-00006946.jpg"
@@ -109,7 +175,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1797611260,
-   "photo": null
+   "photo": "photos/MKE_RUSHING_BENNIE_637699.jpg"
   },
   {
    "key": "MKE_ALLEN_GOVONNIE_642454",
@@ -142,39 +208,6 @@
    "charge": "",
    "more": 0,
    "ts": 1797611254,
-   "photo": null
-  },
-  {
-   "key": "MKE_RODRIGUEZ_LUISANGEL_648871",
-   "name": "Luisangel Rodriguez",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797611252,
-   "photo": "photos/MKE_RODRIGUEZ_LUISANGEL_648871.jpg"
-  },
-  {
-   "key": "MKE_YOUNG_KARRON_648872",
-   "name": "Karron Young",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797611250,
-   "photo": null
-  },
-  {
-   "key": "MKE_GIBSON_AVA_648873",
-   "name": "Ava Marie Gibson",
-   "age": "17",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1797611248,
    "photo": null
   },
   {
@@ -310,17 +343,6 @@
    "photo": "photos/MAR_SWEDEEN_DOMINICK_2026-12-18.jpg"
   },
   {
-   "key": "MKE_ADAMS_FATTAH_604363",
-   "name": "Fattah I Adams",
-   "age": "33",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1797582459,
-   "photo": "photos/MKE_ADAMS_FATTAH_604363.jpg"
-  },
-  {
    "key": "MAR_LUCAS_JEREMY_2026-12-17",
    "name": "Jeremy John Lucas",
    "age": "47",
@@ -385,17 +407,6 @@
    "more": 0,
    "ts": 1797581994,
    "photo": "photos/MAR_KANIA_SUSAN_2026-12-17.jpg"
-  },
-  {
-   "key": "MAR_WARNICK_TODD_2026-12-17",
-   "name": "Todd Robert Warnick",
-   "age": "51",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Contempt of Court-Disobey Order",
-   "more": 0,
-   "ts": 1797581961,
-   "photo": "photos/MAR_WARNICK_TODD_2026-12-17.jpg"
   },
   {
    "key": "YOUNG_LESTER_2026-12-18",
@@ -517,20 +528,75 @@
    "more": 0,
    "ts": 1797546199,
    "photo": null
-  },
-  {
-   "key": "GARIBALDI_THOMAS_2026-12-17",
-   "name": "Thomas L Garibaldi",
-   "age": "52",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Operating While Revoked",
-   "more": 0,
-   "ts": 1797542598,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_SANTIAGO_CORALIS_605461",
+   "name": "Coralis Santiago",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operate w/o Valid License (2nd w/in 3 Yrs)",
+   "more": 0,
+   "ts": 1797614856,
+   "photo": null
+  },
+  {
+   "key": "MKE_SAMUELSCROSBY_JDEN_629436",
+   "name": "Jden Arlene Samuels-Crosby",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1797614853,
+   "photo": null
+  },
+  {
+   "key": "RODGERS_LULU_2026-12-18",
+   "name": "Lulu Tete Rodgers",
+   "age": "53",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 0,
+   "ts": 1797614600,
+   "photo": null
+  },
+  {
+   "key": "MAR_SHIELDS_DERRICK_2026-12-18_12374108",
+   "name": "Derrick Alexander Shields",
+   "age": "41",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1797614353,
+   "photo": "photos/MAR_SHIELDS_DERRICK_2026-12-18_12374108.jpg"
+  },
+  {
+   "key": "KEN_SALCEDO_EMANUEL_2026-00006948",
+   "name": "Emanuel Salcedo",
+   "age": "30",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797614106,
+   "photo": null
+  },
+  {
+   "key": "KEN_GARCIATORRES_LOUIS_2026-00006947",
+   "name": "Louis Haziel Garcia-Torres",
+   "age": "30",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797614071,
+   "photo": "photos/KEN_GARCIATORRES_LOUIS_2026-00006947.jpg"
+  },
   {
    "key": "MKE_ABREU_MARIANNA_648874",
    "name": "Marianna Cecilia Abreu",
@@ -548,8 +614,8 @@
    "age": "36",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 2,
    "ts": 1797613046,
    "photo": null
   },
@@ -570,7 +636,7 @@
    "age": "36",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Contempt of Court - Disobey Order",
    "more": 0,
    "ts": 1797611711,
    "photo": "photos/KEN_ATKINS_DANIEL_2026-00006946.jpg"
@@ -639,7 +705,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1797611260,
-   "photo": null
+   "photo": "photos/MKE_RUSHING_BENNIE_637699.jpg"
   },
   {
    "key": "MKE_ALLEN_GOVONNIE_642454",
@@ -4039,17 +4105,6 @@
    "more": 1,
    "ts": 1797355656,
    "photo": "photos/MKE_TROTTER_TYRONE_246698.jpg"
-  },
-  {
-   "key": "MKE_HART_DIMITRI_511410",
-   "name": "Dimitri Latrell Hart",
-   "age": "31",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797355653,
-   "photo": "photos/MKE_HART_DIMITRI_511410.jpg"
   },
   {
    "key": "MAR_WARSHALL_MAKIA_2026-12-14",
