@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-18T04:25:49+00:00",
+ "updated": "2026-12-18T05:38:42+00:00",
  "items": [
+  {
+   "key": "MKE_JOSEMARTINEZ_JOSUE_648867",
+   "name": "Josue A Jose Martinez",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797571652,
+   "photo": null
+  },
+  {
+   "key": "MKE_BIRKLEY_JOHNNY_648868",
+   "name": "Johnny Birkley",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797571650,
+   "photo": null
+  },
+  {
+   "key": "STARK_CHRISTOPHER_2026-12-17",
+   "name": "Christopher R Stark",
+   "age": "35",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1797571397,
+   "photo": null
+  },
+  {
+   "key": "FDL_ROBISON_RYAN_2026-12-17",
+   "name": "Ryan Neil Robison",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Writ",
+   "more": 0,
+   "ts": 1797571004,
+   "photo": "photos/FDL_ROBISON_RYAN_2026-12-17.jpg"
+  },
+  {
+   "key": "MKE_SAULA_ALEX_648866",
+   "name": "Alex Samuel Saula",
+   "age": "46",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1797569843,
+   "photo": null
+  },
   {
    "key": "HESS_MICHELLE_2026-12-17",
    "name": "Michelle L Hess",
@@ -43,7 +98,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797566246,
-   "photo": null
+   "photo": "photos/MKE_SORDAHL_APRIL_608677.jpg"
   },
   {
    "key": "MKE_SMITH_JORDEN_648864",
@@ -242,39 +297,6 @@
    "more": 0,
    "ts": 1797553655,
    "photo": "photos/MKE_TAYLOR_ADIME_221923.jpg"
-  },
-  {
-   "key": "MKE_STANDARSKI_MICHELLE_648860",
-   "name": "Michelle Standarski",
-   "age": "56",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "OWI (3rd)",
-   "more": 0,
-   "ts": 1797553653,
-   "photo": "photos/MKE_STANDARSKI_MICHELLE_648860.jpg"
-  },
-  {
-   "key": "MKE_HYLER_TYRESE_648861",
-   "name": "Tyrese V Hyler",
-   "age": "20",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Damage or Threat to Property of Witness",
-   "more": 0,
-   "ts": 1797553651,
-   "photo": "photos/MKE_HYLER_TYRESE_648861.jpg"
-  },
-  {
-   "key": "MKE_JOHNSON_JAMELL_2055475",
-   "name": "Jamell Jaron Johnson",
-   "age": "35",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797553649,
-   "photo": "photos/MKE_JOHNSON_JAMELL_2055475.jpg"
   },
   {
    "key": "DRUSCH_THOMAS_2026-12-17",
@@ -506,31 +528,64 @@
    "more": 0,
    "ts": 1797495998,
    "photo": "photos/MAR_KOHEL_DYLAN_2026-12-16.jpg"
-  },
-  {
-   "key": "MAR_YAEGER_CLINT_2026-12-16",
-   "name": "Clint Jameson Yaeger",
-   "age": "36",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1797495946,
-   "photo": "photos/MAR_YAEGER_CLINT_2026-12-16.jpg"
-  },
-  {
-   "key": "MAR_BOSMA_ALEXIS_2026-12-16",
-   "name": "Alexis Renee Bosma",
-   "age": "30",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Possession of Narcotic Drugs",
-   "more": 3,
-   "ts": 1797495889,
-   "photo": "photos/MAR_BOSMA_ALEXIS_2026-12-16.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_JOSEMARTINEZ_JOSUE_648867",
+   "name": "Josue A Jose Martinez",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797571652,
+   "photo": null
+  },
+  {
+   "key": "MKE_BIRKLEY_JOHNNY_648868",
+   "name": "Johnny Birkley",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797571650,
+   "photo": null
+  },
+  {
+   "key": "STARK_CHRISTOPHER_2026-12-17",
+   "name": "Christopher R Stark",
+   "age": "35",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1797571397,
+   "photo": null
+  },
+  {
+   "key": "FDL_ROBISON_RYAN_2026-12-17",
+   "name": "Ryan Neil Robison",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Writ",
+   "more": 0,
+   "ts": 1797571004,
+   "photo": "photos/FDL_ROBISON_RYAN_2026-12-17.jpg"
+  },
+  {
+   "key": "MKE_SAULA_ALEX_648866",
+   "name": "Alex Samuel Saula",
+   "age": "46",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1797569843,
+   "photo": null
+  },
   {
    "key": "HESS_MICHELLE_2026-12-17",
    "name": "Michelle L Hess",
@@ -573,7 +628,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797566246,
-   "photo": null
+   "photo": "photos/MKE_SORDAHL_APRIL_608677.jpg"
   },
   {
    "key": "MKE_SMITH_JORDEN_648864",
