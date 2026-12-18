@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-18T02:18:32+00:00",
+ "updated": "2026-12-18T02:38:46+00:00",
  "items": [
+  {
+   "key": "MKE_HOLT_ANTYON_643909",
+   "name": "Antyon Corday Holt",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1797560846,
+   "photo": null
+  },
   {
    "key": "FDL_SWINIUCH_WILLIAM_2026-12-17",
    "name": "William John Swiniuch",
@@ -197,7 +208,7 @@
    "charge": "Intentionally Point Firearm At Person",
    "more": 15,
    "ts": 1797550043,
-   "photo": null
+   "photo": "photos/MKE_DONALDSON_DURAN_345748.jpg"
   },
   {
    "key": "MKE_NASH_CONNOR_638668",
@@ -231,17 +242,6 @@
    "more": 8,
    "ts": 1797548256,
    "photo": "photos/MKE_DOYLE_TERRELL_613344.jpg"
-  },
-  {
-   "key": "MKE_HUDSON_AYDAN_643391",
-   "name": "Aydan D Hudson",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Battery",
-   "more": 8,
-   "ts": 1797548254,
-   "photo": "photos/MKE_HUDSON_AYDAN_643391.jpg"
   },
   {
    "key": "LOPEZCASTRO_ALEJANDRA_2026-12-17",
@@ -532,6 +532,17 @@
  ],
  "all_items": [
   {
+   "key": "MKE_HOLT_ANTYON_643909",
+   "name": "Antyon Corday Holt",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1797560846,
+   "photo": null
+  },
+  {
    "key": "FDL_SWINIUCH_WILLIAM_2026-12-17",
    "name": "William John Swiniuch",
    "age": "",
@@ -727,7 +738,7 @@
    "charge": "Intentionally Point Firearm At Person",
    "more": 15,
    "ts": 1797550043,
-   "photo": null
+   "photo": "photos/MKE_DONALDSON_DURAN_345748.jpg"
   },
   {
    "key": "MKE_NASH_CONNOR_638668",
