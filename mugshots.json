@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-18T19:09:47+00:00",
+ "updated": "2026-12-18T19:38:42+00:00",
  "items": [
+  {
+   "key": "MAR_BROWN_DONTAY_2026-12-17_15177205",
+   "name": "Dontay Lee Brown",
+   "age": "20",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 5,
+   "ts": 1797621553,
+   "photo": "photos/MAR_BROWN_DONTAY_2026-12-17_15177205.jpg"
+  },
+  {
+   "key": "KEN_PETERSON_MARCUS_2026-00006951",
+   "name": "Marcus Valdemar Peterson",
+   "age": "22",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797621255,
+   "photo": null
+  },
+  {
+   "key": "KEN_KOLODZIEJ_KYLE_2026-00006950",
+   "name": "Kyle P Kolodziej",
+   "age": "42",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797621219,
+   "photo": "photos/KEN_KOLODZIEJ_KYLE_2026-00006950.jpg"
+  },
+  {
+   "key": "KEN_HANSLER_CHRISTIAN_2026-00006949",
+   "name": "Christian Richard Hansler",
+   "age": "26",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797621154,
+   "photo": "photos/KEN_HANSLER_CHRISTIAN_2026-00006949.jpg"
+  },
   {
    "key": "MKE_BAILEY_JAMES_305868",
    "name": "James R Bailey",
@@ -95,7 +139,7 @@
    "age": "30",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Contempt of Court - Disobey Order",
    "more": 0,
    "ts": 1797614106,
    "photo": null
@@ -106,7 +150,7 @@
    "age": "30",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Probation and Parole - Misd",
    "more": 0,
    "ts": 1797614071,
    "photo": "photos/KEN_GARCIATORRES_LOUIS_2026-00006947.jpg"
@@ -176,39 +220,6 @@
    "more": 2,
    "ts": 1797611270,
    "photo": "photos/MKE_LEE_JOHNNY_344068.jpg"
-  },
-  {
-   "key": "MKE_MICHALAK_BRYAN_546284",
-   "name": "Bryan Scott Michalak",
-   "age": "45",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1797611266,
-   "photo": null
-  },
-  {
-   "key": "MKE_MORENOCELIS_SAMUEL_627163",
-   "name": "Samuel Moreno-Celis",
-   "age": "39",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Battery",
-   "more": 1,
-   "ts": 1797611264,
-   "photo": "photos/MKE_MORENOCELIS_SAMUEL_627163.jpg"
-  },
-  {
-   "key": "MKE_SANTOSESPINAL_MICHAEL_636057",
-   "name": "Michael E Santos-Espinal",
-   "age": "20",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797611262,
-   "photo": null
   },
   {
    "key": "MAR_BOHMAN_FRANK_2026-12-17_5866406",
@@ -398,17 +409,6 @@
    "photo": "photos/MAR_HOWARD_MONTELL_2026-12-17.jpg"
   },
   {
-   "key": "MAR_KANIA_SUSAN_2026-12-17",
-   "name": "Susan Kathleen Kania",
-   "age": "72",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Failure to Appear Warrant - Misdemeanor",
-   "more": 0,
-   "ts": 1797581994,
-   "photo": "photos/MAR_KANIA_SUSAN_2026-12-17.jpg"
-  },
-  {
    "key": "YOUNG_LESTER_2026-12-18",
    "name": "Lester Young",
    "age": "39",
@@ -532,6 +532,50 @@
  ],
  "all_items": [
   {
+   "key": "MAR_BROWN_DONTAY_2026-12-17_15177205",
+   "name": "Dontay Lee Brown",
+   "age": "20",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 5,
+   "ts": 1797621553,
+   "photo": "photos/MAR_BROWN_DONTAY_2026-12-17_15177205.jpg"
+  },
+  {
+   "key": "KEN_PETERSON_MARCUS_2026-00006951",
+   "name": "Marcus Valdemar Peterson",
+   "age": "22",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797621255,
+   "photo": null
+  },
+  {
+   "key": "KEN_KOLODZIEJ_KYLE_2026-00006950",
+   "name": "Kyle P Kolodziej",
+   "age": "42",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797621219,
+   "photo": "photos/KEN_KOLODZIEJ_KYLE_2026-00006950.jpg"
+  },
+  {
+   "key": "KEN_HANSLER_CHRISTIAN_2026-00006949",
+   "name": "Christian Richard Hansler",
+   "age": "26",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797621154,
+   "photo": "photos/KEN_HANSLER_CHRISTIAN_2026-00006949.jpg"
+  },
+  {
    "key": "MKE_BAILEY_JAMES_305868",
    "name": "James R Bailey",
    "age": "52",
@@ -625,7 +669,7 @@
    "age": "30",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Contempt of Court - Disobey Order",
    "more": 0,
    "ts": 1797614106,
    "photo": null
@@ -636,7 +680,7 @@
    "age": "30",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Probation and Parole - Misd",
    "more": 0,
    "ts": 1797614071,
    "photo": "photos/KEN_GARCIATORRES_LOUIS_2026-00006947.jpg"
@@ -2825,8 +2869,8 @@
    "age": "19",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
+   "charge": "Disorderly Conduct",
+   "more": 4,
    "ts": 1797442055,
    "photo": "photos/MKE_WRIGHT_TAYLOR_648844.jpg"
   },
@@ -4039,17 +4083,6 @@
    "more": 36,
    "ts": 1797364652,
    "photo": "photos/MKE_WILLIAMS_RAHEEM_627465.jpg"
-  },
-  {
-   "key": "FDL_KING_LISA_2026-12-15",
-   "name": "Lisa Ann King",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797362179,
-   "photo": null
   },
   {
    "key": "MKE_KALWITZ_JOSEPH_517411",
