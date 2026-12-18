@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-18T08:38:47+00:00",
+ "updated": "2026-12-18T09:38:43+00:00",
  "items": [
+  {
+   "key": "MAR_MALLUM_MICHAEL_2026-12-18",
+   "name": "Michael Joseph Mallum",
+   "age": "42",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1797585590,
+   "photo": null
+  },
+  {
+   "key": "MAR_SWEDEEN_DOMINICK_2026-12-18",
+   "name": "Dominick Ray Swedeen",
+   "age": "23",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Bail Jumping-Felony",
+   "more": 0,
+   "ts": 1797585555,
+   "photo": "photos/MAR_SWEDEEN_DOMINICK_2026-12-18.jpg"
+  },
   {
    "key": "MKE_ADAMS_FATTAH_604363",
    "name": "Fattah I Adams",
@@ -51,8 +73,8 @@
    "age": "26",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Possession of Marijuana - General Forfeiture",
+   "more": 3,
    "ts": 1797582262,
    "photo": null
   },
@@ -62,10 +84,10 @@
    "age": "35",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Resisting or Obstructing an Officer",
    "more": 0,
    "ts": 1797582226,
-   "photo": null
+   "photo": "photos/KEN_TAMAYO_FREDIE_2026-00006942.jpg"
   },
   {
    "key": "MAR_LUCAS_JEREMY_2026-12-17",
@@ -506,31 +528,31 @@
    "more": 3,
    "ts": 1797524896,
    "photo": "photos/MAR_MUELLER_BRAELYNN_2026-12-15_13497602.jpg"
-  },
-  {
-   "key": "MAR_BOSMA_ALEXIS_2026-12-16_10819103",
-   "name": "Alexis Renee Bosma",
-   "age": "30",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Possession of Narcotic Drugs",
-   "more": 3,
-   "ts": 1797524626,
-   "photo": "photos/MAR_BOSMA_ALEXIS_2026-12-16_10819103.jpg"
-  },
-  {
-   "key": "MAR_WILSON_JANESSA_2026-12-17",
-   "name": "Janessa M Wilson",
-   "age": "26",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Contempt of Court-Disobey Order",
-   "more": 0,
-   "ts": 1797524483,
-   "photo": "photos/MAR_WILSON_JANESSA_2026-12-17.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAR_MALLUM_MICHAEL_2026-12-18",
+   "name": "Michael Joseph Mallum",
+   "age": "42",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1797585590,
+   "photo": null
+  },
+  {
+   "key": "MAR_SWEDEEN_DOMINICK_2026-12-18",
+   "name": "Dominick Ray Swedeen",
+   "age": "23",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Bail Jumping-Felony",
+   "more": 0,
+   "ts": 1797585555,
+   "photo": "photos/MAR_SWEDEEN_DOMINICK_2026-12-18.jpg"
+  },
   {
    "key": "MKE_ADAMS_FATTAH_604363",
    "name": "Fattah I Adams",
@@ -581,8 +603,8 @@
    "age": "26",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Possession of Marijuana - General Forfeiture",
+   "more": 3,
    "ts": 1797582262,
    "photo": null
   },
@@ -592,10 +614,10 @@
    "age": "35",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Resisting or Obstructing an Officer",
    "more": 0,
    "ts": 1797582226,
-   "photo": null
+   "photo": "photos/KEN_TAMAYO_FREDIE_2026-00006942.jpg"
   },
   {
    "key": "MAR_LUCAS_JEREMY_2026-12-17",
@@ -4039,17 +4061,6 @@
    "more": 5,
    "ts": 1797328648,
    "photo": "photos/MKE_ISRAEL_SERVONTE_2063231.jpg"
-  },
-  {
-   "key": "MKE_MOORE_DEWAYNE_639365",
-   "name": "Dewayne Nmi Moore",
-   "age": "43",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1797326846,
-   "photo": "photos/MKE_MOORE_DEWAYNE_639365.jpg"
   },
   {
    "key": "MKE_GLOVER_FAITH_2060014",
