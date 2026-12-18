@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-18T17:38:42+00:00",
+ "updated": "2026-12-18T18:30:14+00:00",
  "items": [
+  {
+   "key": "MKE_MYRICK_RL_648876",
+   "name": "Rl Myrick",
+   "age": "64",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797618450,
+   "photo": null
+  },
+  {
+   "key": "MKE_BADGER_TRE_648877",
+   "name": "Tre Savion Badger",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1797618447,
+   "photo": null
+  },
   {
    "key": "MKE_SANTIAGO_CORALIS_605461",
    "name": "Coralis Santiago",
@@ -131,7 +153,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1797611270,
-   "photo": null
+   "photo": "photos/MKE_LEE_JOHNNY_344068.jpg"
   },
   {
    "key": "MKE_MICHALAK_BRYAN_546284",
@@ -186,28 +208,6 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1797611258,
-   "photo": null
-  },
-  {
-   "key": "MKE_VELAZQUEZ_BRIAN_644799",
-   "name": "Brian J Velazquez",
-   "age": "43",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Possess with Intent-Cocaine (>40g)",
-   "more": 3,
-   "ts": 1797611256,
-   "photo": "photos/MKE_VELAZQUEZ_BRIAN_644799.jpg"
-  },
-  {
-   "key": "MKE_RAMOSCHUN_VICTOR_646603",
-   "name": "Victor A Ramos-Chun",
-   "age": "27",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797611254,
    "photo": null
   },
   {
@@ -532,6 +532,28 @@
  ],
  "all_items": [
   {
+   "key": "MKE_MYRICK_RL_648876",
+   "name": "Rl Myrick",
+   "age": "64",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797618450,
+   "photo": null
+  },
+  {
+   "key": "MKE_BADGER_TRE_648877",
+   "name": "Tre Savion Badger",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1797618447,
+   "photo": null
+  },
+  {
    "key": "MKE_SANTIAGO_CORALIS_605461",
    "name": "Coralis Santiago",
    "age": "26",
@@ -661,7 +683,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1797611270,
-   "photo": null
+   "photo": "photos/MKE_LEE_JOHNNY_344068.jpg"
   },
   {
    "key": "MKE_MICHALAK_BRYAN_546284",
@@ -760,7 +782,7 @@
    "charge": "",
    "more": 0,
    "ts": 1797611250,
-   "photo": null
+   "photo": "photos/MKE_YOUNG_KARRON_648872.jpg"
   },
   {
    "key": "MKE_GIBSON_AVA_648873",
@@ -4061,17 +4083,6 @@
    "more": 1,
    "ts": 1797360134,
    "photo": "photos/DOU_FRANIK_CORY_2026-12-15.jpg"
-  },
-  {
-   "key": "DOU_PIJANOWSKI_JAMES_2026-12-15",
-   "name": "James J Pijanowski",
-   "age": "32",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Probation/Parole Violation",
-   "more": 0,
-   "ts": 1797359312,
-   "photo": "photos/DOU_PIJANOWSKI_JAMES_2026-12-15.jpg"
   },
   {
    "key": "ADAMS_BRANDON_2026-12-15",
