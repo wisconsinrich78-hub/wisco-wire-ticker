@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-18T20:35:50+00:00",
+ "updated": "2026-12-18T21:38:42+00:00",
  "items": [
+  {
+   "key": "MKE_WHITTAKER_DEVELL_405092",
+   "name": "Devell Demarcus Whittaker",
+   "age": "40",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (2nd)",
+   "more": 0,
+   "ts": 1797629249,
+   "photo": null
+  },
+  {
+   "key": "MKE_SEABERRY_RASHAUN_620193",
+   "name": "Rashaun A Seaberry",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "1st-Degree Recklessly Endangering Safety",
+   "more": 1,
+   "ts": 1797629247,
+   "photo": null
+  },
+  {
+   "key": "REISNER_KOLE_2026-12-18",
+   "name": "Kole W Reisner",
+   "age": "26",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 1,
+   "ts": 1797627833,
+   "photo": null
+  },
+  {
+   "key": "MAR_BAUKNECHT_BRANDON_2026-12-18",
+   "name": "Brandon Lee Bauknecht",
+   "age": "42",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1797627481,
+   "photo": "photos/MAR_BAUKNECHT_BRANDON_2026-12-18.jpg"
+  },
+  {
+   "key": "MAR_JAMROZ_JASON_2026-12-18",
+   "name": "Jason Scott Jamroz",
+   "age": "41",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Failure to Appear Warrant - Misdemeanor",
+   "more": 0,
+   "ts": 1797627406,
+   "photo": "photos/MAR_JAMROZ_JASON_2026-12-18.jpg"
+  },
   {
    "key": "MKE_STENSON_ANTHONY_371167",
    "name": "Anthony D Stenson",
@@ -40,8 +95,8 @@
    "age": "22",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Bail Jumping-Felony",
+   "more": 1,
    "ts": 1797621255,
    "photo": null
   },
@@ -51,8 +106,8 @@
    "age": "42",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Contempt of Court - Disobey Order",
+   "more": 2,
    "ts": 1797621219,
    "photo": "photos/KEN_KOLODZIEJ_KYLE_2026-00006950.jpg"
   },
@@ -189,17 +244,6 @@
    "photo": null
   },
   {
-   "key": "MKE_MBERWA_HAJI_648875",
-   "name": "Haji Mberwa",
-   "age": "36",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1797613046,
-   "photo": null
-  },
-  {
    "key": "MAR_SHIELDS_DERRICK_2026-12-18",
    "name": "Derrick Alexander Shields",
    "age": "41",
@@ -209,17 +253,6 @@
    "more": 0,
    "ts": 1797611793,
    "photo": "photos/MAR_SHIELDS_DERRICK_2026-12-18.jpg"
-  },
-  {
-   "key": "KEN_ATKINS_DANIEL_2026-00006946",
-   "name": "Daniel Scott Atkins",
-   "age": "36",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Contempt of Court - Disobey Order",
-   "more": 0,
-   "ts": 1797611711,
-   "photo": "photos/KEN_ATKINS_DANIEL_2026-00006946.jpg"
   },
   {
    "key": "MAR_BOHMAN_FRANK_2026-12-17_5866406",
@@ -387,28 +420,6 @@
    "photo": "photos/MAR_ROYLE_SIERRA_2026-12-17.jpg"
   },
   {
-   "key": "MAR_BOHMAN_FRANK_2026-12-17",
-   "name": "Frank Lee Bohman",
-   "age": "55",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1797582063,
-   "photo": "photos/MAR_BOHMAN_FRANK_2026-12-17.jpg"
-  },
-  {
-   "key": "MAR_HOWARD_MONTELL_2026-12-17",
-   "name": "Montell Timothy Howard",
-   "age": "45",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Writ Ad Prosequendum",
-   "more": 0,
-   "ts": 1797582029,
-   "photo": "photos/MAR_HOWARD_MONTELL_2026-12-17.jpg"
-  },
-  {
    "key": "YOUNG_LESTER_2026-12-18",
    "name": "Lester Young",
    "age": "39",
@@ -517,20 +528,64 @@
    "more": 0,
    "ts": 1797548631,
    "photo": null
-  },
-  {
-   "key": "LOPEZCASTRO_ALEJANDRA_2026-12-17",
-   "name": "Alejandra Lopez Castro",
-   "age": "48",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Unauthorized Use of a Person\u2019S Indentifying Information or\u2026",
-   "more": 0,
-   "ts": 1797546199,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_WHITTAKER_DEVELL_405092",
+   "name": "Devell Demarcus Whittaker",
+   "age": "40",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (2nd)",
+   "more": 0,
+   "ts": 1797629249,
+   "photo": null
+  },
+  {
+   "key": "MKE_SEABERRY_RASHAUN_620193",
+   "name": "Rashaun A Seaberry",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "1st-Degree Recklessly Endangering Safety",
+   "more": 1,
+   "ts": 1797629247,
+   "photo": null
+  },
+  {
+   "key": "REISNER_KOLE_2026-12-18",
+   "name": "Kole W Reisner",
+   "age": "26",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 1,
+   "ts": 1797627833,
+   "photo": null
+  },
+  {
+   "key": "MAR_BAUKNECHT_BRANDON_2026-12-18",
+   "name": "Brandon Lee Bauknecht",
+   "age": "42",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1797627481,
+   "photo": "photos/MAR_BAUKNECHT_BRANDON_2026-12-18.jpg"
+  },
+  {
+   "key": "MAR_JAMROZ_JASON_2026-12-18",
+   "name": "Jason Scott Jamroz",
+   "age": "41",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Failure to Appear Warrant - Misdemeanor",
+   "more": 0,
+   "ts": 1797627406,
+   "photo": "photos/MAR_JAMROZ_JASON_2026-12-18.jpg"
+  },
   {
    "key": "MKE_STENSON_ANTHONY_371167",
    "name": "Anthony D Stenson",
@@ -570,8 +625,8 @@
    "age": "22",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Bail Jumping-Felony",
+   "more": 1,
    "ts": 1797621255,
    "photo": null
   },
@@ -581,8 +636,8 @@
    "age": "42",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Contempt of Court - Disobey Order",
+   "more": 2,
    "ts": 1797621219,
    "photo": "photos/KEN_KOLODZIEJ_KYLE_2026-00006950.jpg"
   },
