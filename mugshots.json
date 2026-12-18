@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-18T00:38:42+00:00",
+ "updated": "2026-12-18T01:38:43+00:00",
  "items": [
+  {
+   "key": "MAR_WARNICK_TODD_2026-12-17",
+   "name": "Todd Robert Warnick",
+   "age": "51",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Contempt of Court-Disobey Order",
+   "more": 0,
+   "ts": 1797556947,
+   "photo": null
+  },
+  {
+   "key": "DOU_WILKINS_CHERYL_2026-12-17",
+   "name": "Cheryl A Wilkins",
+   "age": "66",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "OWI Alcohol or Drugs",
+   "more": 1,
+   "ts": 1797556568,
+   "photo": "photos/DOU_WILKINS_CHERYL_2026-12-17.jpg"
+  },
+  {
+   "key": "DUFFRIN_BRYAN_2026-12-17",
+   "name": "Bryan D Duffrin",
+   "age": "46",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Retail Theft <$500",
+   "more": 1,
+   "ts": 1797555838,
+   "photo": null
+  },
+  {
+   "key": "VANG_JOHN_2026-12-17",
+   "name": "John Vang",
+   "age": "30",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Operating While Revoked (Rev Due to Alc/Cont Subst/Refusal)",
+   "more": 3,
+   "ts": 1797555836,
+   "photo": null
+  },
+  {
+   "key": "MKE_OESTERLE_JEFFREY_648862",
+   "name": "Jeffrey S Oesterle",
+   "age": "68",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797555450,
+   "photo": null
+  },
+  {
+   "key": "KEN_THOMPSON_SHUDI_2026-00006936",
+   "name": "Shudi Andre Thompson",
+   "age": "37",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Probation and Parole - Felony",
+   "more": 0,
+   "ts": 1797554857,
+   "photo": null
+  },
   {
    "key": "MKE_TAYLOR_ADIME_221923",
    "name": "Adime Parrish Taylor",
@@ -21,7 +87,7 @@
    "charge": "OWI (3rd)",
    "more": 0,
    "ts": 1797553653,
-   "photo": null
+   "photo": "photos/MKE_STANDARSKI_MICHELLE_648860.jpg"
   },
   {
    "key": "MKE_HYLER_TYRESE_648861",
@@ -29,10 +95,10 @@
    "age": "20",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Damage or Threat to Property of Witness",
    "more": 0,
    "ts": 1797553651,
-   "photo": null
+   "photo": "photos/MKE_HYLER_TYRESE_648861.jpg"
   },
   {
    "key": "MKE_JOHNSON_JAMELL_2055475",
@@ -73,7 +139,7 @@
    "age": "40",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Operating While Intox (3rd)",
    "more": 0,
    "ts": 1797552703,
    "photo": "photos/KEN_BURTON_ANTOINETTE_2026-00006938.jpg"
@@ -109,7 +175,7 @@
    "charge": "Domestic Abuse Surcharges",
    "more": 10,
    "ts": 1797550041,
-   "photo": null
+   "photo": "photos/MKE_NASH_CONNOR_638668.jpg"
   },
   {
    "key": "DRUSCH_THOMAS_2026-12-17",
@@ -220,28 +286,6 @@
    "more": 0,
    "ts": 1797538602,
    "photo": "photos/FDL_VANDESLUNT_BAILEY_2026-12-17.jpg"
-  },
-  {
-   "key": "MKE_PIERCE_REGINALD_343092",
-   "name": "Reginald Lamont Pierce",
-   "age": "43",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 4,
-   "ts": 1797537447,
-   "photo": "photos/MKE_PIERCE_REGINALD_343092.jpg"
-  },
-  {
-   "key": "MKE_TAYLOR_ERIC_364947",
-   "name": "Eric My'Twain Taylor",
-   "age": "40",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 4,
-   "ts": 1797537445,
-   "photo": "photos/MKE_TAYLOR_ERIC_364947.jpg"
   },
   {
    "key": "FDL_WEIMER_PAUL_2026-12-17",
@@ -484,53 +528,75 @@
    "more": 0,
    "ts": 1797473062,
    "photo": "photos/HOU_PALMER_CHRISTOPHERRANDALL_6360.jpg"
-  },
-  {
-   "key": "FDL_LUNDBERG_THERESA_2026-12-16",
-   "name": "Theresa Marie Lundberg",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797470188,
-   "photo": "photos/FDL_LUNDBERG_THERESA_2026-12-16.jpg"
-  },
-  {
-   "key": "FDL_BROCK_FERNANDO_2026-12-16",
-   "name": "Fernando Delane Brock",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1797470164,
-   "photo": "photos/FDL_BROCK_FERNANDO_2026-12-16.jpg"
-  },
-  {
-   "key": "DOU_LOOKER_GERALD_2026-12-16",
-   "name": "Gerald W Looker",
-   "age": "63",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1797466563,
-   "photo": "photos/DOU_LOOKER_GERALD_2026-12-16.jpg"
-  },
-  {
-   "key": "DOMINGUEZ_JOSEPH_2026-12-16",
-   "name": "Joseph G Dominguez",
-   "age": "38",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Felony",
-   "more": 0,
-   "ts": 1797465830,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MAR_WARNICK_TODD_2026-12-17",
+   "name": "Todd Robert Warnick",
+   "age": "51",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Contempt of Court-Disobey Order",
+   "more": 0,
+   "ts": 1797556947,
+   "photo": null
+  },
+  {
+   "key": "DOU_WILKINS_CHERYL_2026-12-17",
+   "name": "Cheryl A Wilkins",
+   "age": "66",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "OWI Alcohol or Drugs",
+   "more": 1,
+   "ts": 1797556568,
+   "photo": "photos/DOU_WILKINS_CHERYL_2026-12-17.jpg"
+  },
+  {
+   "key": "DUFFRIN_BRYAN_2026-12-17",
+   "name": "Bryan D Duffrin",
+   "age": "46",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Retail Theft <$500",
+   "more": 1,
+   "ts": 1797555838,
+   "photo": null
+  },
+  {
+   "key": "VANG_JOHN_2026-12-17",
+   "name": "John Vang",
+   "age": "30",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Operating While Revoked (Rev Due to Alc/Cont Subst/Refusal)",
+   "more": 3,
+   "ts": 1797555836,
+   "photo": null
+  },
+  {
+   "key": "MKE_OESTERLE_JEFFREY_648862",
+   "name": "Jeffrey S Oesterle",
+   "age": "68",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797555450,
+   "photo": null
+  },
+  {
+   "key": "KEN_THOMPSON_SHUDI_2026-00006936",
+   "name": "Shudi Andre Thompson",
+   "age": "37",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Probation and Parole - Felony",
+   "more": 0,
+   "ts": 1797554857,
+   "photo": null
+  },
   {
    "key": "MKE_TAYLOR_ADIME_221923",
    "name": "Adime Parrish Taylor",
@@ -551,7 +617,7 @@
    "charge": "OWI (3rd)",
    "more": 0,
    "ts": 1797553653,
-   "photo": null
+   "photo": "photos/MKE_STANDARSKI_MICHELLE_648860.jpg"
   },
   {
    "key": "MKE_HYLER_TYRESE_648861",
@@ -559,10 +625,10 @@
    "age": "20",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Damage or Threat to Property of Witness",
    "more": 0,
    "ts": 1797553651,
-   "photo": null
+   "photo": "photos/MKE_HYLER_TYRESE_648861.jpg"
   },
   {
    "key": "MKE_JOHNSON_JAMELL_2055475",
@@ -603,7 +669,7 @@
    "age": "40",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Operating While Intox (3rd)",
    "more": 0,
    "ts": 1797552703,
    "photo": "photos/KEN_BURTON_ANTOINETTE_2026-00006938.jpg"
@@ -639,7 +705,7 @@
    "charge": "Domestic Abuse Surcharges",
    "more": 10,
    "ts": 1797550041,
-   "photo": null
+   "photo": "photos/MKE_NASH_CONNOR_638668.jpg"
   },
   {
    "key": "DRUSCH_THOMAS_2026-12-17",
