@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-18T18:30:14+00:00",
+ "updated": "2026-12-18T19:09:47+00:00",
  "items": [
+  {
+   "key": "MKE_BAILEY_JAMES_305868",
+   "name": "James R Bailey",
+   "age": "52",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797620259,
+   "photo": null
+  },
+  {
+   "key": "MKE_STEEVES_DONTAVIOUS_625353",
+   "name": "Dontavious S Steeves",
+   "age": "21",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Habitual Criminality",
+   "more": 6,
+   "ts": 1797620256,
+   "photo": null
+  },
   {
    "key": "MKE_MYRICK_RL_648876",
    "name": "Rl Myrick",
@@ -186,28 +208,6 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797611262,
-   "photo": null
-  },
-  {
-   "key": "MKE_RUSHING_BENNIE_637699",
-   "name": "Bennie K Rushing",
-   "age": "20",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1797611260,
-   "photo": "photos/MKE_RUSHING_BENNIE_637699.jpg"
-  },
-  {
-   "key": "MKE_ALLEN_GOVONNIE_642454",
-   "name": "Govonnie Tyrese Allen",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1797611258,
    "photo": null
   },
   {
@@ -532,6 +532,28 @@
  ],
  "all_items": [
   {
+   "key": "MKE_BAILEY_JAMES_305868",
+   "name": "James R Bailey",
+   "age": "52",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797620259,
+   "photo": null
+  },
+  {
+   "key": "MKE_STEEVES_DONTAVIOUS_625353",
+   "name": "Dontavious S Steeves",
+   "age": "21",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Habitual Criminality",
+   "more": 6,
+   "ts": 1797620256,
+   "photo": null
+  },
+  {
    "key": "MKE_MYRICK_RL_648876",
    "name": "Rl Myrick",
    "age": "64",
@@ -760,7 +782,7 @@
    "charge": "",
    "more": 0,
    "ts": 1797611254,
-   "photo": null
+   "photo": "photos/MKE_RAMOSCHUN_VICTOR_646603.jpg"
   },
   {
    "key": "MKE_RODRIGUEZ_LUISANGEL_648871",
@@ -4030,17 +4052,6 @@
    "photo": null
   },
   {
-   "key": "MKE_HERNANDEZ_MARIO_378642",
-   "name": "Mario Adan Hernandez",
-   "age": "39",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797361071,
-   "photo": "photos/MKE_HERNANDEZ_MARIO_378642.jpg"
-  },
-  {
    "key": "MKE_KALWITZ_JOSEPH_517411",
    "name": "Joseph Craig Kalwitz",
    "age": "38",
@@ -4052,17 +4063,6 @@
    "photo": "photos/MKE_KALWITZ_JOSEPH_517411.jpg"
   },
   {
-   "key": "MKE_NAVARRO_NOAH_631267",
-   "name": "Noah Patrick Navarro",
-   "age": "22",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797361066,
-   "photo": "photos/MKE_NAVARRO_NOAH_631267.jpg"
-  },
-  {
    "key": "MKE_SMITH_JAVEON_2068020",
    "name": "Javeon S Smith",
    "age": "26",
@@ -4072,17 +4072,6 @@
    "more": 2,
    "ts": 1797361064,
    "photo": "photos/MKE_SMITH_JAVEON_2068020.jpg"
-  },
-  {
-   "key": "DOU_FRANIK_CORY_2026-12-15",
-   "name": "Cory W Franik",
-   "age": "39",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Warrant",
-   "more": 1,
-   "ts": 1797360134,
-   "photo": "photos/DOU_FRANIK_CORY_2026-12-15.jpg"
   },
   {
    "key": "ADAMS_BRANDON_2026-12-15",
