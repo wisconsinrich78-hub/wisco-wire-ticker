@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-19T08:38:42+00:00",
+ "updated": "2026-12-19T09:38:42+00:00",
  "items": [
+  {
+   "key": "MKE_ALVAREZVASQUEZ_ISMAEL_648887",
+   "name": "Ismael A Alvarez Vasquez",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797672442,
+   "photo": null
+  },
+  {
+   "key": "MKE_HART_MARGARET_648888",
+   "name": "Margaret Lydia Hart",
+   "age": "39",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797672441,
+   "photo": null
+  },
+  {
+   "key": "MAR_VANG_LAO_2026-12-19",
+   "name": "Lao Vang",
+   "age": "41",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possession of Methamphetamine",
+   "more": 2,
+   "ts": 1797671988,
+   "photo": null
+  },
+  {
+   "key": "DAVIS_DERRICK_2026-12-19",
+   "name": "Derrick S Davis",
+   "age": "28",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1797671030,
+   "photo": null
+  },
   {
    "key": "MKE_JOHNSON_KENNETH_194928",
    "name": "Kenneth D Johnson",
@@ -18,8 +62,8 @@
    "age": "37",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 3,
    "ts": 1797668883,
    "photo": null
   },
@@ -233,17 +277,6 @@
    "photo": null
   },
   {
-   "key": "KEN_LEZCANOLEON_MAIKOL_2026-00006958",
-   "name": "Maikol Lezcano-Leon",
-   "age": "21",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Failure to Stop for Stop Sign",
-   "more": 4,
-   "ts": 1797653421,
-   "photo": "photos/KEN_LEZCANOLEON_MAIKOL_2026-00006958.jpg"
-  },
-  {
    "key": "CONNER_SHAWNA_2026-12-18",
    "name": "Shawna M Conner",
    "age": "37",
@@ -263,17 +296,6 @@
    "charge": "Felony Retail Theft >$500-$5,000",
    "more": 1,
    "ts": 1797653028,
-   "photo": null
-  },
-  {
-   "key": "MKE_ESPINOZAMADRIGAL_FRANCISCO_648884",
-   "name": "Francisco Espinoza Madrigal",
-   "age": "20",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1797652644,
    "photo": null
   },
   {
@@ -464,17 +486,6 @@
    "photo": null
   },
   {
-   "key": "MAR_SHIELDS_DERRICK_2026-12-18_12374108",
-   "name": "Derrick Alexander Shields",
-   "age": "41",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1797614353,
-   "photo": "photos/MAR_SHIELDS_DERRICK_2026-12-18_12374108.jpg"
-  },
-  {
    "key": "FDL_PATTERSON_JAMIE_2026-12-18",
    "name": "Jamie Lea Patterson",
    "age": "",
@@ -517,20 +528,53 @@
    "more": 4,
    "ts": 1797609832,
    "photo": null
-  },
-  {
-   "key": "YOUNG_LESTER_2026-12-18",
-   "name": "Lester Young",
-   "age": "39",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 1,
-   "ts": 1797577433,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_ALVAREZVASQUEZ_ISMAEL_648887",
+   "name": "Ismael A Alvarez Vasquez",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797672442,
+   "photo": null
+  },
+  {
+   "key": "MKE_HART_MARGARET_648888",
+   "name": "Margaret Lydia Hart",
+   "age": "39",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797672441,
+   "photo": null
+  },
+  {
+   "key": "MAR_VANG_LAO_2026-12-19",
+   "name": "Lao Vang",
+   "age": "41",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possession of Methamphetamine",
+   "more": 2,
+   "ts": 1797671988,
+   "photo": null
+  },
+  {
+   "key": "DAVIS_DERRICK_2026-12-19",
+   "name": "Derrick S Davis",
+   "age": "28",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1797671030,
+   "photo": null
+  },
   {
    "key": "MKE_JOHNSON_KENNETH_194928",
    "name": "Kenneth D Johnson",
@@ -548,8 +592,8 @@
    "age": "37",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 3,
    "ts": 1797668883,
    "photo": null
   },
@@ -947,7 +991,7 @@
    "charge": "1st-Degree Recklessly Endangering Safety",
    "more": 0,
    "ts": 1797640049,
-   "photo": null
+   "photo": "photos/MKE_BALDWIN_SEMAJA_633029.jpg"
   },
   {
    "key": "MKE_BOYDBARNES_DAILYN_648881",
@@ -1035,7 +1079,7 @@
    "charge": "Resisting or Obstructing an Officer",
    "more": 0,
    "ts": 1797636447,
-   "photo": null
+   "photo": "photos/MKE_STEWARD_NICKALE_648880.jpg"
   },
   {
    "key": "JEFFERSON_CHRISTOPHER_2026-12-18",
@@ -3777,17 +3821,6 @@
    "photo": "photos/DOU_LEWIS_MALCOLM_2026-12-15.jpg"
   },
   {
-   "key": "KEN_THOMAS_HERMAN_2026-00006894",
-   "name": "HERMAN JERRY Junior THOMAS",
-   "age": "22",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Felony",
-   "more": 0,
-   "ts": 1797412849,
-   "photo": "photos/KEN_THOMAS_HERMAN_2026-00006894.jpg"
-  },
-  {
    "key": "MAR_JANECZKO_JOHN_2026-12-15",
    "name": "John W Janeczko",
    "age": "41",
@@ -3808,39 +3841,6 @@
    "more": 2,
    "ts": 1797412758,
    "photo": "photos/MAR_JOZWIAK_MASON_2026-12-15.jpg"
-  },
-  {
-   "key": "KEN_PRUITT_DOMINIC_2026-00006887",
-   "name": "Dominic Antone Pruitt",
-   "age": "41",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Return on Writ",
-   "more": 0,
-   "ts": 1797412675,
-   "photo": "photos/KEN_PRUITT_DOMINIC_2026-00006887.jpg"
-  },
-  {
-   "key": "KEN_NELSON_NICK_2026-00006867",
-   "name": "Nick Nelson",
-   "age": "63",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Felony",
-   "more": 0,
-   "ts": 1797412564,
-   "photo": "photos/KEN_NELSON_NICK_2026-00006867.jpg"
-  },
-  {
-   "key": "KEN_BROWN_RICHARD_2026-00006896",
-   "name": "RICHARD SHELDON Third BROWN",
-   "age": "47",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Felony",
-   "more": 0,
-   "ts": 1797412458,
-   "photo": "photos/KEN_BROWN_RICHARD_2026-00006896.jpg"
   },
   {
    "key": "MKE_ALVAREZ_PARIS_642145",
