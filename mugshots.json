@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-19T02:38:42+00:00",
+ "updated": "2026-12-19T03:37:13+00:00",
  "items": [
+  {
+   "key": "MKE_BELL_BRIAN_357777",
+   "name": "Brian Lakeith Bell",
+   "age": "39",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1797650850,
+   "photo": null
+  },
+  {
+   "key": "THOMAS_ALEXIS_2026-12-18",
+   "name": "Alexis A Thomas",
+   "age": "41",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1797649435,
+   "photo": null
+  },
   {
    "key": "HEATH_LEE_2026-12-18",
    "name": "Lee J Heath",
@@ -142,7 +164,7 @@
    "charge": "",
    "more": 0,
    "ts": 1797640045,
-   "photo": null
+   "photo": "photos/MKE_ROMORUIZ_JUAN_648882.jpg"
   },
   {
    "key": "FDL_MORALES_ANTONIO_2026-12-18",
@@ -286,17 +308,6 @@
    "more": 1,
    "ts": 1797632088,
    "photo": "photos/KEN_WILLIAMS_ASHLEY_2026-00006955.jpg"
-  },
-  {
-   "key": "KEN_ROWNTREE_RYAN_2026-00006956",
-   "name": "Ryan Earl Rowntree",
-   "age": "41",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1797632013,
-   "photo": "photos/KEN_ROWNTREE_RYAN_2026-00006956.jpg"
   },
   {
    "key": "REISNER_KOLE_2026-12-18",
@@ -517,20 +528,31 @@
    "more": 0,
    "ts": 1797571397,
    "photo": null
-  },
-  {
-   "key": "FDL_ROBISON_RYAN_2026-12-17",
-   "name": "Ryan Neil Robison",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Transport - Writ",
-   "more": 0,
-   "ts": 1797571004,
-   "photo": "photos/FDL_ROBISON_RYAN_2026-12-17.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_BELL_BRIAN_357777",
+   "name": "Brian Lakeith Bell",
+   "age": "39",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1797650850,
+   "photo": null
+  },
+  {
+   "key": "THOMAS_ALEXIS_2026-12-18",
+   "name": "Alexis A Thomas",
+   "age": "41",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1797649435,
+   "photo": null
+  },
   {
    "key": "HEATH_LEE_2026-12-18",
    "name": "Lee J Heath",
@@ -672,7 +694,7 @@
    "charge": "",
    "more": 0,
    "ts": 1797640045,
-   "photo": null
+   "photo": "photos/MKE_ROMORUIZ_JUAN_648882.jpg"
   },
   {
    "key": "FDL_MORALES_ANTONIO_2026-12-18",
@@ -999,7 +1021,7 @@
    "age": "21",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Domestic Abuse Surcharges",
+   "charge": "Habitual Criminality",
    "more": 6,
    "ts": 1797620256,
    "photo": null
