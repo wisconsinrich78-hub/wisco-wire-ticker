@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-19T19:19:08+00:00",
+ "updated": "2026-12-19T20:11:45+00:00",
  "items": [
+  {
+   "key": "MKE_STRZELECKI_SCOTT_294800",
+   "name": "Scott Anthony Strzelecki",
+   "age": "45",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797710250,
+   "photo": null
+  },
+  {
+   "key": "MKE_PEREZGONZALEZ_JUAN_648896",
+   "name": "Juan Marcos Perez Gonzalez",
+   "age": "36",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797710248,
+   "photo": null
+  },
+  {
+   "key": "MKE_RICHARDSON_KAYLA_648897",
+   "name": "Kayla L Richardson",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797710246,
+   "photo": null
+  },
   {
    "key": "FDL_QUEZADAMARTINEZ_EDILSON_2026-12-19",
    "name": "Edilson R Quezada Martinez",
@@ -277,28 +310,6 @@
    "photo": "photos/MKE_MONTEALTONUNEZ_NESTOR_648890.jpg"
   },
   {
-   "key": "MKE_QUINN_TRAVIS_648891",
-   "name": "Travis Jordan Quinn",
-   "age": "35",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797697647,
-   "photo": null
-  },
-  {
-   "key": "MKE_SMITH_KEVIN_2026609",
-   "name": "Kevin Donnell Smith",
-   "age": "41",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797697646,
-   "photo": null
-  },
-  {
    "key": "FDL_ELERT_MICHELLE_2026-12-19",
    "name": "Michelle Renee Elert",
    "age": "",
@@ -352,17 +363,6 @@
    "more": 4,
    "ts": 1797696959,
    "photo": "photos/DOU_STELTZ_MATTHEW_2026-12-19.jpg"
-  },
-  {
-   "key": "KEN_VASQUEZ_SARAH_2026-00006962",
-   "name": "Sarah Vasquez",
-   "age": "31",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "OWI (2nd)",
-   "more": 0,
-   "ts": 1797696635,
-   "photo": "photos/KEN_VASQUEZ_SARAH_2026-00006962.jpg"
   },
   {
    "key": "TREM_ROTH_MICHAEL_5367",
@@ -531,6 +531,39 @@
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_STRZELECKI_SCOTT_294800",
+   "name": "Scott Anthony Strzelecki",
+   "age": "45",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797710250,
+   "photo": null
+  },
+  {
+   "key": "MKE_PEREZGONZALEZ_JUAN_648896",
+   "name": "Juan Marcos Perez Gonzalez",
+   "age": "36",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797710248,
+   "photo": null
+  },
+  {
+   "key": "MKE_RICHARDSON_KAYLA_648897",
+   "name": "Kayla L Richardson",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797710246,
+   "photo": null
+  },
   {
    "key": "FDL_QUEZADAMARTINEZ_EDILSON_2026-12-19",
    "name": "Edilson R Quezada Martinez",
@@ -936,7 +969,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1797674248,
-   "photo": null
+   "photo": "photos/MKE_BARTRON_HEATHER_273508.jpg"
   },
   {
    "key": "MKE_SIGLINSKY_KELLY_648889",
@@ -947,7 +980,7 @@
    "charge": "",
    "more": 0,
    "ts": 1797674246,
-   "photo": null
+   "photo": "photos/MKE_SIGLINSKY_KELLY_648889.jpg"
   },
   {
    "key": "MKE_ALVAREZVASQUEZ_ISMAEL_648887",
@@ -969,7 +1002,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797672441,
-   "photo": null
+   "photo": "photos/MKE_HART_MARGARET_648888.jpg"
   },
   {
    "key": "MAR_VANG_LAO_2026-12-19",
@@ -1024,7 +1057,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797668881,
-   "photo": null
+   "photo": "photos/MKE_FRANCOMARTINEZ_BRIANA_648886.jpg"
   },
   {
    "key": "MAR_PERRON_KIMBERLY_2026-12-18_15849201",
@@ -3887,17 +3920,6 @@
    "photo": "photos/FDL_PATTERSON_MICHAEL_2026-12-16.jpg"
   },
   {
-   "key": "SARVER_RHETT_2026-12-16",
-   "name": "Rhett A Sarver",
-   "age": "29",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1797451431,
-   "photo": null
-  },
-  {
    "key": "MKE_WARD_SHANNON_517832",
    "name": "Shannon James Ward",
    "age": "37",
@@ -3929,17 +3951,6 @@
    "more": 6,
    "ts": 1797451057,
    "photo": "photos/MKE_GRANDBERRY_DAQUAN_618540.jpg"
-  },
-  {
-   "key": "MKE_MORRIS_SAMARIOUS_638199",
-   "name": "Samarious Lee Morris",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797451056,
-   "photo": "photos/MKE_MORRIS_SAMARIOUS_638199.jpg"
   },
   {
    "key": "MKE_VENZANT_MARSHAWN_648845",
