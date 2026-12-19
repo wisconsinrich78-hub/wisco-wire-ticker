@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-19T06:38:28+00:00",
+ "updated": "2026-12-19T07:38:44+00:00",
  "items": [
+  {
+   "key": "KEN_LITZ_SHANNON_2021-00001461",
+   "name": "Shannon Lee Litz",
+   "age": "57",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "1st Deg. Child Sexual Assault-Intercourse W/Person Under 12",
+   "more": 0,
+   "ts": 1797664031,
+   "photo": null
+  },
+  {
+   "key": "MKE_HERVEYPETERS_TRAMELL_632025",
+   "name": "Tramell Demarius Hervey-Peters",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 5,
+   "ts": 1797663441,
+   "photo": null
+  },
+  {
+   "key": "KEN_KELLY_WILLIAM_2026-00006908",
+   "name": "WILLIAM JOSEPH Third KELLY",
+   "age": "60",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Return on Writ",
+   "more": 1,
+   "ts": 1797662770,
+   "photo": "photos/KEN_KELLY_WILLIAM_2026-00006908.jpg"
+  },
+  {
+   "key": "MAR_PERRON_KIMBERLY_2026-12-18",
+   "name": "Kimberly Marie Perron",
+   "age": "47",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1797662616,
+   "photo": null
+  },
+  {
+   "key": "KEN_DION_RUSS_2026-00006954",
+   "name": "Russ H Dion",
+   "age": "43",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 5,
+   "ts": 1797662592,
+   "photo": "photos/KEN_DION_RUSS_2026-00006954.jpg"
+  },
+  {
+   "key": "MAR_BROWN_CASEY_2026-12-18",
+   "name": "Casey William Brown",
+   "age": "42",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1797662580,
+   "photo": "photos/MAR_BROWN_CASEY_2026-12-18.jpg"
+  },
   {
    "key": "MKE_COOK_PAMELA_201607",
    "name": "Pamela Ann Cook",
@@ -266,50 +332,6 @@
    "photo": "photos/KEN_SCHUBAT_COLTON_2026-00006957.jpg"
   },
   {
-   "key": "MKE_BERNDT_ALLYSON_408722",
-   "name": "Allyson P Berndt",
-   "age": "36",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 7,
-   "ts": 1797641883,
-   "photo": null
-  },
-  {
-   "key": "MKE_CURLEYDIAZ_TIERRA_648883",
-   "name": "Tierra Curley-Diaz",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Prostitution-Nonmarital Sexual Intercourse",
-   "more": 0,
-   "ts": 1797641880,
-   "photo": null
-  },
-  {
-   "key": "MKE_BALDWIN_SEMAJA_633029",
-   "name": "Semaja Jerome Baldwin",
-   "age": "20",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "1st-Degree Recklessly Endangering Safety",
-   "more": 0,
-   "ts": 1797640049,
-   "photo": null
-  },
-  {
-   "key": "MKE_BOYDBARNES_DAILYN_648881",
-   "name": "Dailyn N Boyd-Barnes",
-   "age": "23",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797640047,
-   "photo": null
-  },
-  {
    "key": "FDL_MORALES_ANTONIO_2026-12-18",
    "name": "Antonio Joseph Morales",
    "age": "",
@@ -453,28 +475,6 @@
    "photo": "photos/MAR_BOHMAN_FRANK_2026-12-17_5866406.jpg"
   },
   {
-   "key": "MAR_KANIA_SUSAN_2026-12-17_4886803",
-   "name": "Susan Kathleen Kania",
-   "age": "72",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Failure to Appear Warrant - Misdemeanor",
-   "more": 0,
-   "ts": 1797610858,
-   "photo": "photos/MAR_KANIA_SUSAN_2026-12-17_4886803.jpg"
-  },
-  {
-   "key": "MAR_MALLUM_MICHAEL_2026-12-18_15218808",
-   "name": "Michael Joseph Mallum",
-   "age": "42",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1797610825,
-   "photo": "photos/MAR_MALLUM_MICHAEL_2026-12-18_15218808.jpg"
-  },
-  {
    "key": "FDL_PATTERSON_JAMIE_2026-12-18",
    "name": "Jamie Lea Patterson",
    "age": "",
@@ -531,6 +531,72 @@
   }
  ],
  "all_items": [
+  {
+   "key": "KEN_LITZ_SHANNON_2021-00001461",
+   "name": "Shannon Lee Litz",
+   "age": "57",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "1st Deg. Child Sexual Assault-Intercourse W/Person Under 12",
+   "more": 0,
+   "ts": 1797664031,
+   "photo": null
+  },
+  {
+   "key": "MKE_HERVEYPETERS_TRAMELL_632025",
+   "name": "Tramell Demarius Hervey-Peters",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 5,
+   "ts": 1797663441,
+   "photo": null
+  },
+  {
+   "key": "KEN_KELLY_WILLIAM_2026-00006908",
+   "name": "WILLIAM JOSEPH Third KELLY",
+   "age": "60",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Return on Writ",
+   "more": 1,
+   "ts": 1797662770,
+   "photo": "photos/KEN_KELLY_WILLIAM_2026-00006908.jpg"
+  },
+  {
+   "key": "MAR_PERRON_KIMBERLY_2026-12-18",
+   "name": "Kimberly Marie Perron",
+   "age": "47",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1797662616,
+   "photo": null
+  },
+  {
+   "key": "KEN_DION_RUSS_2026-00006954",
+   "name": "Russ H Dion",
+   "age": "43",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 5,
+   "ts": 1797662592,
+   "photo": "photos/KEN_DION_RUSS_2026-00006954.jpg"
+  },
+  {
+   "key": "MAR_BROWN_CASEY_2026-12-18",
+   "name": "Casey William Brown",
+   "age": "42",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1797662580,
+   "photo": "photos/MAR_BROWN_CASEY_2026-12-18.jpg"
+  },
   {
    "key": "MKE_COOK_PAMELA_201607",
    "name": "Pamela Ann Cook",
@@ -947,7 +1013,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797634649,
-   "photo": null
+   "photo": "photos/MKE_HEWITT_TIMOTHY_2064730.jpg"
   },
   {
    "key": "DOU_NGUYEN_HOANG_2026-12-18",
@@ -1024,7 +1090,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797631052,
-   "photo": null
+   "photo": "photos/MKE_BRISTER_TRIMETRIUS_646596.jpg"
   },
   {
    "key": "MKE_BROOKS_SHELTON_648878",
@@ -1046,7 +1112,7 @@
    "charge": "OWI (2nd)",
    "more": 0,
    "ts": 1797629249,
-   "photo": null
+   "photo": "photos/MKE_WHITTAKER_DEVELL_405092.jpg"
   },
   {
    "key": "MKE_SEABERRY_RASHAUN_620193",
