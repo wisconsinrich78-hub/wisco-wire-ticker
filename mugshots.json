@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-19T01:38:51+00:00",
+ "updated": "2026-12-19T02:23:15+00:00",
  "items": [
+  {
+   "key": "MAR_KASAT_LOGAN_2026-12-18_1292103",
+   "name": "Logan Allen Kasat",
+   "age": "26",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Operating While Under the Influence 2nd",
+   "more": 1,
+   "ts": 1797646766,
+   "photo": "photos/MAR_KASAT_LOGAN_2026-12-18_1292103.jpg"
+  },
+  {
+   "key": "HUGHES_CURTIS_2026-12-18",
+   "name": "Curtis A Hughes",
+   "age": "34",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Felony",
+   "more": 1,
+   "ts": 1797645832,
+   "photo": null
+  },
+  {
+   "key": "MKE_CHAPPELL_JEREMIAH_382860",
+   "name": "Jeremiah Mario Chappell",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797645455,
+   "photo": null
+  },
   {
    "key": "MAR_KASAT_LOGAN_2026-12-18",
    "name": "Logan Allen Kasat",
@@ -40,7 +73,7 @@
    "age": "24",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Probation and Parole - Felony",
    "more": 0,
    "ts": 1797642801,
    "photo": "photos/KEN_SCHUBAT_COLTON_2026-00006957.jpg"
@@ -249,21 +282,10 @@
    "age": "41",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Disorderly Conduct",
    "more": 0,
    "ts": 1797632013,
    "photo": "photos/KEN_ROWNTREE_RYAN_2026-00006956.jpg"
-  },
-  {
-   "key": "MKE_SCOTT_JEREMY_363819",
-   "name": "Jeremy Vershan Scott",
-   "age": "36",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1797631054,
-   "photo": null
   },
   {
    "key": "REISNER_KOLE_2026-12-18",
@@ -453,17 +475,6 @@
    "photo": null
   },
   {
-   "key": "MAR_MALLUM_MICHAEL_2026-12-18",
-   "name": "Michael Joseph Mallum",
-   "age": "42",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1797585590,
-   "photo": "photos/MAR_MALLUM_MICHAEL_2026-12-18.jpg"
-  },
-  {
    "key": "YOUNG_LESTER_2026-12-18",
    "name": "Lester Young",
    "age": "39",
@@ -517,20 +528,42 @@
    "more": 0,
    "ts": 1797567800,
    "photo": null
-  },
-  {
-   "key": "FDL_PULLIAM_DEAIR_2026-12-17",
-   "name": "Deair Anthony Pulliam",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1797567394,
-   "photo": "photos/FDL_PULLIAM_DEAIR_2026-12-17.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAR_KASAT_LOGAN_2026-12-18_1292103",
+   "name": "Logan Allen Kasat",
+   "age": "26",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Operating While Under the Influence 2nd",
+   "more": 1,
+   "ts": 1797646766,
+   "photo": "photos/MAR_KASAT_LOGAN_2026-12-18_1292103.jpg"
+  },
+  {
+   "key": "HUGHES_CURTIS_2026-12-18",
+   "name": "Curtis A Hughes",
+   "age": "34",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Felony",
+   "more": 1,
+   "ts": 1797645832,
+   "photo": null
+  },
+  {
+   "key": "MKE_CHAPPELL_JEREMIAH_382860",
+   "name": "Jeremiah Mario Chappell",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797645455,
+   "photo": null
+  },
   {
    "key": "MAR_KASAT_LOGAN_2026-12-18",
    "name": "Logan Allen Kasat",
@@ -570,7 +603,7 @@
    "age": "24",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Probation and Parole - Felony",
    "more": 0,
    "ts": 1797642801,
    "photo": "photos/KEN_SCHUBAT_COLTON_2026-00006957.jpg"
@@ -779,7 +812,7 @@
    "age": "41",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Disorderly Conduct",
    "more": 0,
    "ts": 1797632013,
    "photo": "photos/KEN_ROWNTREE_RYAN_2026-00006956.jpg"
@@ -955,7 +988,7 @@
    "age": "21",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Domestic Abuse Surcharges",
+   "charge": "Habitual Criminality",
    "more": 6,
    "ts": 1797620256,
    "photo": null
@@ -3577,6 +3610,17 @@
    "more": 2,
    "ts": 1797398093,
    "photo": "photos/KEN_WALLACE_JOHN_2026-00006862.jpg"
+  },
+  {
+   "key": "MKE_CURTISBANKS_JARONE_646701",
+   "name": "Jarone Daron Curtis Banks",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possession of Firearm - Adjudicated Delinquent",
+   "more": 0,
+   "ts": 1797393445,
+   "photo": "photos/MKE_CURTISBANKS_JARONE_646701.jpg"
   },
   {
    "key": "MKE_SHELTON_DARRIUS_648840",
