@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-19T07:38:44+00:00",
+ "updated": "2026-12-19T08:38:42+00:00",
  "items": [
+  {
+   "key": "MKE_JOHNSON_KENNETH_194928",
+   "name": "Kenneth D Johnson",
+   "age": "60",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1797668884,
+   "photo": null
+  },
+  {
+   "key": "MKE_MAYO_KWAMNE_387398",
+   "name": "Kwamne T Mayo",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797668883,
+   "photo": null
+  },
+  {
+   "key": "MKE_FRANCOMARTINEZ_BRIANA_648886",
+   "name": "Briana O Franco-Martinez",
+   "age": "21",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797668881,
+   "photo": null
+  },
+  {
+   "key": "MAR_PERRON_KIMBERLY_2026-12-18_15849201",
+   "name": "Kimberly Marie Perron",
+   "age": "47",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1797668616,
+   "photo": "photos/MAR_PERRON_KIMBERLY_2026-12-18_15849201.jpg"
+  },
+  {
+   "key": "MAR_LOR_MENG_2026-12-19",
+   "name": "Meng Lor",
+   "age": "36",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possession of Methamphetamine",
+   "more": 2,
+   "ts": 1797668350,
+   "photo": "photos/MAR_LOR_MENG_2026-12-19.jpg"
+  },
   {
    "key": "KEN_LITZ_SHANNON_2021-00001461",
    "name": "Shannon Lee Litz",
@@ -142,7 +197,7 @@
    "charge": "",
    "more": 0,
    "ts": 1797656276,
-   "photo": null
+   "photo": "photos/MKE_SHAW_THOMAS_294914.jpg"
   },
   {
    "key": "MKE_HENNING_TYRAN_648885",
@@ -222,17 +277,6 @@
    "photo": null
   },
   {
-   "key": "MKE_BELL_BRIAN_357777",
-   "name": "Brian Lakeith Bell",
-   "age": "39",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1797650850,
-   "photo": null
-  },
-  {
    "key": "THOMAS_ALEXIS_2026-12-18",
    "name": "Alexis A Thomas",
    "age": "41",
@@ -277,17 +321,6 @@
    "photo": null
   },
   {
-   "key": "MKE_CHAPPELL_JEREMIAH_382860",
-   "name": "Jeremiah Mario Chappell",
-   "age": "35",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797645455,
-   "photo": "photos/MKE_CHAPPELL_JEREMIAH_382860.jpg"
-  },
-  {
    "key": "MAR_KASAT_LOGAN_2026-12-18",
    "name": "Logan Allen Kasat",
    "age": "26",
@@ -319,17 +352,6 @@
    "more": 0,
    "ts": 1797643748,
    "photo": "photos/MAR_JAMROZ_JASON_2026-12-18_37914.jpg"
-  },
-  {
-   "key": "KEN_SCHUBAT_COLTON_2026-00006957",
-   "name": "Colton Cooper Schubat",
-   "age": "24",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Felony",
-   "more": 0,
-   "ts": 1797642801,
-   "photo": "photos/KEN_SCHUBAT_COLTON_2026-00006957.jpg"
   },
   {
    "key": "FDL_MORALES_ANTONIO_2026-12-18",
@@ -453,28 +475,6 @@
    "photo": "photos/MAR_SHIELDS_DERRICK_2026-12-18_12374108.jpg"
   },
   {
-   "key": "MAR_SHIELDS_DERRICK_2026-12-18",
-   "name": "Derrick Alexander Shields",
-   "age": "41",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1797611793,
-   "photo": "photos/MAR_SHIELDS_DERRICK_2026-12-18.jpg"
-  },
-  {
-   "key": "MAR_BOHMAN_FRANK_2026-12-17_5866406",
-   "name": "Frank Lee Bohman",
-   "age": "55",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1797610890,
-   "photo": "photos/MAR_BOHMAN_FRANK_2026-12-17_5866406.jpg"
-  },
-  {
    "key": "FDL_PATTERSON_JAMIE_2026-12-18",
    "name": "Jamie Lea Patterson",
    "age": "",
@@ -531,6 +531,61 @@
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_JOHNSON_KENNETH_194928",
+   "name": "Kenneth D Johnson",
+   "age": "60",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1797668884,
+   "photo": null
+  },
+  {
+   "key": "MKE_MAYO_KWAMNE_387398",
+   "name": "Kwamne T Mayo",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797668883,
+   "photo": null
+  },
+  {
+   "key": "MKE_FRANCOMARTINEZ_BRIANA_648886",
+   "name": "Briana O Franco-Martinez",
+   "age": "21",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797668881,
+   "photo": null
+  },
+  {
+   "key": "MAR_PERRON_KIMBERLY_2026-12-18_15849201",
+   "name": "Kimberly Marie Perron",
+   "age": "47",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1797668616,
+   "photo": "photos/MAR_PERRON_KIMBERLY_2026-12-18_15849201.jpg"
+  },
+  {
+   "key": "MAR_LOR_MENG_2026-12-19",
+   "name": "Meng Lor",
+   "age": "36",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possession of Methamphetamine",
+   "more": 2,
+   "ts": 1797668350,
+   "photo": "photos/MAR_LOR_MENG_2026-12-19.jpg"
+  },
   {
    "key": "KEN_LITZ_SHANNON_2021-00001461",
    "name": "Shannon Lee Litz",
@@ -672,7 +727,7 @@
    "charge": "",
    "more": 0,
    "ts": 1797656276,
-   "photo": null
+   "photo": "photos/MKE_SHAW_THOMAS_294914.jpg"
   },
   {
    "key": "MKE_HENNING_TYRAN_648885",
@@ -870,7 +925,7 @@
    "charge": "Charges Pending",
    "more": 7,
    "ts": 1797641883,
-   "photo": null
+   "photo": "photos/MKE_BERNDT_ALLYSON_408722.jpg"
   },
   {
    "key": "MKE_CURLEYDIAZ_TIERRA_648883",
@@ -947,7 +1002,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797636453,
-   "photo": null
+   "photo": "photos/MKE_BENMON_LAWRENCE_615336.jpg"
   },
   {
    "key": "MKE_RAMOS_VICTOR_646603",
@@ -1002,7 +1057,7 @@
    "charge": "Misappropriate ID Info - Obtain Money",
    "more": 0,
    "ts": 1797634651,
-   "photo": null
+   "photo": "photos/MKE_ALLEN_VERNON_644916.jpg"
   },
   {
    "key": "MKE_HEWITT_TIMOTHY_2064730",
@@ -1079,7 +1134,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1797631054,
-   "photo": null
+   "photo": "photos/MKE_SCOTT_JEREMY_363819.jpg"
   },
   {
    "key": "MKE_BRISTER_TRIMETRIUS_646596",
@@ -3786,39 +3841,6 @@
    "more": 0,
    "ts": 1797412458,
    "photo": "photos/KEN_BROWN_RICHARD_2026-00006896.jpg"
-  },
-  {
-   "key": "MKE_MOORE_ARTHUR_296377",
-   "name": "Arthur Hinds Moore",
-   "age": "44",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1797409655,
-   "photo": "photos/MKE_MOORE_ARTHUR_296377.jpg"
-  },
-  {
-   "key": "MKE_PRUITT_DAVID_354474",
-   "name": "David Parnell Pruitt",
-   "age": "45",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1797409653,
-   "photo": "photos/MKE_PRUITT_DAVID_354474.jpg"
-  },
-  {
-   "key": "MKE_TATE_BILAL_628552",
-   "name": "Bilal Jamel Tate",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1797407849,
-   "photo": "photos/MKE_TATE_BILAL_628552.jpg"
   },
   {
    "key": "MKE_ALVAREZ_PARIS_642145",
