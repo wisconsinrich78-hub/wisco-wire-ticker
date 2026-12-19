@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-19T04:38:46+00:00",
+ "updated": "2026-12-19T05:38:44+00:00",
  "items": [
+  {
+   "key": "MKE_COOK_PAMELA_201607",
+   "name": "Pamela Ann Cook",
+   "age": "60",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797658090,
+   "photo": null
+  },
+  {
+   "key": "MKE_MCNEAL_MYKO_618847",
+   "name": "Myko Wayne McNeal",
+   "age": "27",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797658086,
+   "photo": null
+  },
+  {
+   "key": "MKE_COLEMAN_JEREMIAH_625009",
+   "name": "Jeremiah Leonard Coleman",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797658079,
+   "photo": null
+  },
+  {
+   "key": "MKE_WILSON_CORDERO_643199",
+   "name": "Cordero Marquis Wilson",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797658075,
+   "photo": null
+  },
+  {
+   "key": "MAR_LANG_TAYLOR_2026-12-18",
+   "name": "Taylor Ryan Lang",
+   "age": "29",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Battery to Certain Individuals Involved with Court of Leagal",
+   "more": 2,
+   "ts": 1797657559,
+   "photo": "photos/MAR_LANG_TAYLOR_2026-12-18.jpg"
+  },
+  {
+   "key": "KEN_OWENS_JESSE_2026-00006959",
+   "name": "Jesse James Owens",
+   "age": "42",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1797657035,
+   "photo": "photos/KEN_OWENS_JESSE_2026-00006959.jpg"
+  },
+  {
+   "key": "MKE_SHAW_THOMAS_294914",
+   "name": "Thomas Nathaniel Shaw",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797656276,
+   "photo": null
+  },
+  {
+   "key": "MKE_HENNING_TYRAN_648885",
+   "name": "Tyran Jeffery Henning",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797656272,
+   "photo": null
+  },
   {
    "key": "DOU_BEETCHER_DAVID_2026-12-18",
    "name": "David K Beetcher",
@@ -222,17 +310,6 @@
    "photo": null
   },
   {
-   "key": "MKE_ROMORUIZ_JUAN_648882",
-   "name": "Juan Romo Ruiz",
-   "age": "48",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797640045,
-   "photo": "photos/MKE_ROMORUIZ_JUAN_648882.jpg"
-  },
-  {
    "key": "FDL_MORALES_ANTONIO_2026-12-18",
    "name": "Antonio Joseph Morales",
    "age": "",
@@ -244,61 +321,6 @@
    "photo": "photos/FDL_MORALES_ANTONIO_2026-12-18.jpg"
   },
   {
-   "key": "MKE_LEWIS_MARQUASHA_1352",
-   "name": "Marquasha N Lewis",
-   "age": "38",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "OWI (2nd)",
-   "more": 0,
-   "ts": 1797636454,
-   "photo": "photos/MKE_LEWIS_MARQUASHA_1352.jpg"
-  },
-  {
-   "key": "MKE_BENMON_LAWRENCE_615336",
-   "name": "Lawrence Antoine Benmon",
-   "age": "34",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797636453,
-   "photo": null
-  },
-  {
-   "key": "MKE_RAMOS_VICTOR_646603",
-   "name": "Victor A Ramos",
-   "age": "27",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797636451,
-   "photo": "photos/MKE_RAMOS_VICTOR_646603.jpg"
-  },
-  {
-   "key": "MKE_HIJAWI_AMANI_648879",
-   "name": "Amani Sami Hijawi",
-   "age": "27",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797636448,
-   "photo": null
-  },
-  {
-   "key": "MKE_STEWARD_NICKALE_648880",
-   "name": "Nickale J Steward",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Resisting or Obstructing an Officer",
-   "more": 0,
-   "ts": 1797636447,
-   "photo": null
-  },
-  {
    "key": "JEFFERSON_CHRISTOPHER_2026-12-18",
    "name": "Christopher Vance Jefferson",
    "age": "56",
@@ -307,17 +329,6 @@
    "charge": "Bail Jumping-Misdemeanor",
    "more": 0,
    "ts": 1797635031,
-   "photo": null
-  },
-  {
-   "key": "MKE_ALLEN_VERNON_644916",
-   "name": "Vernon A Allen",
-   "age": "35",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Misappropriate ID Info - Obtain Money",
-   "more": 0,
-   "ts": 1797634651,
    "photo": null
   },
   {
@@ -464,17 +475,6 @@
    "photo": "photos/MAR_MALLUM_MICHAEL_2026-12-18_15218808.jpg"
   },
   {
-   "key": "MAR_MONROE_ROBERT_2026-12-18",
-   "name": "Robert William Monroe",
-   "age": "36",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1797610787,
-   "photo": "photos/MAR_MONROE_ROBERT_2026-12-18.jpg"
-  },
-  {
    "key": "FDL_PATTERSON_JAMIE_2026-12-18",
    "name": "Jamie Lea Patterson",
    "age": "",
@@ -531,6 +531,94 @@
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_COOK_PAMELA_201607",
+   "name": "Pamela Ann Cook",
+   "age": "60",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797658090,
+   "photo": null
+  },
+  {
+   "key": "MKE_MCNEAL_MYKO_618847",
+   "name": "Myko Wayne McNeal",
+   "age": "27",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797658086,
+   "photo": null
+  },
+  {
+   "key": "MKE_COLEMAN_JEREMIAH_625009",
+   "name": "Jeremiah Leonard Coleman",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797658079,
+   "photo": null
+  },
+  {
+   "key": "MKE_WILSON_CORDERO_643199",
+   "name": "Cordero Marquis Wilson",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797658075,
+   "photo": null
+  },
+  {
+   "key": "MAR_LANG_TAYLOR_2026-12-18",
+   "name": "Taylor Ryan Lang",
+   "age": "29",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Battery to Certain Individuals Involved with Court of Leagal",
+   "more": 2,
+   "ts": 1797657559,
+   "photo": "photos/MAR_LANG_TAYLOR_2026-12-18.jpg"
+  },
+  {
+   "key": "KEN_OWENS_JESSE_2026-00006959",
+   "name": "Jesse James Owens",
+   "age": "42",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1797657035,
+   "photo": "photos/KEN_OWENS_JESSE_2026-00006959.jpg"
+  },
+  {
+   "key": "MKE_SHAW_THOMAS_294914",
+   "name": "Thomas Nathaniel Shaw",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797656276,
+   "photo": null
+  },
+  {
+   "key": "MKE_HENNING_TYRAN_648885",
+   "name": "Tyran Jeffery Henning",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797656272,
+   "photo": null
+  },
   {
    "key": "DOU_BEETCHER_DAVID_2026-12-18",
    "name": "David K Beetcher",
@@ -1013,7 +1101,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797625652,
-   "photo": null
+   "photo": "photos/MKE_STENSON_ANTHONY_371167.jpg"
   },
   {
    "key": "KEN_KHOURY_RANIA_2026-00006953",
@@ -1090,7 +1178,7 @@
    "charge": "Domestic Abuse Surcharges",
    "more": 6,
    "ts": 1797620256,
-   "photo": null
+   "photo": "photos/MKE_STEEVES_DONTAVIOUS_625353.jpg"
   },
   {
    "key": "MKE_MYRICK_RL_648876",
@@ -1112,7 +1200,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1797618447,
-   "photo": null
+   "photo": "photos/MKE_BADGER_TRE_648877.jpg"
   },
   {
    "key": "MKE_SANTIAGO_CORALIS_605461",
