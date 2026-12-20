@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-20T17:11:59+00:00",
+ "updated": "2026-12-20T17:38:42+00:00",
  "items": [
+  {
+   "key": "MOTZEL_SAMANTHA_2026-12-20",
+   "name": "Samantha L Motzel",
+   "age": "34",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1797787404,
+   "photo": null
+  },
+  {
+   "key": "FDL_RESOP_JENNIFER_2026-12-20",
+   "name": "Jennifer Cristena Resop",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Disorderly Conduct",
+   "more": 2,
+   "ts": 1797787002,
+   "photo": null
+  },
   {
    "key": "GREENE_MADISEN_2026-12-20",
    "name": "Madisen M Greene",
@@ -98,7 +120,7 @@
    "charge": "Charges Pending",
    "more": 4,
    "ts": 1797784074,
-   "photo": null
+   "photo": "photos/MKE_LEE_LEWIS_284332.jpg"
   },
   {
    "key": "MKE_CLEMENTS_TIMOTHY_345620",
@@ -139,10 +161,10 @@
    "age": "36",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "Criminal Damage to Property",
    "more": 2,
    "ts": 1797784065,
-   "photo": null
+   "photo": "photos/MKE_HANNAH_ASHLEY_648905.jpg"
   },
   {
    "key": "MKE_BRUMFIELD_JEROD_648906",
@@ -506,31 +528,31 @@
    "more": 0,
    "ts": 1797698599,
    "photo": "photos/MAR_YOUNGBLOOD_NATHAN_2026-12-19.jpg"
-  },
-  {
-   "key": "MAR_WITHERS_ZACHARY_2026-12-19",
-   "name": "Zachary Bruce Withers",
-   "age": "31",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Theft-Movable Property from Building",
-   "more": 3,
-   "ts": 1797698562,
-   "photo": "photos/MAR_WITHERS_ZACHARY_2026-12-19.jpg"
-  },
-  {
-   "key": "MAR_VANG_LAO_2026-12-19_2418209",
-   "name": "Lao Vang",
-   "age": "41",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Possession of Methamphetamine",
-   "more": 2,
-   "ts": 1797698481,
-   "photo": "photos/MAR_VANG_LAO_2026-12-19_2418209.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MOTZEL_SAMANTHA_2026-12-20",
+   "name": "Samantha L Motzel",
+   "age": "34",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1797787404,
+   "photo": null
+  },
+  {
+   "key": "FDL_RESOP_JENNIFER_2026-12-20",
+   "name": "Jennifer Cristena Resop",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Disorderly Conduct",
+   "more": 2,
+   "ts": 1797787002,
+   "photo": null
+  },
   {
    "key": "GREENE_MADISEN_2026-12-20",
    "name": "Madisen M Greene",
@@ -628,7 +650,7 @@
    "charge": "Charges Pending",
    "more": 4,
    "ts": 1797784074,
-   "photo": null
+   "photo": "photos/MKE_LEE_LEWIS_284332.jpg"
   },
   {
    "key": "MKE_CLEMENTS_TIMOTHY_345620",
@@ -669,10 +691,10 @@
    "age": "36",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "Criminal Damage to Property",
    "more": 2,
    "ts": 1797784065,
-   "photo": null
+   "photo": "photos/MKE_HANNAH_ASHLEY_648905.jpg"
   },
   {
    "key": "MKE_BRUMFIELD_JEROD_648906",
@@ -3698,50 +3720,6 @@
    "more": 0,
    "ts": 1797531449,
    "photo": "photos/KEN_MEITZEN_JEFFREY_2026-00006927.jpg"
-  },
-  {
-   "key": "MKE_THOMPSON_WILLIAM_639519",
-   "name": "William Thompson",
-   "age": "27",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797528443,
-   "photo": "photos/MKE_THOMPSON_WILLIAM_639519.jpg"
-  },
-  {
-   "key": "FDL_HOWARD_WILLIAM_2026-05-31",
-   "name": "William E Howard",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Probation Violation",
-   "more": 2,
-   "ts": 1797527778,
-   "photo": "photos/FDL_HOWARD_WILLIAM_2026-05-31.jpg"
-  },
-  {
-   "key": "FDL_ALEXANDER_RANDOLPH_2026-12-17",
-   "name": "Randolph Leonard Alexander",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "POSSESSION OF A FIREARM WHILE INTOXICATED (x2)",
-   "more": 4,
-   "ts": 1797527759,
-   "photo": "photos/FDL_ALEXANDER_RANDOLPH_2026-12-17.jpg"
-  },
-  {
-   "key": "KEN_ADAMS_MIGUEL_2026-00006926",
-   "name": "Miguel Joseph Adams",
-   "age": "54",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Felony",
-   "more": 0,
-   "ts": 1797527664,
-   "photo": "photos/KEN_ADAMS_MIGUEL_2026-00006926.jpg"
   },
   {
    "key": "MKE_JOHNSON_BRYAN_608680",
