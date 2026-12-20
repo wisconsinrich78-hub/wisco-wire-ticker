@@ -1,13 +1,79 @@
 {
- "updated": "2026-12-20T21:38:42+00:00",
+ "updated": "2026-12-20T22:38:43+00:00",
  "items": [
+  {
+   "key": "FDL_KING_DEANTERRIO_2026-12-20",
+   "name": "Deanterrio T King",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Warrant",
+   "more": 0,
+   "ts": 1797804982,
+   "photo": "photos/FDL_KING_DEANTERRIO_2026-12-20.jpg"
+  },
+  {
+   "key": "FDL_JOHNSON_CONNOR_2026-12-20",
+   "name": "Connor Scott Johnson",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Writ",
+   "more": 0,
+   "ts": 1797804980,
+   "photo": "photos/FDL_JOHNSON_CONNOR_2026-12-20.jpg"
+  },
+  {
+   "key": "FDL_DAVIS_JAMES_2026-12-20",
+   "name": "James Davis",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Failure to Appear / Warrants",
+   "more": 0,
+   "ts": 1797804966,
+   "photo": "photos/FDL_DAVIS_JAMES_2026-12-20.jpg"
+  },
+  {
+   "key": "KEN_PADILLAMEDINA_CRYSTAL_2026-00006986",
+   "name": "Crystal Padilla-Medina",
+   "age": "26",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797804458,
+   "photo": "photos/KEN_PADILLAMEDINA_CRYSTAL_2026-00006986.jpg"
+  },
+  {
+   "key": "MKE_MOUTON_MOSES_413740",
+   "name": "Moses M Mouton",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 4,
+   "ts": 1797803848,
+   "photo": null
+  },
+  {
+   "key": "MKE_KLEIST_JEFFREY_2001003",
+   "name": "Jeffrey Louis Kleist",
+   "age": "68",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797803846,
+   "photo": null
+  },
   {
    "key": "MKE_GAYTANGARCIA_DAVID_642395",
    "name": "David Esteban Gaytan-Garcia",
    "age": "22",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Reckless Driving-Endanger Safety (2nd+)",
    "more": 0,
    "ts": 1797802044,
    "photo": null
@@ -73,8 +139,8 @@
    "age": "21",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Possession of Marijuana - General Forfeiture",
+   "more": 1,
    "ts": 1797792608,
    "photo": null
   },
@@ -231,39 +297,6 @@
    "more": 3,
    "ts": 1797784072,
    "photo": "photos/MKE_CLEMENTS_TIMOTHY_345620.jpg"
-  },
-  {
-   "key": "MKE_OLGUINORTIZ_SERVANDO_648903",
-   "name": "Servando Olguin Ortiz",
-   "age": "37",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797784070,
-   "photo": "photos/MKE_OLGUINORTIZ_SERVANDO_648903.jpg"
-  },
-  {
-   "key": "MKE_NEGRETEPEDRO_CARLOS_648904",
-   "name": "Carlos Daniel Negrete Pedro",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797784068,
-   "photo": "photos/MKE_NEGRETEPEDRO_CARLOS_648904.jpg"
-  },
-  {
-   "key": "MKE_HANNAH_ASHLEY_648905",
-   "name": "Ashley N Hannah",
-   "age": "36",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Criminal Damage to Property",
-   "more": 2,
-   "ts": 1797784065,
-   "photo": "photos/MKE_HANNAH_ASHLEY_648905.jpg"
   },
   {
    "key": "FDL_FREY_PAUL_2026-12-20",
@@ -495,49 +528,82 @@
    "more": 0,
    "ts": 1797707784,
    "photo": null
-  },
-  {
-   "key": "GREEN_JOSHUA_2026-12-19",
-   "name": "Joshua C Green",
-   "age": "40",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1797704596,
-   "photo": null
-  },
-  {
-   "key": "ZAMORA_GUNNER_2026-12-19",
-   "name": "Gunner I Zamora",
-   "age": "31",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1797700997,
-   "photo": null
-  },
-  {
-   "key": "DOU_HENRY_KASSIDI_2026-12-19",
-   "name": "Kassidi M Henry",
-   "age": "32",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Disorderly Conduct",
-   "more": 2,
-   "ts": 1797700604,
-   "photo": "photos/DOU_HENRY_KASSIDI_2026-12-19.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "FDL_KING_DEANTERRIO_2026-12-20",
+   "name": "Deanterrio T King",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Warrant",
+   "more": 0,
+   "ts": 1797804982,
+   "photo": "photos/FDL_KING_DEANTERRIO_2026-12-20.jpg"
+  },
+  {
+   "key": "FDL_JOHNSON_CONNOR_2026-12-20",
+   "name": "Connor Scott Johnson",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Writ",
+   "more": 0,
+   "ts": 1797804980,
+   "photo": "photos/FDL_JOHNSON_CONNOR_2026-12-20.jpg"
+  },
+  {
+   "key": "FDL_DAVIS_JAMES_2026-12-20",
+   "name": "James Davis",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Failure to Appear / Warrants",
+   "more": 0,
+   "ts": 1797804966,
+   "photo": "photos/FDL_DAVIS_JAMES_2026-12-20.jpg"
+  },
+  {
+   "key": "KEN_PADILLAMEDINA_CRYSTAL_2026-00006986",
+   "name": "Crystal Padilla-Medina",
+   "age": "26",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797804458,
+   "photo": "photos/KEN_PADILLAMEDINA_CRYSTAL_2026-00006986.jpg"
+  },
+  {
+   "key": "MKE_MOUTON_MOSES_413740",
+   "name": "Moses M Mouton",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 4,
+   "ts": 1797803848,
+   "photo": null
+  },
+  {
+   "key": "MKE_KLEIST_JEFFREY_2001003",
+   "name": "Jeffrey Louis Kleist",
+   "age": "68",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797803846,
+   "photo": null
+  },
   {
    "key": "MKE_GAYTANGARCIA_DAVID_642395",
    "name": "David Esteban Gaytan-Garcia",
    "age": "22",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Reckless Driving-Endanger Safety (2nd+)",
    "more": 0,
    "ts": 1797802044,
    "photo": null
@@ -603,8 +669,8 @@
    "age": "21",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Possession of Marijuana - General Forfeiture",
+   "more": 1,
    "ts": 1797792608,
    "photo": null
   },
