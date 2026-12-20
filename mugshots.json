@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-20T01:37:16+00:00",
+ "updated": "2026-12-20T02:38:33+00:00",
  "items": [
+  {
+   "key": "MKE_COLE_ELI_367264",
+   "name": "Eli Cole",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797733648,
+   "photo": null
+  },
+  {
+   "key": "MKE_MOFFETT_LONNIE_410380",
+   "name": "Lonnie Demond Moffett",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1797733646,
+   "photo": null
+  },
+  {
+   "key": "MKE_POWELL_RAFAEL_502252",
+   "name": "Rafael Damarkus Powell",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1797733644,
+   "photo": null
+  },
+  {
+   "key": "MAR_KHANG_MIA_2026-12-19_125322",
+   "name": "Mia Lor Khang",
+   "age": "36",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Failure to Appear Warrant - Felony",
+   "more": 0,
+   "ts": 1797733211,
+   "photo": "photos/MAR_KHANG_MIA_2026-12-19_125322.jpg"
+  },
   {
    "key": "ERICKSON_JOSHUA_2026-12-19",
    "name": "Joshua R Erickson",
@@ -164,7 +208,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797710248,
-   "photo": null
+   "photo": "photos/MKE_PEREZGONZALEZ_JUAN_648896.jpg"
   },
   {
    "key": "MKE_RICHARDSON_KAYLA_648897",
@@ -175,7 +219,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797710246,
-   "photo": null
+   "photo": "photos/MKE_RICHARDSON_KAYLA_648897.jpg"
   },
   {
    "key": "FDL_QUEZADAMARTINEZ_EDILSON_2026-12-19",
@@ -241,7 +285,7 @@
    "charge": "Charges Pending",
    "more": 9,
    "ts": 1797701244,
-   "photo": null
+   "photo": "photos/MKE_WILLIAMS_ORASHATAIRA_648895.jpg"
   },
   {
    "key": "ZAMORA_GUNNER_2026-12-19",
@@ -275,28 +319,6 @@
    "more": 1,
    "ts": 1797699831,
    "photo": null
-  },
-  {
-   "key": "MKE_MCCRARY_CHAI_648893",
-   "name": "Chai Shalom Mccrary",
-   "age": "22",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797699451,
-   "photo": "photos/MKE_MCCRARY_CHAI_648893.jpg"
-  },
-  {
-   "key": "MKE_SMITH_ANDREA_648894",
-   "name": "Andrea Smith",
-   "age": "35",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797699449,
-   "photo": "photos/MKE_SMITH_ANDREA_648894.jpg"
   },
   {
    "key": "MAR_LANG_TAYLOR_2026-12-18_9233102",
@@ -376,17 +398,6 @@
    "photo": "photos/MAR_LOR_MENG_2026-12-19_749205.jpg"
   },
   {
-   "key": "MKE_GILLISPIE_ANDRE_418217",
-   "name": "Andre M Gillispie",
-   "age": "30",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1797697658,
-   "photo": "photos/MKE_GILLISPIE_ANDRE_418217.jpg"
-  },
-  {
    "key": "FDL_ELERT_MICHELLE_2026-12-19",
    "name": "Michelle Renee Elert",
    "age": "",
@@ -429,17 +440,6 @@
    "more": 0,
    "ts": 1797696961,
    "photo": "photos/DOU_HOUNSHELL_BRANDON_2026-12-19.jpg"
-  },
-  {
-   "key": "DOU_STELTZ_MATTHEW_2026-12-19",
-   "name": "Matthew J Steltz",
-   "age": "35",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Disorderly Conduct",
-   "more": 4,
-   "ts": 1797696959,
-   "photo": "photos/DOU_STELTZ_MATTHEW_2026-12-19.jpg"
   },
   {
    "key": "TREM_ROTH_MICHAEL_5367",
@@ -532,6 +532,50 @@
  ],
  "all_items": [
   {
+   "key": "MKE_COLE_ELI_367264",
+   "name": "Eli Cole",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797733648,
+   "photo": null
+  },
+  {
+   "key": "MKE_MOFFETT_LONNIE_410380",
+   "name": "Lonnie Demond Moffett",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1797733646,
+   "photo": null
+  },
+  {
+   "key": "MKE_POWELL_RAFAEL_502252",
+   "name": "Rafael Damarkus Powell",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1797733644,
+   "photo": null
+  },
+  {
+   "key": "MAR_KHANG_MIA_2026-12-19_125322",
+   "name": "Mia Lor Khang",
+   "age": "36",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Failure to Appear Warrant - Felony",
+   "more": 0,
+   "ts": 1797733211,
+   "photo": "photos/MAR_KHANG_MIA_2026-12-19_125322.jpg"
+  },
+  {
    "key": "ERICKSON_JOSHUA_2026-12-19",
    "name": "Joshua R Erickson",
    "age": "45",
@@ -694,7 +738,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797710248,
-   "photo": null
+   "photo": "photos/MKE_PEREZGONZALEZ_JUAN_648896.jpg"
   },
   {
    "key": "MKE_RICHARDSON_KAYLA_648897",
@@ -705,7 +749,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797710246,
-   "photo": null
+   "photo": "photos/MKE_RICHARDSON_KAYLA_648897.jpg"
   },
   {
    "key": "FDL_QUEZADAMARTINEZ_EDILSON_2026-12-19",
@@ -771,7 +815,7 @@
    "charge": "Charges Pending",
    "more": 9,
    "ts": 1797701244,
-   "photo": null
+   "photo": "photos/MKE_WILLIAMS_ORASHATAIRA_648895.jpg"
   },
   {
    "key": "ZAMORA_GUNNER_2026-12-19",
@@ -3709,6 +3753,17 @@
    "more": 2,
    "ts": 1797478053,
    "photo": "photos/MKE_VINSON_TERRI_385090.jpg"
+  },
+  {
+   "key": "MKE_WEST_DAVONTE_648851",
+   "name": "Davonte M West",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Battery",
+   "more": 5,
+   "ts": 1797474450,
+   "photo": "photos/MKE_WEST_DAVONTE_648851.jpg"
   },
   {
    "key": "MKE_GAGNONE_GIOVANNI_648852",
