@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-20T03:38:42+00:00",
+ "updated": "2026-12-20T04:11:13+00:00",
  "items": [
+  {
+   "key": "MKE_PARROTT_DEWAYNE_282562",
+   "name": "Dewayne T Parrott",
+   "age": "44",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1797739048,
+   "photo": null
+  },
   {
    "key": "MAR_PAGEL_MAKAHLA_2026-12-19",
    "name": "Makahla V Pagel",
@@ -285,17 +296,6 @@
    "charge": "",
    "more": 0,
    "ts": 1797707784,
-   "photo": null
-  },
-  {
-   "key": "MKE_PEEL_ROBERT_397573",
-   "name": "Robert Peel",
-   "age": "34",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1797706651,
    "photo": null
   },
   {
@@ -532,6 +532,17 @@
  ],
  "all_items": [
   {
+   "key": "MKE_PARROTT_DEWAYNE_282562",
+   "name": "Dewayne T Parrott",
+   "age": "44",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1797739048,
+   "photo": null
+  },
+  {
    "key": "MAR_PAGEL_MAKAHLA_2026-12-19",
    "name": "Makahla V Pagel",
    "age": "22",
@@ -826,7 +837,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1797706651,
-   "photo": null
+   "photo": "photos/MKE_PEEL_ROBERT_397573.jpg"
   },
   {
    "key": "MKE_PALADINO_DUANE_227209",
