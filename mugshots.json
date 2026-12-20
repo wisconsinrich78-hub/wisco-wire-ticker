@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-20T00:15:51+00:00",
+ "updated": "2026-12-20T00:38:50+00:00",
  "items": [
+  {
+   "key": "MKE_COCHRAN_PHILLIP_613723",
+   "name": "Phillip Alexander Cochran",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797726465,
+   "photo": null
+  },
+  {
+   "key": "MKE_REYES_MIGUEL_2048794",
+   "name": "Miguel A Reyes",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 9,
+   "ts": 1797726463,
+   "photo": null
+  },
+  {
+   "key": "BASHAW_ANTHONY_2026-12-19",
+   "name": "Anthony P Bashaw",
+   "age": "42",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Operating While Under the Influence (4th)",
+   "more": 0,
+   "ts": 1797726200,
+   "photo": null
+  },
+  {
+   "key": "KEN_WIJAYAWARDHANA_KAMAYA_2026-00006964",
+   "name": "Kamaya Ar Wijayawardhana",
+   "age": "20",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1797726115,
+   "photo": null
+  },
   {
    "key": "MAR_PATTERSON_JOSEPH_2026-12-19_2741905",
    "name": "Joseph Robert Patterson",
@@ -307,7 +351,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1797697658,
-   "photo": null
+   "photo": "photos/MKE_GILLISPIE_ANDRE_418217.jpg"
   },
   {
    "key": "MKE_SWIFT_SHANTIA_504413",
@@ -319,39 +363,6 @@
    "more": 0,
    "ts": 1797697657,
    "photo": "photos/MKE_SWIFT_SHANTIA_504413.jpg"
-  },
-  {
-   "key": "MKE_PIERCE_LEE_533901",
-   "name": "Lee Andrew Pierce",
-   "age": "32",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1797697655,
-   "photo": "photos/MKE_PIERCE_LEE_533901.jpg"
-  },
-  {
-   "key": "MKE_HUGHES_KEYON_605495",
-   "name": "Keyon L Hughes",
-   "age": "45",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1797697653,
-   "photo": "photos/MKE_HUGHES_KEYON_605495.jpg"
-  },
-  {
-   "key": "MKE_ISABELL_BARRON_629380",
-   "name": "Barron Elajah Isabell",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797697652,
-   "photo": "photos/MKE_ISABELL_BARRON_629380.jpg"
   },
   {
    "key": "FDL_ELERT_MICHELLE_2026-12-19",
@@ -517,20 +528,53 @@
    "more": 0,
    "ts": 1797639379,
    "photo": "photos/FDL_MORALES_ANTONIO_2026-12-18.jpg"
-  },
-  {
-   "key": "JEFFERSON_CHRISTOPHER_2026-12-18",
-   "name": "Christopher Vance Jefferson",
-   "age": "56",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 0,
-   "ts": 1797635031,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_COCHRAN_PHILLIP_613723",
+   "name": "Phillip Alexander Cochran",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797726465,
+   "photo": null
+  },
+  {
+   "key": "MKE_REYES_MIGUEL_2048794",
+   "name": "Miguel A Reyes",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 9,
+   "ts": 1797726463,
+   "photo": null
+  },
+  {
+   "key": "BASHAW_ANTHONY_2026-12-19",
+   "name": "Anthony P Bashaw",
+   "age": "42",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Operating While Under the Influence (4th)",
+   "more": 0,
+   "ts": 1797726200,
+   "photo": null
+  },
+  {
+   "key": "KEN_WIJAYAWARDHANA_KAMAYA_2026-00006964",
+   "name": "Kamaya Ar Wijayawardhana",
+   "age": "20",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1797726115,
+   "photo": null
+  },
   {
    "key": "MAR_PATTERSON_JOSEPH_2026-12-19_2741905",
    "name": "Joseph Robert Patterson",
@@ -837,7 +881,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1797697658,
-   "photo": null
+   "photo": "photos/MKE_GILLISPIE_ANDRE_418217.jpg"
   },
   {
    "key": "MKE_SWIFT_SHANTIA_504413",
