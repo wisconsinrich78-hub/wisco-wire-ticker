@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-20T04:11:13+00:00",
+ "updated": "2026-12-20T04:38:51+00:00",
  "items": [
+  {
+   "key": "DAVIS_KENT_2026-12-19",
+   "name": "Kent N Davis",
+   "age": "19",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Carry Concealed Weapon",
+   "more": 2,
+   "ts": 1797740600,
+   "photo": null
+  },
+  {
+   "key": "MAR_WALTERS_DIMITRI_2026-12-19",
+   "name": "Dimitri Andreas Walters",
+   "age": "35",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Bail Jumping-Felony",
+   "more": 3,
+   "ts": 1797740394,
+   "photo": "photos/MAR_WALTERS_DIMITRI_2026-12-19.jpg"
+  },
+  {
+   "key": "KEN_GARZA_KENNETH_2026-00006967",
+   "name": "Kenneth Garza",
+   "age": "47",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 2,
+   "ts": 1797740387,
+   "photo": "photos/KEN_GARZA_KENNETH_2026-00006967.jpg"
+  },
+  {
+   "key": "FDL_MATTHEWS_ANTHONY_2026-12-19",
+   "name": "Anthony P Matthews",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Misdemeanor Bail Jumping",
+   "more": 1,
+   "ts": 1797740185,
+   "photo": "photos/FDL_MATTHEWS_ANTHONY_2026-12-19.jpg"
+  },
   {
    "key": "MKE_PARROTT_DEWAYNE_282562",
    "name": "Dewayne T Parrott",
@@ -277,17 +321,6 @@
    "photo": "photos/MKE_PEREZGONZALEZ_JUAN_648896.jpg"
   },
   {
-   "key": "MKE_RICHARDSON_KAYLA_648897",
-   "name": "Kayla L Richardson",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797710246,
-   "photo": "photos/MKE_RICHARDSON_KAYLA_648897.jpg"
-  },
-  {
    "key": "FDL_QUEZADAMARTINEZ_EDILSON_2026-12-19",
    "name": "Edilson R Quezada Martinez",
    "age": "",
@@ -431,17 +464,6 @@
    "photo": null
   },
   {
-   "key": "DOU_LAPLANTE_ZACHARY_2026-12-19",
-   "name": "Zachary R Laplante",
-   "age": "22",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "OWI Alcohol or Drugs",
-   "more": 0,
-   "ts": 1797696963,
-   "photo": "photos/DOU_LAPLANTE_ZACHARY_2026-12-19.jpg"
-  },
-  {
    "key": "TREM_ROTH_MICHAEL_5367",
    "name": "Michael John Roth",
    "age": "47",
@@ -506,31 +528,53 @@
    "more": 1,
    "ts": 1797653028,
    "photo": null
-  },
-  {
-   "key": "THOMAS_ALEXIS_2026-12-18",
-   "name": "Alexis A Thomas",
-   "age": "41",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1797649435,
-   "photo": null
-  },
-  {
-   "key": "HEATH_LEE_2026-12-18",
-   "name": "Lee J Heath",
-   "age": "49",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Criminal Damage to Property",
-   "more": 2,
-   "ts": 1797647000,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "DAVIS_KENT_2026-12-19",
+   "name": "Kent N Davis",
+   "age": "19",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Carry Concealed Weapon",
+   "more": 2,
+   "ts": 1797740600,
+   "photo": null
+  },
+  {
+   "key": "MAR_WALTERS_DIMITRI_2026-12-19",
+   "name": "Dimitri Andreas Walters",
+   "age": "35",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Bail Jumping-Felony",
+   "more": 3,
+   "ts": 1797740394,
+   "photo": "photos/MAR_WALTERS_DIMITRI_2026-12-19.jpg"
+  },
+  {
+   "key": "KEN_GARZA_KENNETH_2026-00006967",
+   "name": "Kenneth Garza",
+   "age": "47",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 2,
+   "ts": 1797740387,
+   "photo": "photos/KEN_GARZA_KENNETH_2026-00006967.jpg"
+  },
+  {
+   "key": "FDL_MATTHEWS_ANTHONY_2026-12-19",
+   "name": "Anthony P Matthews",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Misdemeanor Bail Jumping",
+   "more": 1,
+   "ts": 1797740185,
+   "photo": "photos/FDL_MATTHEWS_ANTHONY_2026-12-19.jpg"
+  },
   {
    "key": "MKE_PARROTT_DEWAYNE_282562",
    "name": "Dewayne T Parrott",
