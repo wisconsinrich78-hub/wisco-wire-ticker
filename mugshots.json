@@ -1,13 +1,57 @@
 {
- "updated": "2026-12-20T00:49:51+00:00",
+ "updated": "2026-12-20T01:37:16+00:00",
  "items": [
+  {
+   "key": "ERICKSON_JOSHUA_2026-12-19",
+   "name": "Joshua R Erickson",
+   "age": "45",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Strangulation and Suffocation",
+   "more": 2,
+   "ts": 1797729798,
+   "photo": null
+  },
+  {
+   "key": "FDL_SMITH_WANDA_2026-12-19",
+   "name": "Wanda J Smith",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1797729392,
+   "photo": "photos/FDL_SMITH_WANDA_2026-12-19.jpg"
+  },
+  {
+   "key": "KEN_WIJAYAWARDHANA_KAMAYA_2026-00006964",
+   "name": "Kamaya Ar Wijayawardhana",
+   "age": "20",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1797729238,
+   "photo": null
+  },
+  {
+   "key": "KEN_JOHNSON_JAIDAH_2026-00006965",
+   "name": "Jaidah Janae Johnson",
+   "age": "18",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1797729179,
+   "photo": "photos/KEN_JOHNSON_JAIDAH_2026-00006965.jpg"
+  },
   {
    "key": "MKE_COCHRAN_PHILLIP_613723",
    "name": "Phillip Alexander Cochran",
    "age": "35",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Possession of Cocaine/Coca",
    "more": 0,
    "ts": 1797726465,
    "photo": null
@@ -32,17 +76,6 @@
    "charge": "Operating While Under the Influence (4th)",
    "more": 0,
    "ts": 1797726200,
-   "photo": null
-  },
-  {
-   "key": "KEN_WIJAYAWARDHANA_KAMAYA_2026-00006964",
-   "name": "Kamaya Ar Wijayawardhana",
-   "age": "20",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1797726115,
    "photo": null
   },
   {
@@ -73,8 +106,8 @@
    "age": "22",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Disorderly Conduct",
+   "more": 1,
    "ts": 1797722156,
    "photo": null
   },
@@ -354,17 +387,6 @@
    "photo": "photos/MKE_GILLISPIE_ANDRE_418217.jpg"
   },
   {
-   "key": "MKE_SWIFT_SHANTIA_504413",
-   "name": "Shantia L Swift",
-   "age": "36",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797697657,
-   "photo": "photos/MKE_SWIFT_SHANTIA_504413.jpg"
-  },
-  {
    "key": "FDL_ELERT_MICHELLE_2026-12-19",
    "name": "Michelle Renee Elert",
    "age": "",
@@ -506,38 +528,60 @@
    "more": 2,
    "ts": 1797647000,
    "photo": null
-  },
-  {
-   "key": "HUGHES_CURTIS_2026-12-18",
-   "name": "Curtis A Hughes",
-   "age": "34",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Felony",
-   "more": 1,
-   "ts": 1797645832,
-   "photo": null
-  },
-  {
-   "key": "FDL_MORALES_ANTONIO_2026-12-18",
-   "name": "Antonio Joseph Morales",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1797639379,
-   "photo": "photos/FDL_MORALES_ANTONIO_2026-12-18.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "ERICKSON_JOSHUA_2026-12-19",
+   "name": "Joshua R Erickson",
+   "age": "45",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Strangulation and Suffocation",
+   "more": 2,
+   "ts": 1797729798,
+   "photo": null
+  },
+  {
+   "key": "FDL_SMITH_WANDA_2026-12-19",
+   "name": "Wanda J Smith",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1797729392,
+   "photo": "photos/FDL_SMITH_WANDA_2026-12-19.jpg"
+  },
+  {
+   "key": "KEN_WIJAYAWARDHANA_KAMAYA_2026-00006964",
+   "name": "Kamaya Ar Wijayawardhana",
+   "age": "20",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1797729238,
+   "photo": null
+  },
+  {
+   "key": "KEN_JOHNSON_JAIDAH_2026-00006965",
+   "name": "Jaidah Janae Johnson",
+   "age": "18",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1797729179,
+   "photo": "photos/KEN_JOHNSON_JAIDAH_2026-00006965.jpg"
+  },
   {
    "key": "MKE_COCHRAN_PHILLIP_613723",
    "name": "Phillip Alexander Cochran",
    "age": "35",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Possession of Cocaine/Coca",
    "more": 0,
    "ts": 1797726465,
    "photo": null
@@ -562,17 +606,6 @@
    "charge": "Operating While Under the Influence (4th)",
    "more": 0,
    "ts": 1797726200,
-   "photo": null
-  },
-  {
-   "key": "KEN_WIJAYAWARDHANA_KAMAYA_2026-00006964",
-   "name": "Kamaya Ar Wijayawardhana",
-   "age": "20",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1797726115,
    "photo": null
   },
   {
@@ -603,8 +636,8 @@
    "age": "22",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Disorderly Conduct",
+   "more": 1,
    "ts": 1797722156,
    "photo": null
   },
@@ -3188,8 +3221,8 @@
    "age": "34",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 11,
+   "charge": "Battery",
+   "more": 37,
    "ts": 1797524862,
    "photo": "photos/MKE_BOWERS_JONATHAN_379330.jpg"
   },
