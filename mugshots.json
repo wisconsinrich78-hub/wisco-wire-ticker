@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-20T02:38:33+00:00",
+ "updated": "2026-12-20T03:31:25+00:00",
  "items": [
+  {
+   "key": "MKE_HARRIS_TYANGELA_648899",
+   "name": "Tyangela Harris",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Contempt of Court-Nonsummary/Punitive Sanction",
+   "more": 0,
+   "ts": 1797737259,
+   "photo": null
+  },
+  {
+   "key": "MKE_TAYLOR_CHANITA_2064641",
+   "name": "Chanita C Taylor",
+   "age": "34",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1797737258,
+   "photo": null
+  },
+  {
+   "key": "KEN_MEVS_BENJAMIN_2026-00006966",
+   "name": "Benjamin W Mevs",
+   "age": "32",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Probation and Parole - Felony",
+   "more": 0,
+   "ts": 1797736952,
+   "photo": null
+  },
+  {
+   "key": "DOU_LAROCQUE_RAYMOND_2026-12-19",
+   "name": "Raymond E Larocque",
+   "age": "38",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 2,
+   "ts": 1797736612,
+   "photo": null
+  },
   {
    "key": "MKE_COLE_ELI_367264",
    "name": "Eli Cole",
@@ -98,7 +142,7 @@
    "charge": "Possession of Cocaine/Coca",
    "more": 0,
    "ts": 1797726465,
-   "photo": null
+   "photo": "photos/MKE_COCHRAN_PHILLIP_613723.jpg"
   },
   {
    "key": "MKE_REYES_MIGUEL_2048794",
@@ -244,17 +288,6 @@
    "photo": null
   },
   {
-   "key": "MKE_PALADINO_DUANE_227209",
-   "name": "Duane Paladino",
-   "age": "65",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797704855,
-   "photo": "photos/MKE_PALADINO_DUANE_227209.jpg"
-  },
-  {
    "key": "GREEN_JOSHUA_2026-12-19",
    "name": "Joshua C Green",
    "age": "40",
@@ -264,28 +297,6 @@
    "more": 0,
    "ts": 1797704596,
    "photo": null
-  },
-  {
-   "key": "MKE_JORDAN_MONTRELL_615607",
-   "name": "Montrell D Jordan",
-   "age": "28",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797701246,
-   "photo": "photos/MKE_JORDAN_MONTRELL_615607.jpg"
-  },
-  {
-   "key": "MKE_WILLIAMS_ORASHATAIRA_648895",
-   "name": "Ora-Shataira Williams",
-   "age": "33",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 9,
-   "ts": 1797701244,
-   "photo": "photos/MKE_WILLIAMS_ORASHATAIRA_648895.jpg"
   },
   {
    "key": "ZAMORA_GUNNER_2026-12-19",
@@ -431,17 +442,6 @@
    "photo": "photos/DOU_HOUNSHELL_CODY_2026-12-19.jpg"
   },
   {
-   "key": "DOU_HOUNSHELL_BRANDON_2026-12-19",
-   "name": "Brandon M Hounshell",
-   "age": "27",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Warrant Arrest",
-   "more": 0,
-   "ts": 1797696961,
-   "photo": "photos/DOU_HOUNSHELL_BRANDON_2026-12-19.jpg"
-  },
-  {
    "key": "TREM_ROTH_MICHAEL_5367",
    "name": "Michael John Roth",
    "age": "47",
@@ -531,6 +531,50 @@
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_HARRIS_TYANGELA_648899",
+   "name": "Tyangela Harris",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Contempt of Court-Nonsummary/Punitive Sanction",
+   "more": 0,
+   "ts": 1797737259,
+   "photo": null
+  },
+  {
+   "key": "MKE_TAYLOR_CHANITA_2064641",
+   "name": "Chanita C Taylor",
+   "age": "34",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1797737258,
+   "photo": null
+  },
+  {
+   "key": "KEN_MEVS_BENJAMIN_2026-00006966",
+   "name": "Benjamin W Mevs",
+   "age": "32",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Probation and Parole - Felony",
+   "more": 0,
+   "ts": 1797736952,
+   "photo": null
+  },
+  {
+   "key": "DOU_LAROCQUE_RAYMOND_2026-12-19",
+   "name": "Raymond E Larocque",
+   "age": "38",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 2,
+   "ts": 1797736612,
+   "photo": null
+  },
   {
    "key": "MKE_COLE_ELI_367264",
    "name": "Eli Cole",
@@ -628,7 +672,7 @@
    "charge": "Possession of Cocaine/Coca",
    "more": 0,
    "ts": 1797726465,
-   "photo": null
+   "photo": "photos/MKE_COCHRAN_PHILLIP_613723.jpg"
   },
   {
    "key": "MKE_REYES_MIGUEL_2048794",
