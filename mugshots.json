@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-20T07:53:39+00:00",
+ "updated": "2026-12-20T08:38:12+00:00",
  "items": [
+  {
+   "key": "MKE_BRENNAN_JOSEPH_312325",
+   "name": "Joseph Edward Brennan",
+   "age": "58",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797755270,
+   "photo": null
+  },
+  {
+   "key": "MKE_LECHUGA_CHRISTOPHER_619182",
+   "name": "Christopher A Lechuga",
+   "age": "27",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1797755268,
+   "photo": null
+  },
+  {
+   "key": "KEN_SLIVINSKI_ANDREW_2026-00006972",
+   "name": "Andrew Joseph Slivinski",
+   "age": "28",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797754189,
+   "photo": null
+  },
+  {
+   "key": "MKE_CAMPBELL_JORDAN_609263",
+   "name": "Jordan D Campbell",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 4,
+   "ts": 1797753473,
+   "photo": null
+  },
+  {
+   "key": "MKE_MALDONADO_JASMEIRY_648902",
+   "name": "Jasmeiry Maldonado",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797753470,
+   "photo": null
+  },
   {
    "key": "BASLEY_ROSHEDA_2026-12-20",
    "name": "Rosheda J Basley",
@@ -109,7 +164,7 @@
    "charge": "Charges Pending",
    "more": 15,
    "ts": 1797744444,
-   "photo": null
+   "photo": "photos/MKE_SANDERS_JAMAL_345224.jpg"
   },
   {
    "key": "MKE_POSTLEWAITE_TREMAYNE_290885",
@@ -120,7 +175,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797742664,
-   "photo": null
+   "photo": "photos/MKE_POSTLEWAITE_TREMAYNE_290885.jpg"
   },
   {
    "key": "MKE_HEMPHILL_JOSHUA_627791",
@@ -131,7 +186,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797742661,
-   "photo": null
+   "photo": "photos/MKE_HEMPHILL_JOSHUA_627791.jpg"
   },
   {
    "key": "MKE_MILLER_LOUIS_648900",
@@ -142,7 +197,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1797742660,
-   "photo": null
+   "photo": "photos/MKE_MILLER_LOUIS_648900.jpg"
   },
   {
    "key": "DAVIS_KENT_2026-12-19",
@@ -189,17 +244,6 @@
    "photo": "photos/FDL_MATTHEWS_ANTHONY_2026-12-19.jpg"
   },
   {
-   "key": "MKE_PARROTT_DEWAYNE_282562",
-   "name": "Dewayne T Parrott",
-   "age": "44",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1797739048,
-   "photo": null
-  },
-  {
    "key": "MAR_PAGEL_MAKAHLA_2026-12-19",
    "name": "Makahla V Pagel",
    "age": "22",
@@ -211,39 +255,6 @@
    "photo": null
   },
   {
-   "key": "MKE_HARRIS_TYANGELA_648899",
-   "name": "Tyangela Harris",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Contempt of Court-Nonsummary/Punitive Sanction",
-   "more": 0,
-   "ts": 1797737259,
-   "photo": "photos/MKE_HARRIS_TYANGELA_648899.jpg"
-  },
-  {
-   "key": "MKE_TAYLOR_CHANITA_2064641",
-   "name": "Chanita C Taylor",
-   "age": "34",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1797737258,
-   "photo": "photos/MKE_TAYLOR_CHANITA_2064641.jpg"
-  },
-  {
-   "key": "KEN_MEVS_BENJAMIN_2026-00006966",
-   "name": "Benjamin W Mevs",
-   "age": "32",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Felony",
-   "more": 0,
-   "ts": 1797736952,
-   "photo": null
-  },
-  {
    "key": "DOU_LAROCQUE_RAYMOND_2026-12-19",
    "name": "Raymond E Larocque",
    "age": "38",
@@ -252,17 +263,6 @@
    "charge": "Disorderly Conduct",
    "more": 2,
    "ts": 1797736612,
-   "photo": null
-  },
-  {
-   "key": "MKE_COLE_ELI_367264",
-   "name": "Eli Cole",
-   "age": "42",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797733648,
    "photo": null
   },
   {
@@ -532,6 +532,61 @@
  ],
  "all_items": [
   {
+   "key": "MKE_BRENNAN_JOSEPH_312325",
+   "name": "Joseph Edward Brennan",
+   "age": "58",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797755270,
+   "photo": null
+  },
+  {
+   "key": "MKE_LECHUGA_CHRISTOPHER_619182",
+   "name": "Christopher A Lechuga",
+   "age": "27",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1797755268,
+   "photo": null
+  },
+  {
+   "key": "KEN_SLIVINSKI_ANDREW_2026-00006972",
+   "name": "Andrew Joseph Slivinski",
+   "age": "28",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797754189,
+   "photo": null
+  },
+  {
+   "key": "MKE_CAMPBELL_JORDAN_609263",
+   "name": "Jordan D Campbell",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 4,
+   "ts": 1797753473,
+   "photo": null
+  },
+  {
+   "key": "MKE_MALDONADO_JASMEIRY_648902",
+   "name": "Jasmeiry Maldonado",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797753470,
+   "photo": null
+  },
+  {
    "key": "BASLEY_ROSHEDA_2026-12-20",
    "name": "Rosheda J Basley",
    "age": "44",
@@ -639,7 +694,7 @@
    "charge": "Charges Pending",
    "more": 15,
    "ts": 1797744444,
-   "photo": null
+   "photo": "photos/MKE_SANDERS_JAMAL_345224.jpg"
   },
   {
    "key": "MKE_POSTLEWAITE_TREMAYNE_290885",
@@ -650,7 +705,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797742664,
-   "photo": null
+   "photo": "photos/MKE_POSTLEWAITE_TREMAYNE_290885.jpg"
   },
   {
    "key": "MKE_HEMPHILL_JOSHUA_627791",
@@ -661,7 +716,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797742661,
-   "photo": null
+   "photo": "photos/MKE_HEMPHILL_JOSHUA_627791.jpg"
   },
   {
    "key": "MKE_MILLER_LOUIS_648900",
@@ -672,7 +727,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1797742660,
-   "photo": null
+   "photo": "photos/MKE_MILLER_LOUIS_648900.jpg"
   },
   {
    "key": "DAVIS_KENT_2026-12-19",
@@ -727,7 +782,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1797739048,
-   "photo": null
+   "photo": "photos/MKE_PARROTT_DEWAYNE_282562.jpg"
   },
   {
    "key": "MAR_PAGEL_MAKAHLA_2026-12-19",
@@ -793,7 +848,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797733648,
-   "photo": null
+   "photo": "photos/MKE_COLE_ELI_367264.jpg"
   },
   {
    "key": "MKE_MOFFETT_LONNIE_410380",
@@ -804,7 +859,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1797733646,
-   "photo": null
+   "photo": "photos/MKE_MOFFETT_LONNIE_410380.jpg"
   },
   {
    "key": "MKE_POWELL_RAFAEL_502252",
@@ -3744,17 +3799,6 @@
    "photo": null
   },
   {
-   "key": "MKE_ULIK_ANN_648854",
-   "name": "Ann L Ulik",
-   "age": "48",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797496047,
-   "photo": "photos/MKE_ULIK_ANN_648854.jpg"
-  },
-  {
    "key": "MAR_KOHEL_DYLAN_2026-12-16",
    "name": "Dylan Miguel Thomas Kohel",
    "age": "29",
@@ -3766,17 +3810,6 @@
    "photo": "photos/MAR_KOHEL_DYLAN_2026-12-16.jpg"
   },
   {
-   "key": "MAR_YAEGER_CLINT_2026-12-16",
-   "name": "Clint Jameson Yaeger",
-   "age": "36",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1797495946,
-   "photo": "photos/MAR_YAEGER_CLINT_2026-12-16.jpg"
-  },
-  {
    "key": "MAR_BOSMA_ALEXIS_2026-12-16",
    "name": "Alexis Renee Bosma",
    "age": "30",
@@ -3786,50 +3819,6 @@
    "more": 3,
    "ts": 1797495889,
    "photo": "photos/MAR_BOSMA_ALEXIS_2026-12-16.jpg"
-  },
-  {
-   "key": "MAR_JOHNSON_JOE_2026-12-16",
-   "name": "Joe Therril Johnson",
-   "age": "35",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Failure to Appear Warrant - Misdemeanor",
-   "more": 0,
-   "ts": 1797495818,
-   "photo": "photos/MAR_JOHNSON_JOE_2026-12-16.jpg"
-  },
-  {
-   "key": "MAR_DOBSON_WHITNEY_2026-12-16",
-   "name": "Whitney Marie Dobson",
-   "age": "31",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Writ Ad Prosequendum",
-   "more": 0,
-   "ts": 1797495749,
-   "photo": "photos/MAR_DOBSON_WHITNEY_2026-12-16.jpg"
-  },
-  {
-   "key": "MAR_WELLS_JOSHUA_2026-12-17",
-   "name": "Joshua Larry Wells",
-   "age": "48",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1797495589,
-   "photo": "photos/MAR_WELLS_JOSHUA_2026-12-17.jpg"
-  },
-  {
-   "key": "KEN_ZINN_JAVAR_2026-00006921",
-   "name": "Javar Malik Zinn",
-   "age": "21",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Misd",
-   "more": 0,
-   "ts": 1797495007,
-   "photo": "photos/KEN_ZINN_JAVAR_2026-00006921.jpg"
   },
   {
    "key": "KEN_URIBE_MELEENA_2026-00006920",
@@ -3863,17 +3852,6 @@
    "more": 1,
    "ts": 1797494341,
    "photo": "photos/KEN_PETTY_AMAURI_2026-00006915.jpg"
-  },
-  {
-   "key": "KEN_OLRICH_JASON_2026-00006905",
-   "name": "Jason Allen Olrich",
-   "age": "44",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Return on Writ",
-   "more": 0,
-   "ts": 1797494229,
-   "photo": "photos/KEN_OLRICH_JASON_2026-00006905.jpg"
   },
   {
    "key": "KEN_KERLEY_STEVEN_2026-00006917",
