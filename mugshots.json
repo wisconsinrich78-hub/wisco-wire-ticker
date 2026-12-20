@@ -1,14 +1,69 @@
 {
- "updated": "2026-12-20T05:30:58+00:00",
+ "updated": "2026-12-20T06:39:16+00:00",
  "items": [
+  {
+   "key": "MKE_DAVIS_LAUREN_648901",
+   "name": "Lauren Michaela Davis",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1797748060,
+   "photo": null
+  },
+  {
+   "key": "KEN_SANCHEZ_KERIGAN_2026-00006968",
+   "name": "Kerigan Michelle Sanchez",
+   "age": "29",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 2,
+   "ts": 1797747521,
+   "photo": "photos/KEN_SANCHEZ_KERIGAN_2026-00006968.jpg"
+  },
+  {
+   "key": "KEN_JOHNSON_SEQUORA_2026-00006969",
+   "name": "Sequora Keshan Johnson",
+   "age": "34",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Unauth Use of Entity'S Id or Document to Obtain Value or Benefit",
+   "more": 5,
+   "ts": 1797747352,
+   "photo": null
+  },
+  {
+   "key": "KEN_HAUPT_CHRISTOPHER_2026-00006961",
+   "name": "Christopher Lee Haupt",
+   "age": "47",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Probation and Parole - Felony",
+   "more": 0,
+   "ts": 1797747314,
+   "photo": "photos/KEN_HAUPT_CHRISTOPHER_2026-00006961.jpg"
+  },
+  {
+   "key": "KEN_DAVIES_CHARLES_2026-00006960",
+   "name": "Charles Lynne Davies",
+   "age": "60",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Probation and Parole - Felony",
+   "more": 0,
+   "ts": 1797747244,
+   "photo": "photos/KEN_DAVIES_CHARLES_2026-00006960.jpg"
+  },
   {
    "key": "MKE_SANDERS_JAMAL_345224",
    "name": "Jamal Lamonte Sanders",
    "age": "50",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 15,
    "ts": 1797744444,
    "photo": null
   },
@@ -120,7 +175,7 @@
    "charge": "Contempt of Court-Nonsummary/Punitive Sanction",
    "more": 0,
    "ts": 1797737259,
-   "photo": null
+   "photo": "photos/MKE_HARRIS_TYANGELA_648899.jpg"
   },
   {
    "key": "MKE_TAYLOR_CHANITA_2064641",
@@ -178,17 +233,6 @@
    "photo": null
   },
   {
-   "key": "MKE_POWELL_RAFAEL_502252",
-   "name": "Rafael Damarkus Powell",
-   "age": "30",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1797733644,
-   "photo": null
-  },
-  {
    "key": "MAR_KHANG_MIA_2026-12-19_125322",
    "name": "Mia Lor Khang",
    "age": "36",
@@ -220,50 +264,6 @@
    "more": 1,
    "ts": 1797729392,
    "photo": "photos/FDL_SMITH_WANDA_2026-12-19.jpg"
-  },
-  {
-   "key": "KEN_WIJAYAWARDHANA_KAMAYA_2026-00006964",
-   "name": "Kamaya Ar Wijayawardhana",
-   "age": "20",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1797729238,
-   "photo": null
-  },
-  {
-   "key": "KEN_JOHNSON_JAIDAH_2026-00006965",
-   "name": "Jaidah Janae Johnson",
-   "age": "18",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1797729179,
-   "photo": "photos/KEN_JOHNSON_JAIDAH_2026-00006965.jpg"
-  },
-  {
-   "key": "MKE_COCHRAN_PHILLIP_613723",
-   "name": "Phillip Alexander Cochran",
-   "age": "35",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Possession of Cocaine/Coca",
-   "more": 0,
-   "ts": 1797726465,
-   "photo": "photos/MKE_COCHRAN_PHILLIP_613723.jpg"
-  },
-  {
-   "key": "MKE_REYES_MIGUEL_2048794",
-   "name": "Miguel A Reyes",
-   "age": "37",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 9,
-   "ts": 1797726463,
-   "photo": null
   },
   {
    "key": "BASHAW_ANTHONY_2026-12-19",
@@ -532,13 +532,68 @@
  ],
  "all_items": [
   {
+   "key": "MKE_DAVIS_LAUREN_648901",
+   "name": "Lauren Michaela Davis",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1797748060,
+   "photo": null
+  },
+  {
+   "key": "KEN_SANCHEZ_KERIGAN_2026-00006968",
+   "name": "Kerigan Michelle Sanchez",
+   "age": "29",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 2,
+   "ts": 1797747521,
+   "photo": "photos/KEN_SANCHEZ_KERIGAN_2026-00006968.jpg"
+  },
+  {
+   "key": "KEN_JOHNSON_SEQUORA_2026-00006969",
+   "name": "Sequora Keshan Johnson",
+   "age": "34",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Unauth Use of Entity'S Id or Document to Obtain Value or Benefit",
+   "more": 5,
+   "ts": 1797747352,
+   "photo": null
+  },
+  {
+   "key": "KEN_HAUPT_CHRISTOPHER_2026-00006961",
+   "name": "Christopher Lee Haupt",
+   "age": "47",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Probation and Parole - Felony",
+   "more": 0,
+   "ts": 1797747314,
+   "photo": "photos/KEN_HAUPT_CHRISTOPHER_2026-00006961.jpg"
+  },
+  {
+   "key": "KEN_DAVIES_CHARLES_2026-00006960",
+   "name": "Charles Lynne Davies",
+   "age": "60",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Probation and Parole - Felony",
+   "more": 0,
+   "ts": 1797747244,
+   "photo": "photos/KEN_DAVIES_CHARLES_2026-00006960.jpg"
+  },
+  {
    "key": "MKE_SANDERS_JAMAL_345224",
    "name": "Jamal Lamonte Sanders",
    "age": "50",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 15,
    "ts": 1797744444,
    "photo": null
   },
@@ -650,7 +705,7 @@
    "charge": "Contempt of Court-Nonsummary/Punitive Sanction",
    "more": 0,
    "ts": 1797737259,
-   "photo": null
+   "photo": "photos/MKE_HARRIS_TYANGELA_648899.jpg"
   },
   {
    "key": "MKE_TAYLOR_CHANITA_2064641",
