@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-20T16:38:44+00:00",
+ "updated": "2026-12-20T17:11:59+00:00",
  "items": [
+  {
+   "key": "GREENE_MADISEN_2026-12-20",
+   "name": "Madisen M Greene",
+   "age": "23",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Battery",
+   "more": 1,
+   "ts": 1797786237,
+   "photo": null
+  },
+  {
+   "key": "CLOUD_ARNOLD_2026-12-20",
+   "name": "Arnold Nmi Cloud",
+   "age": "60",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1797786234,
+   "photo": null
+  },
+  {
+   "key": "MKE_MCFARLING_GARY_648907",
+   "name": "Gary Antoine Mcfarling",
+   "age": "39",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797785854,
+   "photo": null
+  },
+  {
+   "key": "MKE_SCOTT_JUSTIN_648908",
+   "name": "Justin D Scott",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797785851,
+   "photo": null
+  },
+  {
+   "key": "KEN_HARRIS_ANTHONIE_2026-00006978",
+   "name": "Anthonie Nahshon Harris",
+   "age": "25",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 2,
+   "ts": 1797785536,
+   "photo": null
+  },
   {
    "key": "KEN_CALLEJASMUNOZ_JIMMY_2026-00006975",
    "name": "Jimmy Alexander Callejas-Munoz",
@@ -95,8 +150,8 @@
    "age": "17",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 1,
    "ts": 1797784062,
    "photo": null
   },
@@ -187,39 +242,6 @@
    "more": 0,
    "ts": 1797757875,
    "photo": "photos/KEN_MOORE_LIAM_2026-00006973.jpg"
-  },
-  {
-   "key": "KEN_MCKINZIE_HAROLD_2026-00006974",
-   "name": "HAROLD S Junior MCKINZIE",
-   "age": "32",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797757810,
-   "photo": "photos/KEN_MCKINZIE_HAROLD_2026-00006974.jpg"
-  },
-  {
-   "key": "MKE_BRENNAN_JOSEPH_312325",
-   "name": "Joseph Edward Brennan",
-   "age": "58",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1797755270,
-   "photo": "photos/MKE_BRENNAN_JOSEPH_312325.jpg"
-  },
-  {
-   "key": "MKE_LECHUGA_CHRISTOPHER_619182",
-   "name": "Christopher A Lechuga",
-   "age": "27",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1797755268,
-   "photo": "photos/MKE_LECHUGA_CHRISTOPHER_619182.jpg"
   },
   {
    "key": "BASLEY_ROSHEDA_2026-12-20",
@@ -506,31 +528,64 @@
    "more": 2,
    "ts": 1797698481,
    "photo": "photos/MAR_VANG_LAO_2026-12-19_2418209.jpg"
-  },
-  {
-   "key": "MAR_KRIEG_JONATHAN_2026-12-19",
-   "name": "Jonathan Sylvester Krieg",
-   "age": "41",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Theft-Movable Property from Building",
-   "more": 3,
-   "ts": 1797698253,
-   "photo": "photos/MAR_KRIEG_JONATHAN_2026-12-19.jpg"
-  },
-  {
-   "key": "MAR_LOR_MENG_2026-12-19_749205",
-   "name": "Meng Lor",
-   "age": "36",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Possession of Methamphetamine",
-   "more": 2,
-   "ts": 1797698127,
-   "photo": "photos/MAR_LOR_MENG_2026-12-19_749205.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "GREENE_MADISEN_2026-12-20",
+   "name": "Madisen M Greene",
+   "age": "23",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Battery",
+   "more": 1,
+   "ts": 1797786237,
+   "photo": null
+  },
+  {
+   "key": "CLOUD_ARNOLD_2026-12-20",
+   "name": "Arnold Nmi Cloud",
+   "age": "60",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1797786234,
+   "photo": null
+  },
+  {
+   "key": "MKE_MCFARLING_GARY_648907",
+   "name": "Gary Antoine Mcfarling",
+   "age": "39",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797785854,
+   "photo": null
+  },
+  {
+   "key": "MKE_SCOTT_JUSTIN_648908",
+   "name": "Justin D Scott",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797785851,
+   "photo": null
+  },
+  {
+   "key": "KEN_HARRIS_ANTHONIE_2026-00006978",
+   "name": "Anthonie Nahshon Harris",
+   "age": "25",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 2,
+   "ts": 1797785536,
+   "photo": null
+  },
   {
    "key": "KEN_CALLEJASMUNOZ_JIMMY_2026-00006975",
    "name": "Jimmy Alexander Callejas-Munoz",
@@ -625,8 +680,8 @@
    "age": "17",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 1,
    "ts": 1797784062,
    "photo": null
   },
@@ -3687,28 +3742,6 @@
    "more": 0,
    "ts": 1797527664,
    "photo": "photos/KEN_ADAMS_MIGUEL_2026-00006926.jpg"
-  },
-  {
-   "key": "JOHNSON_DAVID_2026-12-17",
-   "name": "David C Johnson",
-   "age": "46",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1797527031,
-   "photo": null
-  },
-  {
-   "key": "CLOUD_ARNOLD_2026-12-17",
-   "name": "Arnold Nmi Cloud",
-   "age": "60",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 0,
-   "ts": 1797527030,
-   "photo": null
   },
   {
    "key": "MKE_JOHNSON_BRYAN_608680",
