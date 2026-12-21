@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-21T18:38:42+00:00",
+ "updated": "2026-12-21T19:38:45+00:00",
  "items": [
+  {
+   "key": "LINK_DANNY_2026-12-21",
+   "name": "Danny L Link",
+   "age": "45",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 1,
+   "ts": 1797879832,
+   "photo": "photos/LINK_DANNY_2026-12-21.jpg"
+  },
   {
    "key": "MKE_EUBANKS_RMONTAY_604621",
    "name": "Rmontay M Eubanks",
@@ -18,8 +29,8 @@
    "age": "34",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 2,
    "ts": 1797877648,
    "photo": null
   },
@@ -51,7 +62,7 @@
    "age": "29",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Resisting or Obstructing an Officer",
+   "charge": "Bail Jumping-Felony",
    "more": 5,
    "ts": 1797874057,
    "photo": null
@@ -162,7 +173,7 @@
    "county": "Milwaukee County",
    "region": "southeast",
    "charge": "Charges Pending",
-   "more": 1,
+   "more": 3,
    "ts": 1797870484,
    "photo": null
   },
@@ -517,20 +528,20 @@
    "more": 1,
    "ts": 1797790557,
    "photo": "photos/DOU_HAYES_MARSHALL_2026-12-20.jpg"
-  },
-  {
-   "key": "MOTZEL_SAMANTHA_2026-12-20",
-   "name": "Samantha L Motzel",
-   "age": "34",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1797787404,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "LINK_DANNY_2026-12-21",
+   "name": "Danny L Link",
+   "age": "45",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 1,
+   "ts": 1797879832,
+   "photo": "photos/LINK_DANNY_2026-12-21.jpg"
+  },
   {
    "key": "MKE_EUBANKS_RMONTAY_604621",
    "name": "Rmontay M Eubanks",
@@ -548,8 +559,8 @@
    "age": "34",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 2,
    "ts": 1797877648,
    "photo": null
   },
@@ -581,7 +592,7 @@
    "age": "29",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Resisting or Obstructing an Officer",
+   "charge": "Bail Jumping-Felony",
    "more": 5,
    "ts": 1797874057,
    "photo": null
@@ -692,7 +703,7 @@
    "county": "Milwaukee County",
    "region": "southeast",
    "charge": "Charges Pending",
-   "more": 1,
+   "more": 3,
    "ts": 1797870484,
    "photo": null
   },
@@ -958,7 +969,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1797845246,
-   "photo": null
+   "photo": "photos/MKE_CALEROPEREZ_OLVIN_648917.jpg"
   },
   {
    "key": "MAR_WHITE_AARON_2026-12-20",
@@ -3500,28 +3511,6 @@
    "more": 2,
    "ts": 1797621219,
    "photo": "photos/KEN_KOLODZIEJ_KYLE_2026-00006950.jpg"
-  },
-  {
-   "key": "KEN_HANSLER_CHRISTIAN_2026-00006949",
-   "name": "Christian Richard Hansler",
-   "age": "26",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Contempt of Court - Disobey Order",
-   "more": 0,
-   "ts": 1797621154,
-   "photo": "photos/KEN_HANSLER_CHRISTIAN_2026-00006949.jpg"
-  },
-  {
-   "key": "MKE_BAILEY_JAMES_305868",
-   "name": "James R Bailey",
-   "age": "52",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Failure to Support",
-   "more": 1,
-   "ts": 1797620259,
-   "photo": "photos/MKE_BAILEY_JAMES_305868.jpg"
   },
   {
    "key": "MKE_STEEVES_DONTAVIOUS_625353",
