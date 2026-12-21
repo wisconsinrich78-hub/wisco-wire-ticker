@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-20T23:38:43+00:00",
+ "updated": "2026-12-21T00:38:57+00:00",
  "items": [
+  {
+   "key": "MKE_JONES_MEGAN_621503",
+   "name": "Megan Frances Jones",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797812853,
+   "photo": null
+  },
+  {
+   "key": "FDL_CEPANICA_JASON_2026-12-20",
+   "name": "Jason Gregory Cepanica",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Failure to Appear / Warrants",
+   "more": 1,
+   "ts": 1797812165,
+   "photo": "photos/FDL_CEPANICA_JASON_2026-12-20.jpg"
+  },
   {
    "key": "MKE_CLAYTON_DIMONIQUE_2052879",
    "name": "Dimonique Shavon Clayton",
@@ -288,17 +310,6 @@
    "photo": "photos/MKE_RUIZ_JOSE_208677.jpg"
   },
   {
-   "key": "MKE_LEE_LEWIS_284332",
-   "name": "Lewis Brian Lee",
-   "age": "50",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 4,
-   "ts": 1797784074,
-   "photo": "photos/MKE_LEE_LEWIS_284332.jpg"
-  },
-  {
    "key": "FDL_FREY_PAUL_2026-12-20",
    "name": "Paul David Frey",
    "age": "",
@@ -517,20 +528,31 @@
    "more": 0,
    "ts": 1797711400,
    "photo": "photos/DOU_DOLSEN_ALAN_2026-12-19.jpg"
-  },
-  {
-   "key": "FDL_QUEZADAMARTINEZ_EDILSON_2026-12-19",
-   "name": "Edilson R Quezada Martinez",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797707784,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_JONES_MEGAN_621503",
+   "name": "Megan Frances Jones",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797812853,
+   "photo": null
+  },
+  {
+   "key": "FDL_CEPANICA_JASON_2026-12-20",
+   "name": "Jason Gregory Cepanica",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Failure to Appear / Warrants",
+   "more": 1,
+   "ts": 1797812165,
+   "photo": "photos/FDL_CEPANICA_JASON_2026-12-20.jpg"
+  },
   {
    "key": "MKE_CLAYTON_DIMONIQUE_2052879",
    "name": "Dimonique Shavon Clayton",
@@ -3359,28 +3381,6 @@
    "photo": "photos/MKE_BIRKLEY_JOHNNY_648868.jpg"
   },
   {
-   "key": "STARK_CHRISTOPHER_2026-12-17",
-   "name": "Christopher R Stark",
-   "age": "35",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1797571397,
-   "photo": null
-  },
-  {
-   "key": "FDL_ROBISON_RYAN_2026-12-17",
-   "name": "Ryan Neil Robison",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Transport - Writ",
-   "more": 0,
-   "ts": 1797571004,
-   "photo": "photos/FDL_ROBISON_RYAN_2026-12-17.jpg"
-  },
-  {
    "key": "MKE_SAULA_ALEX_648866",
    "name": "Alex Samuel Saula",
    "age": "46",
@@ -3390,28 +3390,6 @@
    "more": 0,
    "ts": 1797569843,
    "photo": "photos/MKE_SAULA_ALEX_648866.jpg"
-  },
-  {
-   "key": "HESS_MICHELLE_2026-12-17",
-   "name": "Michelle L Hess",
-   "age": "38",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1797567800,
-   "photo": null
-  },
-  {
-   "key": "FDL_PULLIAM_DEAIR_2026-12-17",
-   "name": "Deair Anthony Pulliam",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1797567394,
-   "photo": "photos/FDL_PULLIAM_DEAIR_2026-12-17.jpg"
   },
   {
    "key": "MKE_HERNANDEZ_JAIME_285185",
@@ -3502,17 +3480,6 @@
    "photo": "photos/MKE_HOLT_ANTYON_643909.jpg"
   },
   {
-   "key": "FDL_SWINIUCH_WILLIAM_2026-12-17",
-   "name": "William John Swiniuch",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1797560195,
-   "photo": "photos/FDL_SWINIUCH_WILLIAM_2026-12-17.jpg"
-  },
-  {
    "key": "MKE_MEEKS_KEVIN_293984",
    "name": "Kevin Anthony Meeks",
    "age": "43",
@@ -3533,17 +3500,6 @@
    "more": 2,
    "ts": 1797559048,
    "photo": "photos/MKE_FRANKLIN_ALEXANDER_640746.jpg"
-  },
-  {
-   "key": "DOU_WILKINS_CHERYL_2026-12-17",
-   "name": "Cheryl A Wilkins",
-   "age": "66",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "OWI Alcohol or Drugs",
-   "more": 1,
-   "ts": 1797556568,
-   "photo": "photos/DOU_WILKINS_CHERYL_2026-12-17.jpg"
   },
   {
    "key": "DUFFRIN_BRYAN_2026-12-17",
@@ -3577,17 +3533,6 @@
    "more": 0,
    "ts": 1797555450,
    "photo": "photos/MKE_OESTERLE_JEFFREY_648862.jpg"
-  },
-  {
-   "key": "KEN_THOMPSON_SHUDI_2026-00006936",
-   "name": "Shudi Andre Thompson",
-   "age": "37",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Felony",
-   "more": 0,
-   "ts": 1797554857,
-   "photo": null
   },
   {
    "key": "MKE_TAYLOR_ADIME_221923",
@@ -3634,28 +3579,6 @@
    "photo": "photos/MKE_JOHNSON_JAMELL_2055475.jpg"
   },
   {
-   "key": "KEN_SANDERS_ERIC_2026-00006940",
-   "name": "Eric Jason Sanders",
-   "age": "56",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Felony",
-   "more": 0,
-   "ts": 1797553023,
-   "photo": "photos/KEN_SANDERS_ERIC_2026-00006940.jpg"
-  },
-  {
-   "key": "KEN_GARCIA_GIOVANI_2026-00006929",
-   "name": "Giovani Francisco Garcia",
-   "age": "20",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Warrant Other Agency - Out of County",
-   "more": 0,
-   "ts": 1797552772,
-   "photo": "photos/KEN_GARCIA_GIOVANI_2026-00006929.jpg"
-  },
-  {
    "key": "KEN_BURTON_ANTOINETTE_2026-00006938",
    "name": "Antoinette Rena Burton",
    "age": "40",
@@ -3665,17 +3588,6 @@
    "more": 0,
    "ts": 1797552703,
    "photo": "photos/KEN_BURTON_ANTOINETTE_2026-00006938.jpg"
-  },
-  {
-   "key": "KEN_BURKE_EDWARD_2026-00006937",
-   "name": "EDWARD SAMUEL Third BURKE",
-   "age": "40",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Felony",
-   "more": 0,
-   "ts": 1797552631,
-   "photo": "photos/KEN_BURKE_EDWARD_2026-00006937.jpg"
   },
   {
    "key": "MKE_DONALDSON_DURAN_345748",
