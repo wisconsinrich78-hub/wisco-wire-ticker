@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-21T09:38:42+00:00",
+ "updated": "2026-12-21T10:38:42+00:00",
  "items": [
+  {
+   "key": "MKE_POWELLS_DAIJION_632541",
+   "name": "Daijion Edwards Powells",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1797847050,
+   "photo": null
+  },
   {
    "key": "MKE_FEIGN_KIRSTIN_648916",
    "name": "Kirstin M Feign",
@@ -260,7 +271,7 @@
    "age": "42",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Habitual Criminality",
+   "charge": "Criminal Damage to Property",
    "more": 1,
    "ts": 1797829071,
    "photo": null
@@ -297,17 +308,6 @@
    "more": 3,
    "ts": 1797825453,
    "photo": "photos/MKE_ZUELZKE_AYDEN_646714.jpg"
-  },
-  {
-   "key": "MKE_ROSELLO_ALEXANDRA_648912",
-   "name": "Alexandra P Rosello",
-   "age": "35",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797825452,
-   "photo": "photos/MKE_ROSELLO_ALEXANDRA_648912.jpg"
   },
   {
    "key": "FDL_JOHNSON_RICHARD_2026-12-20",
@@ -532,6 +532,17 @@
  ],
  "all_items": [
   {
+   "key": "MKE_POWELLS_DAIJION_632541",
+   "name": "Daijion Edwards Powells",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1797847050,
+   "photo": null
+  },
+  {
    "key": "MKE_FEIGN_KIRSTIN_648916",
    "name": "Kirstin M Feign",
    "age": "34",
@@ -790,7 +801,7 @@
    "age": "42",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Habitual Criminality",
+   "charge": "Criminal Damage to Property",
    "more": 1,
    "ts": 1797829071,
    "photo": null
