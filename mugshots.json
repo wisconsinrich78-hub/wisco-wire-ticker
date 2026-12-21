@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-21T08:38:43+00:00",
+ "updated": "2026-12-21T09:38:42+00:00",
  "items": [
+  {
+   "key": "MKE_FEIGN_KIRSTIN_648916",
+   "name": "Kirstin M Feign",
+   "age": "34",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797845247,
+   "photo": null
+  },
+  {
+   "key": "MKE_CALEROPEREZ_OLVIN_648917",
+   "name": "Olvin E Calero Perez",
+   "age": "38",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1797845246,
+   "photo": null
+  },
   {
    "key": "MAR_WHITE_AARON_2026-12-20",
    "name": "Aaron Joseph White",
@@ -238,7 +260,7 @@
    "age": "42",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Criminal Damage to Property",
+   "charge": "Habitual Criminality",
    "more": 1,
    "ts": 1797829071,
    "photo": null
@@ -252,7 +274,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797829069,
-   "photo": null
+   "photo": "photos/MKE_DIAZNOGUERA_GUADALUPE_648913.jpg"
   },
   {
    "key": "FDL_SUMLIN_DESHAWN_2026-12-20",
@@ -286,28 +308,6 @@
    "more": 1,
    "ts": 1797825452,
    "photo": "photos/MKE_ROSELLO_ALEXANDRA_648912.jpg"
-  },
-  {
-   "key": "MKE_STEIDL_ANDY_415490",
-   "name": "Andy John Steidl",
-   "age": "59",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Criminal Damage to Property",
-   "more": 1,
-   "ts": 1797823654,
-   "photo": null
-  },
-  {
-   "key": "MKE_CERVANTES_URIEL_620199",
-   "name": "Uriel Cervantes",
-   "age": "22",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1797823652,
-   "photo": "photos/MKE_CERVANTES_URIEL_620199.jpg"
   },
   {
    "key": "FDL_JOHNSON_RICHARD_2026-12-20",
@@ -532,6 +532,28 @@
  ],
  "all_items": [
   {
+   "key": "MKE_FEIGN_KIRSTIN_648916",
+   "name": "Kirstin M Feign",
+   "age": "34",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797845247,
+   "photo": null
+  },
+  {
+   "key": "MKE_CALEROPEREZ_OLVIN_648917",
+   "name": "Olvin E Calero Perez",
+   "age": "38",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1797845246,
+   "photo": null
+  },
+  {
    "key": "MAR_WHITE_AARON_2026-12-20",
    "name": "Aaron Joseph White",
    "age": "39",
@@ -768,7 +790,7 @@
    "age": "42",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Criminal Damage to Property",
+   "charge": "Habitual Criminality",
    "more": 1,
    "ts": 1797829071,
    "photo": null
@@ -782,7 +804,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797829069,
-   "photo": null
+   "photo": "photos/MKE_DIAZNOGUERA_GUADALUPE_648913.jpg"
   },
   {
    "key": "FDL_SUMLIN_DESHAWN_2026-12-20",
@@ -1013,7 +1035,7 @@
    "charge": "",
    "more": 0,
    "ts": 1797803846,
-   "photo": null
+   "photo": "photos/MKE_KLEIST_JEFFREY_2001003.jpg"
   },
   {
    "key": "MKE_GAYTANGARCIA_DAVID_642395",
@@ -3522,17 +3544,6 @@
    "more": 1,
    "ts": 1797585590,
    "photo": "photos/MAR_MALLUM_MICHAEL_2026-12-18.jpg"
-  },
-  {
-   "key": "MAR_SWEDEEN_DOMINICK_2026-12-18",
-   "name": "Dominick Ray Swedeen",
-   "age": "23",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Bail Jumping-Felony",
-   "more": 0,
-   "ts": 1797585555,
-   "photo": "photos/MAR_SWEDEEN_DOMINICK_2026-12-18.jpg"
   },
   {
    "key": "MKE_ADAMS_FATTAH_604363",
