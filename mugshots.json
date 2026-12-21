@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-21T01:33:03+00:00",
+ "updated": "2026-12-21T02:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_CALLAHAN_JOHN_271573",
+   "name": "John E Callahan",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797820050,
+   "photo": null
+  },
+  {
+   "key": "MKE_GIULIANI_DOMINIC_648910",
+   "name": "Dominic Matthew Giuliani",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 5,
+   "ts": 1797820048,
+   "photo": null
+  },
+  {
+   "key": "MAR_JAMA_MAHAD_2026-12-20",
+   "name": "Mahad Abdiresaq Jama",
+   "age": "39",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Stalking at Victim`S Workplace, Employer, or Coworkers",
+   "more": 2,
+   "ts": 1797819717,
+   "photo": null
+  },
+  {
+   "key": "MKE_WILLIAMS_JANICE_270257",
+   "name": "Janice Denise Williams",
+   "age": "57",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797818248,
+   "photo": null
+  },
+  {
+   "key": "MKE_BUTZEN_REBECCA_648909",
+   "name": "Rebecca D Butzen",
+   "age": "45",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1797818246,
+   "photo": null
+  },
   {
    "key": "MKE_JONES_MEGAN_621503",
    "name": "Megan Frances Jones",
@@ -10,7 +65,7 @@
    "charge": "Ignition Interlock Device Tampering/Failure to Install/Violate Court\u2026",
    "more": 4,
    "ts": 1797812853,
-   "photo": null
+   "photo": "photos/MKE_JONES_MEGAN_621503.jpg"
   },
   {
    "key": "FDL_CEPANICA_JASON_2026-12-20",
@@ -266,50 +321,6 @@
    "photo": null
   },
   {
-   "key": "MKE_MCFARLING_GARY_648907",
-   "name": "Gary Antoine Mcfarling",
-   "age": "39",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797785854,
-   "photo": "photos/MKE_MCFARLING_GARY_648907.jpg"
-  },
-  {
-   "key": "MKE_SCOTT_JUSTIN_648908",
-   "name": "Justin D Scott",
-   "age": "35",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797785851,
-   "photo": "photos/MKE_SCOTT_JUSTIN_648908.jpg"
-  },
-  {
-   "key": "MKE_ROCHE_JEROME_166954",
-   "name": "Jerome Francis Roche",
-   "age": "68",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797784084,
-   "photo": "photos/MKE_ROCHE_JEROME_166954.jpg"
-  },
-  {
-   "key": "MKE_RUIZ_JOSE_208677",
-   "name": "Jose L Ruiz",
-   "age": "58",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1797784078,
-   "photo": "photos/MKE_RUIZ_JOSE_208677.jpg"
-  },
-  {
    "key": "FDL_FREY_PAUL_2026-12-20",
    "name": "Paul David Frey",
    "age": "",
@@ -517,20 +528,64 @@
    "more": 1,
    "ts": 1797712004,
    "photo": "photos/MAR_PATTERSON_JOSEPH_2026-12-19.jpg"
-  },
-  {
-   "key": "DOU_DOLSEN_ALAN_2026-12-19",
-   "name": "Alan Dolsen",
-   "age": "68",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Nonfrc Sex Aslt/Statutory Rape",
-   "more": 0,
-   "ts": 1797711400,
-   "photo": "photos/DOU_DOLSEN_ALAN_2026-12-19.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_CALLAHAN_JOHN_271573",
+   "name": "John E Callahan",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797820050,
+   "photo": null
+  },
+  {
+   "key": "MKE_GIULIANI_DOMINIC_648910",
+   "name": "Dominic Matthew Giuliani",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 5,
+   "ts": 1797820048,
+   "photo": null
+  },
+  {
+   "key": "MAR_JAMA_MAHAD_2026-12-20",
+   "name": "Mahad Abdiresaq Jama",
+   "age": "39",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Stalking at Victim`S Workplace, Employer, or Coworkers",
+   "more": 2,
+   "ts": 1797819717,
+   "photo": null
+  },
+  {
+   "key": "MKE_WILLIAMS_JANICE_270257",
+   "name": "Janice Denise Williams",
+   "age": "57",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1797818248,
+   "photo": null
+  },
+  {
+   "key": "MKE_BUTZEN_REBECCA_648909",
+   "name": "Rebecca D Butzen",
+   "age": "45",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1797818246,
+   "photo": null
+  },
   {
    "key": "MKE_JONES_MEGAN_621503",
    "name": "Megan Frances Jones",
@@ -540,7 +595,7 @@
    "charge": "Ignition Interlock Device Tampering/Failure to Install/Violate Court\u2026",
    "more": 4,
    "ts": 1797812853,
-   "photo": null
+   "photo": "photos/MKE_JONES_MEGAN_621503.jpg"
   },
   {
    "key": "FDL_CEPANICA_JASON_2026-12-20",
