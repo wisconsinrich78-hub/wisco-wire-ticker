@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-21T19:38:45+00:00",
+ "updated": "2026-12-21T20:38:42+00:00",
  "items": [
+  {
+   "key": "MKE_CASTILLO_MIGUEL_642068",
+   "name": "Miguel A Castillo",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797884852,
+   "photo": null
+  },
+  {
+   "key": "FDL_HODOFF_DUSTIN_2026-12-21",
+   "name": "Dustin Victor Hodoff",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1797884169,
+   "photo": "photos/FDL_HODOFF_DUSTIN_2026-12-21.jpg"
+  },
+  {
+   "key": "WILLERT_GARY_2026-12-21",
+   "name": "Gary Lee Willert",
+   "age": "41",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1797883430,
+   "photo": null
+  },
+  {
+   "key": "MKE_WASHINGTON_DENZEL_644207",
+   "name": "Denzel Ricardo Washington",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797883053,
+   "photo": null
+  },
+  {
+   "key": "MKE_WILLIAMS_JERRY_2000210",
+   "name": "Jerry Lee Williams",
+   "age": "66",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 4,
+   "ts": 1797883051,
+   "photo": null
+  },
   {
    "key": "LINK_DANNY_2026-12-21",
    "name": "Danny L Link",
@@ -18,7 +73,7 @@
    "age": "26",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Habitual Criminality",
+   "charge": "Disorderly Conduct",
    "more": 7,
    "ts": 1797877650,
    "photo": null
@@ -62,7 +117,7 @@
    "age": "29",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Bail Jumping-Felony",
+   "charge": "Resisting or Obstructing an Officer",
    "more": 5,
    "ts": 1797874057,
    "photo": null
@@ -175,7 +230,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1797870484,
-   "photo": null
+   "photo": "photos/MKE_KILLINSNEALY_LENTRELL_346978.jpg"
   },
   {
    "key": "MKE_TAYLOR_VANNA_363602",
@@ -209,39 +264,6 @@
    "more": 11,
    "ts": 1797870479,
    "photo": null
-  },
-  {
-   "key": "MKE_SOTO_GABRIEL_403982",
-   "name": "Gabriel Luis Soto",
-   "age": "33",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797870476,
-   "photo": null
-  },
-  {
-   "key": "MKE_HENRY_KEYJUANAN_513214",
-   "name": "Keyjuanan Henry",
-   "age": "29",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Domestic Abuse Surcharges",
-   "more": 3,
-   "ts": 1797870474,
-   "photo": "photos/MKE_HENRY_KEYJUANAN_513214.jpg"
-  },
-  {
-   "key": "MKE_SLOAN_RONALD_521751",
-   "name": "Ronald Eugene Sloan",
-   "age": "30",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Possession of Firearm - Convicted Felon in this State",
-   "more": 2,
-   "ts": 1797870471,
-   "photo": "photos/MKE_SLOAN_RONALD_521751.jpg"
   },
   {
    "key": "FDL_GONZALEZ_ELVIS_2026-12-21",
@@ -506,31 +528,64 @@
    "more": 0,
    "ts": 1797797802,
    "photo": "photos/DOU_FREEMAN_EYREONA_2026-12-20.jpg"
-  },
-  {
-   "key": "SERVAIS_BRENNA_2026-12-20",
-   "name": "Brenna N Servais",
-   "age": "28",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1797794599,
-   "photo": "photos/SERVAIS_BRENNA_2026-12-20.jpg"
-  },
-  {
-   "key": "DOU_HAYES_MARSHALL_2026-12-20",
-   "name": "Marshall E Hayes",
-   "age": "23",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "OWI Alcohol or Drugs",
-   "more": 1,
-   "ts": 1797790557,
-   "photo": "photos/DOU_HAYES_MARSHALL_2026-12-20.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_CASTILLO_MIGUEL_642068",
+   "name": "Miguel A Castillo",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797884852,
+   "photo": null
+  },
+  {
+   "key": "FDL_HODOFF_DUSTIN_2026-12-21",
+   "name": "Dustin Victor Hodoff",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1797884169,
+   "photo": "photos/FDL_HODOFF_DUSTIN_2026-12-21.jpg"
+  },
+  {
+   "key": "WILLERT_GARY_2026-12-21",
+   "name": "Gary Lee Willert",
+   "age": "41",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1797883430,
+   "photo": null
+  },
+  {
+   "key": "MKE_WASHINGTON_DENZEL_644207",
+   "name": "Denzel Ricardo Washington",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797883053,
+   "photo": null
+  },
+  {
+   "key": "MKE_WILLIAMS_JERRY_2000210",
+   "name": "Jerry Lee Williams",
+   "age": "66",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 4,
+   "ts": 1797883051,
+   "photo": null
+  },
   {
    "key": "LINK_DANNY_2026-12-21",
    "name": "Danny L Link",
@@ -548,7 +603,7 @@
    "age": "26",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Habitual Criminality",
+   "charge": "Disorderly Conduct",
    "more": 7,
    "ts": 1797877650,
    "photo": null
@@ -592,7 +647,7 @@
    "age": "29",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Bail Jumping-Felony",
+   "charge": "Resisting or Obstructing an Officer",
    "more": 5,
    "ts": 1797874057,
    "photo": null
@@ -705,7 +760,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1797870484,
-   "photo": null
+   "photo": "photos/MKE_KILLINSNEALY_LENTRELL_346978.jpg"
   },
   {
    "key": "MKE_TAYLOR_VANNA_363602",
@@ -837,7 +892,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1797870460,
-   "photo": null
+   "photo": "photos/MKE_BRANCH_YOCORIA_648918.jpg"
   },
   {
    "key": "MKE_MURILLOMORENO_JESER_648919",
@@ -947,7 +1002,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1797847050,
-   "photo": null
+   "photo": "photos/MKE_POWELLS_DAIJION_632541.jpg"
   },
   {
    "key": "MKE_FEIGN_KIRSTIN_648916",
