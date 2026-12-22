@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-22T14:38:45+00:00",
+ "updated": "2026-12-22T16:38:50+00:00",
  "items": [
+  {
+   "key": "DOU_DILLE_KEN_2026-12-22",
+   "name": "Ken A Dille",
+   "age": "69",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Threats Harrasment Stalking",
+   "more": 2,
+   "ts": 1797956206,
+   "photo": "photos/DOU_DILLE_KEN_2026-12-22.jpg"
+  },
+  {
+   "key": "TREM_YUSSUF_SAID_6248",
+   "name": "Said Mohamed Yussuf",
+   "age": "34",
+   "county": "Trempealeau County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1797955435,
+   "photo": "photos/TREM_YUSSUF_SAID_6248.jpg"
+  },
   {
    "key": "FDL_RICHARDS_HEVANE_2026-12-21",
    "name": "Hevane Lee Richards",
@@ -453,17 +475,6 @@
    "photo": "photos/FDL_GONZALEZ_ELVIS_2026-12-21.jpg"
   },
   {
-   "key": "TREM_NEGRONFRANCO_PEDRO_6247",
-   "name": "Pedro Jose Negron Franco",
-   "age": "40",
-   "county": "Trempealeau County",
-   "region": "southwest",
-   "charge": "Operating While Intoxicated - 4th Offense",
-   "more": 0,
-   "ts": 1797869037,
-   "photo": "photos/TREM_NEGRONFRANCO_PEDRO_6247.jpg"
-  },
-  {
    "key": "MAR_WHITE_AARON_2026-12-20",
    "name": "Aaron Joseph White",
    "age": "39",
@@ -517,20 +528,31 @@
    "more": 0,
    "ts": 1797837402,
    "photo": "photos/DOU_BUSKIRK_ALEXIA_2026-12-21.jpg"
-  },
-  {
-   "key": "DOU_TURNER_ISADORE_2026-12-20",
-   "name": "Isadore Turner",
-   "age": "75",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Disorderly Conduct",
-   "more": 2,
-   "ts": 1797833808,
-   "photo": "photos/DOU_TURNER_ISADORE_2026-12-20.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "DOU_DILLE_KEN_2026-12-22",
+   "name": "Ken A Dille",
+   "age": "69",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Threats Harrasment Stalking",
+   "more": 2,
+   "ts": 1797956206,
+   "photo": "photos/DOU_DILLE_KEN_2026-12-22.jpg"
+  },
+  {
+   "key": "TREM_YUSSUF_SAID_6248",
+   "name": "Said Mohamed Yussuf",
+   "age": "34",
+   "county": "Trempealeau County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1797955435,
+   "photo": "photos/TREM_YUSSUF_SAID_6248.jpg"
+  },
   {
    "key": "FDL_RICHARDS_HEVANE_2026-12-21",
    "name": "Hevane Lee Richards",
@@ -2864,61 +2886,6 @@
    "photo": "photos/MKE_SMITH_KEVIN_2026609.jpg"
   },
   {
-   "key": "FDL_ELERT_MICHELLE_2026-12-19",
-   "name": "Michelle Renee Elert",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Battery to a Nurse",
-   "more": 0,
-   "ts": 1797696967,
-   "photo": null
-  },
-  {
-   "key": "DOU_LAPLANTE_ZACHARY_2026-12-19",
-   "name": "Zachary R Laplante",
-   "age": "22",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "OWI Alcohol or Drugs",
-   "more": 0,
-   "ts": 1797696963,
-   "photo": "photos/DOU_LAPLANTE_ZACHARY_2026-12-19.jpg"
-  },
-  {
-   "key": "DOU_HOUNSHELL_CODY_2026-12-19",
-   "name": "Cody L Hounshell",
-   "age": "32",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Domestic Violence-All Other",
-   "more": 3,
-   "ts": 1797696962,
-   "photo": "photos/DOU_HOUNSHELL_CODY_2026-12-19.jpg"
-  },
-  {
-   "key": "DOU_HOUNSHELL_BRANDON_2026-12-19",
-   "name": "Brandon M Hounshell",
-   "age": "27",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Warrant Arrest",
-   "more": 0,
-   "ts": 1797696961,
-   "photo": "photos/DOU_HOUNSHELL_BRANDON_2026-12-19.jpg"
-  },
-  {
-   "key": "DOU_STELTZ_MATTHEW_2026-12-19",
-   "name": "Matthew J Steltz",
-   "age": "35",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Disorderly Conduct",
-   "more": 4,
-   "ts": 1797696959,
-   "photo": "photos/DOU_STELTZ_MATTHEW_2026-12-19.jpg"
-  },
-  {
    "key": "KEN_VASQUEZ_SARAH_2026-00006962",
    "name": "Sarah Vasquez",
    "age": "31",
@@ -2949,17 +2916,6 @@
    "charge": "Misdemeanor Battery",
    "more": 3,
    "ts": 1797696234,
-   "photo": null
-  },
-  {
-   "key": "STIKA_DYLAN_2026-12-19",
-   "name": "Dylan E Stika",
-   "age": "35",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 0,
-   "ts": 1797696230,
    "photo": null
   },
   {
