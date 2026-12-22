@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-22T03:38:42+00:00",
+ "updated": "2026-12-22T05:38:42+00:00",
  "items": [
+  {
+   "key": "FDL_LORING_MICHELLE_2026-12-21",
+   "name": "Michelle L Loring",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Theft - Movable Property (> $2500 - $5000)",
+   "more": 0,
+   "ts": 1797916595,
+   "photo": "photos/FDL_LORING_MICHELLE_2026-12-21.jpg"
+  },
+  {
+   "key": "SPEARS_TAKODA_2026-12-21",
+   "name": "Takoda Gene Spears",
+   "age": "25",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Felony",
+   "more": 0,
+   "ts": 1797915838,
+   "photo": null
+  },
+  {
+   "key": "OSTRANDER_PARKER_2026-12-21",
+   "name": "Parker A Ostrander",
+   "age": "42",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Fin.Transaction Card-Fraudulent Use <=$2,500",
+   "more": 4,
+   "ts": 1797915836,
+   "photo": null
+  },
   {
    "key": "DEVINE_DOMINICK_2026-12-21",
    "name": "Dominick S Devine",
@@ -409,17 +442,6 @@
    "photo": null
   },
   {
-   "key": "DUBOIS_MARVIN_2026-12-21",
-   "name": "Marvin Douglas Dubois",
-   "age": "57",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1797869031,
-   "photo": null
-  },
-  {
    "key": "MAR_WHITE_AARON_2026-12-20",
    "name": "Aaron Joseph White",
    "age": "39",
@@ -486,17 +508,6 @@
    "photo": "photos/DOU_TURNER_ISADORE_2026-12-20.jpg"
   },
   {
-   "key": "BROWN_CARDELL_2026-12-20",
-   "name": "Cardell D Brown",
-   "age": "31",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Felony",
-   "more": 4,
-   "ts": 1797833032,
-   "photo": null
-  },
-  {
    "key": "MAR_BEAVER_VANESSA_2026-12-20",
    "name": "Vanessa Ann Beaver",
    "age": "29",
@@ -517,20 +528,42 @@
    "more": 0,
    "ts": 1797830485,
    "photo": null
-  },
-  {
-   "key": "FDL_MARRO_MATTHEW_2026-12-20",
-   "name": "Matthew Edward Marro",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "MISDEMEANOR BAIL JUMPING (x4)",
-   "more": 0,
-   "ts": 1797830182,
-   "photo": "photos/FDL_MARRO_MATTHEW_2026-12-20.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "FDL_LORING_MICHELLE_2026-12-21",
+   "name": "Michelle L Loring",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Theft - Movable Property (> $2500 - $5000)",
+   "more": 0,
+   "ts": 1797916595,
+   "photo": "photos/FDL_LORING_MICHELLE_2026-12-21.jpg"
+  },
+  {
+   "key": "SPEARS_TAKODA_2026-12-21",
+   "name": "Takoda Gene Spears",
+   "age": "25",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Felony",
+   "more": 0,
+   "ts": 1797915838,
+   "photo": null
+  },
+  {
+   "key": "OSTRANDER_PARKER_2026-12-21",
+   "name": "Parker A Ostrander",
+   "age": "42",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Fin.Transaction Card-Fraudulent Use <=$2,500",
+   "more": 4,
+   "ts": 1797915836,
+   "photo": null
+  },
   {
    "key": "DEVINE_DOMINICK_2026-12-21",
    "name": "Dominick S Devine",
