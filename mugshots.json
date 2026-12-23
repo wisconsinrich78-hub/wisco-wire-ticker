@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-23T17:38:43+00:00",
+ "updated": "2026-12-23T18:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_CHRISTOPHER_BRIAN_648957",
+   "name": "Brian L Christopher",
+   "age": "50",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Retail Theft - Intentionally Take (<=$500)",
+   "more": 0,
+   "ts": 1798050453,
+   "photo": null
+  },
+  {
+   "key": "BERG_TYLER_2026-12-23",
+   "name": "Tyler Nathaniel Berg",
+   "age": "39",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 1,
+   "ts": 1798050198,
+   "photo": "photos/BERG_TYLER_2026-12-23.jpg"
+  },
+  {
+   "key": "BARKER_TRINA_2026-12-23",
+   "name": "Trina L Barker",
+   "age": "37",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 2,
+   "ts": 1798049029,
+   "photo": null
+  },
   {
    "key": "MKE_WHITELOW_WT_286943",
    "name": "WT Donyatae Whitelow",
@@ -54,7 +87,7 @@
    "charge": "Disorderly Conduct",
    "more": 2,
    "ts": 1798043272,
-   "photo": null
+   "photo": "photos/MKE_FAYNE_STEPHENO_421289.jpg"
   },
   {
    "key": "MKE_NEAL_CLEVELAND_501008",
@@ -65,7 +98,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1798043271,
-   "photo": null
+   "photo": "photos/MKE_NEAL_CLEVELAND_501008.jpg"
   },
   {
    "key": "MKE_MCCALL_TALVA_535222",
@@ -120,7 +153,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1798043261,
-   "photo": null
+   "photo": "photos/MKE_JOHNSON_ROLFE_648950.jpg"
   },
   {
    "key": "MKE_JEFFERSON_NORVEL_648951",
@@ -176,17 +209,6 @@
    "more": 4,
    "ts": 1798043252,
    "photo": "photos/MKE_RODRIGUEZJUSINO_CARLOS_648955.jpg"
-  },
-  {
-   "key": "MKE_HILL_PATRICK_648956",
-   "name": "Patrick Steven Hill",
-   "age": "42",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798043251,
-   "photo": "photos/MKE_HILL_PATRICK_648956.jpg"
   },
   {
    "key": "GLONINGER_PHILIP_2026-12-23",
@@ -506,31 +528,42 @@
    "more": 0,
    "ts": 1797894237,
    "photo": null
-  },
-  {
-   "key": "OLSON_DUSTIN_2026-12-21",
-   "name": "Dustin L Olson",
-   "age": "39",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 3,
-   "ts": 1797894236,
-   "photo": null
-  },
-  {
-   "key": "HOU_VALDEZ_EMMANUELMEDINA_6364",
-   "name": "Emmanuel Medina Valdez",
-   "age": "39",
-   "county": "Houston County, MN",
-   "region": "southwest",
-   "charge": "Domestic Abuse No Contact Order - Violate No (Hold for Another Agency)",
-   "more": 2,
-   "ts": 1797890636,
-   "photo": "photos/HOU_VALDEZ_EMMANUELMEDINA_6364.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_CHRISTOPHER_BRIAN_648957",
+   "name": "Brian L Christopher",
+   "age": "50",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Retail Theft - Intentionally Take (<=$500)",
+   "more": 0,
+   "ts": 1798050453,
+   "photo": null
+  },
+  {
+   "key": "BERG_TYLER_2026-12-23",
+   "name": "Tyler Nathaniel Berg",
+   "age": "39",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 1,
+   "ts": 1798050198,
+   "photo": "photos/BERG_TYLER_2026-12-23.jpg"
+  },
+  {
+   "key": "BARKER_TRINA_2026-12-23",
+   "name": "Trina L Barker",
+   "age": "37",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 2,
+   "ts": 1798049029,
+   "photo": null
+  },
   {
    "key": "MKE_WHITELOW_WT_286943",
    "name": "WT Donyatae Whitelow",
@@ -584,7 +617,7 @@
    "charge": "Disorderly Conduct",
    "more": 2,
    "ts": 1798043272,
-   "photo": null
+   "photo": "photos/MKE_FAYNE_STEPHENO_421289.jpg"
   },
   {
    "key": "MKE_NEAL_CLEVELAND_501008",
@@ -595,7 +628,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1798043271,
-   "photo": null
+   "photo": "photos/MKE_NEAL_CLEVELAND_501008.jpg"
   },
   {
    "key": "MKE_MCCALL_TALVA_535222",
@@ -650,7 +683,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1798043261,
-   "photo": null
+   "photo": "photos/MKE_JOHNSON_ROLFE_648950.jpg"
   },
   {
    "key": "MKE_JEFFERSON_NORVEL_648951",
@@ -2928,17 +2961,6 @@
    "more": 4,
    "ts": 1797792155,
    "photo": "photos/KEN_CALLEJASMUNOZ_JIMMY_2026-00006975.jpg"
-  },
-  {
-   "key": "DOU_HAYES_MARSHALL_2026-12-20",
-   "name": "Marshall E Hayes",
-   "age": "23",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "OWI Alcohol or Drugs",
-   "more": 1,
-   "ts": 1797790557,
-   "photo": "photos/DOU_HAYES_MARSHALL_2026-12-20.jpg"
   },
   {
    "key": "GREENE_MADISEN_2026-12-20",
