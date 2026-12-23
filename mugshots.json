@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-23T06:38:43+00:00",
+ "updated": "2026-12-23T07:38:42+00:00",
  "items": [
+  {
+   "key": "MKE_VELEZ_DANIEL_402106",
+   "name": "Daniel Velez",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1798009046,
+   "photo": null
+  },
   {
    "key": "MKE_JOHNSON_RODNEY_148330",
    "name": "Rodney Craig Johnson",
@@ -29,8 +40,8 @@
    "age": "55",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 4,
    "ts": 1798007243,
    "photo": null
   },
@@ -176,17 +187,6 @@
    "more": 0,
    "ts": 1798005466,
    "photo": "photos/MKE_CAFFEY_JAMES_364685.jpg"
-  },
-  {
-   "key": "MKE_HOWARD_CLIFFORD_384200",
-   "name": "Clifford J Howard",
-   "age": "38",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Possession of Cocaine/Coca",
-   "more": 1,
-   "ts": 1798005464,
-   "photo": "photos/MKE_HOWARD_CLIFFORD_384200.jpg"
   },
   {
    "key": "FDL_BAHR_REBECCA_2026-12-22",
@@ -532,6 +532,17 @@
  ],
  "all_items": [
   {
+   "key": "MKE_VELEZ_DANIEL_402106",
+   "name": "Daniel Velez",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1798009046,
+   "photo": null
+  },
+  {
    "key": "MKE_JOHNSON_RODNEY_148330",
    "name": "Rodney Craig Johnson",
    "age": "65",
@@ -559,8 +570,8 @@
    "age": "55",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 4,
    "ts": 1798007243,
    "photo": null
   },
@@ -826,7 +837,7 @@
    "charge": "Forgery-Uttering",
    "more": 0,
    "ts": 1798003684,
-   "photo": null
+   "photo": "photos/MKE_CHRISTIAN_TRESVON_522823.jpg"
   },
   {
    "key": "MKE_GOSHA_RAYMOND_532753",
@@ -845,10 +856,10 @@
    "age": "37",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Drive or Operate Vehicle w/o Consent",
+   "charge": "Criminal Trespass to Dwelling",
    "more": 1,
    "ts": 1798003680,
-   "photo": null
+   "photo": "photos/MKE_JOHNSON_VICTORIA_544006.jpg"
   },
   {
    "key": "MKE_ALLISON_LAMARIK_606427",
@@ -925,7 +936,7 @@
    "charge": "Carry Concealed Weapon",
    "more": 0,
    "ts": 1798003664,
-   "photo": null
+   "photo": "photos/MKE_MARTINEZVIBBERT_MANUEL_636395.jpg"
   },
   {
    "key": "MKE_PEACE_DREYON_638401",
@@ -1024,7 +1035,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1798003645,
-   "photo": null
+   "photo": "photos/MKE_VELEZ_MARLYD_2060432.jpg"
   },
   {
    "key": "FDL_BAHR_REBECCA_2026-12-22",
@@ -2960,39 +2971,6 @@
    "charge": "Bail Jumping-Felony",
    "more": 1,
    "ts": 1797751405,
-   "photo": null
-  },
-  {
-   "key": "STORANDT_CORY_2026-12-20",
-   "name": "Cory A Storandt",
-   "age": "45",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1797751402,
-   "photo": null
-  },
-  {
-   "key": "FDL_FELTONCANNON_JANYAH_2026-12-20",
-   "name": "Janyah Felton-Cannon",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Transport - Warrant",
-   "more": 0,
-   "ts": 1797750974,
-   "photo": null
-  },
-  {
-   "key": "KEN_FORD_KASSIE_2026-00006971",
-   "name": "Kassie Marie Ford",
-   "age": "42",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Contempt of Court - Disobey Order",
-   "more": 0,
-   "ts": 1797750640,
    "photo": null
   },
   {
