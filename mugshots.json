@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-23T07:38:42+00:00",
+ "updated": "2026-12-23T08:38:42+00:00",
  "items": [
+  {
+   "key": "MKE_HARRISON_XYLON_624268",
+   "name": "Xylon Shamar Harrison",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1798014443,
+   "photo": null
+  },
+  {
+   "key": "DOU_MACHEN_PARIS_2026-12-23",
+   "name": "Paris S Machen",
+   "age": "22",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Warrant Arrest",
+   "more": 1,
+   "ts": 1798013803,
+   "photo": "photos/DOU_MACHEN_PARIS_2026-12-23.jpg"
+  },
+  {
+   "key": "MKE_COOK_DEONDRE_521974",
+   "name": "Deondre Lamont Cook",
+   "age": "27",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798012651,
+   "photo": null
+  },
+  {
+   "key": "MKE_POWELL_TAYVION_628929",
+   "name": "Tayvion Powell",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798012649,
+   "photo": null
+  },
   {
    "key": "MKE_VELEZ_DANIEL_402106",
    "name": "Daniel Velez",
@@ -32,7 +76,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798007245,
-   "photo": null
+   "photo": "photos/MKE_DIXON_AKEEM_619371.jpg"
   },
   {
    "key": "MKE_KLOSER_TAMMY_635911",
@@ -40,10 +84,10 @@
    "age": "55",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "Possession of Cocaine/Coca",
    "more": 4,
    "ts": 1798007243,
-   "photo": null
+   "photo": "photos/MKE_KLOSER_TAMMY_635911.jpg"
   },
   {
    "key": "MKE_OSTENSON_AMANDA_648946",
@@ -54,7 +98,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1798007242,
-   "photo": null
+   "photo": "photos/MKE_OSTENSON_AMANDA_648946.jpg"
   },
   {
    "key": "FDL_LAUTENBACH_CAITLYN_2026-12-22",
@@ -154,39 +198,6 @@
    "more": 0,
    "ts": 1798005471,
    "photo": "photos/MKE_CHAFFIN_ELLIOTT_333954.jpg"
-  },
-  {
-   "key": "MKE_YOUNG_CORNELIUS_346173",
-   "name": "Cornelius Leroy Young",
-   "age": "40",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 13,
-   "ts": 1798005470,
-   "photo": "photos/MKE_YOUNG_CORNELIUS_346173.jpg"
-  },
-  {
-   "key": "MKE_RAYMOND_ROMONTIE_347187",
-   "name": "Romontie Montell Raymond",
-   "age": "38",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "1st Degree Child Sex Assault - Sexual Contact with Person under Age\u2026",
-   "more": 1,
-   "ts": 1798005468,
-   "photo": "photos/MKE_RAYMOND_ROMONTIE_347187.jpg"
-  },
-  {
-   "key": "MKE_CAFFEY_JAMES_364685",
-   "name": "James R Caffey",
-   "age": "40",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798005466,
-   "photo": "photos/MKE_CAFFEY_JAMES_364685.jpg"
   },
   {
    "key": "FDL_BAHR_REBECCA_2026-12-22",
@@ -517,20 +528,53 @@
    "more": 4,
    "ts": 1797888006,
    "photo": null
-  },
-  {
-   "key": "FDL_HODOFF_DUSTIN_2026-12-21",
-   "name": "Dustin Victor Hodoff",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1797884169,
-   "photo": "photos/FDL_HODOFF_DUSTIN_2026-12-21.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_HARRISON_XYLON_624268",
+   "name": "Xylon Shamar Harrison",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1798014443,
+   "photo": null
+  },
+  {
+   "key": "DOU_MACHEN_PARIS_2026-12-23",
+   "name": "Paris S Machen",
+   "age": "22",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Warrant Arrest",
+   "more": 1,
+   "ts": 1798013803,
+   "photo": "photos/DOU_MACHEN_PARIS_2026-12-23.jpg"
+  },
+  {
+   "key": "MKE_COOK_DEONDRE_521974",
+   "name": "Deondre Lamont Cook",
+   "age": "27",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798012651,
+   "photo": null
+  },
+  {
+   "key": "MKE_POWELL_TAYVION_628929",
+   "name": "Tayvion Powell",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798012649,
+   "photo": null
+  },
   {
    "key": "MKE_VELEZ_DANIEL_402106",
    "name": "Daniel Velez",
@@ -562,7 +606,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798007245,
-   "photo": null
+   "photo": "photos/MKE_DIXON_AKEEM_619371.jpg"
   },
   {
    "key": "MKE_KLOSER_TAMMY_635911",
@@ -570,10 +614,10 @@
    "age": "55",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "Possession of Cocaine/Coca",
    "more": 4,
    "ts": 1798007243,
-   "photo": null
+   "photo": "photos/MKE_KLOSER_TAMMY_635911.jpg"
   },
   {
    "key": "MKE_OSTENSON_AMANDA_648946",
@@ -584,7 +628,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1798007242,
-   "photo": null
+   "photo": "photos/MKE_OSTENSON_AMANDA_648946.jpg"
   },
   {
    "key": "FDL_LAUTENBACH_CAITLYN_2026-12-22",
@@ -912,7 +956,7 @@
    "county": "Milwaukee County",
    "region": "southeast",
    "charge": "Charges Pending",
-   "more": 3,
+   "more": 5,
    "ts": 1798003669,
    "photo": "photos/MKE_PHILLIPS_DEMARIS_632640.jpg"
   },
@@ -1024,7 +1068,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798003647,
-   "photo": null
+   "photo": "photos/MKE_IBRAHIM_MOHAMED_648945.jpg"
   },
   {
    "key": "MKE_VELEZ_MARLYD_2060432",
@@ -2906,61 +2950,6 @@
    "more": 2,
    "ts": 1797757810,
    "photo": "photos/KEN_MCKINZIE_HAROLD_2026-00006974.jpg"
-  },
-  {
-   "key": "MKE_BRENNAN_JOSEPH_312325",
-   "name": "Joseph Edward Brennan",
-   "age": "58",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1797755270,
-   "photo": "photos/MKE_BRENNAN_JOSEPH_312325.jpg"
-  },
-  {
-   "key": "MKE_LECHUGA_CHRISTOPHER_619182",
-   "name": "Christopher A Lechuga",
-   "age": "27",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1797755268,
-   "photo": "photos/MKE_LECHUGA_CHRISTOPHER_619182.jpg"
-  },
-  {
-   "key": "KEN_SLIVINSKI_ANDREW_2026-00006972",
-   "name": "Andrew Joseph Slivinski",
-   "age": "28",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Warrant Other Agency - Out of County",
-   "more": 6,
-   "ts": 1797754189,
-   "photo": "photos/KEN_SLIVINSKI_ANDREW_2026-00006972.jpg"
-  },
-  {
-   "key": "MKE_CAMPBELL_JORDAN_609263",
-   "name": "Jordan D Campbell",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 4,
-   "ts": 1797753473,
-   "photo": "photos/MKE_CAMPBELL_JORDAN_609263.jpg"
-  },
-  {
-   "key": "MKE_MALDONADO_JASMEIRY_648902",
-   "name": "Jasmeiry Maldonado",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1797753470,
-   "photo": "photos/MKE_MALDONADO_JASMEIRY_648902.jpg"
   },
   {
    "key": "BASLEY_ROSHEDA_2026-12-20",
