@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-23T09:38:43+00:00",
+ "updated": "2026-12-23T10:38:42+00:00",
  "items": [
+  {
+   "key": "MKE_DISCEPOLA_DANIELLE_638428",
+   "name": "Danielle M Discepola",
+   "age": "39",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Theft-Movable Property <=$2500",
+   "more": 1,
+   "ts": 1798019855,
+   "photo": null
+  },
+  {
+   "key": "MKE_JEFFERSON_OQUAN_648947",
+   "name": "Oquan J Jefferson",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1798019854,
+   "photo": null
+  },
   {
    "key": "MKE_HARRISON_XYLON_624268",
    "name": "Xylon Shamar Harrison",
@@ -10,7 +32,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1798014443,
-   "photo": null
+   "photo": "photos/MKE_HARRISON_XYLON_624268.jpg"
   },
   {
    "key": "DOU_MACHEN_PARIS_2026-12-23",
@@ -176,28 +198,6 @@
    "more": 0,
    "ts": 1798005475,
    "photo": "photos/MKE_CALDWELL_WILLIE_302444.jpg"
-  },
-  {
-   "key": "MKE_JEFFERSON_ROBERT_324912",
-   "name": "Robert Lee Jefferson",
-   "age": "46",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1798005473,
-   "photo": "photos/MKE_JEFFERSON_ROBERT_324912.jpg"
-  },
-  {
-   "key": "MKE_CHAFFIN_ELLIOTT_333954",
-   "name": "Elliott Jake Chaffin",
-   "age": "51",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1798005471,
-   "photo": "photos/MKE_CHAFFIN_ELLIOTT_333954.jpg"
   },
   {
    "key": "FDL_BAHR_REBECCA_2026-12-22",
@@ -532,6 +532,28 @@
  ],
  "all_items": [
   {
+   "key": "MKE_DISCEPOLA_DANIELLE_638428",
+   "name": "Danielle M Discepola",
+   "age": "39",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Theft-Movable Property <=$2500",
+   "more": 1,
+   "ts": 1798019855,
+   "photo": null
+  },
+  {
+   "key": "MKE_JEFFERSON_OQUAN_648947",
+   "name": "Oquan J Jefferson",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1798019854,
+   "photo": null
+  },
+  {
    "key": "MKE_HARRISON_XYLON_624268",
    "name": "Xylon Shamar Harrison",
    "age": "23",
@@ -540,7 +562,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1798014443,
-   "photo": null
+   "photo": "photos/MKE_HARRISON_XYLON_624268.jpg"
   },
   {
    "key": "DOU_MACHEN_PARIS_2026-12-23",
