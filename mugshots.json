@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-23T22:38:46+00:00",
+ "updated": "2026-12-23T23:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_POLK_ANTHONY_178360",
+   "name": "Anthony Dyane Polk",
+   "age": "60",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798068450,
+   "photo": null
+  },
+  {
+   "key": "MKE_CRUZ_FRANCISCO_374153",
+   "name": "Francisco Jose Cruz",
+   "age": "47",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798068448,
+   "photo": null
+  },
+  {
+   "key": "MKE_ALVARADO_DESENYA_648960",
+   "name": "Desenya Alvarado",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Resisting or Obstructing an Officer",
+   "more": 0,
+   "ts": 1798068446,
+   "photo": null
+  },
+  {
+   "key": "MKE_ABDURRAHMAN_ABDULJABBAR_628151",
+   "name": "Abdul Jabbar Abdur Rahman",
+   "age": "38",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798066652,
+   "photo": null
+  },
+  {
+   "key": "MKE_DAVIDSON_SAMANTHA_2046274",
+   "name": "Samantha Rose Davidson",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1798066649,
+   "photo": null
+  },
   {
    "key": "FDL_PLUMMER_LARRY_2026-12-23",
    "name": "Larry Lee Plummer",
@@ -40,8 +95,8 @@
    "age": "22",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Party to a Crime",
-   "more": 2,
+   "charge": "1st-Degree Recklessly Endangering Safety",
+   "more": 8,
    "ts": 1798063055,
    "photo": null
   },
@@ -197,7 +252,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798043275,
-   "photo": null
+   "photo": "photos/MKE_CHEVEREPAGAN_JESUS_416296.jpg"
   },
   {
    "key": "MKE_FAYNE_STEPHENO_421289",
@@ -209,61 +264,6 @@
    "more": 2,
    "ts": 1798043272,
    "photo": "photos/MKE_FAYNE_STEPHENO_421289.jpg"
-  },
-  {
-   "key": "MKE_NEAL_CLEVELAND_501008",
-   "name": "Cleveland Wyatt Neal",
-   "age": "32",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1798043271,
-   "photo": "photos/MKE_NEAL_CLEVELAND_501008.jpg"
-  },
-  {
-   "key": "MKE_MCCALL_TALVA_535222",
-   "name": "Talva D Mccall",
-   "age": "28",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798043270,
-   "photo": "photos/MKE_MCCALL_TALVA_535222.jpg"
-  },
-  {
-   "key": "MKE_LEBLANC_DUMAR_635088",
-   "name": "Dumar Dominique LeBlanc",
-   "age": "18",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798043267,
-   "photo": null
-  },
-  {
-   "key": "MKE_FLORESSANTAMARIA_ORLANDO_648948",
-   "name": "Orlando Flores Santamaria",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798043265,
-   "photo": "photos/MKE_FLORESSANTAMARIA_ORLANDO_648948.jpg"
-  },
-  {
-   "key": "MKE_GOODE_JATURA_648949",
-   "name": "Jatura A Goode",
-   "age": "27",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798043263,
-   "photo": "photos/MKE_GOODE_JATURA_648949.jpg"
   },
   {
    "key": "GLONINGER_PHILIP_2026-12-23",
@@ -532,6 +532,61 @@
  ],
  "all_items": [
   {
+   "key": "MKE_POLK_ANTHONY_178360",
+   "name": "Anthony Dyane Polk",
+   "age": "60",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798068450,
+   "photo": null
+  },
+  {
+   "key": "MKE_CRUZ_FRANCISCO_374153",
+   "name": "Francisco Jose Cruz",
+   "age": "47",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798068448,
+   "photo": null
+  },
+  {
+   "key": "MKE_ALVARADO_DESENYA_648960",
+   "name": "Desenya Alvarado",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Resisting or Obstructing an Officer",
+   "more": 0,
+   "ts": 1798068446,
+   "photo": null
+  },
+  {
+   "key": "MKE_ABDURRAHMAN_ABDULJABBAR_628151",
+   "name": "Abdul Jabbar Abdur Rahman",
+   "age": "38",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798066652,
+   "photo": null
+  },
+  {
+   "key": "MKE_DAVIDSON_SAMANTHA_2046274",
+   "name": "Samantha Rose Davidson",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1798066649,
+   "photo": null
+  },
+  {
    "key": "FDL_PLUMMER_LARRY_2026-12-23",
    "name": "Larry Lee Plummer",
    "age": "",
@@ -570,8 +625,8 @@
    "age": "22",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Party to a Crime",
-   "more": 2,
+   "charge": "1st-Degree Recklessly Endangering Safety",
+   "more": 8,
    "ts": 1798063055,
    "photo": null
   },
@@ -727,7 +782,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798043275,
-   "photo": null
+   "photo": "photos/MKE_CHEVEREPAGAN_JESUS_416296.jpg"
   },
   {
    "key": "MKE_FAYNE_STEPHENO_421289",
@@ -771,7 +826,7 @@
    "charge": "",
    "more": 0,
    "ts": 1798043267,
-   "photo": null
+   "photo": "photos/MKE_LEBLANC_DUMAR_635088.jpg"
   },
   {
    "key": "MKE_FLORESSANTAMARIA_ORLANDO_648948",
@@ -848,7 +903,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1798043254,
-   "photo": null
+   "photo": "photos/MKE_HARRIS_STEPHON_648954.jpg"
   },
   {
    "key": "MKE_RODRIGUEZJUSINO_CARLOS_648955",
@@ -1351,7 +1406,7 @@
    "age": "18",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "Resisting or Obstructing an Officer",
    "more": 3,
    "ts": 1798003667,
    "photo": "photos/MKE_SHUMPERT_ZION_634169.jpg"
@@ -2077,8 +2132,8 @@
    "age": "66",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 8,
+   "charge": "2nd/Sub. Drug Off.-Class E/F/G/H/I Fel.",
+   "more": 4,
    "ts": 1797883051,
    "photo": "photos/MKE_WILLIAMS_JERRY_2000210.jpg"
   },
@@ -2895,17 +2950,6 @@
    "more": 1,
    "ts": 1797812165,
    "photo": "photos/FDL_CEPANICA_JASON_2026-12-20.jpg"
-  },
-  {
-   "key": "MKE_CLAYTON_DIMONIQUE_2052879",
-   "name": "Dimonique Shavon Clayton",
-   "age": "42",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Use Dangerous Weapon (Felony 2-5 Yrs)",
-   "more": 6,
-   "ts": 1797807462,
-   "photo": "photos/MKE_CLAYTON_DIMONIQUE_2052879.jpg"
   },
   {
    "key": "KEN_PADILLAMEDINA_CRYSTAL_2026-00006986",
