@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-23T21:38:42+00:00",
+ "updated": "2026-12-23T22:38:46+00:00",
  "items": [
+  {
+   "key": "FDL_PLUMMER_LARRY_2026-12-23",
+   "name": "Larry Lee Plummer",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798064193,
+   "photo": "photos/FDL_PLUMMER_LARRY_2026-12-23.jpg"
+  },
+  {
+   "key": "FDL_MUELLER_VICTORIA_2026-12-23",
+   "name": "Victoria Lynn Mueller",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Warrant",
+   "more": 0,
+   "ts": 1798064187,
+   "photo": "photos/FDL_MUELLER_VICTORIA_2026-12-23.jpg"
+  },
+  {
+   "key": "TIDERMAN_DARIUS_2026-12-23",
+   "name": "Darius R Tiderman",
+   "age": "28",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 2,
+   "ts": 1798063434,
+   "photo": null
+  },
+  {
+   "key": "MKE_LUIS_BRYAN_648959",
+   "name": "Bryan Lee Luis",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Party to a Crime",
+   "more": 2,
+   "ts": 1798063055,
+   "photo": null
+  },
   {
    "key": "MKE_FREEMAN_BRANDON_349135",
    "name": "Brandon Diondre Freeman",
@@ -220,17 +264,6 @@
    "more": 0,
    "ts": 1798043263,
    "photo": "photos/MKE_GOODE_JATURA_648949.jpg"
-  },
-  {
-   "key": "MKE_JOHNSON_ROLFE_648950",
-   "name": "Rolfe K Johnson",
-   "age": "75",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1798043261,
-   "photo": "photos/MKE_JOHNSON_ROLFE_648950.jpg"
   },
   {
    "key": "GLONINGER_PHILIP_2026-12-23",
@@ -495,42 +528,53 @@
    "more": 4,
    "ts": 1797915836,
    "photo": null
-  },
-  {
-   "key": "DEVINE_DOMINICK_2026-12-21",
-   "name": "Dominick S Devine",
-   "age": "40",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Felony",
-   "more": 2,
-   "ts": 1797908636,
-   "photo": null
-  },
-  {
-   "key": "VEHRENKAMP_SCOTT_2026-12-21",
-   "name": "Scott Lee Vehrenkamp",
-   "age": "58",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Operating While Revoked (Rev Due to Alc/Cont Subst/Refusal)",
-   "more": 2,
-   "ts": 1797908634,
-   "photo": null
-  },
-  {
-   "key": "YBARRA_BRENDA_2026-12-21",
-   "name": "Brenda L Ybarra",
-   "age": "39",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Hold for OWI Court",
-   "more": 0,
-   "ts": 1797901433,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "FDL_PLUMMER_LARRY_2026-12-23",
+   "name": "Larry Lee Plummer",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798064193,
+   "photo": "photos/FDL_PLUMMER_LARRY_2026-12-23.jpg"
+  },
+  {
+   "key": "FDL_MUELLER_VICTORIA_2026-12-23",
+   "name": "Victoria Lynn Mueller",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Warrant",
+   "more": 0,
+   "ts": 1798064187,
+   "photo": "photos/FDL_MUELLER_VICTORIA_2026-12-23.jpg"
+  },
+  {
+   "key": "TIDERMAN_DARIUS_2026-12-23",
+   "name": "Darius R Tiderman",
+   "age": "28",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 2,
+   "ts": 1798063434,
+   "photo": null
+  },
+  {
+   "key": "MKE_LUIS_BRYAN_648959",
+   "name": "Bryan Lee Luis",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Party to a Crime",
+   "more": 2,
+   "ts": 1798063055,
+   "photo": null
+  },
   {
    "key": "MKE_FREEMAN_BRANDON_349135",
    "name": "Brandon Diondre Freeman",
@@ -782,7 +826,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1798043258,
-   "photo": null
+   "photo": "photos/MKE_GARCIAORTIZ_FIDENCIO_648952.jpg"
   },
   {
    "key": "MKE_REDMOND_TANEKA_648953",
@@ -793,7 +837,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798043256,
-   "photo": null
+   "photo": "photos/MKE_REDMOND_TANEKA_648953.jpg"
   },
   {
    "key": "MKE_HARRIS_STEPHON_648954",
@@ -2873,61 +2917,6 @@
    "more": 0,
    "ts": 1797806719,
    "photo": "photos/KEN_PADILLAMEDINA_CRYSTAL_2026-00006986.jpg"
-  },
-  {
-   "key": "FDL_KING_DEANTERRIO_2026-12-20",
-   "name": "Deanterrio T King",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Transport - Warrant",
-   "more": 0,
-   "ts": 1797804982,
-   "photo": "photos/FDL_KING_DEANTERRIO_2026-12-20.jpg"
-  },
-  {
-   "key": "FDL_JOHNSON_CONNOR_2026-12-20",
-   "name": "Connor Scott Johnson",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Transport - Writ",
-   "more": 0,
-   "ts": 1797804980,
-   "photo": "photos/FDL_JOHNSON_CONNOR_2026-12-20.jpg"
-  },
-  {
-   "key": "FDL_DAVIS_JAMES_2026-12-20",
-   "name": "James Davis",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Failure to Appear / Warrants",
-   "more": 0,
-   "ts": 1797804966,
-   "photo": "photos/FDL_DAVIS_JAMES_2026-12-20.jpg"
-  },
-  {
-   "key": "MKE_MOUTON_MOSES_413740",
-   "name": "Moses M Mouton",
-   "age": "32",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 4,
-   "ts": 1797803848,
-   "photo": "photos/MKE_MOUTON_MOSES_413740.jpg"
-  },
-  {
-   "key": "MKE_KLEIST_JEFFREY_2001003",
-   "name": "Jeffrey Louis Kleist",
-   "age": "68",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797803846,
-   "photo": "photos/MKE_KLEIST_JEFFREY_2001003.jpg"
   },
   {
    "key": "MKE_GAYTANGARCIA_DAVID_642395",
