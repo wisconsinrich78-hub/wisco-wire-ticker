@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-24T18:38:44+00:00",
+ "updated": "2026-12-24T19:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_LANG_AMANDO_608185",
+   "name": "Amando Elijah Lang",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Retail Theft",
+   "more": 0,
+   "ts": 1798138658,
+   "photo": null
+  },
+  {
+   "key": "MKE_SWAN_KIMBERLY_2048469",
+   "name": "Kimberly K Swan",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Failure to Support",
+   "more": 0,
+   "ts": 1798138657,
+   "photo": null
+  },
   {
    "key": "MKE_REDFORD_ALEJANDRA_648975",
    "name": "Alejandra D Redford",
@@ -32,7 +54,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1798133243,
-   "photo": null
+   "photo": "photos/MKE_ROBINSON_WILLIAM_627542.jpg"
   },
   {
    "key": "CLOUD_ARNOLD_2026-12-24",
@@ -54,7 +76,7 @@
    "charge": "Criminal Trespass to Medical Facility",
    "more": 1,
    "ts": 1798132997,
-   "photo": null
+   "photo": "photos/STACH_ROBERT_2026-12-24.jpg"
   },
   {
    "key": "SARVER_RHETT_2026-12-24",
@@ -142,7 +164,7 @@
    "charge": "Burglary-Building or Dwelling",
    "more": 1,
    "ts": 1798129663,
-   "photo": null
+   "photo": "photos/MKE_SHER_BLUE_618452.jpg"
   },
   {
    "key": "MKE_STYS_MARISSA_632059",
@@ -198,28 +220,6 @@
    "more": 2,
    "ts": 1798129653,
    "photo": "photos/MKE_TERRELL_TORRANCE_648969.jpg"
-  },
-  {
-   "key": "MKE_HUDSON_BENJAMIN_648970",
-   "name": "Benjamin Douglas Hudson",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798129651,
-   "photo": "photos/MKE_HUDSON_BENJAMIN_648970.jpg"
-  },
-  {
-   "key": "MKE_MCINTOSH_WILLIE_648971",
-   "name": "Willie R McIntosh",
-   "age": "28",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798129650,
-   "photo": "photos/MKE_MCINTOSH_WILLIE_648971.jpg"
   },
   {
    "key": "FDL_HEITZMAN_SARAH_2026-12-24",
@@ -532,6 +532,28 @@
  ],
  "all_items": [
   {
+   "key": "MKE_LANG_AMANDO_608185",
+   "name": "Amando Elijah Lang",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Retail Theft",
+   "more": 0,
+   "ts": 1798138658,
+   "photo": null
+  },
+  {
+   "key": "MKE_SWAN_KIMBERLY_2048469",
+   "name": "Kimberly K Swan",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Failure to Support",
+   "more": 0,
+   "ts": 1798138657,
+   "photo": null
+  },
+  {
    "key": "MKE_REDFORD_ALEJANDRA_648975",
    "name": "Alejandra D Redford",
    "age": "23",
@@ -562,7 +584,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1798133243,
-   "photo": null
+   "photo": "photos/MKE_ROBINSON_WILLIAM_627542.jpg"
   },
   {
    "key": "CLOUD_ARNOLD_2026-12-24",
@@ -584,7 +606,7 @@
    "charge": "Criminal Trespass to Medical Facility",
    "more": 1,
    "ts": 1798132997,
-   "photo": null
+   "photo": "photos/STACH_ROBERT_2026-12-24.jpg"
   },
   {
    "key": "SARVER_RHETT_2026-12-24",
@@ -672,7 +694,7 @@
    "charge": "Burglary-Building or Dwelling",
    "more": 1,
    "ts": 1798129663,
-   "photo": null
+   "photo": "photos/MKE_SHER_BLUE_618452.jpg"
   },
   {
    "key": "MKE_STYS_MARISSA_632059",
@@ -760,7 +782,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798129648,
-   "photo": null
+   "photo": "photos/MKE_BYIT_LA_648972.jpg"
   },
   {
    "key": "MKE_ZAW_LAY_648973",
@@ -2686,17 +2708,6 @@
    "more": 4,
    "ts": 1797883051,
    "photo": "photos/MKE_WILLIAMS_JERRY_2000210.jpg"
-  },
-  {
-   "key": "LINK_DANNY_2026-12-21",
-   "name": "Danny L Link",
-   "age": "45",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 1,
-   "ts": 1797879832,
-   "photo": "photos/LINK_DANNY_2026-12-21.jpg"
   },
   {
    "key": "KEN_COLEMAN_WILLUM_2026-00006985",
