@@ -1,14 +1,25 @@
 {
- "updated": "2026-12-24T00:38:48+00:00",
+ "updated": "2026-12-24T01:38:42+00:00",
  "items": [
+  {
+   "key": "MKE_DUELL_JEREMY_648962",
+   "name": "Jeremy Ryan Duell",
+   "age": "38",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798073847,
+   "photo": null
+  },
   {
    "key": "MKE_HIGHSHAW_MONISHA_346165",
    "name": "Monisha Nakia Highshaw",
    "age": "42",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Bail Jumping-Felony",
+   "more": 1,
    "ts": 1798072057,
    "photo": null
   },
@@ -29,7 +40,7 @@
    "age": "51",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Bail Jumping-Misdemeanor",
+   "charge": "Retail Theft - Intentionally Take (<=$500)",
    "more": 2,
    "ts": 1798072054,
    "photo": null
@@ -84,10 +95,10 @@
    "age": "47",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "OWI Cause Injury (2+)",
    "more": 0,
    "ts": 1798068448,
-   "photo": null
+   "photo": "photos/MKE_CRUZ_FRANCISCO_374153.jpg"
   },
   {
    "key": "MKE_ALVARADO_DESENYA_648960",
@@ -208,17 +219,6 @@
    "charge": "",
    "more": 0,
    "ts": 1798057646,
-   "photo": null
-  },
-  {
-   "key": "MKE_BIZZLE_DACARIE_632946",
-   "name": "Dacarie Shandale Bizzle",
-   "age": "22",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1798055864,
    "photo": null
   },
   {
@@ -532,13 +532,24 @@
  ],
  "all_items": [
   {
+   "key": "MKE_DUELL_JEREMY_648962",
+   "name": "Jeremy Ryan Duell",
+   "age": "38",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798073847,
+   "photo": null
+  },
+  {
    "key": "MKE_HIGHSHAW_MONISHA_346165",
    "name": "Monisha Nakia Highshaw",
    "age": "42",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Bail Jumping-Felony",
+   "more": 1,
    "ts": 1798072057,
    "photo": null
   },
@@ -559,7 +570,7 @@
    "age": "51",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Bail Jumping-Misdemeanor",
+   "charge": "Retail Theft - Intentionally Take (<=$500)",
    "more": 2,
    "ts": 1798072054,
    "photo": null
@@ -614,10 +625,10 @@
    "age": "47",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "OWI Cause Injury (2+)",
    "more": 0,
    "ts": 1798068448,
-   "photo": null
+   "photo": "photos/MKE_CRUZ_FRANCISCO_374153.jpg"
   },
   {
    "key": "MKE_ALVARADO_DESENYA_648960",
@@ -782,7 +793,7 @@
    "charge": "Retail Theft - Intentionally Take (<=$500)",
    "more": 0,
    "ts": 1798050453,
-   "photo": null
+   "photo": "photos/MKE_CHRISTOPHER_BRIAN_648957.jpg"
   },
   {
    "key": "BERG_TYLER_2026-12-23",
@@ -826,7 +837,7 @@
    "charge": "Hit and Run",
    "more": 1,
    "ts": 1798046848,
-   "photo": null
+   "photo": "photos/MKE_MORRIS_WILLIAM_388641.jpg"
   },
   {
    "key": "FDL_KILIAN_JAMIE_2026-12-23",
