@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-24T16:38:45+00:00",
+ "updated": "2026-12-24T17:38:41+00:00",
  "items": [
+  {
+   "key": "MKE_ROBINSON_WILLIAM_627542",
+   "name": "William Duprie Robinson",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1798133243,
+   "photo": null
+  },
+  {
+   "key": "CLOUD_ARNOLD_2026-12-24",
+   "name": "Arnold Nmi Cloud",
+   "age": "60",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 0,
+   "ts": 1798132999,
+   "photo": null
+  },
+  {
+   "key": "STACH_ROBERT_2026-12-24",
+   "name": "Robert F Stach",
+   "age": "54",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Criminal Trespass to Medical Facility",
+   "more": 1,
+   "ts": 1798132997,
+   "photo": null
+  },
+  {
+   "key": "SARVER_RHETT_2026-12-24",
+   "name": "Rhett A Sarver",
+   "age": "29",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1798131831,
+   "photo": null
+  },
+  {
+   "key": "MKE_SMITH_ANDREW_628783",
+   "name": "Andrew C Smith",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798131449,
+   "photo": null
+  },
+  {
+   "key": "MKE_REILLY_DAVID_643221",
+   "name": "David Landon Reilly",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possession of Cocaine/Coca (2nd+)",
+   "more": 0,
+   "ts": 1798131447,
+   "photo": "photos/MKE_REILLY_DAVID_643221.jpg"
+  },
+  {
+   "key": "MKE_LOPEZZASTROW_JEREMIAH_648974",
+   "name": "Jeremiah S Lopez Zastrow",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798131446,
+   "photo": null
+  },
   {
    "key": "MKE_WALTON_DEVON_375589",
    "name": "Devon Emmanuel Walton",
@@ -10,7 +87,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798129669,
-   "photo": null
+   "photo": "photos/MKE_WALTON_DEVON_375589.jpg"
   },
   {
    "key": "MKE_LEE_DANIELLE_416915",
@@ -134,28 +211,6 @@
    "photo": null
   },
   {
-   "key": "MKE_ZAW_LAY_648973",
-   "name": "Lay Zaw",
-   "age": "33",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1798129646,
-   "photo": null
-  },
-  {
-   "key": "MKE_JONES_DAVIS_2063020",
-   "name": "Davis Jones",
-   "age": "32",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1798129645,
-   "photo": "photos/MKE_JONES_DAVIS_2063020.jpg"
-  },
-  {
    "key": "FDL_HEITZMAN_SARAH_2026-12-24",
    "name": "Sarah Elizabeth Heitzman",
    "age": "",
@@ -178,17 +233,6 @@
    "photo": "photos/TREM_SABILLONRODRIGUEZ_JOSSELYN_4244.jpg"
   },
   {
-   "key": "MKE_LEE_WILSON_341375",
-   "name": "Wilson Darnell Lee",
-   "age": "54",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1798100845,
-   "photo": "photos/MKE_LEE_WILSON_341375.jpg"
-  },
-  {
    "key": "FDL_JOHNSON_PHILLIP_2026-12-24",
    "name": "Phillip Johnson",
    "age": "",
@@ -209,17 +253,6 @@
    "more": 1,
    "ts": 1798099433,
    "photo": null
-  },
-  {
-   "key": "MKE_SHARP_CHARISSA_627825",
-   "name": "Charissa M Sharp",
-   "age": "42",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Retail Theft - Intentionally Conceal (<=$500)",
-   "more": 0,
-   "ts": 1798099050,
-   "photo": "photos/MKE_SHARP_CHARISSA_627825.jpg"
   },
   {
    "key": "QUINONES_MICHAEL_2026-12-23",
@@ -495,42 +528,86 @@
    "more": 0,
    "ts": 1797963379,
    "photo": "photos/FDL_JOHNSTON_ANTONIJAH_2026-12-22.jpg"
-  },
-  {
-   "key": "HOU_MURPHY_KYLERAYMOND_6366",
-   "name": "Kyle Raymond Murphy",
-   "age": "18",
-   "county": "Houston County, MN",
-   "region": "southwest",
-   "charge": "Damage to Property-4th Deg-Intentional Damage (Sentenced)",
-   "more": 1,
-   "ts": 1797962635,
-   "photo": "photos/HOU_MURPHY_KYLERAYMOND_6366.jpg"
-  },
-  {
-   "key": "DOU_MCDONALD_CHRISTOPHER_2026-12-22",
-   "name": "Christopher D Mcdonald",
-   "age": "38",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Probation/Parole Violation",
-   "more": 0,
-   "ts": 1797959813,
-   "photo": "photos/DOU_MCDONALD_CHRISTOPHER_2026-12-22.jpg"
-  },
-  {
-   "key": "DOU_DILLE_KEN_2026-12-22",
-   "name": "Ken A Dille",
-   "age": "69",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Threats Harrasment Stalking",
-   "more": 2,
-   "ts": 1797956206,
-   "photo": "photos/DOU_DILLE_KEN_2026-12-22.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_ROBINSON_WILLIAM_627542",
+   "name": "William Duprie Robinson",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1798133243,
+   "photo": null
+  },
+  {
+   "key": "CLOUD_ARNOLD_2026-12-24",
+   "name": "Arnold Nmi Cloud",
+   "age": "60",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 0,
+   "ts": 1798132999,
+   "photo": null
+  },
+  {
+   "key": "STACH_ROBERT_2026-12-24",
+   "name": "Robert F Stach",
+   "age": "54",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Criminal Trespass to Medical Facility",
+   "more": 1,
+   "ts": 1798132997,
+   "photo": null
+  },
+  {
+   "key": "SARVER_RHETT_2026-12-24",
+   "name": "Rhett A Sarver",
+   "age": "29",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1798131831,
+   "photo": null
+  },
+  {
+   "key": "MKE_SMITH_ANDREW_628783",
+   "name": "Andrew C Smith",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798131449,
+   "photo": null
+  },
+  {
+   "key": "MKE_REILLY_DAVID_643221",
+   "name": "David Landon Reilly",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possession of Cocaine/Coca (2nd+)",
+   "more": 0,
+   "ts": 1798131447,
+   "photo": "photos/MKE_REILLY_DAVID_643221.jpg"
+  },
+  {
+   "key": "MKE_LOPEZZASTROW_JEREMIAH_648974",
+   "name": "Jeremiah S Lopez Zastrow",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798131446,
+   "photo": null
+  },
   {
    "key": "MKE_WALTON_DEVON_375589",
    "name": "Devon Emmanuel Walton",
@@ -540,7 +617,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798129669,
-   "photo": null
+   "photo": "photos/MKE_WALTON_DEVON_375589.jpg"
   },
   {
    "key": "MKE_LEE_DANIELLE_416915",
@@ -672,7 +749,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1798129646,
-   "photo": null
+   "photo": "photos/MKE_ZAW_LAY_648973.jpg"
   },
   {
    "key": "MKE_JONES_DAVIS_2063020",
@@ -2644,17 +2721,6 @@
    "photo": "photos/HOU_WEST_ALEXISMARIE_6362.jpg"
   },
   {
-   "key": "MKE_CLARK_SHAQUILLE_604513",
-   "name": "Shaquille Clark",
-   "age": "29",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Bail Jumping-Felony",
-   "more": 5,
-   "ts": 1797874057,
-   "photo": "photos/MKE_CLARK_SHAQUILLE_604513.jpg"
-  },
-  {
    "key": "KEN_COLEMAN_WILLUM_2026-00006985",
    "name": "Willum Jalee Coleman",
    "age": "31",
@@ -2664,83 +2730,6 @@
    "more": 2,
    "ts": 1797873779,
    "photo": "photos/KEN_COLEMAN_WILLUM_2026-00006985.jpg"
-  },
-  {
-   "key": "KEN_CHRISTOPHERSEN_KYLE_2026-00006994",
-   "name": "Kyle James Christophersen",
-   "age": "19",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Resisting or Obstructing an Officer",
-   "more": 2,
-   "ts": 1797873703,
-   "photo": "photos/KEN_CHRISTOPHERSEN_KYLE_2026-00006994.jpg"
-  },
-  {
-   "key": "KEN_CASTILLO_ALEXIS_2026-00006987",
-   "name": "Alexis Mariah Castillo",
-   "age": "29",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1797873618,
-   "photo": "photos/KEN_CASTILLO_ALEXIS_2026-00006987.jpg"
-  },
-  {
-   "key": "MAR_BEAVER_VANESSA_2026-12-20_17246401",
-   "name": "Vanessa Ann Beaver",
-   "age": "29",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Possess W/Intent-Thc (<=200 Grams)",
-   "more": 1,
-   "ts": 1797873565,
-   "photo": "photos/MAR_BEAVER_VANESSA_2026-12-20_17246401.jpg"
-  },
-  {
-   "key": "KEN_CAMPBELL_JERMHAL_2026-00006983",
-   "name": "Jermhal Jermaine Campbell",
-   "age": "52",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Warrant Other Agency - Out of County",
-   "more": 0,
-   "ts": 1797873523,
-   "photo": "photos/KEN_CAMPBELL_JERMHAL_2026-00006983.jpg"
-  },
-  {
-   "key": "DOU_BRADLEY_KATIE_2026-12-21",
-   "name": "Katie L Bradley",
-   "age": "41",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Cont Substance/Sale/Manu/Other",
-   "more": 1,
-   "ts": 1797873407,
-   "photo": "photos/DOU_BRADLEY_KATIE_2026-12-21.jpg"
-  },
-  {
-   "key": "PECK_MARC_2026-12-21",
-   "name": "Marc Jacob Peck",
-   "age": "44",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1797872630,
-   "photo": null
-  },
-  {
-   "key": "MKE_LONDON_KEONA_638041",
-   "name": "Keona London",
-   "age": "21",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797872252,
-   "photo": "photos/MKE_LONDON_KEONA_638041.jpg"
   },
   {
    "key": "MAR_WHITE_AARON_2026-12-20",
@@ -2763,6 +2752,17 @@
    "more": 4,
    "ts": 1797833032,
    "photo": null
+  },
+  {
+   "key": "KEN_CASTILLO_ALEXIS_2026-00006987",
+   "name": "Alexis Mariah Castillo",
+   "age": "29",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1797832779,
+   "photo": "photos/KEN_CASTILLO_ALEXIS_2026-00006987.jpg"
   },
   {
    "key": "MKE_WOOTEN_DEMETRIUS_387700",
