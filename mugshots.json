@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-24T04:38:43+00:00",
+ "updated": "2026-12-24T05:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_GORDON_SCHARELL_644853",
+   "name": "Scharell Marie Gordon",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798090049,
+   "photo": null
+  },
+  {
+   "key": "MKE_CAJIGAS_MICHAEL_648965",
+   "name": "Michael Cajigas",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operate w/o Valid License (2nd w/in 3 Yrs)",
+   "more": 0,
+   "ts": 1798090047,
+   "photo": null
+  },
+  {
+   "key": "QUINONES_MICHAEL_2026-12-23",
+   "name": "Michael W Quinones",
+   "age": "34",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Exposing Genitals to Child/Pubic Area/Intimate Parts to a Child",
+   "more": 0,
+   "ts": 1798089800,
+   "photo": null
+  },
+  {
+   "key": "MKE_RODRIGUEZ_ELIJAH_648964",
+   "name": "Elijah Khalil Rodriguez",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1798088246,
+   "photo": null
+  },
   {
    "key": "MKE_BROWN_DEMERIOUS_639562",
    "name": "Demerious Denail Brown",
@@ -165,39 +209,6 @@
    "more": 0,
    "ts": 1798068448,
    "photo": "photos/MKE_CRUZ_FRANCISCO_374153.jpg"
-  },
-  {
-   "key": "MKE_ALVARADO_DESENYA_648960",
-   "name": "Desenya Alvarado",
-   "age": "18",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Resisting or Obstructing an Officer",
-   "more": 0,
-   "ts": 1798068446,
-   "photo": "photos/MKE_ALVARADO_DESENYA_648960.jpg"
-  },
-  {
-   "key": "MKE_ABDURRAHMAN_ABDULJABBAR_628151",
-   "name": "Abdul Jabbar Abdur Rahman",
-   "age": "38",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1798066652,
-   "photo": "photos/MKE_ABDURRAHMAN_ABDULJABBAR_628151.jpg"
-  },
-  {
-   "key": "MKE_DAVIDSON_SAMANTHA_2046274",
-   "name": "Samantha Rose Davidson",
-   "age": "33",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1798066649,
-   "photo": "photos/MKE_DAVIDSON_SAMANTHA_2046274.jpg"
   },
   {
    "key": "FDL_PLUMMER_LARRY_2026-12-23",
@@ -517,20 +528,53 @@
    "more": 0,
    "ts": 1797919431,
    "photo": null
-  },
-  {
-   "key": "FDL_LORING_MICHELLE_2026-12-21",
-   "name": "Michelle L Loring",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Theft - Movable Property (> $2500 - $5000)",
-   "more": 0,
-   "ts": 1797916595,
-   "photo": "photos/FDL_LORING_MICHELLE_2026-12-21.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_GORDON_SCHARELL_644853",
+   "name": "Scharell Marie Gordon",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798090049,
+   "photo": null
+  },
+  {
+   "key": "MKE_CAJIGAS_MICHAEL_648965",
+   "name": "Michael Cajigas",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operate w/o Valid License (2nd w/in 3 Yrs)",
+   "more": 0,
+   "ts": 1798090047,
+   "photo": null
+  },
+  {
+   "key": "QUINONES_MICHAEL_2026-12-23",
+   "name": "Michael W Quinones",
+   "age": "34",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Exposing Genitals to Child/Pubic Area/Intimate Parts to a Child",
+   "more": 0,
+   "ts": 1798089800,
+   "photo": null
+  },
+  {
+   "key": "MKE_RODRIGUEZ_ELIJAH_648964",
+   "name": "Elijah Khalil Rodriguez",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1798088246,
+   "photo": null
+  },
   {
    "key": "MKE_BROWN_DEMERIOUS_639562",
    "name": "Demerious Denail Brown",
@@ -2223,7 +2267,7 @@
    "charge": "Battery - Simple Assault",
    "more": 4,
    "ts": 1797888006,
-   "photo": null
+   "photo": "photos/MAR_VANG_LAO_2026-12-21.jpg"
   },
   {
    "key": "MKE_CASTILLO_MIGUEL_642068",
