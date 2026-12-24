@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-24T02:38:45+00:00",
+ "updated": "2026-12-24T03:38:41+00:00",
  "items": [
+  {
+   "key": "MKE_PANNELL_TERRELL_298801",
+   "name": "Terrell Deajuan Pannell",
+   "age": "39",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1798082847,
+   "photo": null
+  },
+  {
+   "key": "MKE_ROSS_EARNEST_648963",
+   "name": "Earnest H Ross",
+   "age": "61",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798082845,
+   "photo": null
+  },
+  {
+   "key": "FDL_BEAUGRAND_DAVID_2026-12-23",
+   "name": "David Dean Beaugrand",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798082158,
+   "photo": "photos/FDL_BEAUGRAND_DAVID_2026-12-23.jpg"
+  },
   {
    "key": "MKE_WILLIAMS_KHYREE_647559",
    "name": "Khyree Williams",
@@ -62,7 +95,7 @@
    "age": "51",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Retail Theft - Intentionally Take (<=$500)",
+   "charge": "Bail Jumping-Misdemeanor",
    "more": 2,
    "ts": 1798072054,
    "photo": null
@@ -131,7 +164,7 @@
    "charge": "Resisting or Obstructing an Officer",
    "more": 0,
    "ts": 1798068446,
-   "photo": null
+   "photo": "photos/MKE_ALVARADO_DESENYA_648960.jpg"
   },
   {
    "key": "MKE_ABDURRAHMAN_ABDULJABBAR_628151",
@@ -194,32 +227,10 @@
    "age": "22",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "1st-Degree Recklessly Endangering Safety",
+   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
    "more": 8,
    "ts": 1798063055,
-   "photo": null
-  },
-  {
-   "key": "MKE_FREEMAN_BRANDON_349135",
-   "name": "Brandon Diondre Freeman",
-   "age": "38",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1798061250,
-   "photo": null
-  },
-  {
-   "key": "MKE_KOCOUREK_LAUREN_648958",
-   "name": "Lauren M Kocourek",
-   "age": "32",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Hit and Run",
-   "more": 0,
-   "ts": 1798061248,
-   "photo": "photos/MKE_KOCOUREK_LAUREN_648958.jpg"
+   "photo": "photos/MKE_LUIS_BRYAN_648959.jpg"
   },
   {
    "key": "FDL_KOLLMANN_ARIANE_2026-12-23",
@@ -517,20 +528,42 @@
    "more": 0,
    "ts": 1797916595,
    "photo": "photos/FDL_LORING_MICHELLE_2026-12-21.jpg"
-  },
-  {
-   "key": "SPEARS_TAKODA_2026-12-21",
-   "name": "Takoda Gene Spears",
-   "age": "25",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Felony",
-   "more": 0,
-   "ts": 1797915838,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_PANNELL_TERRELL_298801",
+   "name": "Terrell Deajuan Pannell",
+   "age": "39",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1798082847,
+   "photo": null
+  },
+  {
+   "key": "MKE_ROSS_EARNEST_648963",
+   "name": "Earnest H Ross",
+   "age": "61",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798082845,
+   "photo": null
+  },
+  {
+   "key": "FDL_BEAUGRAND_DAVID_2026-12-23",
+   "name": "David Dean Beaugrand",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798082158,
+   "photo": "photos/FDL_BEAUGRAND_DAVID_2026-12-23.jpg"
+  },
   {
    "key": "MKE_WILLIAMS_KHYREE_647559",
    "name": "Khyree Williams",
@@ -592,7 +625,7 @@
    "age": "51",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Retail Theft - Intentionally Take (<=$500)",
+   "charge": "Bail Jumping-Misdemeanor",
    "more": 2,
    "ts": 1798072054,
    "photo": null
@@ -661,7 +694,7 @@
    "charge": "Resisting or Obstructing an Officer",
    "more": 0,
    "ts": 1798068446,
-   "photo": null
+   "photo": "photos/MKE_ALVARADO_DESENYA_648960.jpg"
   },
   {
    "key": "MKE_ABDURRAHMAN_ABDULJABBAR_628151",
@@ -724,10 +757,10 @@
    "age": "22",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "1st-Degree Recklessly Endangering Safety",
+   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
    "more": 8,
    "ts": 1798063055,
-   "photo": null
+   "photo": "photos/MKE_LUIS_BRYAN_648959.jpg"
   },
   {
    "key": "MKE_FREEMAN_BRANDON_349135",
@@ -738,7 +771,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798061250,
-   "photo": null
+   "photo": "photos/MKE_FREEMAN_BRANDON_349135.jpg"
   },
   {
    "key": "MKE_KOCOUREK_LAUREN_648958",
@@ -1725,8 +1758,8 @@
    "age": "64",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
+   "charge": "Extradition-Arrest Prior to Requisition",
+   "more": 0,
    "ts": 1798001867,
    "photo": "photos/MKE_COATS_DENNARD_648933.jpg"
   },
