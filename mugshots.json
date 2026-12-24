@@ -1,14 +1,36 @@
 {
- "updated": "2026-12-24T01:38:42+00:00",
+ "updated": "2026-12-24T02:38:45+00:00",
  "items": [
+  {
+   "key": "MKE_WILLIAMS_KHYREE_647559",
+   "name": "Khyree Williams",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798079246,
+   "photo": null
+  },
+  {
+   "key": "MKE_JONES_BRANDON_628270",
+   "name": "Brandon A Jones",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1798077450,
+   "photo": null
+  },
   {
    "key": "MKE_DUELL_JEREMY_648962",
    "name": "Jeremy Ryan Duell",
    "age": "38",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 3,
    "ts": 1798073847,
    "photo": null
   },
@@ -18,7 +40,7 @@
    "age": "42",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Bail Jumping-Felony",
+   "charge": "Disorderly Conduct",
    "more": 1,
    "ts": 1798072057,
    "photo": null
@@ -131,7 +153,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1798066649,
-   "photo": null
+   "photo": "photos/MKE_DAVIDSON_SAMANTHA_2046274.jpg"
   },
   {
    "key": "FDL_PLUMMER_LARRY_2026-12-23",
@@ -197,29 +219,7 @@
    "charge": "Hit and Run",
    "more": 0,
    "ts": 1798061248,
-   "photo": null
-  },
-  {
-   "key": "MKE_FARROW_ROBERT_2067342",
-   "name": "Robert O Farrow",
-   "age": "28",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1798061247,
-   "photo": null
-  },
-  {
-   "key": "MKE_GOODWIN_JALIL_409554",
-   "name": "Jalil Corbitt Goodwin",
-   "age": "35",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798057646,
-   "photo": null
+   "photo": "photos/MKE_KOCOUREK_LAUREN_648958.jpg"
   },
   {
    "key": "FDL_KOLLMANN_ARIANE_2026-12-23",
@@ -532,13 +532,35 @@
  ],
  "all_items": [
   {
+   "key": "MKE_WILLIAMS_KHYREE_647559",
+   "name": "Khyree Williams",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798079246,
+   "photo": null
+  },
+  {
+   "key": "MKE_JONES_BRANDON_628270",
+   "name": "Brandon A Jones",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1798077450,
+   "photo": null
+  },
+  {
    "key": "MKE_DUELL_JEREMY_648962",
    "name": "Jeremy Ryan Duell",
    "age": "38",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 3,
    "ts": 1798073847,
    "photo": null
   },
@@ -548,7 +570,7 @@
    "age": "42",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Bail Jumping-Felony",
+   "charge": "Disorderly Conduct",
    "more": 1,
    "ts": 1798072057,
    "photo": null
@@ -661,7 +683,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1798066649,
-   "photo": null
+   "photo": "photos/MKE_DAVIDSON_SAMANTHA_2046274.jpg"
   },
   {
    "key": "FDL_PLUMMER_LARRY_2026-12-23",
@@ -727,7 +749,7 @@
    "charge": "Hit and Run",
    "more": 0,
    "ts": 1798061248,
-   "photo": null
+   "photo": "photos/MKE_KOCOUREK_LAUREN_648958.jpg"
   },
   {
    "key": "MKE_FARROW_ROBERT_2067342",
@@ -738,7 +760,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798061247,
-   "photo": null
+   "photo": "photos/MKE_FARROW_ROBERT_2067342.jpg"
   },
   {
    "key": "MKE_GOODWIN_JALIL_409554",
@@ -749,7 +771,7 @@
    "charge": "",
    "more": 0,
    "ts": 1798057646,
-   "photo": null
+   "photo": "photos/MKE_GOODWIN_JALIL_409554.jpg"
   },
   {
    "key": "MKE_BIZZLE_DACARIE_632946",
@@ -760,7 +782,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1798055864,
-   "photo": null
+   "photo": "photos/MKE_BIZZLE_DACARIE_632946.jpg"
   },
   {
    "key": "FDL_KOLLMANN_ARIANE_2026-12-23",
@@ -1230,7 +1252,7 @@
    "age": "46",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "Disorderly Conduct",
    "more": 2,
    "ts": 1798005473,
    "photo": "photos/MKE_JEFFERSON_ROBERT_324912.jpg"
