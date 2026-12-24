@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-24T03:38:41+00:00",
+ "updated": "2026-12-24T04:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_BROWN_DEMERIOUS_639562",
+   "name": "Demerious Denail Brown",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operator Flee/Elude Officer-Bodily Harm or Property Damage",
+   "more": 5,
+   "ts": 1798084646,
+   "photo": null
+  },
   {
    "key": "MKE_PANNELL_TERRELL_298801",
    "name": "Terrell Deajuan Pannell",
@@ -8,7 +19,7 @@
    "county": "Milwaukee County",
    "region": "southeast",
    "charge": "Charges Pending",
-   "more": 3,
+   "more": 21,
    "ts": 1798082847,
    "photo": null
   },
@@ -73,7 +84,7 @@
    "age": "42",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Disorderly Conduct",
+   "charge": "Bail Jumping-Felony",
    "more": 1,
    "ts": 1798072057,
    "photo": null
@@ -87,7 +98,7 @@
    "charge": "Domestic Abuse-Inflict Pain/Injury/Illness",
    "more": 3,
    "ts": 1798072056,
-   "photo": null
+   "photo": "photos/MKE_THOMPSON_DESTINY_620856.jpg"
   },
   {
    "key": "MKE_SHARP_BENJAMIN_629659",
@@ -175,7 +186,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798066652,
-   "photo": null
+   "photo": "photos/MKE_ABDURRAHMAN_ABDULJABBAR_628151.jpg"
   },
   {
    "key": "MKE_DAVIDSON_SAMANTHA_2046274",
@@ -220,17 +231,6 @@
    "more": 2,
    "ts": 1798063434,
    "photo": null
-  },
-  {
-   "key": "MKE_LUIS_BRYAN_648959",
-   "name": "Bryan Lee Luis",
-   "age": "22",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Use Dangerous Weapon (Felony 5+ Yrs)",
-   "more": 8,
-   "ts": 1798063055,
-   "photo": "photos/MKE_LUIS_BRYAN_648959.jpg"
   },
   {
    "key": "FDL_KOLLMANN_ARIANE_2026-12-23",
@@ -532,13 +532,24 @@
  ],
  "all_items": [
   {
+   "key": "MKE_BROWN_DEMERIOUS_639562",
+   "name": "Demerious Denail Brown",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operator Flee/Elude Officer-Bodily Harm or Property Damage",
+   "more": 5,
+   "ts": 1798084646,
+   "photo": null
+  },
+  {
    "key": "MKE_PANNELL_TERRELL_298801",
    "name": "Terrell Deajuan Pannell",
    "age": "39",
    "county": "Milwaukee County",
    "region": "southeast",
    "charge": "Charges Pending",
-   "more": 3,
+   "more": 21,
    "ts": 1798082847,
    "photo": null
   },
@@ -603,7 +614,7 @@
    "age": "42",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Disorderly Conduct",
+   "charge": "Bail Jumping-Felony",
    "more": 1,
    "ts": 1798072057,
    "photo": null
@@ -617,7 +628,7 @@
    "charge": "Domestic Abuse-Inflict Pain/Injury/Illness",
    "more": 3,
    "ts": 1798072056,
-   "photo": null
+   "photo": "photos/MKE_THOMPSON_DESTINY_620856.jpg"
   },
   {
    "key": "MKE_SHARP_BENJAMIN_629659",
@@ -705,7 +716,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798066652,
-   "photo": null
+   "photo": "photos/MKE_ABDURRAHMAN_ABDULJABBAR_628151.jpg"
   },
   {
    "key": "MKE_DAVIDSON_SAMANTHA_2046274",
