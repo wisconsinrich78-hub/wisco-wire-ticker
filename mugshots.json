@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-25T00:38:43+00:00",
+ "updated": "2026-12-25T01:01:14+00:00",
  "items": [
+  {
+   "key": "MKE_HARRIS_TYLER_500783",
+   "name": "Tyler Kejon Harris",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Assault & Battery",
+   "more": 2,
+   "ts": 1798160249,
+   "photo": null
+  },
   {
    "key": "MKE_MUNOZCOVARRUBIAS_ERICK_607550",
    "name": "Erick A Munoz-Covarrubias",
@@ -10,7 +21,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798158445,
-   "photo": null
+   "photo": "photos/MKE_MUNOZCOVARRUBIAS_ERICK_607550.jpg"
   },
   {
    "key": "SERVAIS_BRENNA_2026-12-24",
@@ -32,7 +43,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1798154844,
-   "photo": null
+   "photo": "photos/MKE_BATES_PIFFANY_403975.jpg"
   },
   {
    "key": "MKE_HAZELWOOD_JEREMIAH_635930",
@@ -275,17 +286,6 @@
    "more": 0,
    "ts": 1798131449,
    "photo": "photos/MKE_SMITH_ANDREW_628783.jpg"
-  },
-  {
-   "key": "MKE_REILLY_DAVID_643221",
-   "name": "David Landon Reilly",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Possession of Cocaine/Coca (2nd+)",
-   "more": 0,
-   "ts": 1798131447,
-   "photo": "photos/MKE_REILLY_DAVID_643221.jpg"
   },
   {
    "key": "FDL_HEITZMAN_SARAH_2026-12-24",
@@ -532,6 +532,17 @@
  ],
  "all_items": [
   {
+   "key": "MKE_HARRIS_TYLER_500783",
+   "name": "Tyler Kejon Harris",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Assault & Battery",
+   "more": 2,
+   "ts": 1798160249,
+   "photo": null
+  },
+  {
    "key": "MKE_MUNOZCOVARRUBIAS_ERICK_607550",
    "name": "Erick A Munoz-Covarrubias",
    "age": "31",
@@ -540,7 +551,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798158445,
-   "photo": null
+   "photo": "photos/MKE_MUNOZCOVARRUBIAS_ERICK_607550.jpg"
   },
   {
    "key": "SERVAIS_BRENNA_2026-12-24",
@@ -562,7 +573,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1798154844,
-   "photo": null
+   "photo": "photos/MKE_BATES_PIFFANY_403975.jpg"
   },
   {
    "key": "MKE_HAZELWOOD_JEREMIAH_635930",
@@ -3106,6 +3117,17 @@
    "photo": null
   },
   {
+   "key": "ERICKSON_JOSHUA_2026-12-19_PHOTO_UPDATE",
+   "name": "Joshua R Erickson",
+   "age": "45",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Strangulation and Suffocation",
+   "more": 2,
+   "ts": 1797729798,
+   "photo": "photos/ERICKSON_JOSHUA_2026-12-19_PHOTO_UPDATE.jpg"
+  },
+  {
    "key": "KEN_WIJAYAWARDHANA_KAMAYA_2026-00006964",
    "name": "Kamaya Ar Wijayawardhana",
    "age": "20",
@@ -3148,6 +3170,17 @@
    "more": 0,
    "ts": 1797726200,
    "photo": null
+  },
+  {
+   "key": "BASHAW_ANTHONY_2026-12-19_PHOTO_UPDATE",
+   "name": "Anthony P Bashaw",
+   "age": "42",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Operating While Under the Influence (4th)",
+   "more": 0,
+   "ts": 1797726200,
+   "photo": "photos/BASHAW_ANTHONY_2026-12-19_PHOTO_UPDATE.jpg"
   },
   {
    "key": "MAR_PATTERSON_JOSEPH_2026-12-19_2741905",
