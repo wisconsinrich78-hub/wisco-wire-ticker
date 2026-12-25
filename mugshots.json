@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-25T01:43:20+00:00",
+ "updated": "2026-12-25T02:29:02+00:00",
  "items": [
+  {
+   "key": "MKE_FISHER_NYKE_624897",
+   "name": "Nyke Terrell Fisher",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798165645,
+   "photo": null
+  },
+  {
+   "key": "MKE_CARRANZAMEJIA_SAUL_648980",
+   "name": "Saul Carranza Mejia",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1798165644,
+   "photo": null
+  },
+  {
+   "key": "WAKEEN_ZACHARY_2026-12-24",
+   "name": "Zachary N Wakeen",
+   "age": "35",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1798164231,
+   "photo": null
+  },
+  {
+   "key": "MKE_CLAYTON_DEANTE_403530",
+   "name": "Deante Jamar Clayton",
+   "age": "34",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1798163852,
+   "photo": null
+  },
   {
    "key": "BREWER_TRAVIS_2026-12-24",
    "name": "Travis D Brewer",
@@ -65,7 +109,7 @@
    "charge": "Computer Crime-Modify Data (Defraud)",
    "more": 2,
    "ts": 1798154842,
-   "photo": null
+   "photo": "photos/MKE_HAZELWOOD_JEREMIAH_635930.jpg"
   },
   {
    "key": "FDL_FRASE_VICTORIA_2026-12-24",
@@ -222,17 +266,6 @@
    "photo": "photos/MKE_SWAN_KIMBERLY_2048469.jpg"
   },
   {
-   "key": "MKE_REDFORD_ALEJANDRA_648975",
-   "name": "Alejandra D Redford",
-   "age": "23",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Operate w/o Valid License (2nd w/in 3 Yrs)",
-   "more": 0,
-   "ts": 1798136850,
-   "photo": "photos/MKE_REDFORD_ALEJANDRA_648975.jpg"
-  },
-  {
    "key": "HOU_ROBB_BRITTANYDIANE_6372",
    "name": "Brittany Diane Robb",
    "age": "42",
@@ -242,17 +275,6 @@
    "more": 0,
    "ts": 1798135441,
    "photo": "photos/HOU_ROBB_BRITTANYDIANE_6372.jpg"
-  },
-  {
-   "key": "MKE_ROBINSON_WILLIAM_627542",
-   "name": "William Duprie Robinson",
-   "age": "22",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1798133243,
-   "photo": "photos/MKE_ROBINSON_WILLIAM_627542.jpg"
   },
   {
    "key": "CLOUD_ARNOLD_2026-12-24",
@@ -286,17 +308,6 @@
    "more": 0,
    "ts": 1798131831,
    "photo": null
-  },
-  {
-   "key": "MKE_SMITH_ANDREW_628783",
-   "name": "Andrew C Smith",
-   "age": "18",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798131449,
-   "photo": "photos/MKE_SMITH_ANDREW_628783.jpg"
   },
   {
    "key": "FDL_HEITZMAN_SARAH_2026-12-24",
@@ -431,17 +442,6 @@
    "photo": null
   },
   {
-   "key": "BERG_TYLER_2026-12-23",
-   "name": "Tyler Nathaniel Berg",
-   "age": "39",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 1,
-   "ts": 1798050198,
-   "photo": "photos/BERG_TYLER_2026-12-23.jpg"
-  },
-  {
    "key": "FDL_KILIAN_JAMIE_2026-12-23",
    "name": "Jamie M Kilian",
    "age": "",
@@ -532,6 +532,50 @@
  ],
  "all_items": [
   {
+   "key": "MKE_FISHER_NYKE_624897",
+   "name": "Nyke Terrell Fisher",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798165645,
+   "photo": null
+  },
+  {
+   "key": "MKE_CARRANZAMEJIA_SAUL_648980",
+   "name": "Saul Carranza Mejia",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1798165644,
+   "photo": null
+  },
+  {
+   "key": "WAKEEN_ZACHARY_2026-12-24",
+   "name": "Zachary N Wakeen",
+   "age": "35",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1798164231,
+   "photo": null
+  },
+  {
+   "key": "MKE_CLAYTON_DEANTE_403530",
+   "name": "Deante Jamar Clayton",
+   "age": "34",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1798163852,
+   "photo": null
+  },
+  {
    "key": "BREWER_TRAVIS_2026-12-24",
    "name": "Travis D Brewer",
    "age": "44",
@@ -595,7 +639,7 @@
    "charge": "Computer Crime-Modify Data (Defraud)",
    "more": 2,
    "ts": 1798154842,
-   "photo": null
+   "photo": "photos/MKE_HAZELWOOD_JEREMIAH_635930.jpg"
   },
   {
    "key": "FDL_FRASE_VICTORIA_2026-12-24",
@@ -3887,6 +3931,17 @@
    "photo": null
   },
   {
+   "key": "HEATH_LEE_2026-12-18_PHOTO_UPDATE",
+   "name": "Lee J Heath",
+   "age": "49",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Criminal Damage to Property",
+   "more": 2,
+   "ts": 1797647000,
+   "photo": "photos/HEATH_LEE_2026-12-18_PHOTO_UPDATE.jpg"
+  },
+  {
    "key": "MAR_KASAT_LOGAN_2026-12-18_1292103",
    "name": "Logan Allen Kasat",
    "age": "26",
@@ -3907,6 +3962,17 @@
    "more": 1,
    "ts": 1797645832,
    "photo": null
+  },
+  {
+   "key": "HUGHES_CURTIS_2026-12-18_PHOTO_UPDATE",
+   "name": "Curtis A Hughes",
+   "age": "34",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Felony",
+   "more": 1,
+   "ts": 1797645832,
+   "photo": "photos/HUGHES_CURTIS_2026-12-18_PHOTO_UPDATE.jpg"
   },
   {
    "key": "MKE_CHAPPELL_JEREMIAH_382860",
@@ -4127,6 +4193,17 @@
    "more": 1,
    "ts": 1797627833,
    "photo": null
+  },
+  {
+   "key": "REISNER_KOLE_2026-12-18_PHOTO_UPDATE",
+   "name": "Kole W Reisner",
+   "age": "26",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 1,
+   "ts": 1797627833,
+   "photo": "photos/REISNER_KOLE_2026-12-18_PHOTO_UPDATE.jpg"
   },
   {
    "key": "MKE_STENSON_ANTHONY_371167",
