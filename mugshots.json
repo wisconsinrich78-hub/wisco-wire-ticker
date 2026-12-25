@@ -1,14 +1,25 @@
 {
- "updated": "2026-12-25T19:38:42+00:00",
+ "updated": "2026-12-25T20:38:42+00:00",
  "items": [
+  {
+   "key": "MKE_GREER_ALEXIS_648990",
+   "name": "Alexis Nicole Greer",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1798228646,
+   "photo": null
+  },
   {
    "key": "MKE_BENNETT_DONAVON_608590",
    "name": "Donavon Keondre Bennett",
    "age": "37",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 13,
    "ts": 1798225050,
    "photo": null
   },
@@ -43,7 +54,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1798223249,
-   "photo": null
+   "photo": "photos/MKE_WHITE_RICHARD_284913.jpg"
   },
   {
    "key": "MKE_MUNOZ_EDGAR_362240",
@@ -65,7 +76,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1798219650,
-   "photo": null
+   "photo": "photos/MKE_GAINES_JUSTIN_534614.jpg"
   },
   {
    "key": "MKE_BRAZIL_DAVON_648986",
@@ -76,7 +87,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798219648,
-   "photo": null
+   "photo": "photos/MKE_BRAZIL_DAVON_648986.jpg"
   },
   {
    "key": "MKE_FIRMOROCHA_JOSE_648987",
@@ -165,17 +176,6 @@
    "more": 1,
    "ts": 1798216051,
    "photo": "photos/MKE_WRIGHT_STARNETTA_638950.jpg"
-  },
-  {
-   "key": "MKE_CORTEZ_ANTHONY_648983",
-   "name": "Anthony Cortez",
-   "age": "35",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1798216049,
-   "photo": "photos/MKE_CORTEZ_ANTHONY_648983.jpg"
   },
   {
    "key": "DOU_BENOIT_SHERRY_2026-12-25",
@@ -532,13 +532,24 @@
  ],
  "all_items": [
   {
+   "key": "MKE_GREER_ALEXIS_648990",
+   "name": "Alexis Nicole Greer",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1798228646,
+   "photo": null
+  },
+  {
    "key": "MKE_BENNETT_DONAVON_608590",
    "name": "Donavon Keondre Bennett",
    "age": "37",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 13,
    "ts": 1798225050,
    "photo": null
   },
@@ -573,7 +584,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1798223249,
-   "photo": null
+   "photo": "photos/MKE_WHITE_RICHARD_284913.jpg"
   },
   {
    "key": "MKE_MUNOZ_EDGAR_362240",
@@ -595,7 +606,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1798219650,
-   "photo": null
+   "photo": "photos/MKE_GAINES_JUSTIN_534614.jpg"
   },
   {
    "key": "MKE_BRAZIL_DAVON_648986",
@@ -606,7 +617,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798219648,
-   "photo": null
+   "photo": "photos/MKE_BRAZIL_DAVON_648986.jpg"
   },
   {
    "key": "MKE_FIRMOROCHA_JOSE_648987",
