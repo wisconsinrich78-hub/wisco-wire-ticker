@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-26T23:13:32+00:00",
+ "updated": "2026-12-26T23:38:44+00:00",
  "items": [
+  {
+   "key": "MKE_ALEMAN_LYN_372877",
+   "name": "Lyn M Aleman",
+   "age": "48",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798327656,
+   "photo": null
+  },
+  {
+   "key": "MKE_JOHNSON_JORDAN_544228",
+   "name": "Jordan Kendall Johnson",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1798327654,
+   "photo": null
+  },
+  {
+   "key": "MKE_PATTERSON_SEAN_649005",
+   "name": "Sean Patterson",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798327652,
+   "photo": null
+  },
+  {
+   "key": "MAR_KIBLER_MALIEK_2026-12-26",
+   "name": "Maliek Jackson Kibler",
+   "age": "28",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 0,
+   "ts": 1798327161,
+   "photo": "photos/MAR_KIBLER_MALIEK_2026-12-26.jpg"
+  },
   {
    "key": "MAR_RUTKOWSKI_DANIEL_2026-12-26",
    "name": "Daniel Rutkowski",
@@ -54,7 +98,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1798316843,
-   "photo": null
+   "photo": "photos/MKE_WILLIAMS_FRANCES_231803.jpg"
   },
   {
    "key": "MKE_CARROLL_LAROD_298815",
@@ -65,7 +109,7 @@
    "charge": "Charges Pending",
    "more": 5,
    "ts": 1798316841,
-   "photo": null
+   "photo": "photos/MKE_CARROLL_LAROD_298815.jpg"
   },
   {
    "key": "KEN_DIAZ_JUAN_2026-00007087",
@@ -117,10 +161,10 @@
    "age": "41",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "Contact After Domestic Abuse Arrest",
    "more": 5,
    "ts": 1798311454,
-   "photo": null
+   "photo": "photos/MKE_DUPREE_TORRANCE_649003.jpg"
   },
   {
    "key": "MKE_POWELL_STEPHEN_284357",
@@ -211,28 +255,6 @@
    "photo": "photos/MKE_ZAVALAGONZALEZ_RUTH_647341.jpg"
   },
   {
-   "key": "MKE_JACKSONCRAPE_CODY_649001",
-   "name": "Cody Alexander Jackson-Crape",
-   "age": "23",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798302443,
-   "photo": "photos/MKE_JACKSONCRAPE_CODY_649001.jpg"
-  },
-  {
-   "key": "MKE_MANUELMORALES_FORTINO_649002",
-   "name": "Fortino Manuel Morales",
-   "age": "46",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 5,
-   "ts": 1798302441,
-   "photo": "photos/MKE_MANUELMORALES_FORTINO_649002.jpg"
-  },
-  {
    "key": "STECHA_TRAVIS_2026-12-26",
    "name": "Travis C Stecha",
    "age": "33",
@@ -275,17 +297,6 @@
    "more": 0,
    "ts": 1798301780,
    "photo": null
-  },
-  {
-   "key": "KEN_VAZQUEZ_DANIELA_2026-00007085",
-   "name": "Daniela Marisol Vazquez",
-   "age": "23",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 2,
-   "ts": 1798301525,
-   "photo": "photos/KEN_VAZQUEZ_DANIELA_2026-00007085.jpg"
   },
   {
    "key": "HARRIS_BAKEETA_2026-12-26",
@@ -442,17 +453,6 @@
    "photo": "photos/MAR_YANG_JAMES_2026-12-21.jpg"
   },
   {
-   "key": "MAR_GAUTREAUX_JORDAN_2026-12-21",
-   "name": "Jordan Alexander Gautreaux",
-   "age": "33",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1798241536,
-   "photo": "photos/MAR_GAUTREAUX_JORDAN_2026-12-21.jpg"
-  },
-  {
    "key": "FDL_OCLAIRE_SARAH_2026-12-25",
    "name": "Sarah L O Claire",
    "age": "",
@@ -532,6 +532,50 @@
  ],
  "all_items": [
   {
+   "key": "MKE_ALEMAN_LYN_372877",
+   "name": "Lyn M Aleman",
+   "age": "48",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798327656,
+   "photo": null
+  },
+  {
+   "key": "MKE_JOHNSON_JORDAN_544228",
+   "name": "Jordan Kendall Johnson",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1798327654,
+   "photo": null
+  },
+  {
+   "key": "MKE_PATTERSON_SEAN_649005",
+   "name": "Sean Patterson",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798327652,
+   "photo": null
+  },
+  {
+   "key": "MAR_KIBLER_MALIEK_2026-12-26",
+   "name": "Maliek Jackson Kibler",
+   "age": "28",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 0,
+   "ts": 1798327161,
+   "photo": "photos/MAR_KIBLER_MALIEK_2026-12-26.jpg"
+  },
+  {
    "key": "MAR_RUTKOWSKI_DANIEL_2026-12-26",
    "name": "Daniel Rutkowski",
    "age": "41",
@@ -584,7 +628,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1798316843,
-   "photo": null
+   "photo": "photos/MKE_WILLIAMS_FRANCES_231803.jpg"
   },
   {
    "key": "MKE_CARROLL_LAROD_298815",
@@ -595,7 +639,7 @@
    "charge": "Charges Pending",
    "more": 5,
    "ts": 1798316841,
-   "photo": null
+   "photo": "photos/MKE_CARROLL_LAROD_298815.jpg"
   },
   {
    "key": "KEN_DIAZ_JUAN_2026-00007087",
@@ -647,10 +691,10 @@
    "age": "41",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "Contact After Domestic Abuse Arrest",
    "more": 5,
    "ts": 1798311454,
-   "photo": null
+   "photo": "photos/MKE_DUPREE_TORRANCE_649003.jpg"
   },
   {
    "key": "MKE_POWELL_STEPHEN_284357",
@@ -3082,17 +3126,6 @@
    "more": 0,
    "ts": 1798071800,
    "photo": null
-  },
-  {
-   "key": "MKE_POLK_ANTHONY_178360",
-   "name": "Anthony Dyane Polk",
-   "age": "60",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798068450,
-   "photo": "photos/MKE_POLK_ANTHONY_178360.jpg"
   },
   {
    "key": "MKE_CRUZ_FRANCISCO_374153",
