@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-26T05:22:47+00:00",
+ "updated": "2026-12-26T05:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_TIRADO_EDIBERTO_176780",
+   "name": "Ediberto Nmn Tirado",
+   "age": "60",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798262937,
+   "photo": null
+  },
+  {
+   "key": "MKE_HULL_MONIECKE_418211",
+   "name": "Moniecke Emilia Hull",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798262935,
+   "photo": null
+  },
   {
    "key": "MAR_COLLINS_RAY_2026-12-25",
    "name": "Ray Junior Collins",
@@ -106,7 +128,7 @@
    "age": "41",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "Violate/Harassment Restraining Order",
    "more": 4,
    "ts": 1798255646,
    "photo": null
@@ -209,28 +231,6 @@
    "more": 1,
    "ts": 1798251787,
    "photo": "photos/KEN_WALKER_SCHEQUOIA_2026-00007050.jpg"
-  },
-  {
-   "key": "KEN_VILLALOBOS_CHRISTIAN_2026-00007059",
-   "name": "Christian Jesus Villalobos",
-   "age": "25",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Possession of Marijuana - General Forfeiture",
-   "more": 2,
-   "ts": 1798251654,
-   "photo": "photos/KEN_VILLALOBOS_CHRISTIAN_2026-00007059.jpg"
-  },
-  {
-   "key": "KEN_TRIPLETT_ARLANCE_2026-00007024",
-   "name": "Arlance Letrell Triplett",
-   "age": "46",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Federal Agency Hold",
-   "more": 0,
-   "ts": 1798251528,
-   "photo": "photos/KEN_TRIPLETT_ARLANCE_2026-00007024.jpg"
   },
   {
    "key": "MAR_JAMA_MAHAD_2026-12-20_15857908",
@@ -532,6 +532,28 @@
  ],
  "all_items": [
   {
+   "key": "MKE_TIRADO_EDIBERTO_176780",
+   "name": "Ediberto Nmn Tirado",
+   "age": "60",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798262937,
+   "photo": null
+  },
+  {
+   "key": "MKE_HULL_MONIECKE_418211",
+   "name": "Moniecke Emilia Hull",
+   "age": "30",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798262935,
+   "photo": null
+  },
+  {
    "key": "MAR_COLLINS_RAY_2026-12-25",
    "name": "Ray Junior Collins",
    "age": "47",
@@ -636,7 +658,7 @@
    "age": "41",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "Violate/Harassment Restraining Order",
    "more": 4,
    "ts": 1798255646,
    "photo": null
