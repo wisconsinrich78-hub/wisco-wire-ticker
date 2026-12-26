@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-26T04:12:42+00:00",
+ "updated": "2026-12-26T05:22:47+00:00",
  "items": [
+  {
+   "key": "MAR_COLLINS_RAY_2026-12-25",
+   "name": "Ray Junior Collins",
+   "age": "47",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 2,
+   "ts": 1798262422,
+   "photo": "photos/MAR_COLLINS_RAY_2026-12-25.jpg"
+  },
+  {
+   "key": "MAR_KOELLER_TONY_2026-12-25",
+   "name": "Tony Allen Koeller",
+   "age": "59",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798262369,
+   "photo": "photos/MAR_KOELLER_TONY_2026-12-25.jpg"
+  },
+  {
+   "key": "MKE_JONES_GLEN_648997",
+   "name": "Glen Eric Jones",
+   "age": "39",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798261069,
+   "photo": null
+  },
+  {
+   "key": "MKE_HANEYRICHARDSON_MAKIYA_648998",
+   "name": "Makiya P Haney-Richardson",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Throw/Discharge Bodily Fluid at Public Safety Worker or Prosecutor",
+   "more": 0,
+   "ts": 1798261066,
+   "photo": null
+  },
   {
    "key": "MKE_ORCHOLSKI_LAUREN_648994",
    "name": "Lauren Nicole Orcholski",
@@ -142,7 +186,7 @@
    "charge": "Charges Pending",
    "more": 4,
    "ts": 1798252048,
-   "photo": null
+   "photo": "photos/MKE_SMITH_KEVIN_627588.jpg"
   },
   {
    "key": "KEN_WARE_MICHAEL_2026-00007030",
@@ -187,28 +231,6 @@
    "more": 0,
    "ts": 1798251528,
    "photo": "photos/KEN_TRIPLETT_ARLANCE_2026-00007024.jpg"
-  },
-  {
-   "key": "KEN_TOLIVER_RICKEY_2026-00007058",
-   "name": "Rickey Calvin Toliver",
-   "age": "67",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Possession of Cocaine/Coca 2nd+",
-   "more": 1,
-   "ts": 1798251417,
-   "photo": "photos/KEN_TOLIVER_RICKEY_2026-00007058.jpg"
-  },
-  {
-   "key": "KEN_THIBEDEAU_DAKOTA_2026-00007043",
-   "name": "Dakota James Thibedeau",
-   "age": "28",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 5,
-   "ts": 1798251312,
-   "photo": "photos/KEN_THIBEDEAU_DAKOTA_2026-00007043.jpg"
   },
   {
    "key": "MAR_JAMA_MAHAD_2026-12-20_15857908",
@@ -341,28 +363,6 @@
    "more": 0,
    "ts": 1798241197,
    "photo": "photos/MAR_CARLISLE_TERRY_2026-12-23.jpg"
-  },
-  {
-   "key": "MAR_LAMPKIN_ADAM_2026-12-23",
-   "name": "Adam John Lampkin",
-   "age": "28",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1798241119,
-   "photo": "photos/MAR_LAMPKIN_ADAM_2026-12-23.jpg"
-  },
-  {
-   "key": "MAR_HOLLMAN_REBECCA_2026-12-23",
-   "name": "Rebecca Kaye Frances Hollman",
-   "age": "39",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Failure to Appear - Ncic Misdemeanor",
-   "more": 2,
-   "ts": 1798241070,
-   "photo": "photos/MAR_HOLLMAN_REBECCA_2026-12-23.jpg"
   },
   {
    "key": "FDL_OCLAIRE_SARAH_2026-12-25",
@@ -532,6 +532,50 @@
  ],
  "all_items": [
   {
+   "key": "MAR_COLLINS_RAY_2026-12-25",
+   "name": "Ray Junior Collins",
+   "age": "47",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 2,
+   "ts": 1798262422,
+   "photo": "photos/MAR_COLLINS_RAY_2026-12-25.jpg"
+  },
+  {
+   "key": "MAR_KOELLER_TONY_2026-12-25",
+   "name": "Tony Allen Koeller",
+   "age": "59",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798262369,
+   "photo": "photos/MAR_KOELLER_TONY_2026-12-25.jpg"
+  },
+  {
+   "key": "MKE_JONES_GLEN_648997",
+   "name": "Glen Eric Jones",
+   "age": "39",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798261069,
+   "photo": null
+  },
+  {
+   "key": "MKE_HANEYRICHARDSON_MAKIYA_648998",
+   "name": "Makiya P Haney-Richardson",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Throw/Discharge Bodily Fluid at Public Safety Worker or Prosecutor",
+   "more": 0,
+   "ts": 1798261066,
+   "photo": null
+  },
+  {
    "key": "MKE_ORCHOLSKI_LAUREN_648994",
    "name": "Lauren Nicole Orcholski",
    "age": "29",
@@ -672,7 +716,7 @@
    "charge": "Charges Pending",
    "more": 4,
    "ts": 1798252048,
-   "photo": null
+   "photo": "photos/MKE_SMITH_KEVIN_627588.jpg"
   },
   {
    "key": "KEN_WARE_MICHAEL_2026-00007030",
