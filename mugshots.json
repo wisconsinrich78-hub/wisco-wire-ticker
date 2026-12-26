@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-26T19:38:43+00:00",
+ "updated": "2026-12-26T20:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_WILLIAMS_FRANCES_231803",
+   "name": "Frances Williams",
+   "age": "52",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1798316843,
+   "photo": null
+  },
+  {
+   "key": "MKE_CARROLL_LAROD_298815",
+   "name": "Larod L Carroll",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 5,
+   "ts": 1798316841,
+   "photo": null
+  },
+  {
+   "key": "KEN_DIAZ_JUAN_2026-00007087",
+   "name": "Juan M Diaz",
+   "age": "46",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Contempt of Court - Disobey Order",
+   "more": 1,
+   "ts": 1798315886,
+   "photo": "photos/KEN_DIAZ_JUAN_2026-00007087.jpg"
+  },
+  {
+   "key": "KEN_ANDERSON_DAYSHANEK_2026-00007088",
+   "name": "Dayshanek Lashay Anderson",
+   "age": "33",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798315816,
+   "photo": "photos/KEN_ANDERSON_DAYSHANEK_2026-00007088.jpg"
+  },
+  {
+   "key": "MKE_MUNOZESCOBAR_EDGAR_649004",
+   "name": "Edgar Felix Munoz-Escobar",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1798315051,
+   "photo": null
+  },
   {
    "key": "MAR_WINDORSKI_JASON_2026-12-26_174610",
    "name": "Jason Jerome Windorski",
@@ -18,7 +73,7 @@
    "age": "41",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "Contact After Domestic Abuse Arrest",
    "more": 5,
    "ts": 1798311454,
    "photo": null
@@ -120,7 +175,7 @@
    "charge": "",
    "more": 0,
    "ts": 1798302443,
-   "photo": null
+   "photo": "photos/MKE_JACKSONCRAPE_CODY_649001.jpg"
   },
   {
    "key": "MKE_MANUELMORALES_FORTINO_649002",
@@ -200,17 +255,6 @@
    "photo": "photos/KEN_OSTERBERG_PAYTON_2026-00007086.jpg"
   },
   {
-   "key": "KEN_KLINE_MICAILA_2026-00007084",
-   "name": "Micaila Kline",
-   "age": "23",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Violation of Harrassment Injunction or Order",
-   "more": 1,
-   "ts": 1798301386,
-   "photo": "photos/KEN_KLINE_MICAILA_2026-00007084.jpg"
-  },
-  {
    "key": "HARRIS_BAKEETA_2026-12-26",
    "name": "Bakeeta J Harris",
    "age": "34",
@@ -253,50 +297,6 @@
    "more": 1,
    "ts": 1798272972,
    "photo": null
-  },
-  {
-   "key": "MKE_SERNA_ELIAS_648999",
-   "name": "Elias Serna",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1798271884,
-   "photo": "photos/MKE_SERNA_ELIAS_648999.jpg"
-  },
-  {
-   "key": "MKE_THOMAS_STEVEN_649000",
-   "name": "Steven Jerome Thomas",
-   "age": "30",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1798271880,
-   "photo": "photos/MKE_THOMAS_STEVEN_649000.jpg"
-  },
-  {
-   "key": "KEN_MORRIS_RICHARD_2026-00007013",
-   "name": "Richard Demond Morris",
-   "age": "53",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Detainer VI - Out of State Hold",
-   "more": 2,
-   "ts": 1798266292,
-   "photo": "photos/KEN_MORRIS_RICHARD_2026-00007013.jpg"
-  },
-  {
-   "key": "KEN_MENDOZA_JOSE_2026-00007006",
-   "name": "Jose Manuel Mendoza",
-   "age": "38",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Felony",
-   "more": 0,
-   "ts": 1798266222,
-   "photo": "photos/KEN_MENDOZA_JOSE_2026-00007006.jpg"
   },
   {
    "key": "MAR_COLLINS_RAY_2026-12-25",
@@ -532,6 +532,61 @@
  ],
  "all_items": [
   {
+   "key": "MKE_WILLIAMS_FRANCES_231803",
+   "name": "Frances Williams",
+   "age": "52",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1798316843,
+   "photo": null
+  },
+  {
+   "key": "MKE_CARROLL_LAROD_298815",
+   "name": "Larod L Carroll",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 5,
+   "ts": 1798316841,
+   "photo": null
+  },
+  {
+   "key": "KEN_DIAZ_JUAN_2026-00007087",
+   "name": "Juan M Diaz",
+   "age": "46",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Contempt of Court - Disobey Order",
+   "more": 1,
+   "ts": 1798315886,
+   "photo": "photos/KEN_DIAZ_JUAN_2026-00007087.jpg"
+  },
+  {
+   "key": "KEN_ANDERSON_DAYSHANEK_2026-00007088",
+   "name": "Dayshanek Lashay Anderson",
+   "age": "33",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798315816,
+   "photo": "photos/KEN_ANDERSON_DAYSHANEK_2026-00007088.jpg"
+  },
+  {
+   "key": "MKE_MUNOZESCOBAR_EDGAR_649004",
+   "name": "Edgar Felix Munoz-Escobar",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1798315051,
+   "photo": null
+  },
+  {
    "key": "MAR_WINDORSKI_JASON_2026-12-26_174610",
    "name": "Jason Jerome Windorski",
    "age": "54",
@@ -548,7 +603,7 @@
    "age": "41",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "Contact After Domestic Abuse Arrest",
    "more": 5,
    "ts": 1798311454,
    "photo": null
@@ -650,7 +705,7 @@
    "charge": "",
    "more": 0,
    "ts": 1798302443,
-   "photo": null
+   "photo": "photos/MKE_JACKSONCRAPE_CODY_649001.jpg"
   },
   {
    "key": "MKE_MANUELMORALES_FORTINO_649002",
@@ -3115,28 +3170,6 @@
    "more": 1,
    "ts": 1798061247,
    "photo": "photos/MKE_FARROW_ROBERT_2067342.jpg"
-  },
-  {
-   "key": "MKE_GOODWIN_JALIL_409554",
-   "name": "Jalil Corbitt Goodwin",
-   "age": "35",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798057646,
-   "photo": "photos/MKE_GOODWIN_JALIL_409554.jpg"
-  },
-  {
-   "key": "MKE_BIZZLE_DACARIE_632946",
-   "name": "Dacarie Shandale Bizzle",
-   "age": "22",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1798055864,
-   "photo": "photos/MKE_BIZZLE_DACARIE_632946.jpg"
   },
   {
    "key": "MCGUIRE_LOUIS_2026-12-23",
