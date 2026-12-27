@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-27T00:38:48+00:00",
+ "updated": "2026-12-27T01:10:24+00:00",
  "items": [
+  {
+   "key": "MKE_BROWN_DAYBRION_635522",
+   "name": "Daybrion Z Brown",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Intention. Imp.Animal Shelter-Sanitation",
+   "more": 0,
+   "ts": 1798333056,
+   "photo": "photos/MKE_BROWN_DAYBRION_635522.jpg"
+  },
   {
    "key": "MKE_CALDWELL_APRIL_377414",
    "name": "April Lashay Caldwell",
@@ -18,8 +29,8 @@
    "age": "20",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 1,
    "ts": 1798331246,
    "photo": null
   },
@@ -76,7 +87,7 @@
    "charge": "",
    "more": 0,
    "ts": 1798327652,
-   "photo": null
+   "photo": "photos/MKE_PATTERSON_SEAN_649005.jpg"
   },
   {
    "key": "MAR_KIBLER_MALIEK_2026-12-26",
@@ -131,7 +142,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1798322248,
-   "photo": null
+   "photo": "photos/MKE_DOUGLAS_ISIAH_636692.jpg"
   },
   {
    "key": "MKE_WILLIAMS_FRANCES_231803",
@@ -253,17 +264,6 @@
    "more": 2,
    "ts": 1798304270,
    "photo": "photos/MKE_MUHAMMADIDRIS_MUHAMMAD_640938.jpg"
-  },
-  {
-   "key": "MKE_GETZIN_MARK_165385",
-   "name": "Mark E Getzin",
-   "age": "63",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798302450,
-   "photo": "photos/MKE_GETZIN_MARK_165385.jpg"
   },
   {
    "key": "STECHA_TRAVIS_2026-12-26",
@@ -532,6 +532,17 @@
  ],
  "all_items": [
   {
+   "key": "MKE_BROWN_DAYBRION_635522",
+   "name": "Daybrion Z Brown",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Intention. Imp.Animal Shelter-Sanitation",
+   "more": 0,
+   "ts": 1798333056,
+   "photo": "photos/MKE_BROWN_DAYBRION_635522.jpg"
+  },
+  {
    "key": "MKE_CALDWELL_APRIL_377414",
    "name": "April Lashay Caldwell",
    "age": "39",
@@ -548,8 +559,8 @@
    "age": "20",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 1,
    "ts": 1798331246,
    "photo": null
   },
@@ -606,7 +617,7 @@
    "charge": "",
    "more": 0,
    "ts": 1798327652,
-   "photo": null
+   "photo": "photos/MKE_PATTERSON_SEAN_649005.jpg"
   },
   {
    "key": "MAR_KIBLER_MALIEK_2026-12-26",
@@ -661,7 +672,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1798322248,
-   "photo": null
+   "photo": "photos/MKE_DOUGLAS_ISIAH_636692.jpg"
   },
   {
    "key": "MKE_WILLIAMS_FRANCES_231803",
