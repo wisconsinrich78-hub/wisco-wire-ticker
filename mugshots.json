@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-27T01:10:24+00:00",
+ "updated": "2026-12-27T01:38:43+00:00",
  "items": [
+  {
+   "key": "KEN_GORDON_MONIQUE_2026-00007091",
+   "name": "Monique Raven Gordon",
+   "age": "32",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798334033,
+   "photo": "photos/KEN_GORDON_MONIQUE_2026-00007091.jpg"
+  },
   {
    "key": "MKE_BROWN_DAYBRION_635522",
    "name": "Daybrion Z Brown",
@@ -51,7 +62,7 @@
    "age": "41",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Disorderly Conduct",
    "more": 0,
    "ts": 1798330716,
    "photo": "photos/KEN_HICKMANN_ASHLEY_2026-00007089.jpg"
@@ -253,17 +264,6 @@
    "more": 2,
    "ts": 1798304645,
    "photo": null
-  },
-  {
-   "key": "MKE_MUHAMMADIDRIS_MUHAMMAD_640938",
-   "name": "Muhammad A Muhammad Idris",
-   "age": "18",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1798304270,
-   "photo": "photos/MKE_MUHAMMADIDRIS_MUHAMMAD_640938.jpg"
   },
   {
    "key": "STECHA_TRAVIS_2026-12-26",
@@ -532,6 +532,17 @@
  ],
  "all_items": [
   {
+   "key": "KEN_GORDON_MONIQUE_2026-00007091",
+   "name": "Monique Raven Gordon",
+   "age": "32",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798334033,
+   "photo": "photos/KEN_GORDON_MONIQUE_2026-00007091.jpg"
+  },
+  {
    "key": "MKE_BROWN_DAYBRION_635522",
    "name": "Daybrion Z Brown",
    "age": "22",
@@ -581,7 +592,7 @@
    "age": "41",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Disorderly Conduct",
    "more": 0,
    "ts": 1798330716,
    "photo": "photos/KEN_HICKMANN_ASHLEY_2026-00007089.jpg"
