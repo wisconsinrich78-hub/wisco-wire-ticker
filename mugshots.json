@@ -1,13 +1,57 @@
 {
- "updated": "2026-12-27T01:38:43+00:00",
+ "updated": "2026-12-27T02:37:28+00:00",
  "items": [
+  {
+   "key": "MKE_ZARCONE_BELINDA_649007",
+   "name": "Belinda M Zarcone",
+   "age": "59",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798338448,
+   "photo": null
+  },
+  {
+   "key": "MKE_PIERCE_LATARA_649008",
+   "name": "Latara Georgiann Pierce",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798338447,
+   "photo": null
+  },
+  {
+   "key": "KEN_HETHCOAT_RHIANNON_2026-00007092",
+   "name": "Rhiannon Hethcoat",
+   "age": "",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798337381,
+   "photo": null
+  },
+  {
+   "key": "MKE_JOHNSON_FANTASIA_603544",
+   "name": "Fantasia I Johnson",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798336653,
+   "photo": "photos/MKE_JOHNSON_FANTASIA_603544.jpg"
+  },
   {
    "key": "KEN_GORDON_MONIQUE_2026-00007091",
    "name": "Monique Raven Gordon",
    "age": "32",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Resisting or Obstructing an Officer",
    "more": 0,
    "ts": 1798334033,
    "photo": "photos/KEN_GORDON_MONIQUE_2026-00007091.jpg"
@@ -32,7 +76,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798331249,
-   "photo": null
+   "photo": "photos/MKE_CALDWELL_APRIL_377414.jpg"
   },
   {
    "key": "MKE_ROWE_FAITH_649006",
@@ -43,7 +87,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798331246,
-   "photo": null
+   "photo": "photos/MKE_ROWE_FAITH_649006.jpg"
   },
   {
    "key": "MAR_ROSS_KALEB_2026-12-26_65715",
@@ -189,28 +233,6 @@
    "photo": "photos/KEN_DIAZ_JUAN_2026-00007087.jpg"
   },
   {
-   "key": "KEN_ANDERSON_DAYSHANEK_2026-00007088",
-   "name": "Dayshanek Lashay Anderson",
-   "age": "33",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Bail Jumping-Felony",
-   "more": 2,
-   "ts": 1798315816,
-   "photo": "photos/KEN_ANDERSON_DAYSHANEK_2026-00007088.jpg"
-  },
-  {
-   "key": "MKE_MUNOZESCOBAR_EDGAR_649004",
-   "name": "Edgar Felix Munoz-Escobar",
-   "age": "29",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1798315051,
-   "photo": "photos/MKE_MUNOZESCOBAR_EDGAR_649004.jpg"
-  },
-  {
    "key": "MAR_WINDORSKI_JASON_2026-12-26_174610",
    "name": "Jason Jerome Windorski",
    "age": "54",
@@ -220,28 +242,6 @@
    "more": 0,
    "ts": 1798312853,
    "photo": null
-  },
-  {
-   "key": "MKE_DUPREE_TORRANCE_649003",
-   "name": "Torrance Dupree",
-   "age": "41",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Contact After Domestic Abuse Arrest",
-   "more": 5,
-   "ts": 1798311454,
-   "photo": "photos/MKE_DUPREE_TORRANCE_649003.jpg"
-  },
-  {
-   "key": "MKE_POWELL_STEPHEN_284357",
-   "name": "Stephen Lance Powell",
-   "age": "47",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1798309661,
-   "photo": "photos/MKE_POWELL_STEPHEN_284357.jpg"
   },
   {
    "key": "MAR_WINDORSKI_JASON_2026-12-26",
@@ -532,12 +532,56 @@
  ],
  "all_items": [
   {
+   "key": "MKE_ZARCONE_BELINDA_649007",
+   "name": "Belinda M Zarcone",
+   "age": "59",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798338448,
+   "photo": null
+  },
+  {
+   "key": "MKE_PIERCE_LATARA_649008",
+   "name": "Latara Georgiann Pierce",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798338447,
+   "photo": null
+  },
+  {
+   "key": "KEN_HETHCOAT_RHIANNON_2026-00007092",
+   "name": "Rhiannon Hethcoat",
+   "age": "",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798337381,
+   "photo": null
+  },
+  {
+   "key": "MKE_JOHNSON_FANTASIA_603544",
+   "name": "Fantasia I Johnson",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798336653,
+   "photo": "photos/MKE_JOHNSON_FANTASIA_603544.jpg"
+  },
+  {
    "key": "KEN_GORDON_MONIQUE_2026-00007091",
    "name": "Monique Raven Gordon",
    "age": "32",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Resisting or Obstructing an Officer",
    "more": 0,
    "ts": 1798334033,
    "photo": "photos/KEN_GORDON_MONIQUE_2026-00007091.jpg"
@@ -562,7 +606,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798331249,
-   "photo": null
+   "photo": "photos/MKE_CALDWELL_APRIL_377414.jpg"
   },
   {
    "key": "MKE_ROWE_FAITH_649006",
@@ -573,7 +617,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798331246,
-   "photo": null
+   "photo": "photos/MKE_ROWE_FAITH_649006.jpg"
   },
   {
    "key": "MAR_ROSS_KALEB_2026-12-26_65715",
