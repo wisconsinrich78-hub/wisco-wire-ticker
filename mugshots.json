@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-27T09:08:06+00:00",
+ "updated": "2026-12-27T09:38:48+00:00",
  "items": [
+  {
+   "key": "MKE_SOWELL_LENIS_263155",
+   "name": "Lenis Leonard Sowell",
+   "age": "54",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798363649,
+   "photo": null
+  },
+  {
+   "key": "MKE_ELLIS_ROBERT_387047",
+   "name": "Robert Antonio Ellis",
+   "age": "36",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1798363647,
+   "photo": null
+  },
+  {
+   "key": "MKE_ELLIS_KENYATA_608422",
+   "name": "Kenyata D Ellis",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1798363646,
+   "photo": null
+  },
+  {
+   "key": "MAR_TUCKER_TAYLOR_2026-12-27",
+   "name": "Taylor James Tucker",
+   "age": "19",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Battery - Simple Assault",
+   "more": 0,
+   "ts": 1798363160,
+   "photo": null
+  },
+  {
+   "key": "FDL_WILSON_JOHN_2026-12-27",
+   "name": "John Charles Wilson",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798363003,
+   "photo": "photos/FDL_WILSON_JOHN_2026-12-27.jpg"
+  },
+  {
+   "key": "DOU_LATSCHER_DOUGLAS_2026-12-27",
+   "name": "Douglas J Latscher",
+   "age": "23",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "OWI Alcohol or Drugs",
+   "more": 1,
+   "ts": 1798362966,
+   "photo": "photos/DOU_LATSCHER_DOUGLAS_2026-12-27.jpg"
+  },
+  {
+   "key": "KEN_COSEY_CHRISTOPHER_2026-00007096",
+   "name": "CHRISTOPHER A Junior COSEY",
+   "age": "27",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Bail Jumping-Felony",
+   "more": 1,
+   "ts": 1798362648,
+   "photo": null
+  },
   {
    "key": "MKE_HOPGOOD_TERRILL_362541",
    "name": "Terrill Ian Hopgood",
@@ -29,8 +106,8 @@
    "age": "37",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 1,
    "ts": 1798360049,
    "photo": null
   },
@@ -176,50 +253,6 @@
    "more": 0,
    "ts": 1798352685,
    "photo": "photos/KEN_SCHELL_LAUREN_2026-00007007.jpg"
-  },
-  {
-   "key": "KEN_WAGGONER_CHRISTOPHER_2026-00007078",
-   "name": "Christopher Edward Waggoner",
-   "age": "58",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "OWI (1st)",
-   "more": 4,
-   "ts": 1798352582,
-   "photo": "photos/KEN_WAGGONER_CHRISTOPHER_2026-00007078.jpg"
-  },
-  {
-   "key": "KEN_ROBINSON_TIESHA_2026-00007090",
-   "name": "Tiesha Marsha Robinson",
-   "age": "37",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Possess Open Intoxicants in Mv-Driver",
-   "more": 9,
-   "ts": 1798352512,
-   "photo": "photos/KEN_ROBINSON_TIESHA_2026-00007090.jpg"
-  },
-  {
-   "key": "MKE_FIELDS_ELIJAH_638496",
-   "name": "Elijah Fields",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1798349247,
-   "photo": null
-  },
-  {
-   "key": "MKE_PAIGE_CHRISTOPHER_649012",
-   "name": "Christopher B Paige",
-   "age": "18",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1798349246,
-   "photo": null
   },
   {
    "key": "MAR_COLLINS_RAY_2026-12-25_4299209",
@@ -431,28 +464,6 @@
    "photo": "photos/MAR_COLLINS_RAY_2026-12-25.jpg"
   },
   {
-   "key": "MAR_KOELLER_TONY_2026-12-25",
-   "name": "Tony Allen Koeller",
-   "age": "59",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1798262369,
-   "photo": "photos/MAR_KOELLER_TONY_2026-12-25.jpg"
-  },
-  {
-   "key": "DOU_THOMPSON_RODNEY_2026-12-25",
-   "name": "Rodney W Thompson",
-   "age": "55",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "OWI Alcohol or Drugs",
-   "more": 1,
-   "ts": 1798255003,
-   "photo": "photos/DOU_THOMPSON_RODNEY_2026-12-25.jpg"
-  },
-  {
    "key": "FDL_JACOBS_CHRISTOPHER_2026-12-25",
    "name": "Christopher Allen Jacobs",
    "age": "",
@@ -517,20 +528,86 @@
    "more": 1,
    "ts": 1798182229,
    "photo": null
-  },
-  {
-   "key": "CHACON_BRANDON_2026-12-24",
-   "name": "Brandon A Chacon",
-   "age": "33",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1798178631,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_SOWELL_LENIS_263155",
+   "name": "Lenis Leonard Sowell",
+   "age": "54",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798363649,
+   "photo": null
+  },
+  {
+   "key": "MKE_ELLIS_ROBERT_387047",
+   "name": "Robert Antonio Ellis",
+   "age": "36",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1798363647,
+   "photo": null
+  },
+  {
+   "key": "MKE_ELLIS_KENYATA_608422",
+   "name": "Kenyata D Ellis",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1798363646,
+   "photo": null
+  },
+  {
+   "key": "MAR_TUCKER_TAYLOR_2026-12-27",
+   "name": "Taylor James Tucker",
+   "age": "19",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Battery - Simple Assault",
+   "more": 0,
+   "ts": 1798363160,
+   "photo": null
+  },
+  {
+   "key": "FDL_WILSON_JOHN_2026-12-27",
+   "name": "John Charles Wilson",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798363003,
+   "photo": "photos/FDL_WILSON_JOHN_2026-12-27.jpg"
+  },
+  {
+   "key": "DOU_LATSCHER_DOUGLAS_2026-12-27",
+   "name": "Douglas J Latscher",
+   "age": "23",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "OWI Alcohol or Drugs",
+   "more": 1,
+   "ts": 1798362966,
+   "photo": "photos/DOU_LATSCHER_DOUGLAS_2026-12-27.jpg"
+  },
+  {
+   "key": "KEN_COSEY_CHRISTOPHER_2026-00007096",
+   "name": "CHRISTOPHER A Junior COSEY",
+   "age": "27",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Bail Jumping-Felony",
+   "more": 1,
+   "ts": 1798362648,
+   "photo": null
+  },
   {
    "key": "MKE_HOPGOOD_TERRILL_362541",
    "name": "Terrill Ian Hopgood",
@@ -559,8 +636,8 @@
    "age": "37",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 1,
    "ts": 1798360049,
    "photo": null
   },
@@ -749,7 +826,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1798349246,
-   "photo": null
+   "photo": "photos/MKE_PAIGE_CHRISTOPHER_649012.jpg"
   },
   {
    "key": "MKE_JOHNSON_REGINAL_290348",
@@ -760,7 +837,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798347454,
-   "photo": null
+   "photo": "photos/MKE_JOHNSON_REGINAL_290348.jpg"
   },
   {
    "key": "MKE_HARRIS_TRINITY_649010",
