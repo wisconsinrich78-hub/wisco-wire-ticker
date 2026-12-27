@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-27T05:08:22+00:00",
+ "updated": "2026-12-27T05:38:48+00:00",
  "items": [
+  {
+   "key": "MKE_FIELDS_ELIJAH_638496",
+   "name": "Elijah Fields",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798349247,
+   "photo": null
+  },
+  {
+   "key": "MKE_PAIGE_CHRISTOPHER_649012",
+   "name": "Christopher B Paige",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1798349246,
+   "photo": null
+  },
   {
    "key": "MKE_JOHNSON_REGINAL_290348",
    "name": "Reginal Antoine Johnson",
@@ -84,8 +106,8 @@
    "age": "19",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Unlawful Phone Use - Threatens Harm",
+   "more": 1,
    "ts": 1798341013,
    "photo": "photos/KEN_HANSLER_HAILIE_2026-00007094.jpg"
   },
@@ -187,28 +209,6 @@
    "more": 0,
    "ts": 1798330755,
    "photo": "photos/MAR_ROSS_KALEB_2026-12-26_65715.jpg"
-  },
-  {
-   "key": "KEN_HICKMANN_ASHLEY_2026-00007089",
-   "name": "Ashley Marie Hickmann",
-   "age": "41",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1798330716,
-   "photo": "photos/KEN_HICKMANN_ASHLEY_2026-00007089.jpg"
-  },
-  {
-   "key": "MKE_ALEMAN_LYN_372877",
-   "name": "Lyn M Aleman",
-   "age": "48",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "OWI (2nd)",
-   "more": 0,
-   "ts": 1798327656,
-   "photo": "photos/MKE_ALEMAN_LYN_372877.jpg"
   },
   {
    "key": "MAR_KIBLER_MALIEK_2026-12-26",
@@ -532,6 +532,28 @@
  ],
  "all_items": [
   {
+   "key": "MKE_FIELDS_ELIJAH_638496",
+   "name": "Elijah Fields",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798349247,
+   "photo": null
+  },
+  {
+   "key": "MKE_PAIGE_CHRISTOPHER_649012",
+   "name": "Christopher B Paige",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1798349246,
+   "photo": null
+  },
+  {
    "key": "MKE_JOHNSON_REGINAL_290348",
    "name": "Reginal Antoine Johnson",
    "age": "44",
@@ -614,8 +636,8 @@
    "age": "19",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Unlawful Phone Use - Threatens Harm",
+   "more": 1,
    "ts": 1798341013,
    "photo": "photos/KEN_HANSLER_HAILIE_2026-00007094.jpg"
   },
