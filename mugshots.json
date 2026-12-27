@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-27T18:25:28+00:00",
+ "updated": "2026-12-27T18:38:41+00:00",
  "items": [
+  {
+   "key": "MKE_GIBBS_MALEEK_638759",
+   "name": "Maleek Antwan Gibbs",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 6,
+   "ts": 1798396050,
+   "photo": null
+  },
   {
    "key": "WALLING_JONATHON_2026-12-27",
    "name": "Jonathon L Walling",
@@ -54,7 +65,7 @@
    "charge": "",
    "more": 0,
    "ts": 1798390653,
-   "photo": null
+   "photo": "photos/MKE_SCOTT_GREGORY_293456.jpg"
   },
   {
    "key": "MKE_AMBROSE_KEYONTE_636726",
@@ -76,7 +87,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798388862,
-   "photo": null
+   "photo": "photos/MKE_WASHINGTON_JACK_266795.jpg"
   },
   {
    "key": "MKE_TERRY_CHARLES_269873",
@@ -187,17 +198,6 @@
    "more": 0,
    "ts": 1798388844,
    "photo": "photos/MKE_STRUBE_JESSE_2042669.jpg"
-  },
-  {
-   "key": "KEN_PETERSEN_DAN_2026-00007099",
-   "name": "Dan Wayne Petersen",
-   "age": "52",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1798388450,
-   "photo": "photos/KEN_PETERSEN_DAN_2026-00007099.jpg"
   },
   {
    "key": "MAR_FELIX_KRYSTAL_2026-12-26",
@@ -532,6 +532,17 @@
  ],
  "all_items": [
   {
+   "key": "MKE_GIBBS_MALEEK_638759",
+   "name": "Maleek Antwan Gibbs",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 6,
+   "ts": 1798396050,
+   "photo": null
+  },
+  {
    "key": "WALLING_JONATHON_2026-12-27",
    "name": "Jonathon L Walling",
    "age": "35",
@@ -584,7 +595,7 @@
    "charge": "",
    "more": 0,
    "ts": 1798390653,
-   "photo": null
+   "photo": "photos/MKE_SCOTT_GREGORY_293456.jpg"
   },
   {
    "key": "MKE_AMBROSE_KEYONTE_636726",
@@ -606,7 +617,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798388862,
-   "photo": null
+   "photo": "photos/MKE_WASHINGTON_JACK_266795.jpg"
   },
   {
    "key": "MKE_TERRY_CHARLES_269873",
@@ -815,7 +826,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1798363649,
-   "photo": null
+   "photo": "photos/MKE_SOWELL_LENIS_263155.jpg"
   },
   {
    "key": "MKE_ELLIS_ROBERT_387047",
