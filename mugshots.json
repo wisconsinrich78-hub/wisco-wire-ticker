@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-27T20:38:44+00:00",
+ "updated": "2026-12-27T21:38:48+00:00",
  "items": [
+  {
+   "key": "MKE_FRANKLIN_BRANDON_631472",
+   "name": "Brandon M Franklin",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798406843,
+   "photo": null
+  },
+  {
+   "key": "MAR_SIDDONS_JAMES_2026-12-27",
+   "name": "James Howard Siddons",
+   "age": "62",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798406433,
+   "photo": "photos/MAR_SIDDONS_JAMES_2026-12-27.jpg"
+  },
+  {
+   "key": "MAR_GOSCH_TAMMIE_2026-12-27",
+   "name": "Tammie Annette Gosch",
+   "age": "44",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Knowingly Violate Domestic Abuse Order (Da Repeater)",
+   "more": 2,
+   "ts": 1798406365,
+   "photo": "photos/MAR_GOSCH_TAMMIE_2026-12-27.jpg"
+  },
+  {
+   "key": "KEN_DIAZ_ALBERTO_2026-00007101",
+   "name": "Alberto Diaz",
+   "age": "48",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1798405823,
+   "photo": "photos/KEN_DIAZ_ALBERTO_2026-00007101.jpg"
+  },
   {
    "key": "MKE_CARPURE_DESIRE_616839",
    "name": "Desire D Carpure",
@@ -187,28 +231,6 @@
    "more": 1,
    "ts": 1798388851,
    "photo": "photos/MKE_FIELDS_ALIYAH_649017.jpg"
-  },
-  {
-   "key": "MKE_SOTOMAYOORRIVERA_AMALDO_649018",
-   "name": "Amaldo Sotomayoor-Rivera",
-   "age": "44",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1798388849,
-   "photo": "photos/MKE_SOTOMAYOORRIVERA_AMALDO_649018.jpg"
-  },
-  {
-   "key": "MKE_CORPRUE_PARIS_649019",
-   "name": "Paris Lesha Corprue",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1798388847,
-   "photo": "photos/MKE_CORPRUE_PARIS_649019.jpg"
   },
   {
    "key": "MAR_FELIX_KRYSTAL_2026-12-26",
@@ -409,17 +431,6 @@
    "photo": null
   },
   {
-   "key": "MAR_WINDORSKI_JASON_2026-12-26",
-   "name": "Jason Jerome Windorski",
-   "age": "54",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Bail Jumping-Felony",
-   "more": 0,
-   "ts": 1798305591,
-   "photo": "photos/MAR_WINDORSKI_JASON_2026-12-26.jpg"
-  },
-  {
    "key": "STACH_HEIDI_2026-12-26",
    "name": "Heidi L Stach",
    "age": "46",
@@ -440,17 +451,6 @@
    "more": 0,
    "ts": 1798302198,
    "photo": null
-  },
-  {
-   "key": "DOU_WARD_SAMANTHA_2026-12-26",
-   "name": "Samantha A Ward",
-   "age": "44",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "OWI Alcohol or Drugs",
-   "more": 0,
-   "ts": 1798301816,
-   "photo": "photos/DOU_WARD_SAMANTHA_2026-12-26.jpg"
   },
   {
    "key": "FDL_VETTERNECK_MARJORIE_2026-12-26",
@@ -531,6 +531,50 @@
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_FRANKLIN_BRANDON_631472",
+   "name": "Brandon M Franklin",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798406843,
+   "photo": null
+  },
+  {
+   "key": "MAR_SIDDONS_JAMES_2026-12-27",
+   "name": "James Howard Siddons",
+   "age": "62",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798406433,
+   "photo": "photos/MAR_SIDDONS_JAMES_2026-12-27.jpg"
+  },
+  {
+   "key": "MAR_GOSCH_TAMMIE_2026-12-27",
+   "name": "Tammie Annette Gosch",
+   "age": "44",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Knowingly Violate Domestic Abuse Order (Da Repeater)",
+   "more": 2,
+   "ts": 1798406365,
+   "photo": "photos/MAR_GOSCH_TAMMIE_2026-12-27.jpg"
+  },
+  {
+   "key": "KEN_DIAZ_ALBERTO_2026-00007101",
+   "name": "Alberto Diaz",
+   "age": "48",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1798405823,
+   "photo": "photos/KEN_DIAZ_ALBERTO_2026-00007101.jpg"
+  },
   {
    "key": "MKE_CARPURE_DESIRE_616839",
    "name": "Desire D Carpure",
@@ -3357,17 +3401,6 @@
    "more": 1,
    "ts": 1798147643,
    "photo": "photos/MKE_EVANS_JODY_610612.jpg"
-  },
-  {
-   "key": "NAGEL_CHASE_2026-12-24",
-   "name": "Chase A Nagel",
-   "age": "32",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1798147400,
-   "photo": null
   },
   {
    "key": "MKE_MARTINA_MICHAEL_600594",
