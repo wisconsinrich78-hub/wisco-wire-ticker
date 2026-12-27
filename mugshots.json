@@ -1,16 +1,60 @@
 {
- "updated": "2026-12-27T00:14:43+00:00",
+ "updated": "2026-12-27T00:38:48+00:00",
  "items": [
+  {
+   "key": "MKE_CALDWELL_APRIL_377414",
+   "name": "April Lashay Caldwell",
+   "age": "39",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798331249,
+   "photo": null
+  },
+  {
+   "key": "MKE_ROWE_FAITH_649006",
+   "name": "Faith Rowe",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798331246,
+   "photo": null
+  },
+  {
+   "key": "MAR_ROSS_KALEB_2026-12-26_65715",
+   "name": "Kaleb Dylan Ross",
+   "age": "33",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798330755,
+   "photo": "photos/MAR_ROSS_KALEB_2026-12-26_65715.jpg"
+  },
+  {
+   "key": "KEN_HICKMANN_ASHLEY_2026-00007089",
+   "name": "Ashley Marie Hickmann",
+   "age": "41",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798330716,
+   "photo": "photos/KEN_HICKMANN_ASHLEY_2026-00007089.jpg"
+  },
   {
    "key": "MKE_ALEMAN_LYN_372877",
    "name": "Lyn M Aleman",
    "age": "48",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "OWI (2nd)",
    "more": 0,
    "ts": 1798327656,
-   "photo": null
+   "photo": "photos/MKE_ALEMAN_LYN_372877.jpg"
   },
   {
    "key": "MKE_JOHNSON_JORDAN_544228",
@@ -21,7 +65,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1798327654,
-   "photo": null
+   "photo": "photos/MKE_JOHNSON_JORDAN_544228.jpg"
   },
   {
    "key": "MKE_PATTERSON_SEAN_649005",
@@ -222,39 +266,6 @@
    "photo": "photos/MKE_GETZIN_MARK_165385.jpg"
   },
   {
-   "key": "MKE_MCGOWAN_MARQUAN_604282",
-   "name": "Marquan Trellveion Mcgowan",
-   "age": "29",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Resisting or Obstructing an Officer",
-   "more": 5,
-   "ts": 1798302448,
-   "photo": "photos/MKE_MCGOWAN_MARQUAN_604282.jpg"
-  },
-  {
-   "key": "MKE_AUSTIN_BRITTALE_639939",
-   "name": "Brittale Lorenzo Austin",
-   "age": "36",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798302446,
-   "photo": "photos/MKE_AUSTIN_BRITTALE_639939.jpg"
-  },
-  {
-   "key": "MKE_ZAVALAGONZALEZ_RUTH_647341",
-   "name": "Ruth Eunice Zavala-Gonzalez",
-   "age": "29",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1798302444,
-   "photo": "photos/MKE_ZAVALAGONZALEZ_RUTH_647341.jpg"
-  },
-  {
    "key": "STECHA_TRAVIS_2026-12-26",
    "name": "Travis C Stecha",
    "age": "33",
@@ -442,17 +453,6 @@
    "photo": "photos/MAR_ECHEVARRIA_MANUEL_2026-12-21.jpg"
   },
   {
-   "key": "MAR_YANG_JAMES_2026-12-21",
-   "name": "James Tiger Yang",
-   "age": "22",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Possession of Child Pornography",
-   "more": 1,
-   "ts": 1798241597,
-   "photo": "photos/MAR_YANG_JAMES_2026-12-21.jpg"
-  },
-  {
    "key": "FDL_OCLAIRE_SARAH_2026-12-25",
    "name": "Sarah L O Claire",
    "age": "",
@@ -532,15 +532,59 @@
  ],
  "all_items": [
   {
+   "key": "MKE_CALDWELL_APRIL_377414",
+   "name": "April Lashay Caldwell",
+   "age": "39",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798331249,
+   "photo": null
+  },
+  {
+   "key": "MKE_ROWE_FAITH_649006",
+   "name": "Faith Rowe",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798331246,
+   "photo": null
+  },
+  {
+   "key": "MAR_ROSS_KALEB_2026-12-26_65715",
+   "name": "Kaleb Dylan Ross",
+   "age": "33",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798330755,
+   "photo": "photos/MAR_ROSS_KALEB_2026-12-26_65715.jpg"
+  },
+  {
+   "key": "KEN_HICKMANN_ASHLEY_2026-00007089",
+   "name": "Ashley Marie Hickmann",
+   "age": "41",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798330716,
+   "photo": "photos/KEN_HICKMANN_ASHLEY_2026-00007089.jpg"
+  },
+  {
    "key": "MKE_ALEMAN_LYN_372877",
    "name": "Lyn M Aleman",
    "age": "48",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "OWI (2nd)",
    "more": 0,
    "ts": 1798327656,
-   "photo": null
+   "photo": "photos/MKE_ALEMAN_LYN_372877.jpg"
   },
   {
    "key": "MKE_JOHNSON_JORDAN_544228",
@@ -551,7 +595,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1798327654,
-   "photo": null
+   "photo": "photos/MKE_JOHNSON_JORDAN_544228.jpg"
   },
   {
    "key": "MKE_PATTERSON_SEAN_649005",
