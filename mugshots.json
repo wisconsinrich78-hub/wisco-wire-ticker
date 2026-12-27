@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-27T06:38:44+00:00",
+ "updated": "2026-12-27T07:38:42+00:00",
  "items": [
+  {
+   "key": "MAR_RUSSO_AMIE_2026-12-26",
+   "name": "Amie Justine Russo",
+   "age": "36",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Battery to Certain Individuals Involved with Court of Leagal",
+   "more": 2,
+   "ts": 1798355985,
+   "photo": null
+  },
+  {
+   "key": "MAR_THAO_BAO_2026-12-26",
+   "name": "Bao Thao",
+   "age": "36",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Threaten to Cause Bodily Harm",
+   "more": 1,
+   "ts": 1798355951,
+   "photo": null
+  },
+  {
+   "key": "KEN_LUCAS_FRANK_2026-00007095",
+   "name": "Frank J Lucas",
+   "age": "68",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798355527,
+   "photo": null
+  },
   {
    "key": "KEN_WELLS_CORY_2026-00007034",
    "name": "Cory Ray Wells",
@@ -187,17 +220,6 @@
    "more": 1,
    "ts": 1798341013,
    "photo": "photos/KEN_HANSLER_HAILIE_2026-00007094.jpg"
-  },
-  {
-   "key": "MKE_ZARCONE_BELINDA_649007",
-   "name": "Belinda M Zarcone",
-   "age": "59",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1798338448,
-   "photo": "photos/MKE_ZARCONE_BELINDA_649007.jpg"
   },
   {
    "key": "MAR_ROSS_KALEB_2026-12-26_65715",
@@ -431,28 +453,6 @@
    "photo": "photos/FDL_JACOBS_CHRISTOPHER_2026-12-25.jpg"
   },
   {
-   "key": "MAR_JAMA_MAHAD_2026-12-20_15857908",
-   "name": "Mahad Abdiresaq Jama",
-   "age": "39",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Stalking at Victim`S Workplace, Employer, or Coworkers",
-   "more": 3,
-   "ts": 1798241807,
-   "photo": "photos/MAR_JAMA_MAHAD_2026-12-20_15857908.jpg"
-  },
-  {
-   "key": "MAR_HUGHES_GARY_2026-12-21",
-   "name": "Gary Edward Hughes",
-   "age": "62",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Operating While Under the Influence 3rd",
-   "more": 0,
-   "ts": 1798241762,
-   "photo": "photos/MAR_HUGHES_GARY_2026-12-21.jpg"
-  },
-  {
    "key": "FDL_OCLAIRE_SARAH_2026-12-25",
    "name": "Sarah L O Claire",
    "age": "",
@@ -531,6 +531,39 @@
   }
  ],
  "all_items": [
+  {
+   "key": "MAR_RUSSO_AMIE_2026-12-26",
+   "name": "Amie Justine Russo",
+   "age": "36",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Battery to Certain Individuals Involved with Court of Leagal",
+   "more": 2,
+   "ts": 1798355985,
+   "photo": null
+  },
+  {
+   "key": "MAR_THAO_BAO_2026-12-26",
+   "name": "Bao Thao",
+   "age": "36",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Threaten to Cause Bodily Harm",
+   "more": 1,
+   "ts": 1798355951,
+   "photo": null
+  },
+  {
+   "key": "KEN_LUCAS_FRANK_2026-00007095",
+   "name": "Frank J Lucas",
+   "age": "68",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798355527,
+   "photo": null
+  },
   {
    "key": "KEN_WELLS_CORY_2026-00007034",
    "name": "Cory Ray Wells",
