@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-27T02:37:28+00:00",
+ "updated": "2026-12-27T03:38:42+00:00",
  "items": [
+  {
+   "key": "MKE_FETTIG_ELLIE_649009",
+   "name": "Ellie Marie Fettig",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possess Drug Paraphernalia",
+   "more": 0,
+   "ts": 1798342045,
+   "photo": null
+  },
+  {
+   "key": "KEN_MCCONDICHI_VANDERICK_2026-00007093",
+   "name": "Vanderick Keshawn Mccondichi",
+   "age": "20",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Battery",
+   "more": 1,
+   "ts": 1798341083,
+   "photo": "photos/KEN_MCCONDICHI_VANDERICK_2026-00007093.jpg"
+  },
+  {
+   "key": "KEN_HANSLER_HAILIE_2026-00007094",
+   "name": "Hailie Catherine Hansler",
+   "age": "19",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798341013,
+   "photo": "photos/KEN_HANSLER_HAILIE_2026-00007094.jpg"
+  },
   {
    "key": "MKE_ZARCONE_BELINDA_649007",
    "name": "Belinda M Zarcone",
@@ -10,7 +43,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798338448,
-   "photo": null
+   "photo": "photos/MKE_ZARCONE_BELINDA_649007.jpg"
   },
   {
    "key": "MKE_PIERCE_LATARA_649008",
@@ -18,10 +51,10 @@
    "age": "32",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "County/Muni. Retail Theft-Intentionally Take",
    "more": 0,
    "ts": 1798338447,
-   "photo": null
+   "photo": "photos/MKE_PIERCE_LATARA_649008.jpg"
   },
   {
    "key": "KEN_HETHCOAT_RHIANNON_2026-00007092",
@@ -29,8 +62,8 @@
    "age": "",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Non-Registration of Other Vehicle",
+   "more": 2,
    "ts": 1798337381,
    "photo": null
   },
@@ -198,39 +231,6 @@
    "more": 2,
    "ts": 1798322248,
    "photo": "photos/MKE_DOUGLAS_ISIAH_636692.jpg"
-  },
-  {
-   "key": "MKE_WILLIAMS_FRANCES_231803",
-   "name": "Frances Williams",
-   "age": "52",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1798316843,
-   "photo": "photos/MKE_WILLIAMS_FRANCES_231803.jpg"
-  },
-  {
-   "key": "MKE_CARROLL_LAROD_298815",
-   "name": "Larod L Carroll",
-   "age": "43",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 5,
-   "ts": 1798316841,
-   "photo": "photos/MKE_CARROLL_LAROD_298815.jpg"
-  },
-  {
-   "key": "KEN_DIAZ_JUAN_2026-00007087",
-   "name": "Juan M Diaz",
-   "age": "46",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Contempt of Court - Disobey Order",
-   "more": 1,
-   "ts": 1798315886,
-   "photo": "photos/KEN_DIAZ_JUAN_2026-00007087.jpg"
   },
   {
    "key": "MAR_WINDORSKI_JASON_2026-12-26_174610",
@@ -532,6 +532,39 @@
  ],
  "all_items": [
   {
+   "key": "MKE_FETTIG_ELLIE_649009",
+   "name": "Ellie Marie Fettig",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Possess Drug Paraphernalia",
+   "more": 0,
+   "ts": 1798342045,
+   "photo": null
+  },
+  {
+   "key": "KEN_MCCONDICHI_VANDERICK_2026-00007093",
+   "name": "Vanderick Keshawn Mccondichi",
+   "age": "20",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Battery",
+   "more": 1,
+   "ts": 1798341083,
+   "photo": "photos/KEN_MCCONDICHI_VANDERICK_2026-00007093.jpg"
+  },
+  {
+   "key": "KEN_HANSLER_HAILIE_2026-00007094",
+   "name": "Hailie Catherine Hansler",
+   "age": "19",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798341013,
+   "photo": "photos/KEN_HANSLER_HAILIE_2026-00007094.jpg"
+  },
+  {
    "key": "MKE_ZARCONE_BELINDA_649007",
    "name": "Belinda M Zarcone",
    "age": "59",
@@ -540,7 +573,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798338448,
-   "photo": null
+   "photo": "photos/MKE_ZARCONE_BELINDA_649007.jpg"
   },
   {
    "key": "MKE_PIERCE_LATARA_649008",
@@ -548,10 +581,10 @@
    "age": "32",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "County/Muni. Retail Theft-Intentionally Take",
    "more": 0,
    "ts": 1798338447,
-   "photo": null
+   "photo": "photos/MKE_PIERCE_LATARA_649008.jpg"
   },
   {
    "key": "KEN_HETHCOAT_RHIANNON_2026-00007092",
@@ -559,8 +592,8 @@
    "age": "",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Non-Registration of Other Vehicle",
+   "more": 2,
    "ts": 1798337381,
    "photo": null
   },
