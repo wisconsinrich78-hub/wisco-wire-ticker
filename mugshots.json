@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-27T04:38:45+00:00",
+ "updated": "2026-12-27T05:08:22+00:00",
  "items": [
+  {
+   "key": "MKE_JOHNSON_REGINAL_290348",
+   "name": "Reginal Antoine Johnson",
+   "age": "44",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798347454,
+   "photo": null
+  },
+  {
+   "key": "MKE_HARRIS_TRINITY_649010",
+   "name": "Trinity C Harris",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798347452,
+   "photo": null
+  },
+  {
+   "key": "MKE_SMITH_ARIUS_649011",
+   "name": "Arius N Smith",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798347450,
+   "photo": null
+  },
   {
    "key": "MAR_COLLINS_RAY_2026-12-25_4299209",
    "name": "Ray Junior Collins",
@@ -178,28 +211,6 @@
    "photo": "photos/MKE_ALEMAN_LYN_372877.jpg"
   },
   {
-   "key": "MKE_JOHNSON_JORDAN_544228",
-   "name": "Jordan Kendall Johnson",
-   "age": "30",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1798327654,
-   "photo": "photos/MKE_JOHNSON_JORDAN_544228.jpg"
-  },
-  {
-   "key": "MKE_PATTERSON_SEAN_649005",
-   "name": "Sean Patterson",
-   "age": "30",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798327652,
-   "photo": "photos/MKE_PATTERSON_SEAN_649005.jpg"
-  },
-  {
    "key": "MAR_KIBLER_MALIEK_2026-12-26",
    "name": "Maliek Jackson Kibler",
    "age": "28",
@@ -242,17 +253,6 @@
    "more": 3,
    "ts": 1798323391,
    "photo": "photos/FDL_ROBL_RICHARD_2026-12-26.jpg"
-  },
-  {
-   "key": "MKE_DOUGLAS_ISIAH_636692",
-   "name": "Isiah Douglas",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1798322248,
-   "photo": "photos/MKE_DOUGLAS_ISIAH_636692.jpg"
   },
   {
    "key": "MAR_WINDORSKI_JASON_2026-12-26_174610",
@@ -531,6 +531,39 @@
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_JOHNSON_REGINAL_290348",
+   "name": "Reginal Antoine Johnson",
+   "age": "44",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798347454,
+   "photo": null
+  },
+  {
+   "key": "MKE_HARRIS_TRINITY_649010",
+   "name": "Trinity C Harris",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798347452,
+   "photo": null
+  },
+  {
+   "key": "MKE_SMITH_ARIUS_649011",
+   "name": "Arius N Smith",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798347450,
+   "photo": null
+  },
   {
    "key": "MAR_COLLINS_RAY_2026-12-25_4299209",
    "name": "Ray Junior Collins",
