@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-27T08:18:34+00:00",
+ "updated": "2026-12-27T08:38:46+00:00",
  "items": [
+  {
+   "key": "MKE_HOPGOOD_TERRILL_362541",
+   "name": "Terrill Ian Hopgood",
+   "age": "44",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 5,
+   "ts": 1798360053,
+   "photo": null
+  },
+  {
+   "key": "MKE_THORNTON_SHAVELLE_373837",
+   "name": "Shavelle Darius Thornton",
+   "age": "34",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1798360051,
+   "photo": null
+  },
+  {
+   "key": "MKE_JACKSON_DESAEA_399584",
+   "name": "Desaea D Jackson",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798360049,
+   "photo": null
+  },
+  {
+   "key": "MAISH_AMBER_2026-12-27",
+   "name": "Amber M Maish",
+   "age": "38",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 1,
+   "ts": 1798359800,
+   "photo": null
+  },
+  {
+   "key": "MAR_MARUSKA_JOSHUA_2026-12-27",
+   "name": "Joshua Thomas Maruska",
+   "age": "42",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798359618,
+   "photo": "photos/MAR_MARUSKA_JOSHUA_2026-12-27.jpg"
+  },
   {
    "key": "MKE_BROWN_NATASHA_412637",
    "name": "Natasha Nicole Brown",
@@ -62,10 +117,10 @@
    "age": "68",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Operating Motor Vehicle W/O Insurance",
+   "more": 2,
    "ts": 1798355527,
-   "photo": null
+   "photo": "photos/KEN_LUCAS_FRANK_2026-00007095.jpg"
   },
   {
    "key": "KEN_WELLS_CORY_2026-00007034",
@@ -164,39 +219,6 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1798349246,
-   "photo": null
-  },
-  {
-   "key": "MKE_JOHNSON_REGINAL_290348",
-   "name": "Reginal Antoine Johnson",
-   "age": "44",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1798347454,
-   "photo": null
-  },
-  {
-   "key": "MKE_HARRIS_TRINITY_649010",
-   "name": "Trinity C Harris",
-   "age": "20",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1798347452,
-   "photo": null
-  },
-  {
-   "key": "MKE_SMITH_ARIUS_649011",
-   "name": "Arius N Smith",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798347450,
    "photo": null
   },
   {
@@ -431,17 +453,6 @@
    "photo": "photos/DOU_THOMPSON_RODNEY_2026-12-25.jpg"
   },
   {
-   "key": "DOU_HOFSTEDT_JASON_2026-12-25",
-   "name": "Jason J Hofstedt",
-   "age": "56",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Domestic Violence-All Other",
-   "more": 1,
-   "ts": 1798255002,
-   "photo": "photos/DOU_HOFSTEDT_JASON_2026-12-25.jpg"
-  },
-  {
    "key": "FDL_JACOBS_CHRISTOPHER_2026-12-25",
    "name": "Christopher Allen Jacobs",
    "age": "",
@@ -517,20 +528,64 @@
    "more": 0,
    "ts": 1798178631,
    "photo": null
-  },
-  {
-   "key": "FDL_HOBBS_EVAN_2026-12-24",
-   "name": "Evan Tyler Hobbs",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1798172173,
-   "photo": "photos/FDL_HOBBS_EVAN_2026-12-24.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_HOPGOOD_TERRILL_362541",
+   "name": "Terrill Ian Hopgood",
+   "age": "44",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 5,
+   "ts": 1798360053,
+   "photo": null
+  },
+  {
+   "key": "MKE_THORNTON_SHAVELLE_373837",
+   "name": "Shavelle Darius Thornton",
+   "age": "34",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1798360051,
+   "photo": null
+  },
+  {
+   "key": "MKE_JACKSON_DESAEA_399584",
+   "name": "Desaea D Jackson",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798360049,
+   "photo": null
+  },
+  {
+   "key": "MAISH_AMBER_2026-12-27",
+   "name": "Amber M Maish",
+   "age": "38",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 1,
+   "ts": 1798359800,
+   "photo": null
+  },
+  {
+   "key": "MAR_MARUSKA_JOSHUA_2026-12-27",
+   "name": "Joshua Thomas Maruska",
+   "age": "42",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798359618,
+   "photo": "photos/MAR_MARUSKA_JOSHUA_2026-12-27.jpg"
+  },
   {
    "key": "MKE_BROWN_NATASHA_412637",
    "name": "Natasha Nicole Brown",
@@ -592,10 +647,10 @@
    "age": "68",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Operating Motor Vehicle W/O Insurance",
+   "more": 2,
    "ts": 1798355527,
-   "photo": null
+   "photo": "photos/KEN_LUCAS_FRANK_2026-00007095.jpg"
   },
   {
    "key": "KEN_WELLS_CORY_2026-00007034",
@@ -716,7 +771,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798347452,
-   "photo": null
+   "photo": "photos/MKE_HARRIS_TRINITY_649010.jpg"
   },
   {
    "key": "MKE_SMITH_ARIUS_649011",
