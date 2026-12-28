@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-28T06:38:58+00:00",
+ "updated": "2026-12-28T07:38:42+00:00",
  "items": [
+  {
+   "key": "FDL_FITZSIMMONS_SYANNA_2026-12-28",
+   "name": "Sy'Anna Lyn Fitzsimmons",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "OWI - 2nd Offense",
+   "more": 0,
+   "ts": 1798442172,
+   "photo": null
+  },
+  {
+   "key": "KEN_ANDERSON_ISAIAH_2026-00007106",
+   "name": "Isaiah Anderson",
+   "age": "28",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798441824,
+   "photo": null
+  },
+  {
+   "key": "MKE_RUFFIN_KENNY_244837",
+   "name": "Kenny Ray Ruffin",
+   "age": "59",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1798441050,
+   "photo": null
+  },
   {
    "key": "KEN_WALTERS_JACOB_2026-00007103",
    "name": "Jacob Andrew Walters",
@@ -18,8 +51,8 @@
    "age": "50",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 1,
    "ts": 1798439309,
    "photo": null
   },
@@ -40,7 +73,7 @@
    "age": "32",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Probation and Parole - Felony",
    "more": 0,
    "ts": 1798439297,
    "photo": "photos/KEN_GARST_LAURA_2026-00007104.jpg"
@@ -164,7 +197,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1798430248,
-   "photo": null
+   "photo": "photos/MKE_SALGADODELGADO_ALBERTO_607856.jpg"
   },
   {
    "key": "MKE_YOUNG_MARKEAL_643128",
@@ -197,7 +230,7 @@
    "charge": "",
    "more": 0,
    "ts": 1798428449,
-   "photo": null
+   "photo": "photos/MKE_GARNER_DAMEON_515344.jpg"
   },
   {
    "key": "MKE_HENDERSON_ASHLEY_545213",
@@ -231,28 +264,6 @@
    "more": 0,
    "ts": 1798427421,
    "photo": "photos/KEN_FRANKFOURTH_ROBERT_2026-00007102.jpg"
-  },
-  {
-   "key": "MKE_GRIFFIN_ANDRAE_310378",
-   "name": "Andrae Lavelle Griffin",
-   "age": "59",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1798424844,
-   "photo": null
-  },
-  {
-   "key": "MKE_BROWN_LANCE_314799",
-   "name": "Lance Brown",
-   "age": "57",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1798424842,
-   "photo": null
   },
   {
    "key": "MAR_THAO_BAO_2026-12-26_7163801",
@@ -517,20 +528,42 @@
    "more": 3,
    "ts": 1798323391,
    "photo": "photos/FDL_ROBL_RICHARD_2026-12-26.jpg"
-  },
-  {
-   "key": "STACH_HEIDI_2026-12-26",
-   "name": "Heidi L Stach",
-   "age": "46",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Retail Theft-Intent Conceal <=$2,500",
-   "more": 2,
-   "ts": 1798304645,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "FDL_FITZSIMMONS_SYANNA_2026-12-28",
+   "name": "Sy'Anna Lyn Fitzsimmons",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "OWI - 2nd Offense",
+   "more": 0,
+   "ts": 1798442172,
+   "photo": null
+  },
+  {
+   "key": "KEN_ANDERSON_ISAIAH_2026-00007106",
+   "name": "Isaiah Anderson",
+   "age": "28",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798441824,
+   "photo": null
+  },
+  {
+   "key": "MKE_RUFFIN_KENNY_244837",
+   "name": "Kenny Ray Ruffin",
+   "age": "59",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1798441050,
+   "photo": null
+  },
   {
    "key": "KEN_WALTERS_JACOB_2026-00007103",
    "name": "Jacob Andrew Walters",
@@ -548,8 +581,8 @@
    "age": "50",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 1,
    "ts": 1798439309,
    "photo": null
   },
@@ -570,7 +603,7 @@
    "age": "32",
    "county": "Kenosha County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Probation and Parole - Felony",
    "more": 0,
    "ts": 1798439297,
    "photo": "photos/KEN_GARST_LAURA_2026-00007104.jpg"
@@ -694,7 +727,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1798430248,
-   "photo": null
+   "photo": "photos/MKE_SALGADODELGADO_ALBERTO_607856.jpg"
   },
   {
    "key": "MKE_YOUNG_MARKEAL_643128",
@@ -727,7 +760,7 @@
    "charge": "",
    "more": 0,
    "ts": 1798428449,
-   "photo": null
+   "photo": "photos/MKE_GARNER_DAMEON_515344.jpg"
   },
   {
    "key": "MKE_HENDERSON_ASHLEY_545213",
@@ -771,7 +804,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1798424844,
-   "photo": null
+   "photo": "photos/MKE_GRIFFIN_ANDRAE_310378.jpg"
   },
   {
    "key": "MKE_BROWN_LANCE_314799",
@@ -782,7 +815,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1798424842,
-   "photo": null
+   "photo": "photos/MKE_BROWN_LANCE_314799.jpg"
   },
   {
    "key": "MAR_THAO_BAO_2026-12-26_7163801",
