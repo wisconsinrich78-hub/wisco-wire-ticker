@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-28T08:38:47+00:00",
+ "updated": "2026-12-28T09:38:42+00:00",
  "items": [
+  {
+   "key": "MKE_WILLIAMS_DENISE_649028",
+   "name": "Denise Renae Williams",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1798450045,
+   "photo": null
+  },
+  {
+   "key": "LITTLEWOLF_ENCHANTING_2026-12-28",
+   "name": "Enchanting B Littlewolf",
+   "age": "30",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798449799,
+   "photo": null
+  },
+  {
+   "key": "JAEGEROLSON_TARA_2026-12-28",
+   "name": "Tara Jean Jaegerolson",
+   "age": "47",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Operating While Under the Influence (2nd)",
+   "more": 0,
+   "ts": 1798448634,
+   "photo": null
+  },
   {
    "key": "MKE_LANE_TYLER_649027",
    "name": "Tyler M Lane",
@@ -21,7 +54,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798444648,
-   "photo": null
+   "photo": "photos/MKE_SAAVEDRA_JUAN_327677.jpg"
   },
   {
    "key": "MKE_BATES_APRICE_649026",
@@ -65,7 +98,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1798441050,
-   "photo": null
+   "photo": "photos/MKE_RUFFIN_KENNY_244837.jpg"
   },
   {
    "key": "KEN_WALTERS_JACOB_2026-00007103",
@@ -87,7 +120,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798439309,
-   "photo": null
+   "photo": "photos/MKE_STOVALL_SONYA_266389.jpg"
   },
   {
    "key": "MKE_CHAMBERS_ROBERT_631195",
@@ -98,7 +131,7 @@
    "charge": "Charges Pending",
    "more": 5,
    "ts": 1798439304,
-   "photo": null
+   "photo": "photos/MKE_CHAMBERS_ROBERT_631195.jpg"
   },
   {
    "key": "KEN_GARST_LAURA_2026-00007104",
@@ -153,7 +186,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1798435645,
-   "photo": null
+   "photo": "photos/MKE_DILLON_ROBERT_649025.jpg"
   },
   {
    "key": "MKE_BOWMAN_JERRY_255845",
@@ -242,17 +275,6 @@
    "more": 1,
    "ts": 1798430246,
    "photo": "photos/MKE_YOUNG_MARKEAL_643128.jpg"
-  },
-  {
-   "key": "MKE_BELL_ANTONIO_649024",
-   "name": "Antonio Lamar Bell",
-   "age": "24",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Operate Vehicle w/o Consent-Passenger",
-   "more": 0,
-   "ts": 1798430245,
-   "photo": "photos/MKE_BELL_ANTONIO_649024.jpg"
   },
   {
    "key": "FDL_ZOCH_STACI_2026-12-27",
@@ -506,31 +528,42 @@
    "more": 0,
    "ts": 1798363003,
    "photo": "photos/FDL_WILSON_JOHN_2026-12-27.jpg"
-  },
-  {
-   "key": "MAISH_AMBER_2026-12-27",
-   "name": "Amber M Maish",
-   "age": "38",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 1,
-   "ts": 1798359800,
-   "photo": "photos/MAISH_AMBER_2026-12-27.jpg"
-  },
-  {
-   "key": "FDL_ROBL_RICHARD_2026-12-26",
-   "name": "Richard Anthony Robl",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Felony Bail Jumping",
-   "more": 3,
-   "ts": 1798323391,
-   "photo": "photos/FDL_ROBL_RICHARD_2026-12-26.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_WILLIAMS_DENISE_649028",
+   "name": "Denise Renae Williams",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1798450045,
+   "photo": null
+  },
+  {
+   "key": "LITTLEWOLF_ENCHANTING_2026-12-28",
+   "name": "Enchanting B Littlewolf",
+   "age": "30",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798449799,
+   "photo": null
+  },
+  {
+   "key": "JAEGEROLSON_TARA_2026-12-28",
+   "name": "Tara Jean Jaegerolson",
+   "age": "47",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Operating While Under the Influence (2nd)",
+   "more": 0,
+   "ts": 1798448634,
+   "photo": null
+  },
   {
    "key": "MKE_LANE_TYLER_649027",
    "name": "Tyler M Lane",
@@ -551,7 +584,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798444648,
-   "photo": null
+   "photo": "photos/MKE_SAAVEDRA_JUAN_327677.jpg"
   },
   {
    "key": "MKE_BATES_APRICE_649026",
@@ -595,7 +628,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1798441050,
-   "photo": null
+   "photo": "photos/MKE_RUFFIN_KENNY_244837.jpg"
   },
   {
    "key": "KEN_WALTERS_JACOB_2026-00007103",
@@ -617,7 +650,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798439309,
-   "photo": null
+   "photo": "photos/MKE_STOVALL_SONYA_266389.jpg"
   },
   {
    "key": "MKE_CHAMBERS_ROBERT_631195",
@@ -628,7 +661,7 @@
    "charge": "Charges Pending",
    "more": 5,
    "ts": 1798439304,
-   "photo": null
+   "photo": "photos/MKE_CHAMBERS_ROBERT_631195.jpg"
   },
   {
    "key": "KEN_GARST_LAURA_2026-00007104",
@@ -683,7 +716,7 @@
    "charge": "Charges Pending",
    "more": 3,
    "ts": 1798435645,
-   "photo": null
+   "photo": "photos/MKE_DILLON_ROBERT_649025.jpg"
   },
   {
    "key": "MKE_BOWMAN_JERRY_255845",
@@ -3709,17 +3742,6 @@
    "more": 0,
    "ts": 1798190844,
    "photo": "photos/MKE_GARDNER_MATTHEW_2055160.jpg"
-  },
-  {
-   "key": "GRIFFIN_GARY_2026-12-25",
-   "name": "Gary M Griffin",
-   "age": "63",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Felony",
-   "more": 1,
-   "ts": 1798189430,
-   "photo": null
   },
   {
    "key": "PEREZ_CRISTOBAL_2026-12-25",
