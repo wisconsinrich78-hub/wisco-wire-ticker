@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-28T02:38:42+00:00",
+ "updated": "2026-12-28T03:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_GARNER_DAMEON_515344",
+   "name": "Dameon D Garner",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798428449,
+   "photo": null
+  },
+  {
+   "key": "MKE_HENDERSON_ASHLEY_545213",
+   "name": "Ashley F Henderson",
+   "age": "36",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1798428447,
+   "photo": null
+  },
+  {
+   "key": "FDL_ZOCH_STACI_2026-12-27",
+   "name": "Staci S Zoch",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "OWI - 2nd Offense",
+   "more": 0,
+   "ts": 1798427802,
+   "photo": "photos/FDL_ZOCH_STACI_2026-12-27.jpg"
+  },
+  {
+   "key": "KEN_FRANKFOURTH_ROBERT_2026-00007102",
+   "name": "ROBERT FREDRICK Third FRANKFOURTH",
+   "age": "43",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798427421,
+   "photo": "photos/KEN_FRANKFOURTH_ROBERT_2026-00007102.jpg"
+  },
   {
    "key": "MKE_GRIFFIN_ANDRAE_310378",
    "name": "Andrae Lavelle Griffin",
@@ -277,17 +321,6 @@
    "photo": "photos/MAR_FELIX_KRYSTAL_2026-12-26_16017801.jpg"
   },
   {
-   "key": "MKE_FRANKLIN_BRANDON_631472",
-   "name": "Brandon M Franklin",
-   "age": "22",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 21,
-   "ts": 1798406843,
-   "photo": "photos/MKE_FRANKLIN_BRANDON_631472.jpg"
-  },
-  {
    "key": "MAR_SIDDONS_JAMES_2026-12-27",
    "name": "James Howard Siddons",
    "age": "62",
@@ -308,28 +341,6 @@
    "more": 2,
    "ts": 1798406365,
    "photo": "photos/MAR_GOSCH_TAMMIE_2026-12-27.jpg"
-  },
-  {
-   "key": "KEN_DIAZ_ALBERTO_2026-00007101",
-   "name": "Alberto Diaz",
-   "age": "48",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1798405823,
-   "photo": "photos/KEN_DIAZ_ALBERTO_2026-00007101.jpg"
-  },
-  {
-   "key": "MKE_CARPURE_DESIRE_616839",
-   "name": "Desire D Carpure",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1798401448,
-   "photo": "photos/MKE_CARPURE_DESIRE_616839.jpg"
   },
   {
    "key": "FDL_GONZALEZ_ELVIS_2026-12-27",
@@ -517,20 +528,53 @@
    "more": 0,
    "ts": 1798301780,
    "photo": null
-  },
-  {
-   "key": "HARRIS_BAKEETA_2026-12-26",
-   "name": "Bakeeta J Harris",
-   "age": "34",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Disorderly Conduct",
-   "more": 2,
-   "ts": 1798301033,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_GARNER_DAMEON_515344",
+   "name": "Dameon D Garner",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798428449,
+   "photo": null
+  },
+  {
+   "key": "MKE_HENDERSON_ASHLEY_545213",
+   "name": "Ashley F Henderson",
+   "age": "36",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1798428447,
+   "photo": null
+  },
+  {
+   "key": "FDL_ZOCH_STACI_2026-12-27",
+   "name": "Staci S Zoch",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "OWI - 2nd Offense",
+   "more": 0,
+   "ts": 1798427802,
+   "photo": "photos/FDL_ZOCH_STACI_2026-12-27.jpg"
+  },
+  {
+   "key": "KEN_FRANKFOURTH_ROBERT_2026-00007102",
+   "name": "ROBERT FREDRICK Third FRANKFOURTH",
+   "age": "43",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798427421,
+   "photo": "photos/KEN_FRANKFOURTH_ROBERT_2026-00007102.jpg"
+  },
   {
    "key": "MKE_GRIFFIN_ANDRAE_310378",
    "name": "Andrae Lavelle Griffin",
