@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-28T20:38:42+00:00",
+ "updated": "2026-12-28T21:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_WOOD_JASON_531308",
+   "name": "Jason Scott Wood",
+   "age": "31",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798493256,
+   "photo": null
+  },
+  {
+   "key": "MKE_JAMES_DANIEL_649038",
+   "name": "Daniel I James",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (1st)",
+   "more": 0,
+   "ts": 1798493254,
+   "photo": null
+  },
+  {
+   "key": "KEN_MARSHALL_JOHNTANE_2026-00007112",
+   "name": "Johntane Ramone Marshall",
+   "age": "42",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798493118,
+   "photo": "photos/KEN_MARSHALL_JOHNTANE_2026-00007112.jpg"
+  },
+  {
+   "key": "KEN_LANG_MARKESHA_2026-00007109",
+   "name": "Markesha Syilia Lang",
+   "age": "30",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Retail Theft - Retain Possession (<=$500)",
+   "more": 0,
+   "ts": 1798492820,
+   "photo": "photos/KEN_LANG_MARKESHA_2026-00007109.jpg"
+  },
+  {
+   "key": "FDL_MOORE_BARRON_2026-12-28",
+   "name": "Barron Devonte-Kesean Moore",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Felony Bail Jumping",
+   "more": 1,
+   "ts": 1798492578,
+   "photo": null
+  },
+  {
+   "key": "KEN_HAUENSTEIN_KRISTOPHER_2026-00007108",
+   "name": "Kristopher Taylor Hauenstein",
+   "age": "32",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Warrant Other Agency - Out of County",
+   "more": 0,
+   "ts": 1798492433,
+   "photo": "photos/KEN_HAUENSTEIN_KRISTOPHER_2026-00007108.jpg"
+  },
   {
    "key": "MKE_MCFARLAND_STARLITA_283768",
    "name": "Starlita Erika Mcfarland",
@@ -18,7 +84,7 @@
    "age": "27",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Disorderly Conduct",
+   "charge": "Domestic Abuse Assessments (TRO/IN JCT)",
    "more": 8,
    "ts": 1798489649,
    "photo": null
@@ -209,61 +275,6 @@
    "more": 9,
    "ts": 1798475277,
    "photo": "photos/MKE_JOHNSON_ROBERT_289142.jpg"
-  },
-  {
-   "key": "MKE_GRAHAM_JERRY_341815",
-   "name": "Jerry Carnell Graham",
-   "age": "48",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "2nd-Degree Recklessly Endangering Safety",
-   "more": 0,
-   "ts": 1798475275,
-   "photo": "photos/MKE_GRAHAM_JERRY_341815.jpg"
-  },
-  {
-   "key": "MKE_MCADOO_VINCENT_510837",
-   "name": "Vincent D McAdoo",
-   "age": "32",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1798475273,
-   "photo": "photos/MKE_MCADOO_VINCENT_510837.jpg"
-  },
-  {
-   "key": "MKE_BRAATEN_LUKAS_611865",
-   "name": "Lukas Braaten",
-   "age": "37",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 14,
-   "ts": 1798475271,
-   "photo": "photos/MKE_BRAATEN_LUKAS_611865.jpg"
-  },
-  {
-   "key": "MKE_GLADMAN_PAXTON_646083",
-   "name": "Paxton Alexander Gladman",
-   "age": "33",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1798475269,
-   "photo": "photos/MKE_GLADMAN_PAXTON_646083.jpg"
-  },
-  {
-   "key": "MKE_JOHNSON_KAREEM_649030",
-   "name": "Kareem K Johnson",
-   "age": "21",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1798475268,
-   "photo": "photos/MKE_JOHNSON_KAREEM_649030.jpg"
   },
   {
    "key": "FDL_GESSNER_RANDY_2026-12-28",
@@ -517,20 +528,75 @@
    "more": 0,
    "ts": 1798416230,
    "photo": null
-  },
-  {
-   "key": "FDL_SERRANO_TAMRA_2026-12-27",
-   "name": "Tamra Lee Serrano",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "MISDEMEANOR BAIL JUMPING (x2)",
-   "more": 1,
-   "ts": 1798413386,
-   "photo": "photos/FDL_SERRANO_TAMRA_2026-12-27.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_WOOD_JASON_531308",
+   "name": "Jason Scott Wood",
+   "age": "31",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798493256,
+   "photo": null
+  },
+  {
+   "key": "MKE_JAMES_DANIEL_649038",
+   "name": "Daniel I James",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (1st)",
+   "more": 0,
+   "ts": 1798493254,
+   "photo": null
+  },
+  {
+   "key": "KEN_MARSHALL_JOHNTANE_2026-00007112",
+   "name": "Johntane Ramone Marshall",
+   "age": "42",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798493118,
+   "photo": "photos/KEN_MARSHALL_JOHNTANE_2026-00007112.jpg"
+  },
+  {
+   "key": "KEN_LANG_MARKESHA_2026-00007109",
+   "name": "Markesha Syilia Lang",
+   "age": "30",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Retail Theft - Retain Possession (<=$500)",
+   "more": 0,
+   "ts": 1798492820,
+   "photo": "photos/KEN_LANG_MARKESHA_2026-00007109.jpg"
+  },
+  {
+   "key": "FDL_MOORE_BARRON_2026-12-28",
+   "name": "Barron Devonte-Kesean Moore",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Felony Bail Jumping",
+   "more": 1,
+   "ts": 1798492578,
+   "photo": null
+  },
+  {
+   "key": "KEN_HAUENSTEIN_KRISTOPHER_2026-00007108",
+   "name": "Kristopher Taylor Hauenstein",
+   "age": "32",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Warrant Other Agency - Out of County",
+   "more": 0,
+   "ts": 1798492433,
+   "photo": "photos/KEN_HAUENSTEIN_KRISTOPHER_2026-00007108.jpg"
+  },
   {
    "key": "MKE_MCFARLAND_STARLITA_283768",
    "name": "Starlita Erika Mcfarland",
@@ -548,7 +614,7 @@
    "age": "27",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Disorderly Conduct",
+   "charge": "Domestic Abuse Assessments (TRO/IN JCT)",
    "more": 8,
    "ts": 1798489649,
    "photo": null
