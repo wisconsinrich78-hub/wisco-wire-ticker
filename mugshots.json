@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-28T07:38:42+00:00",
+ "updated": "2026-12-28T08:38:47+00:00",
  "items": [
+  {
+   "key": "MKE_LANE_TYLER_649027",
+   "name": "Tyler M Lane",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1798446449,
+   "photo": null
+  },
+  {
+   "key": "MKE_SAAVEDRA_JUAN_327677",
+   "name": "Juan Antonio Saavedra",
+   "age": "54",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798444648,
+   "photo": null
+  },
+  {
+   "key": "MKE_BATES_APRICE_649026",
+   "name": "Aprice Bates",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 4,
+   "ts": 1798444646,
+   "photo": null
+  },
   {
    "key": "FDL_FITZSIMMONS_SYANNA_2026-12-28",
    "name": "Sy'Anna Lyn Fitzsimmons",
@@ -109,7 +142,7 @@
    "charge": "Disorderly Conduct",
    "more": 3,
    "ts": 1798435648,
-   "photo": null
+   "photo": "photos/MKE_CARTER_DANISHA_627594.jpg"
   },
   {
    "key": "MKE_DILLON_ROBERT_649025",
@@ -131,7 +164,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798433848,
-   "photo": null
+   "photo": "photos/MKE_BOWMAN_JERRY_255845.jpg"
   },
   {
    "key": "TRALMER_MACEY_2026-12-27",
@@ -208,7 +241,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798430246,
-   "photo": null
+   "photo": "photos/MKE_YOUNG_MARKEAL_643128.jpg"
   },
   {
    "key": "MKE_BELL_ANTONIO_649024",
@@ -219,29 +252,7 @@
    "charge": "Operate Vehicle w/o Consent-Passenger",
    "more": 0,
    "ts": 1798430245,
-   "photo": null
-  },
-  {
-   "key": "MKE_GARNER_DAMEON_515344",
-   "name": "Dameon D Garner",
-   "age": "32",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798428449,
-   "photo": "photos/MKE_GARNER_DAMEON_515344.jpg"
-  },
-  {
-   "key": "MKE_HENDERSON_ASHLEY_545213",
-   "name": "Ashley F Henderson",
-   "age": "36",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1798428447,
-   "photo": "photos/MKE_HENDERSON_ASHLEY_545213.jpg"
+   "photo": "photos/MKE_BELL_ANTONIO_649024.jpg"
   },
   {
    "key": "FDL_ZOCH_STACI_2026-12-27",
@@ -253,17 +264,6 @@
    "more": 0,
    "ts": 1798427802,
    "photo": "photos/FDL_ZOCH_STACI_2026-12-27.jpg"
-  },
-  {
-   "key": "KEN_FRANKFOURTH_ROBERT_2026-00007102",
-   "name": "ROBERT FREDRICK Third FRANKFOURTH",
-   "age": "43",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Felony",
-   "more": 0,
-   "ts": 1798427421,
-   "photo": "photos/KEN_FRANKFOURTH_ROBERT_2026-00007102.jpg"
   },
   {
    "key": "MAR_THAO_BAO_2026-12-26_7163801",
@@ -532,6 +532,39 @@
  ],
  "all_items": [
   {
+   "key": "MKE_LANE_TYLER_649027",
+   "name": "Tyler M Lane",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1798446449,
+   "photo": null
+  },
+  {
+   "key": "MKE_SAAVEDRA_JUAN_327677",
+   "name": "Juan Antonio Saavedra",
+   "age": "54",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798444648,
+   "photo": null
+  },
+  {
+   "key": "MKE_BATES_APRICE_649026",
+   "name": "Aprice Bates",
+   "age": "20",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 4,
+   "ts": 1798444646,
+   "photo": null
+  },
+  {
    "key": "FDL_FITZSIMMONS_SYANNA_2026-12-28",
    "name": "Sy'Anna Lyn Fitzsimmons",
    "age": "",
@@ -639,7 +672,7 @@
    "charge": "Disorderly Conduct",
    "more": 3,
    "ts": 1798435648,
-   "photo": null
+   "photo": "photos/MKE_CARTER_DANISHA_627594.jpg"
   },
   {
    "key": "MKE_DILLON_ROBERT_649025",
@@ -661,7 +694,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798433848,
-   "photo": null
+   "photo": "photos/MKE_BOWMAN_JERRY_255845.jpg"
   },
   {
    "key": "TRALMER_MACEY_2026-12-27",
@@ -738,7 +771,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798430246,
-   "photo": null
+   "photo": "photos/MKE_YOUNG_MARKEAL_643128.jpg"
   },
   {
    "key": "MKE_BELL_ANTONIO_649024",
@@ -749,7 +782,7 @@
    "charge": "Operate Vehicle w/o Consent-Passenger",
    "more": 0,
    "ts": 1798430245,
-   "photo": null
+   "photo": "photos/MKE_BELL_ANTONIO_649024.jpg"
   },
   {
    "key": "MKE_GARNER_DAMEON_515344",
