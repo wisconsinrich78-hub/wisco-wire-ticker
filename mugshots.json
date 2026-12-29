@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-29T08:38:42+00:00",
+ "updated": "2026-12-29T09:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_PETTIGRUE_JEREMIAH_414767",
+   "name": "Jeremiah K A Pettigrue",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798536446,
+   "photo": null
+  },
+  {
+   "key": "MKE_FLORES_DEVVIN_649044",
+   "name": "Devvin Rodney Flores",
+   "age": "17",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798536444,
+   "photo": null
+  },
   {
    "key": "KEN_TOMASZEWSKI_JODI_2026-00007116",
    "name": "Jodi Lynn Tomaszewski",
@@ -208,29 +230,7 @@
    "charge": "Charges Pending",
    "more": 4,
    "ts": 1798516645,
-   "photo": null
-  },
-  {
-   "key": "MKE_GARCIA_JEROME_300511",
-   "name": "Jerome D Garcia",
-   "age": "59",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Operating While Revoked (Rev due to alc/contr subst/refusal)",
-   "more": 1,
-   "ts": 1798514857,
-   "photo": "photos/MKE_GARCIA_JEROME_300511.jpg"
-  },
-  {
-   "key": "MKE_TORRES_ABDRIEL_640472",
-   "name": "Abdriel A Torres",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Resist Officer - Substantial Bodily Harm/Soft Tissue Injury",
-   "more": 0,
-   "ts": 1798514854,
-   "photo": "photos/MKE_TORRES_ABDRIEL_640472.jpg"
+   "photo": "photos/MKE_TORRES_CHRISTOPHER_649041.jpg"
   },
   {
    "key": "DOU_JEREZ_HENRY_2026-12-28",
@@ -532,6 +532,28 @@
  ],
  "all_items": [
   {
+   "key": "MKE_PETTIGRUE_JEREMIAH_414767",
+   "name": "Jeremiah K A Pettigrue",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798536446,
+   "photo": null
+  },
+  {
+   "key": "MKE_FLORES_DEVVIN_649044",
+   "name": "Devvin Rodney Flores",
+   "age": "17",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798536444,
+   "photo": null
+  },
+  {
    "key": "KEN_TOMASZEWSKI_JODI_2026-00007116",
    "name": "Jodi Lynn Tomaszewski",
    "age": "50",
@@ -738,7 +760,7 @@
    "charge": "Charges Pending",
    "more": 4,
    "ts": 1798516645,
-   "photo": null
+   "photo": "photos/MKE_TORRES_CHRISTOPHER_649041.jpg"
   },
   {
    "key": "MKE_GARCIA_JEROME_300511",
