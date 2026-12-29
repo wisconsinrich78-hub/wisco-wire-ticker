@@ -1,6 +1,160 @@
 {
- "updated": "2026-12-29T20:38:43+00:00",
+ "updated": "2026-12-29T21:38:42+00:00",
  "items": [
+  {
+   "key": "LEZINE_JAXERYUS_2026-12-29",
+   "name": "Jaxeryus T Lezine",
+   "age": "25",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Hold for Court",
+   "more": 0,
+   "ts": 1798579403,
+   "photo": null
+  },
+  {
+   "key": "REID_JESSE_2026-12-29",
+   "name": "Jesse W Reid",
+   "age": "41",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1798579401,
+   "photo": null
+  },
+  {
+   "key": "RC_LANDEAU_ANDRE_120011077041463",
+   "name": "Andre Landeau",
+   "age": "61",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Tampering with a Global Positioning System Tracking Device",
+   "more": 0,
+   "ts": 1798578287,
+   "photo": "photos/RC_LANDEAU_ANDRE_120011077041463.jpg"
+  },
+  {
+   "key": "RC_YAKLICH_STEVEN_120011077059603",
+   "name": "Steven Thomas Yaklich",
+   "age": "37",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798578286,
+   "photo": "photos/RC_YAKLICH_STEVEN_120011077059603.jpg"
+  },
+  {
+   "key": "RC_KLAWITTER_JASON_120011077074784",
+   "name": "Jason Verner Klawitter",
+   "age": "37",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Operating While Revoked (Rev Due to Alc/Cont Subst/Refusal)",
+   "more": 2,
+   "ts": 1798578284,
+   "photo": "photos/RC_KLAWITTER_JASON_120011077074784.jpg"
+  },
+  {
+   "key": "RC_AMRHEIN_SHANE_120011077080226",
+   "name": "Shane C Amrhein",
+   "age": "35",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "ES Violation-Release After 8AM",
+   "more": 0,
+   "ts": 1798578282,
+   "photo": "photos/RC_AMRHEIN_SHANE_120011077080226.jpg"
+  },
+  {
+   "key": "RC_ROSALESROMERO_LEONEL_120011077080586",
+   "name": "Leonel Rosales Romero",
+   "age": "41",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "OWI (2nd W/Pass < 16 Yrs Old)",
+   "more": 0,
+   "ts": 1798578281,
+   "photo": "photos/RC_ROSALESROMERO_LEONEL_120011077080586.jpg"
+  },
+  {
+   "key": "RC_WATKINS_ERICKA_120011077082872",
+   "name": "Ericka Lucille Watkins",
+   "age": "37",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Substantial Battery",
+   "more": 22,
+   "ts": 1798578279,
+   "photo": "photos/RC_WATKINS_ERICKA_120011077082872.jpg"
+  },
+  {
+   "key": "RC_PERSON_ANTHONY_120011077083289",
+   "name": "Anthony Wayne Person",
+   "age": "60",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "ES Violation-Release After 8AM",
+   "more": 0,
+   "ts": 1798578277,
+   "photo": "photos/RC_PERSON_ANTHONY_120011077083289.jpg"
+  },
+  {
+   "key": "RC_JORDAN_DUANNA_120011077084275",
+   "name": "Duanna Evette Jordan",
+   "age": "50",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 0,
+   "ts": 1798578275,
+   "photo": "photos/RC_JORDAN_DUANNA_120011077084275.jpg"
+  },
+  {
+   "key": "RC_HOWARD_INDIA_120011077084720",
+   "name": "India Akira Howard",
+   "age": "30",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "ES Violation-Release After 8AM",
+   "more": 0,
+   "ts": 1798578273,
+   "photo": "photos/RC_HOWARD_INDIA_120011077084720.jpg"
+  },
+  {
+   "key": "RC_BROWN_LESTER_120011077088198",
+   "name": "Lester Marvell Brown",
+   "age": "33",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798578272,
+   "photo": "photos/RC_BROWN_LESTER_120011077088198.jpg"
+  },
+  {
+   "key": "RC_LMINGGIO_DEANTHONY_120011077088881",
+   "name": "Deanthony Lminggio",
+   "age": "18",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Battery- Misd A",
+   "more": 0,
+   "ts": 1798578269,
+   "photo": "photos/RC_LMINGGIO_DEANTHONY_120011077088881.jpg"
+  },
+  {
+   "key": "RC_ANDERSON_PLAZE_120011077092837",
+   "name": "Plaze Anderson",
+   "age": "28",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798578267,
+   "photo": "photos/RC_ANDERSON_PLAZE_120011077092837.jpg"
+  },
   {
    "key": "MKE_CHARLTON_BRANDON_613313",
    "name": "Brandon Lee Charlton",
@@ -77,138 +231,6 @@
    "more": 7,
    "ts": 1798574694,
    "photo": "photos/RC_VANDENHEUVEL_COLLIN_120011077092933.jpg"
-  },
-  {
-   "key": "RC_BALDUKAS_CHRISTOPHER_120011077094693",
-   "name": "Christopher Matthew Baldukas",
-   "age": "39",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "OWI (5th or 6th)",
-   "more": 0,
-   "ts": 1798574693,
-   "photo": "photos/RC_BALDUKAS_CHRISTOPHER_120011077094693.jpg"
-  },
-  {
-   "key": "RC_WEST_KAMERON_120011077096107",
-   "name": "Kameron Da'shione West",
-   "age": "22",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Physical Abuse of a Child - Intentionally Cause Bodily Harm",
-   "more": 37,
-   "ts": 1798574691,
-   "photo": "photos/RC_WEST_KAMERON_120011077096107.jpg"
-  },
-  {
-   "key": "RC_SERRANO_JOSEPH_120011077107815",
-   "name": "Joseph Louis-James Serrano",
-   "age": "35",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Possession of THC (Tetrahydrocannabinols) - (2nd and subsequent)",
-   "more": 1,
-   "ts": 1798574688,
-   "photo": "photos/RC_SERRANO_JOSEPH_120011077107815.jpg"
-  },
-  {
-   "key": "RC_DOLL_BRYANT_120011077117219",
-   "name": "Bryant Nicholas Doll",
-   "age": "40",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Bail Jumping-felony",
-   "more": 2,
-   "ts": 1798574687,
-   "photo": "photos/RC_DOLL_BRYANT_120011077117219.jpg"
-  },
-  {
-   "key": "RC_LUDWIG_ANDREW_120011077118513",
-   "name": "Andrew A Ludwig",
-   "age": "41",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Possession of THC (Tetrahydrocannabinols) - (2nd and subsequent)",
-   "more": 3,
-   "ts": 1798574685,
-   "photo": "photos/RC_LUDWIG_ANDREW_120011077118513.jpg"
-  },
-  {
-   "key": "RC_PHILLIPS_MARGIE_120011077118970",
-   "name": "Margie Jean Phillips",
-   "age": "63",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Possess Drug Paraphernalia",
-   "more": 0,
-   "ts": 1798574683,
-   "photo": "photos/RC_PHILLIPS_MARGIE_120011077118970.jpg"
-  },
-  {
-   "key": "RC_WOODLEY_KIJUAN_120011077119559",
-   "name": "Kijuan M Woodley",
-   "age": "21",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Maintain Drug Trafficking Place",
-   "more": 7,
-   "ts": 1798574681,
-   "photo": "photos/RC_WOODLEY_KIJUAN_120011077119559.jpg"
-  },
-  {
-   "key": "RC_CLAYPOOL_ERIK_120011077127249",
-   "name": "Erik Randall Claypool",
-   "age": "39",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Bail Jumping-felony",
-   "more": 5,
-   "ts": 1798574679,
-   "photo": "photos/RC_CLAYPOOL_ERIK_120011077127249.jpg"
-  },
-  {
-   "key": "RC_HALL_RICKY_120011077144124",
-   "name": "Ricky D Hall",
-   "age": "43",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "ES Violation-Release After 8AM",
-   "more": 0,
-   "ts": 1798574677,
-   "photo": "photos/RC_HALL_RICKY_120011077144124.jpg"
-  },
-  {
-   "key": "RC_SMITH_TIMOTHY_120011077151834",
-   "name": "Timothy Smith",
-   "age": "50",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798574676,
-   "photo": "photos/RC_SMITH_TIMOTHY_120011077151834.jpg"
-  },
-  {
-   "key": "RC_STILES_MATTHEW_120011077162918",
-   "name": "Matthew William Stiles",
-   "age": "35",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Possess Drug Paraphernalia",
-   "more": 3,
-   "ts": 1798574674,
-   "photo": "photos/RC_STILES_MATTHEW_120011077162918.jpg"
-  },
-  {
-   "key": "RC_CHAMBLISS_TREVON_120011077170238",
-   "name": "Trevon Hakeem Chambliss",
-   "age": "34",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798574672,
-   "photo": "photos/RC_CHAMBLISS_TREVON_120011077170238.jpg"
   },
   {
    "key": "MAR_DONAT_WILLIAM_2026-12-25_299430",
@@ -506,31 +528,163 @@
    "more": 2,
    "ts": 1798506231,
    "photo": null
-  },
-  {
-   "key": "FDL_GOMEZ_CARLEE_2026-12-28",
-   "name": "Carlee Rae Gomez",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Battery",
-   "more": 0,
-   "ts": 1798503371,
-   "photo": "photos/FDL_GOMEZ_CARLEE_2026-12-28.jpg"
-  },
-  {
-   "key": "VANG_STEVEN_2026-12-28",
-   "name": "Steven Vang",
-   "age": "33",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 0,
-   "ts": 1798499031,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "LEZINE_JAXERYUS_2026-12-29",
+   "name": "Jaxeryus T Lezine",
+   "age": "25",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Hold for Court",
+   "more": 0,
+   "ts": 1798579403,
+   "photo": null
+  },
+  {
+   "key": "REID_JESSE_2026-12-29",
+   "name": "Jesse W Reid",
+   "age": "41",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1798579401,
+   "photo": null
+  },
+  {
+   "key": "RC_LANDEAU_ANDRE_120011077041463",
+   "name": "Andre Landeau",
+   "age": "61",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Tampering with a Global Positioning System Tracking Device",
+   "more": 0,
+   "ts": 1798578287,
+   "photo": "photos/RC_LANDEAU_ANDRE_120011077041463.jpg"
+  },
+  {
+   "key": "RC_YAKLICH_STEVEN_120011077059603",
+   "name": "Steven Thomas Yaklich",
+   "age": "37",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798578286,
+   "photo": "photos/RC_YAKLICH_STEVEN_120011077059603.jpg"
+  },
+  {
+   "key": "RC_KLAWITTER_JASON_120011077074784",
+   "name": "Jason Verner Klawitter",
+   "age": "37",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Operating While Revoked (Rev Due to Alc/Cont Subst/Refusal)",
+   "more": 2,
+   "ts": 1798578284,
+   "photo": "photos/RC_KLAWITTER_JASON_120011077074784.jpg"
+  },
+  {
+   "key": "RC_AMRHEIN_SHANE_120011077080226",
+   "name": "Shane C Amrhein",
+   "age": "35",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "ES Violation-Release After 8AM",
+   "more": 0,
+   "ts": 1798578282,
+   "photo": "photos/RC_AMRHEIN_SHANE_120011077080226.jpg"
+  },
+  {
+   "key": "RC_ROSALESROMERO_LEONEL_120011077080586",
+   "name": "Leonel Rosales Romero",
+   "age": "41",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "OWI (2nd W/Pass < 16 Yrs Old)",
+   "more": 0,
+   "ts": 1798578281,
+   "photo": "photos/RC_ROSALESROMERO_LEONEL_120011077080586.jpg"
+  },
+  {
+   "key": "RC_WATKINS_ERICKA_120011077082872",
+   "name": "Ericka Lucille Watkins",
+   "age": "37",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Substantial Battery",
+   "more": 22,
+   "ts": 1798578279,
+   "photo": "photos/RC_WATKINS_ERICKA_120011077082872.jpg"
+  },
+  {
+   "key": "RC_PERSON_ANTHONY_120011077083289",
+   "name": "Anthony Wayne Person",
+   "age": "60",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "ES Violation-Release After 8AM",
+   "more": 0,
+   "ts": 1798578277,
+   "photo": "photos/RC_PERSON_ANTHONY_120011077083289.jpg"
+  },
+  {
+   "key": "RC_JORDAN_DUANNA_120011077084275",
+   "name": "Duanna Evette Jordan",
+   "age": "50",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 0,
+   "ts": 1798578275,
+   "photo": "photos/RC_JORDAN_DUANNA_120011077084275.jpg"
+  },
+  {
+   "key": "RC_HOWARD_INDIA_120011077084720",
+   "name": "India Akira Howard",
+   "age": "30",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "ES Violation-Release After 8AM",
+   "more": 0,
+   "ts": 1798578273,
+   "photo": "photos/RC_HOWARD_INDIA_120011077084720.jpg"
+  },
+  {
+   "key": "RC_BROWN_LESTER_120011077088198",
+   "name": "Lester Marvell Brown",
+   "age": "33",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798578272,
+   "photo": "photos/RC_BROWN_LESTER_120011077088198.jpg"
+  },
+  {
+   "key": "RC_LMINGGIO_DEANTHONY_120011077088881",
+   "name": "Deanthony Lminggio",
+   "age": "18",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Battery- Misd A",
+   "more": 0,
+   "ts": 1798578269,
+   "photo": "photos/RC_LMINGGIO_DEANTHONY_120011077088881.jpg"
+  },
+  {
+   "key": "RC_ANDERSON_PLAZE_120011077092837",
+   "name": "Plaze Anderson",
+   "age": "28",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798578267,
+   "photo": "photos/RC_ANDERSON_PLAZE_120011077092837.jpg"
+  },
   {
    "key": "MKE_CHARLTON_BRANDON_613313",
    "name": "Brandon Lee Charlton",
@@ -801,7 +955,7 @@
    "age": "19",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
    "more": 0,
    "ts": 1798574661,
    "photo": "photos/RC_ZAVALA_ALEX_120011077584922.jpg"
@@ -834,7 +988,7 @@
    "age": "33",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Habitual Criminality",
+   "charge": "Posses W/Intent-Fentanyl (<=10G)",
    "more": 3,
    "ts": 1798574249,
    "photo": null
@@ -1186,7 +1340,7 @@
    "age": "47",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "charge": "2nd/Sub. Drug Offense-Class C/D Felony",
    "more": 9,
    "ts": 1798570658,
    "photo": null
@@ -1835,7 +1989,7 @@
    "age": "28",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "Domestic Abuse Assessments (TRO/IN JCT)",
    "more": 11,
    "ts": 1798561661,
    "photo": null
@@ -4486,7 +4640,7 @@
    "age": "37",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "Extradition-Arrest Prior to Requisition",
    "more": 0,
    "ts": 1798358253,
    "photo": "photos/MKE_BROWN_NATASHA_412637.jpg"
