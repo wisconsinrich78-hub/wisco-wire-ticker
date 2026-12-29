@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-29T04:38:45+00:00",
+ "updated": "2026-12-29T05:38:47+00:00",
  "items": [
+  {
+   "key": "TYLER_JACOB_2026-12-28",
+   "name": "Jacob Timothy Tyler",
+   "age": "31",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Out of County Warrant",
+   "more": 0,
+   "ts": 1798521807,
+   "photo": null
+  },
+  {
+   "key": "MKE_DAY_MICHAEL_645918",
+   "name": "Michael Francis Day",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1798520250,
+   "photo": null
+  },
+  {
+   "key": "MKE_CLAYTON_ISAIAH_649042",
+   "name": "Isaiah Akim Clayton",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1798520248,
+   "photo": null
+  },
   {
    "key": "FDL_KLUG_JAKE_2026-12-28",
    "name": "Jake Kain Klug",
@@ -198,28 +231,6 @@
    "more": 1,
    "ts": 1798500452,
    "photo": "photos/MKE_MOLALE_MARY_420931.jpg"
-  },
-  {
-   "key": "MKE_SOLOCHEK_NAKIA_631993",
-   "name": "Nakia L Solochek",
-   "age": "27",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Battery",
-   "more": 10,
-   "ts": 1798500450,
-   "photo": "photos/MKE_SOLOCHEK_NAKIA_631993.jpg"
-  },
-  {
-   "key": "MKE_TESHNER_MARGARET_649039",
-   "name": "Margaret Frances Teshner",
-   "age": "35",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "OWI (2nd)",
-   "more": 0,
-   "ts": 1798500448,
-   "photo": "photos/MKE_TESHNER_MARGARET_649039.jpg"
   },
   {
    "key": "VANG_STEVEN_2026-12-28",
@@ -517,20 +528,42 @@
    "more": 1,
    "ts": 1798424163,
    "photo": "photos/FDL_FENN_AMANDA_2026-12-27.jpg"
-  },
-  {
-   "key": "MAR_KIBLER_MALIEK_2026-12-26_14015721",
-   "name": "Maliek Jackson Kibler",
-   "age": "28",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 0,
-   "ts": 1798421068,
-   "photo": "photos/MAR_KIBLER_MALIEK_2026-12-26_14015721.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "TYLER_JACOB_2026-12-28",
+   "name": "Jacob Timothy Tyler",
+   "age": "31",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Out of County Warrant",
+   "more": 0,
+   "ts": 1798521807,
+   "photo": null
+  },
+  {
+   "key": "MKE_DAY_MICHAEL_645918",
+   "name": "Michael Francis Day",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1798520250,
+   "photo": null
+  },
+  {
+   "key": "MKE_CLAYTON_ISAIAH_649042",
+   "name": "Isaiah Akim Clayton",
+   "age": "22",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1798520248,
+   "photo": null
+  },
   {
    "key": "FDL_KLUG_JAKE_2026-12-28",
    "name": "Jake Kain Klug",
