@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-29T21:38:42+00:00",
+ "updated": "2026-12-29T22:38:42+00:00",
  "items": [
+  {
+   "key": "FDL_KUBERA_SARAH_2026-12-29",
+   "name": "Sarah Lee Kubera",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Felony Bail Jumping",
+   "more": 2,
+   "ts": 1798582572,
+   "photo": "photos/FDL_KUBERA_SARAH_2026-12-29.jpg"
+  },
+  {
+   "key": "RC_KOTKE_JEFFREY_120011077589203",
+   "name": "Jeffrey Richard Kotke",
+   "age": "47",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798581857,
+   "photo": "photos/RC_KOTKE_JEFFREY_120011077589203.jpg"
+  },
+  {
+   "key": "RC_MCKINNIE_AUGUSTUS_120011077589308",
+   "name": "Augustus Gerald Mckinnie",
+   "age": "46",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798581856,
+   "photo": "photos/RC_MCKINNIE_AUGUSTUS_120011077589308.jpg"
+  },
+  {
+   "key": "MKE_PARKER_LORENZO_612095",
+   "name": "Lorenzo Laron Parker",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Intimidate Victim/Threaten Force, etc.",
+   "more": 14,
+   "ts": 1798581455,
+   "photo": null
+  },
   {
    "key": "LEZINE_JAXERYUS_2026-12-29",
    "name": "Jaxeryus T Lezine",
@@ -167,28 +211,6 @@
    "photo": null
   },
   {
-   "key": "MKE_KIRK_JULIUS_643943",
-   "name": "Julius Tomond Kirk",
-   "age": "18",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798576058,
-   "photo": null
-  },
-  {
-   "key": "MKE_DELVALLEROMAN_GABRIEL_649052",
-   "name": "Gabriel M Del Valle Roman",
-   "age": "23",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1798576055,
-   "photo": null
-  },
-  {
    "key": "MAR_PRUE_MICHAEL_2026-12-29_4120309",
    "name": "Michael Joseph Prue",
    "age": "53",
@@ -220,17 +242,6 @@
    "more": 1,
    "ts": 1798575382,
    "photo": "photos/FDL_MEISENBURG_TAYLOR_2026-12-29.jpg"
-  },
-  {
-   "key": "RC_VANDENHEUVEL_COLLIN_120011077092933",
-   "name": "Collin Vanden Heuvel",
-   "age": "46",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Possession of Child Pornography",
-   "more": 7,
-   "ts": 1798574694,
-   "photo": "photos/RC_VANDENHEUVEL_COLLIN_120011077092933.jpg"
   },
   {
    "key": "MAR_DONAT_WILLIAM_2026-12-25_299430",
@@ -517,20 +528,53 @@
    "more": 0,
    "ts": 1798507005,
    "photo": "photos/DOU_JEREZ_HENRY_2026-12-28.jpg"
-  },
-  {
-   "key": "ROCHESTER_JENNIFER_2026-12-28",
-   "name": "Jennifer L Rochester",
-   "age": "33",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 2,
-   "ts": 1798506231,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "FDL_KUBERA_SARAH_2026-12-29",
+   "name": "Sarah Lee Kubera",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Felony Bail Jumping",
+   "more": 2,
+   "ts": 1798582572,
+   "photo": "photos/FDL_KUBERA_SARAH_2026-12-29.jpg"
+  },
+  {
+   "key": "RC_KOTKE_JEFFREY_120011077589203",
+   "name": "Jeffrey Richard Kotke",
+   "age": "47",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798581857,
+   "photo": "photos/RC_KOTKE_JEFFREY_120011077589203.jpg"
+  },
+  {
+   "key": "RC_MCKINNIE_AUGUSTUS_120011077589308",
+   "name": "Augustus Gerald Mckinnie",
+   "age": "46",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798581856,
+   "photo": "photos/RC_MCKINNIE_AUGUSTUS_120011077589308.jpg"
+  },
+  {
+   "key": "MKE_PARKER_LORENZO_612095",
+   "name": "Lorenzo Laron Parker",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Intimidate Victim/Threaten Force, etc.",
+   "more": 14,
+   "ts": 1798581455,
+   "photo": null
+  },
   {
    "key": "LEZINE_JAXERYUS_2026-12-29",
    "name": "Jaxeryus T Lezine",
@@ -1340,7 +1384,7 @@
    "age": "47",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "2nd/Sub. Drug Offense-Class C/D Felony",
+   "charge": "Party to a Crime",
    "more": 9,
    "ts": 1798570658,
    "photo": null
@@ -1376,7 +1420,7 @@
    "charge": "",
    "more": 0,
    "ts": 1798568852,
-   "photo": null
+   "photo": "photos/MKE_BOYD_JADEN_649050.jpg"
   },
   {
    "key": "FDL_MCKINNIS_MIKEYA_2026-12-29",
@@ -1629,7 +1673,7 @@
    "charge": "Retail Theft - Intentionally Take (<=$500)",
    "more": 2,
    "ts": 1798565255,
-   "photo": null
+   "photo": "photos/MKE_JACKSON_TYRESE_631866.jpg"
   },
   {
    "key": "MKE_THOMAS_CARINA_649048",
@@ -1904,7 +1948,7 @@
    "charge": "Charges Pending",
    "more": 10,
    "ts": 1798563449,
-   "photo": null
+   "photo": "photos/MKE_DURR_TARON_622376.jpg"
   },
   {
    "key": "MKE_LOBERMEIER_JOEL_288927",
@@ -1989,10 +2033,10 @@
    "age": "28",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Domestic Abuse Assessments (TRO/IN JCT)",
+   "charge": "Charges Pending",
    "more": 11,
    "ts": 1798561661,
-   "photo": null
+   "photo": "photos/MKE_JONES_DEMONTAE_612229.jpg"
   },
   {
    "key": "MKE_SARTIN_RUBIN_612670",
@@ -5051,28 +5095,6 @@
    "more": 3,
    "ts": 1798323629,
    "photo": null
-  },
-  {
-   "key": "MAR_ROSS_KALEB_2026-12-26",
-   "name": "Kaleb Dylan Ross",
-   "age": "33",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1798323563,
-   "photo": "photos/MAR_ROSS_KALEB_2026-12-26.jpg"
-  },
-  {
-   "key": "FDL_ROBL_RICHARD_2026-12-26",
-   "name": "Richard Anthony Robl",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Felony Bail Jumping",
-   "more": 3,
-   "ts": 1798323391,
-   "photo": "photos/FDL_ROBL_RICHARD_2026-12-26.jpg"
   },
   {
    "key": "MKE_DOUGLAS_ISIAH_636692",
