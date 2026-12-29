@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-29T02:38:43+00:00",
+ "updated": "2026-12-29T03:38:45+00:00",
  "items": [
+  {
+   "key": "MKE_GARCIA_JEROME_300511",
+   "name": "Jerome D Garcia",
+   "age": "59",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operating While Revoked (Rev due to alc/contr subst/refusal)",
+   "more": 1,
+   "ts": 1798514857,
+   "photo": null
+  },
+  {
+   "key": "MKE_TORRES_ABDRIEL_640472",
+   "name": "Abdriel A Torres",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Resist Officer - Substantial Bodily Harm/Soft Tissue Injury",
+   "more": 0,
+   "ts": 1798514854,
+   "photo": null
+  },
   {
    "key": "MKE_HENNINGSHILLMAN_WAKEEM_643233",
    "name": "Wakeem O Hennings-Hillman",
@@ -43,7 +65,7 @@
    "charge": "Injury by Intoxicated Use/Vehicle",
    "more": 0,
    "ts": 1798505848,
-   "photo": null
+   "photo": "photos/MKE_WILLIAMS_DARREN_291432.jpg"
   },
   {
    "key": "MKE_VEGA_LORENZO_385847",
@@ -76,7 +98,7 @@
    "charge": "Possession of Firearm - Convicted Felon in this State",
    "more": 2,
    "ts": 1798504072,
-   "photo": null
+   "photo": "photos/MKE_HAMBRIGHT_DEMONTA_349222.jpg"
   },
   {
    "key": "MKE_KITCHENAKOW_ANDREA_416627",
@@ -109,7 +131,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798504059,
-   "photo": null
+   "photo": "photos/MKE_REYNOLDS_KAEWON_602460.jpg"
   },
   {
    "key": "MKE_POPE_DESHUNTAY_649040",
@@ -150,10 +172,10 @@
    "age": "27",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Domestic Abuse Surcharges",
+   "charge": "Battery",
    "more": 10,
    "ts": 1798500450,
-   "photo": null
+   "photo": "photos/MKE_SOLOCHEK_NAKIA_631993.jpg"
   },
   {
    "key": "MKE_TESHNER_MARGARET_649039",
@@ -198,28 +220,6 @@
    "more": 0,
    "ts": 1798497159,
    "photo": "photos/KEN_RUSSELL_JOSHUA_2026-00007114.jpg"
-  },
-  {
-   "key": "KEN_PENHALLEGON_JAMES_2026-00007110",
-   "name": "James Allen Penhallegon",
-   "age": "61",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Felony",
-   "more": 0,
-   "ts": 1798497019,
-   "photo": "photos/KEN_PENHALLEGON_JAMES_2026-00007110.jpg"
-  },
-  {
-   "key": "KEN_MARSHALL_JOHNTANE_2026-00007112",
-   "name": "Johntane Ramone Marshall",
-   "age": "42",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Probation and Parole - Misd",
-   "more": 0,
-   "ts": 1798496709,
-   "photo": "photos/KEN_MARSHALL_JOHNTANE_2026-00007112.jpg"
   },
   {
    "key": "FDL_MOORE_BARRON_2026-12-28",
@@ -532,6 +532,28 @@
  ],
  "all_items": [
   {
+   "key": "MKE_GARCIA_JEROME_300511",
+   "name": "Jerome D Garcia",
+   "age": "59",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operating While Revoked (Rev due to alc/contr subst/refusal)",
+   "more": 1,
+   "ts": 1798514857,
+   "photo": null
+  },
+  {
+   "key": "MKE_TORRES_ABDRIEL_640472",
+   "name": "Abdriel A Torres",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Resist Officer - Substantial Bodily Harm/Soft Tissue Injury",
+   "more": 0,
+   "ts": 1798514854,
+   "photo": null
+  },
+  {
    "key": "MKE_HENNINGSHILLMAN_WAKEEM_643233",
    "name": "Wakeem O Hennings-Hillman",
    "age": "36",
@@ -573,7 +595,7 @@
    "charge": "Injury by Intoxicated Use/Vehicle",
    "more": 0,
    "ts": 1798505848,
-   "photo": null
+   "photo": "photos/MKE_WILLIAMS_DARREN_291432.jpg"
   },
   {
    "key": "MKE_VEGA_LORENZO_385847",
@@ -606,7 +628,7 @@
    "charge": "Possession of Firearm - Convicted Felon in this State",
    "more": 2,
    "ts": 1798504072,
-   "photo": null
+   "photo": "photos/MKE_HAMBRIGHT_DEMONTA_349222.jpg"
   },
   {
    "key": "MKE_KITCHENAKOW_ANDREA_416627",
@@ -639,7 +661,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798504059,
-   "photo": null
+   "photo": "photos/MKE_REYNOLDS_KAEWON_602460.jpg"
   },
   {
    "key": "MKE_POPE_DESHUNTAY_649040",
@@ -680,10 +702,10 @@
    "age": "27",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Domestic Abuse Surcharges",
+   "charge": "Battery",
    "more": 10,
    "ts": 1798500450,
-   "photo": null
+   "photo": "photos/MKE_SOLOCHEK_NAKIA_631993.jpg"
   },
   {
    "key": "MKE_TESHNER_MARGARET_649039",
@@ -790,7 +812,7 @@
    "age": "32",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Domestic Abuse Surcharges",
+   "charge": "Criminal Trespass to Dwelling",
    "more": 16,
    "ts": 1798495055,
    "photo": null
