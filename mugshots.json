@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-29T20:13:39+00:00",
+ "updated": "2026-12-29T20:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_CHARLTON_BRANDON_613313",
+   "name": "Brandon Lee Charlton",
+   "age": "44",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 7,
+   "ts": 1798576062,
+   "photo": null
+  },
+  {
+   "key": "MKE_KIRK_JULIUS_643943",
+   "name": "Julius Tomond Kirk",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798576058,
+   "photo": null
+  },
+  {
+   "key": "MKE_DELVALLEROMAN_GABRIEL_649052",
+   "name": "Gabriel M Del Valle Roman",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798576055,
+   "photo": null
+  },
+  {
+   "key": "MAR_PRUE_MICHAEL_2026-12-29_4120309",
+   "name": "Michael Joseph Prue",
+   "age": "53",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798575573,
+   "photo": "photos/MAR_PRUE_MICHAEL_2026-12-29_4120309.jpg"
+  },
+  {
+   "key": "FDL_RIVERA_PABLO_2026-12-29",
+   "name": "Pablo Gabino Rivera",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1798575391,
+   "photo": null
+  },
+  {
+   "key": "FDL_MEISENBURG_TAYLOR_2026-12-29",
+   "name": "Taylor J Meisenburg",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Battery",
+   "more": 1,
+   "ts": 1798575382,
+   "photo": "photos/FDL_MEISENBURG_TAYLOR_2026-12-29.jpg"
+  },
   {
    "key": "RC_VANDENHEUVEL_COLLIN_120011077092933",
    "name": "Collin Vanden Heuvel",
@@ -143,39 +209,6 @@
    "more": 0,
    "ts": 1798574672,
    "photo": "photos/RC_CHAMBLISS_TREVON_120011077170238.jpg"
-  },
-  {
-   "key": "RC_HINES_HOLLAND_120011077178892",
-   "name": "Holland Hines",
-   "age": "25",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Bail Jumping-felony",
-   "more": 3,
-   "ts": 1798574670,
-   "photo": "photos/RC_HINES_HOLLAND_120011077178892.jpg"
-  },
-  {
-   "key": "RC_KENNAMER_BRIAN_120011077180131",
-   "name": "Brian Michael Kennamer",
-   "age": "27",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Unlawful Phone Use-Threatens Harm",
-   "more": 2,
-   "ts": 1798574668,
-   "photo": "photos/RC_KENNAMER_BRIAN_120011077180131.jpg"
-  },
-  {
-   "key": "RC_SANCHEZ_JOSHUA_120011077186634",
-   "name": "Joshua Sanchez",
-   "age": "22",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "ES Violation-Release After 8AM",
-   "more": 0,
-   "ts": 1798574666,
-   "photo": "photos/RC_SANCHEZ_JOSHUA_120011077186634.jpg"
   },
   {
    "key": "MAR_DONAT_WILLIAM_2026-12-25_299430",
@@ -495,42 +528,75 @@
    "more": 0,
    "ts": 1798499031,
    "photo": null
-  },
-  {
-   "key": "FDL_MOORE_BARRON_2026-12-28",
-   "name": "Barron Devonte-Kesean Moore",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Felony Bail Jumping",
-   "more": 1,
-   "ts": 1798492578,
-   "photo": null
-  },
-  {
-   "key": "MAR_BENNETT_THOMAS_2026-12-28",
-   "name": "Thomas A Bennett",
-   "age": "19",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "4th Degree Sexual Assault",
-   "more": 2,
-   "ts": 1798489462,
-   "photo": null
-  },
-  {
-   "key": "MAR_BUTTKE_TRAVIS_2026-12-28",
-   "name": "Travis C Buttke",
-   "age": "45",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Battery - Simple Assault",
-   "more": 1,
-   "ts": 1798489194,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_CHARLTON_BRANDON_613313",
+   "name": "Brandon Lee Charlton",
+   "age": "44",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 7,
+   "ts": 1798576062,
+   "photo": null
+  },
+  {
+   "key": "MKE_KIRK_JULIUS_643943",
+   "name": "Julius Tomond Kirk",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798576058,
+   "photo": null
+  },
+  {
+   "key": "MKE_DELVALLEROMAN_GABRIEL_649052",
+   "name": "Gabriel M Del Valle Roman",
+   "age": "23",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798576055,
+   "photo": null
+  },
+  {
+   "key": "MAR_PRUE_MICHAEL_2026-12-29_4120309",
+   "name": "Michael Joseph Prue",
+   "age": "53",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798575573,
+   "photo": "photos/MAR_PRUE_MICHAEL_2026-12-29_4120309.jpg"
+  },
+  {
+   "key": "FDL_RIVERA_PABLO_2026-12-29",
+   "name": "Pablo Gabino Rivera",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1798575391,
+   "photo": null
+  },
+  {
+   "key": "FDL_MEISENBURG_TAYLOR_2026-12-29",
+   "name": "Taylor J Meisenburg",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Battery",
+   "more": 1,
+   "ts": 1798575382,
+   "photo": "photos/FDL_MEISENBURG_TAYLOR_2026-12-29.jpg"
+  },
   {
    "key": "RC_VANDENHEUVEL_COLLIN_120011077092933",
    "name": "Collin Vanden Heuvel",
@@ -768,8 +834,8 @@
    "age": "33",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Posses W/Intent-Fentanyl (<=10G)",
-   "more": 1,
+   "charge": "Habitual Criminality",
+   "more": 3,
    "ts": 1798574249,
    "photo": null
   },
@@ -1120,7 +1186,7 @@
    "age": "47",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "2nd/Sub. Drug Offense-Class C/D Felony",
+   "charge": "Possession of Firearm - Convicted Felon in this State",
    "more": 9,
    "ts": 1798570658,
    "photo": null
@@ -1406,7 +1472,7 @@
    "age": "28",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "Retail Theft - Intentionally Take (<=$500)",
    "more": 2,
    "ts": 1798565255,
    "photo": null
@@ -1769,7 +1835,7 @@
    "age": "28",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Intimidate Victim/Domestic Abuse Crime",
+   "charge": "Charges Pending",
    "more": 11,
    "ts": 1798561661,
    "photo": null
