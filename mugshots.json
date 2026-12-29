@@ -1,14 +1,69 @@
 {
- "updated": "2026-12-29T00:38:42+00:00",
+ "updated": "2026-12-29T01:38:46+00:00",
  "items": [
+  {
+   "key": "DOU_JEREZ_HENRY_2026-12-28",
+   "name": "Henry Martinez Jerez",
+   "age": "37",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Housed for Other Agency",
+   "more": 0,
+   "ts": 1798507005,
+   "photo": "photos/DOU_JEREZ_HENRY_2026-12-28.jpg"
+  },
+  {
+   "key": "ROCHESTER_JENNIFER_2026-12-28",
+   "name": "Jennifer L Rochester",
+   "age": "33",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 2,
+   "ts": 1798506231,
+   "photo": null
+  },
+  {
+   "key": "MKE_WILLIAMS_DARREN_291432",
+   "name": "Darren Jamar Williams",
+   "age": "44",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Injury by Intoxicated Use/Vehicle",
+   "more": 0,
+   "ts": 1798505848,
+   "photo": null
+  },
+  {
+   "key": "MKE_VEGA_LORENZO_385847",
+   "name": "Lorenzo Vega",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 3,
+   "ts": 1798505846,
+   "photo": null
+  },
+  {
+   "key": "MKE_DEVINE_TIAZIA_623013",
+   "name": "Tiazia Ramayaza Devine",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 1,
+   "ts": 1798505844,
+   "photo": "photos/MKE_DEVINE_TIAZIA_623013.jpg"
+  },
   {
    "key": "MKE_HAMBRIGHT_DEMONTA_349222",
    "name": "Demonta Lamar Hambright",
    "age": "43",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "more": 2,
    "ts": 1798504072,
    "photo": null
   },
@@ -98,7 +153,7 @@
    "charge": "OWI (2nd)",
    "more": 0,
    "ts": 1798500448,
-   "photo": null
+   "photo": "photos/MKE_TESHNER_MARGARET_649039.jpg"
   },
   {
    "key": "VANG_STEVEN_2026-12-28",
@@ -165,39 +220,6 @@
    "more": 0,
    "ts": 1798496121,
    "photo": "photos/KEN_HAUENSTEIN_KRISTOPHER_2026-00007108.jpg"
-  },
-  {
-   "key": "MKE_CANNON_DANNY_161574",
-   "name": "Danny Cannon",
-   "age": "69",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "OWI (2nd)",
-   "more": 0,
-   "ts": 1798495059,
-   "photo": "photos/MKE_CANNON_DANNY_161574.jpg"
-  },
-  {
-   "key": "MKE_SCHOENFELDT_BRIAN_382112",
-   "name": "Brian Michael Schoenfeldt",
-   "age": "39",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Habitual Criminality",
-   "more": 5,
-   "ts": 1798495058,
-   "photo": null
-  },
-  {
-   "key": "MKE_RAMIREZ_TORIAN_628800",
-   "name": "Torian Robert Ramirez",
-   "age": "32",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Domestic Abuse Surcharges",
-   "more": 16,
-   "ts": 1798495055,
-   "photo": null
   },
   {
    "key": "FDL_MOORE_BARRON_2026-12-28",
@@ -506,39 +528,72 @@
    "more": 0,
    "ts": 1798420950,
    "photo": null
-  },
-  {
-   "key": "MAR_SIDDONS_JAMES_2026-12-27_8865304",
-   "name": "James Howard Siddons",
-   "age": "62",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1798420887,
-   "photo": "photos/MAR_SIDDONS_JAMES_2026-12-27_8865304.jpg"
-  },
-  {
-   "key": "MAR_GOSCH_TAMMIE_2026-12-27_547919",
-   "name": "Tammie Annette Gosch",
-   "age": "44",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Knowingly Violate Domestic Abuse Order (Da Repeater)",
-   "more": 2,
-   "ts": 1798420764,
-   "photo": "photos/MAR_GOSCH_TAMMIE_2026-12-27_547919.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "DOU_JEREZ_HENRY_2026-12-28",
+   "name": "Henry Martinez Jerez",
+   "age": "37",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Housed for Other Agency",
+   "more": 0,
+   "ts": 1798507005,
+   "photo": "photos/DOU_JEREZ_HENRY_2026-12-28.jpg"
+  },
+  {
+   "key": "ROCHESTER_JENNIFER_2026-12-28",
+   "name": "Jennifer L Rochester",
+   "age": "33",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 2,
+   "ts": 1798506231,
+   "photo": null
+  },
+  {
+   "key": "MKE_WILLIAMS_DARREN_291432",
+   "name": "Darren Jamar Williams",
+   "age": "44",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Injury by Intoxicated Use/Vehicle",
+   "more": 0,
+   "ts": 1798505848,
+   "photo": null
+  },
+  {
+   "key": "MKE_VEGA_LORENZO_385847",
+   "name": "Lorenzo Vega",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct",
+   "more": 3,
+   "ts": 1798505846,
+   "photo": null
+  },
+  {
+   "key": "MKE_DEVINE_TIAZIA_623013",
+   "name": "Tiazia Ramayaza Devine",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 1,
+   "ts": 1798505844,
+   "photo": "photos/MKE_DEVINE_TIAZIA_623013.jpg"
+  },
   {
    "key": "MKE_HAMBRIGHT_DEMONTA_349222",
    "name": "Demonta Lamar Hambright",
    "age": "43",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "more": 2,
    "ts": 1798504072,
    "photo": null
   },
@@ -628,7 +683,7 @@
    "charge": "OWI (2nd)",
    "more": 0,
    "ts": 1798500448,
-   "photo": null
+   "photo": "photos/MKE_TESHNER_MARGARET_649039.jpg"
   },
   {
    "key": "VANG_STEVEN_2026-12-28",
@@ -859,7 +914,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798484255,
-   "photo": null
+   "photo": "photos/MKE_MCINTYRE_TONY_243662.jpg"
   },
   {
    "key": "MKE_ASHFORD_JAMES_415448",
@@ -870,7 +925,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798484253,
-   "photo": null
+   "photo": "photos/MKE_ASHFORD_JAMES_415448.jpg"
   },
   {
    "key": "MKE_WISNIEWSKI_DANIEL_649036",
@@ -892,7 +947,7 @@
    "charge": "Habitual Criminality",
    "more": 7,
    "ts": 1798482448,
-   "photo": null
+   "photo": "photos/MKE_HARRIS_JEROME_634197.jpg"
   },
   {
    "key": "FDL_MORALESCARDENAS_LEONEL_2026-12-28",
