@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-30T06:38:44+00:00",
+ "updated": "2026-12-30T07:38:43+00:00",
  "items": [
+  {
+   "key": "MAR_STANLEY_NICHOLAS_2026-12-29_16778702",
+   "name": "Nicholas Joseph Stanley",
+   "age": "39",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Substantial Battery",
+   "more": 0,
+   "ts": 1798615177,
+   "photo": "photos/MAR_STANLEY_NICHOLAS_2026-12-29_16778702.jpg"
+  },
+  {
+   "key": "WINCHEL_BENJAMIN_2026-12-30",
+   "name": "Benjamin G Winchel",
+   "age": "47",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 3,
+   "ts": 1798614230,
+   "photo": null
+  },
+  {
+   "key": "MKE_CUASCUT_EDWIN_188035",
+   "name": "Edwin Figueroa Cuascut",
+   "age": "61",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1798613851,
+   "photo": null
+  },
+  {
+   "key": "MKE_DAY_TYREON_529498",
+   "name": "Tyreon Tyrone Day",
+   "age": "31",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operate w/o Valid License (2nd w/in 3 Yrs)",
+   "more": 0,
+   "ts": 1798613849,
+   "photo": null
+  },
   {
    "key": "MKE_MORRISON_ODESSA_512405",
    "name": "Odessa Sabrina Morrison",
@@ -54,7 +98,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1798601249,
-   "photo": null
+   "photo": "photos/MKE_ROSS_JAMES_253225.jpg"
   },
   {
    "key": "MAR_STANLEY_NICHOLAS_2026-12-29",
@@ -109,7 +153,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1798597644,
-   "photo": null
+   "photo": "photos/MKE_JOHNSON_JAEQUAN_649055.jpg"
   },
   {
    "key": "FDL_ROBINSONI_DANIEL_2026-12-29",
@@ -299,28 +343,6 @@
    "photo": null
   },
   {
-   "key": "KEN_ROGERS_ALBERT_2026-00007128",
-   "name": "Albert Lionel Rogers",
-   "age": "38",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Intentionally Fail/Submit Biological Specimen",
-   "more": 0,
-   "ts": 1798586248,
-   "photo": "photos/KEN_ROGERS_ALBERT_2026-00007128.jpg"
-  },
-  {
-   "key": "KEN_KAVALAUSKAS_ROBERT_2026-00007126",
-   "name": "Robert Leslie Kavalauskas",
-   "age": "62",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Operating While Intox (3rd)",
-   "more": 0,
-   "ts": 1798586114,
-   "photo": "photos/KEN_KAVALAUSKAS_ROBERT_2026-00007126.jpg"
-  },
-  {
    "key": "FDL_KUBERA_SARAH_2026-12-29",
    "name": "Sarah Lee Kubera",
    "age": "",
@@ -475,17 +497,6 @@
    "photo": "photos/FDL_PAULIOT_ROBBY_2026-12-29.jpg"
   },
   {
-   "key": "DOU_STATEMA_TIFFANY_2026-12-29",
-   "name": "Tiffany F Statema",
-   "age": "40",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Disorderly Conduct",
-   "more": 1,
-   "ts": 1798571761,
-   "photo": "photos/DOU_STATEMA_TIFFANY_2026-12-29.jpg"
-  },
-  {
    "key": "CARTER_KAREN_2026-12-29",
    "name": "Karen Lee Carter",
    "age": "42",
@@ -517,20 +528,53 @@
    "more": 0,
    "ts": 1798568185,
    "photo": "photos/FDL_MCKINNIS_MIKEYA_2026-12-29.jpg"
-  },
-  {
-   "key": "FDL_BUMP_KEITH_2026-12-29",
-   "name": "Keith Richard Bump",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798568160,
-   "photo": "photos/FDL_BUMP_KEITH_2026-12-29.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAR_STANLEY_NICHOLAS_2026-12-29_16778702",
+   "name": "Nicholas Joseph Stanley",
+   "age": "39",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Substantial Battery",
+   "more": 0,
+   "ts": 1798615177,
+   "photo": "photos/MAR_STANLEY_NICHOLAS_2026-12-29_16778702.jpg"
+  },
+  {
+   "key": "WINCHEL_BENJAMIN_2026-12-30",
+   "name": "Benjamin G Winchel",
+   "age": "47",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 3,
+   "ts": 1798614230,
+   "photo": null
+  },
+  {
+   "key": "MKE_CUASCUT_EDWIN_188035",
+   "name": "Edwin Figueroa Cuascut",
+   "age": "61",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1798613851,
+   "photo": null
+  },
+  {
+   "key": "MKE_DAY_TYREON_529498",
+   "name": "Tyreon Tyrone Day",
+   "age": "31",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operate w/o Valid License (2nd w/in 3 Yrs)",
+   "more": 0,
+   "ts": 1798613849,
+   "photo": null
+  },
   {
    "key": "MKE_MORRISON_ODESSA_512405",
    "name": "Odessa Sabrina Morrison",
@@ -584,7 +628,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1798601249,
-   "photo": null
+   "photo": "photos/MKE_ROSS_JAMES_253225.jpg"
   },
   {
    "key": "MAR_STANLEY_NICHOLAS_2026-12-29",
@@ -639,7 +683,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1798597644,
-   "photo": null
+   "photo": "photos/MKE_JOHNSON_JAEQUAN_649055.jpg"
   },
   {
    "key": "FDL_ROBINSONI_DANIEL_2026-12-29",
