@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-30T22:38:45+00:00",
+ "updated": "2026-12-30T23:38:47+00:00",
  "items": [
+  {
+   "key": "MKE_DETTMANN_TROY_647273",
+   "name": "Troy Steven Dettmann",
+   "age": "17",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 6,
+   "ts": 1798673248,
+   "photo": null
+  },
+  {
+   "key": "DOU_KAPTONAK_ALEXANDER_2026-12-30",
+   "name": "Alexander R Kaptonak",
+   "age": "31",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Probation/Parole Violation",
+   "more": 0,
+   "ts": 1798672599,
+   "photo": "photos/DOU_KAPTONAK_ALEXANDER_2026-12-30.jpg"
+  },
+  {
+   "key": "RC_BABCOCK_NICHOLAS_120011077619252",
+   "name": "Nicholas D Babcock",
+   "age": "35",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798671858,
+   "photo": "photos/RC_BABCOCK_NICHOLAS_120011077619252.jpg"
+  },
+  {
+   "key": "MKE_FULLWOOD_RAYMOND_351206",
+   "name": "Raymond Fullwood",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Domestic Abuse Surcharges",
+   "more": 3,
+   "ts": 1798671452,
+   "photo": null
+  },
+  {
+   "key": "MKE_BURCH_NEVAEH_649066",
+   "name": "Nevaeh Burch",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798671450,
+   "photo": null
+  },
   {
    "key": "BLUM_WILLIAM_2026-12-30",
    "name": "William Earl Blum",
@@ -21,7 +76,7 @@
    "charge": "",
    "more": 0,
    "ts": 1798667864,
-   "photo": null
+   "photo": "photos/MKE_BROWN_KEVIONNA_649065.jpg"
   },
   {
    "key": "MKE_TORRE_ANGELA_2057215",
@@ -227,10 +282,10 @@
    "age": "38",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Resisting or Obstructing an Officer",
+   "charge": "Party to a Crime",
    "more": 4,
    "ts": 1798657054,
-   "photo": null
+   "photo": "photos/MKE_CUNNINGHAM_DEANGELO_346133.jpg"
   },
   {
    "key": "MKE_CHAMBERS_BRISHAUNA_646123",
@@ -253,50 +308,6 @@
    "more": 4,
    "ts": 1798655791,
    "photo": "photos/KEN_MCABEE_TOMMY_2026-00007146.jpg"
-  },
-  {
-   "key": "KEN_LOPEZROLDAN_ALFREDO_2026-00007143",
-   "name": "Alfredo Lopez-Roldan",
-   "age": "41",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Warrant Other Agency - Out of County",
-   "more": 5,
-   "ts": 1798655720,
-   "photo": "photos/KEN_LOPEZROLDAN_ALFREDO_2026-00007143.jpg"
-  },
-  {
-   "key": "KEN_LOPEZ_RICARDO_2026-00007141",
-   "name": "Ricardo Lopez",
-   "age": "40",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "OWI (2nd)",
-   "more": 0,
-   "ts": 1798655654,
-   "photo": "photos/KEN_LOPEZ_RICARDO_2026-00007141.jpg"
-  },
-  {
-   "key": "KEN_LEWIS_DERICK_2026-00007144",
-   "name": "Derick Latrell Lewis",
-   "age": "24",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Return on Writ",
-   "more": 0,
-   "ts": 1798655582,
-   "photo": "photos/KEN_LEWIS_DERICK_2026-00007144.jpg"
-  },
-  {
-   "key": "KEN_LAMOTHE_JAMES_2026-00007123",
-   "name": "James Michael Lamothe",
-   "age": "64",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Return on Writ",
-   "more": 0,
-   "ts": 1798655512,
-   "photo": "photos/KEN_LAMOTHE_JAMES_2026-00007123.jpg"
   },
   {
    "key": "MAR_ZWECK_RYAN_2026-12-30",
@@ -497,17 +508,6 @@
    "photo": null
   },
   {
-   "key": "MAR_STANLEY_NICHOLAS_2026-12-29",
-   "name": "Nicholas Joseph Stanley",
-   "age": "39",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Substantial Battery",
-   "more": 0,
-   "ts": 1798600451,
-   "photo": "photos/MAR_STANLEY_NICHOLAS_2026-12-29.jpg"
-  },
-  {
    "key": "FDL_ROBINSONI_DANIEL_2026-12-29",
    "name": "Daniel Jay Robinson I",
    "age": "",
@@ -532,6 +532,61 @@
  ],
  "all_items": [
   {
+   "key": "MKE_DETTMANN_TROY_647273",
+   "name": "Troy Steven Dettmann",
+   "age": "17",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 6,
+   "ts": 1798673248,
+   "photo": null
+  },
+  {
+   "key": "DOU_KAPTONAK_ALEXANDER_2026-12-30",
+   "name": "Alexander R Kaptonak",
+   "age": "31",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Probation/Parole Violation",
+   "more": 0,
+   "ts": 1798672599,
+   "photo": "photos/DOU_KAPTONAK_ALEXANDER_2026-12-30.jpg"
+  },
+  {
+   "key": "RC_BABCOCK_NICHOLAS_120011077619252",
+   "name": "Nicholas D Babcock",
+   "age": "35",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798671858,
+   "photo": "photos/RC_BABCOCK_NICHOLAS_120011077619252.jpg"
+  },
+  {
+   "key": "MKE_FULLWOOD_RAYMOND_351206",
+   "name": "Raymond Fullwood",
+   "age": "42",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Domestic Abuse Surcharges",
+   "more": 3,
+   "ts": 1798671452,
+   "photo": null
+  },
+  {
+   "key": "MKE_BURCH_NEVAEH_649066",
+   "name": "Nevaeh Burch",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798671450,
+   "photo": null
+  },
+  {
    "key": "BLUM_WILLIAM_2026-12-30",
    "name": "William Earl Blum",
    "age": "35",
@@ -551,7 +606,7 @@
    "charge": "",
    "more": 0,
    "ts": 1798667864,
-   "photo": null
+   "photo": "photos/MKE_BROWN_KEVIONNA_649065.jpg"
   },
   {
    "key": "MKE_TORRE_ANGELA_2057215",
@@ -757,10 +812,10 @@
    "age": "38",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Resisting or Obstructing an Officer",
+   "charge": "Party to a Crime",
    "more": 4,
    "ts": 1798657054,
-   "photo": null
+   "photo": "photos/MKE_CUNNINGHAM_DEANGELO_346133.jpg"
   },
   {
    "key": "MKE_CHAMBERS_BRISHAUNA_646123",
@@ -1101,7 +1156,7 @@
    "charge": "",
    "more": 0,
    "ts": 1798648063,
-   "photo": null
+   "photo": "photos/MKE_VASQUEZ_JAMES_418805.jpg"
   },
   {
    "key": "MKE_NAMPEL_DANIEL_600653",
@@ -5370,83 +5425,6 @@
    "more": 0,
    "ts": 1798416230,
    "photo": null
-  },
-  {
-   "key": "MKE_GLASPY_ANTWIN_209455",
-   "name": "Antwin Juvarr Glaspy",
-   "age": "59",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1798414055,
-   "photo": "photos/MKE_GLASPY_ANTWIN_209455.jpg"
-  },
-  {
-   "key": "MKE_GRAYSON_JESSE_617821",
-   "name": "Jesse Derrell Grayson",
-   "age": "46",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1798414052,
-   "photo": "photos/MKE_GRAYSON_JESSE_617821.jpg"
-  },
-  {
-   "key": "MKE_BLACKMON_KENNETH_649021",
-   "name": "Kenneth Lee Blackmon",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "OWI (2nd)",
-   "more": 0,
-   "ts": 1798414050,
-   "photo": "photos/MKE_BLACKMON_KENNETH_649021.jpg"
-  },
-  {
-   "key": "MKE_ESSER_BRIAN_2039182",
-   "name": "Brian Scott Esser",
-   "age": "36",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798414048,
-   "photo": "photos/MKE_ESSER_BRIAN_2039182.jpg"
-  },
-  {
-   "key": "FDL_SERRANO_TAMRA_2026-12-27",
-   "name": "Tamra Lee Serrano",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "MISDEMEANOR BAIL JUMPING (x2)",
-   "more": 1,
-   "ts": 1798413386,
-   "photo": "photos/FDL_SERRANO_TAMRA_2026-12-27.jpg"
-  },
-  {
-   "key": "MKE_WALKER_DAVID_182927",
-   "name": "David Wayne Walker",
-   "age": "64",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798412250,
-   "photo": "photos/MKE_WALKER_DAVID_182927.jpg"
-  },
-  {
-   "key": "MKE_VINCENTECOLON_LUIS_625038",
-   "name": "Luis A Vincente Colon",
-   "age": "38",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1798412248,
-   "photo": "photos/MKE_VINCENTECOLON_LUIS_625038.jpg"
   },
   {
    "key": "MAR_GOSCH_TAMMIE_2026-12-27",
