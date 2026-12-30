@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-29T23:38:37+00:00",
+ "updated": "2026-12-30T00:37:26+00:00",
  "items": [
+  {
+   "key": "MKE_BRAND_LOVELL_298004",
+   "name": "Lovell Brand",
+   "age": "41",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Failure to Support",
+   "more": 0,
+   "ts": 1798590453,
+   "photo": null
+  },
+  {
+   "key": "MKE_ROBINSON_DARLON_649053",
+   "name": "Darlon J Robinson",
+   "age": "21",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "2nd-Degree Recklessly Endangering Safety",
+   "more": 0,
+   "ts": 1798590450,
+   "photo": "photos/MKE_ROBINSON_DARLON_649053.jpg"
+  },
+  {
+   "key": "MKE_NEWMAN_TERRELL_649054",
+   "name": "Terrell L Newman",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798590448,
+   "photo": null
+  },
+  {
+   "key": "MAR_LAMPKIN_ADAM_2026-12-29",
+   "name": "Adam John Lampkin",
+   "age": "28",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possession of Methamphetamine",
+   "more": 2,
+   "ts": 1798590235,
+   "photo": null
+  },
+  {
+   "key": "MAR_SIEMERS_HANNAH_2026-12-29",
+   "name": "Hannah Jade Siemers",
+   "age": "32",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798590178,
+   "photo": "photos/MAR_SIEMERS_HANNAH_2026-12-29.jpg"
+  },
+  {
+   "key": "MAR_MOUA_ANGEL_2026-12-29",
+   "name": "Angel Xou Moua",
+   "age": "36",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798589973,
+   "photo": "photos/MAR_MOUA_ANGEL_2026-12-29.jpg"
+  },
+  {
+   "key": "RC_WASHINGTON_LANEYA_120011077591220",
+   "name": "Laneya M Washington",
+   "age": "20",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 1,
+   "ts": 1798589068,
+   "photo": "photos/RC_WASHINGTON_LANEYA_120011077591220.jpg"
+  },
+  {
+   "key": "RC_RIVERA_RACHEL_120011077592492",
+   "name": "Rachel Valerie Rivera",
+   "age": "44",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798589067,
+   "photo": "photos/RC_RIVERA_RACHEL_120011077592492.jpg"
+  },
+  {
+   "key": "RC_OSTERGAARD_CHARLES_120011077592907",
+   "name": "Charles Ostergaard",
+   "age": "54",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798589065,
+   "photo": null
+  },
+  {
+   "key": "MICKELSON_DEAN_2026-12-29",
+   "name": "Dean Jacob Mickelson",
+   "age": "31",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 3,
+   "ts": 1798589032,
+   "photo": null
+  },
   {
    "key": "KEN_ROGERS_ALBERT_2026-00007128",
    "name": "Albert Lionel Rogers",
@@ -51,7 +161,7 @@
    "age": "32",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Failure to Report to Jail",
    "more": 0,
    "ts": 1798585456,
    "photo": "photos/RC_HARRIS_ANTHONY_120011077590699.jpg"
@@ -123,17 +233,6 @@
    "photo": "photos/RC_MCKINNIE_AUGUSTUS_120011077589308.jpg"
   },
   {
-   "key": "MKE_PARKER_LORENZO_612095",
-   "name": "Lorenzo Laron Parker",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Intimidate Victim/Threaten Force, etc.",
-   "more": 14,
-   "ts": 1798581455,
-   "photo": null
-  },
-  {
    "key": "LEZINE_JAXERYUS_2026-12-29",
    "name": "Jaxeryus T Lezine",
    "age": "25",
@@ -154,61 +253,6 @@
    "more": 0,
    "ts": 1798579401,
    "photo": null
-  },
-  {
-   "key": "RC_LANDEAU_ANDRE_120011077041463",
-   "name": "Andre Landeau",
-   "age": "61",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Tampering with a Global Positioning System Tracking Device",
-   "more": 0,
-   "ts": 1798578287,
-   "photo": "photos/RC_LANDEAU_ANDRE_120011077041463.jpg"
-  },
-  {
-   "key": "RC_YAKLICH_STEVEN_120011077059603",
-   "name": "Steven Thomas Yaklich",
-   "age": "37",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798578286,
-   "photo": "photos/RC_YAKLICH_STEVEN_120011077059603.jpg"
-  },
-  {
-   "key": "RC_KLAWITTER_JASON_120011077074784",
-   "name": "Jason Verner Klawitter",
-   "age": "37",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Operating While Revoked (Rev Due to Alc/Cont Subst/Refusal)",
-   "more": 2,
-   "ts": 1798578284,
-   "photo": "photos/RC_KLAWITTER_JASON_120011077074784.jpg"
-  },
-  {
-   "key": "RC_AMRHEIN_SHANE_120011077080226",
-   "name": "Shane C Amrhein",
-   "age": "35",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "ES Violation-Release After 8AM",
-   "more": 0,
-   "ts": 1798578282,
-   "photo": "photos/RC_AMRHEIN_SHANE_120011077080226.jpg"
-  },
-  {
-   "key": "RC_ROSALESROMERO_LEONEL_120011077080586",
-   "name": "Leonel Rosales Romero",
-   "age": "41",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "OWI (2nd W/Pass < 16 Yrs Old)",
-   "more": 0,
-   "ts": 1798578281,
-   "photo": "photos/RC_ROSALESROMERO_LEONEL_120011077080586.jpg"
   },
   {
    "key": "MAR_PRUE_MICHAEL_2026-12-29_4120309",
@@ -484,53 +528,119 @@
    "more": 3,
    "ts": 1798528645,
    "photo": "photos/FDL_HAMMES_TERESA_2026-12-29_26SO3264.jpg"
-  },
-  {
-   "key": "FDL_HAMMES_TERESA_2026-12-29",
-   "name": "Teresa Marie Hammes",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Criminal Trespass - Dwelling",
-   "more": 3,
-   "ts": 1798528573,
-   "photo": "photos/FDL_HAMMES_TERESA_2026-12-29.jpg"
-  },
-  {
-   "key": "TYLER_JACOB_2026-12-28",
-   "name": "Jacob Timothy Tyler",
-   "age": "31",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Out of County Warrant",
-   "more": 0,
-   "ts": 1798521807,
-   "photo": null
-  },
-  {
-   "key": "FDL_KLUG_JAKE_2026-12-28",
-   "name": "Jake Kain Klug",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Transport - Warrant",
-   "more": 0,
-   "ts": 1798517774,
-   "photo": null
-  },
-  {
-   "key": "DOU_JEREZ_HENRY_2026-12-28",
-   "name": "Henry Martinez Jerez",
-   "age": "37",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Housed for Other Agency",
-   "more": 0,
-   "ts": 1798507005,
-   "photo": "photos/DOU_JEREZ_HENRY_2026-12-28.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_BRAND_LOVELL_298004",
+   "name": "Lovell Brand",
+   "age": "41",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Failure to Support",
+   "more": 0,
+   "ts": 1798590453,
+   "photo": null
+  },
+  {
+   "key": "MKE_ROBINSON_DARLON_649053",
+   "name": "Darlon J Robinson",
+   "age": "21",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "2nd-Degree Recklessly Endangering Safety",
+   "more": 0,
+   "ts": 1798590450,
+   "photo": "photos/MKE_ROBINSON_DARLON_649053.jpg"
+  },
+  {
+   "key": "MKE_NEWMAN_TERRELL_649054",
+   "name": "Terrell L Newman",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798590448,
+   "photo": null
+  },
+  {
+   "key": "MAR_LAMPKIN_ADAM_2026-12-29",
+   "name": "Adam John Lampkin",
+   "age": "28",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Possession of Methamphetamine",
+   "more": 2,
+   "ts": 1798590235,
+   "photo": null
+  },
+  {
+   "key": "MAR_SIEMERS_HANNAH_2026-12-29",
+   "name": "Hannah Jade Siemers",
+   "age": "32",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798590178,
+   "photo": "photos/MAR_SIEMERS_HANNAH_2026-12-29.jpg"
+  },
+  {
+   "key": "MAR_MOUA_ANGEL_2026-12-29",
+   "name": "Angel Xou Moua",
+   "age": "36",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798589973,
+   "photo": "photos/MAR_MOUA_ANGEL_2026-12-29.jpg"
+  },
+  {
+   "key": "RC_WASHINGTON_LANEYA_120011077591220",
+   "name": "Laneya M Washington",
+   "age": "20",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 1,
+   "ts": 1798589068,
+   "photo": "photos/RC_WASHINGTON_LANEYA_120011077591220.jpg"
+  },
+  {
+   "key": "RC_RIVERA_RACHEL_120011077592492",
+   "name": "Rachel Valerie Rivera",
+   "age": "44",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798589067,
+   "photo": "photos/RC_RIVERA_RACHEL_120011077592492.jpg"
+  },
+  {
+   "key": "RC_OSTERGAARD_CHARLES_120011077592907",
+   "name": "Charles Ostergaard",
+   "age": "54",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798589065,
+   "photo": null
+  },
+  {
+   "key": "MICKELSON_DEAN_2026-12-29",
+   "name": "Dean Jacob Mickelson",
+   "age": "31",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Probation Violation",
+   "more": 3,
+   "ts": 1798589032,
+   "photo": null
+  },
   {
    "key": "KEN_ROGERS_ALBERT_2026-00007128",
    "name": "Albert Lionel Rogers",
@@ -581,7 +691,7 @@
    "age": "32",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Failure to Report to Jail",
    "more": 0,
    "ts": 1798585456,
    "photo": "photos/RC_HARRIS_ANTHONY_120011077590699.jpg"
@@ -826,7 +936,7 @@
    "charge": "Charges Pending",
    "more": 7,
    "ts": 1798576062,
-   "photo": null
+   "photo": "photos/MKE_CHARLTON_BRANDON_613313.jpg"
   },
   {
    "key": "MKE_KIRK_JULIUS_643943",
@@ -1486,7 +1596,7 @@
    "charge": "Charges Pending",
    "more": 2,
    "ts": 1798570656,
-   "photo": null
+   "photo": "photos/MKE_CADOTTE_RAYMOND_649051.jpg"
   },
   {
    "key": "MKE_SPIKES_DWAYNE_625940",
@@ -4910,17 +5020,6 @@
    "photo": "photos/KEN_ROBINSON_TIESHA_2026-00007090.jpg"
   },
   {
-   "key": "MKE_FIELDS_ELIJAH_638496",
-   "name": "Elijah Fields",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1798349247,
-   "photo": "photos/MKE_FIELDS_ELIJAH_638496.jpg"
-  },
-  {
    "key": "MKE_PAIGE_CHRISTOPHER_649012",
    "name": "Christopher B Paige",
    "age": "18",
@@ -4954,17 +5053,6 @@
    "photo": "photos/MKE_HARRIS_TRINITY_649010.jpg"
   },
   {
-   "key": "MKE_SMITH_ARIUS_649011",
-   "name": "Arius N Smith",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798347450,
-   "photo": "photos/MKE_SMITH_ARIUS_649011.jpg"
-  },
-  {
    "key": "MAR_COLLINS_RAY_2026-12-25_4299209",
    "name": "Ray Junior Collins",
    "age": "47",
@@ -4974,17 +5062,6 @@
    "more": 2,
    "ts": 1798345371,
    "photo": "photos/MAR_COLLINS_RAY_2026-12-25_4299209.jpg"
-  },
-  {
-   "key": "MAR_CLAWSON_JACOB_2026-12-26",
-   "name": "Jacob Alan Clawson",
-   "age": "41",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1798345337,
-   "photo": "photos/MAR_CLAWSON_JACOB_2026-12-26.jpg"
   },
   {
    "key": "MKE_FETTIG_ELLIE_649009",
@@ -5106,17 +5183,6 @@
    "more": 1,
    "ts": 1798331246,
    "photo": "photos/MKE_ROWE_FAITH_649006.jpg"
-  },
-  {
-   "key": "MAR_ROSS_KALEB_2026-12-26_65715",
-   "name": "Kaleb Dylan Ross",
-   "age": "33",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1798330755,
-   "photo": "photos/MAR_ROSS_KALEB_2026-12-26_65715.jpg"
   },
   {
    "key": "KEN_HICKMANN_ASHLEY_2026-00007089",
