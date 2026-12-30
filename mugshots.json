@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-30T20:10:48+00:00",
+ "updated": "2026-12-30T20:38:41+00:00",
  "items": [
+  {
+   "key": "MKE_PATTERSON_JEFFERY_397795",
+   "name": "Jeffery D Patterson",
+   "age": "65",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798662446,
+   "photo": null
+  },
+  {
+   "key": "MKE_HOLLINS_EMON_408236",
+   "name": "Emon V Hollins",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798662444,
+   "photo": null
+  },
+  {
+   "key": "MAR_CAPDEVILLE_SHAWN_2026-12-30",
+   "name": "Shawn Robert Capdeville",
+   "age": "40",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Bail Jumping-Felony",
+   "more": 2,
+   "ts": 1798662176,
+   "photo": "photos/MAR_CAPDEVILLE_SHAWN_2026-12-30.jpg"
+  },
+  {
+   "key": "MAR_GANSKI_MICHELLE_2026-12-30",
+   "name": "Michelle L Ganski",
+   "age": "42",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 1,
+   "ts": 1798661974,
+   "photo": null
+  },
+  {
+   "key": "FDL_KREITLOW_NATHAN_2026-12-30",
+   "name": "Nathan Richard Kreitlow",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Warrant",
+   "more": 0,
+   "ts": 1798661777,
+   "photo": "photos/FDL_KREITLOW_NATHAN_2026-12-30.jpg"
+  },
+  {
+   "key": "FDL_KELLY_ELIJAH_2026-12-30",
+   "name": "Elijah F Kelly",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Warrant",
+   "more": 0,
+   "ts": 1798661776,
+   "photo": "photos/FDL_KELLY_ELIJAH_2026-12-30.jpg"
+  },
   {
    "key": "BALDWIN_PRESTON_2026-12-30",
    "name": "Preston P Baldwin",
@@ -62,7 +128,7 @@
    "age": "38",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "charge": "Resisting or Obstructing an Officer",
    "more": 4,
    "ts": 1798657054,
    "photo": null
@@ -189,17 +255,6 @@
    "photo": "photos/MKE_RODRIGUEZ_WILLIAM_351966.jpg"
   },
   {
-   "key": "KEN_COOLER_DANIEL_2026-00007138",
-   "name": "Daniel Charles Cooler",
-   "age": "45",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 3,
-   "ts": 1798655227,
-   "photo": "photos/KEN_COOLER_DANIEL_2026-00007138.jpg"
-  },
-  {
    "key": "MAR_ZWECK_RYAN_2026-12-30",
    "name": "Ryan Bradley Zweck",
    "age": "33",
@@ -209,17 +264,6 @@
    "more": 0,
    "ts": 1798655186,
    "photo": "photos/MAR_ZWECK_RYAN_2026-12-30.jpg"
-  },
-  {
-   "key": "KEN_CLYNE_IAN_2026-00007133",
-   "name": "Ian Southerland Clyne",
-   "age": "23",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1798655157,
-   "photo": "photos/KEN_CLYNE_IAN_2026-00007133.jpg"
   },
   {
    "key": "MAR_FERNANDEZ_JESUS_2026-12-30",
@@ -464,28 +508,6 @@
    "photo": "photos/HOU_CRAWFORD_ISAACJAMES_6375.jpg"
   },
   {
-   "key": "DOU_RENAUD_JAMIE_2026-12-29",
-   "name": "Jamie R Renaud",
-   "age": "55",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Warrant Arrest",
-   "more": 2,
-   "ts": 1798593400,
-   "photo": null
-  },
-  {
-   "key": "MAR_LAMPKIN_ADAM_2026-12-29",
-   "name": "Adam John Lampkin",
-   "age": "28",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Possession of Methamphetamine",
-   "more": 2,
-   "ts": 1798590235,
-   "photo": null
-  },
-  {
    "key": "MICKELSON_DEAN_2026-12-29",
    "name": "Dean Jacob Mickelson",
    "age": "31",
@@ -506,31 +528,75 @@
    "more": 2,
    "ts": 1798582572,
    "photo": "photos/FDL_KUBERA_SARAH_2026-12-29.jpg"
-  },
-  {
-   "key": "LEZINE_JAXERYUS_2026-12-29",
-   "name": "Jaxeryus T Lezine",
-   "age": "25",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Hold for Court",
-   "more": 0,
-   "ts": 1798579403,
-   "photo": null
-  },
-  {
-   "key": "REID_JESSE_2026-12-29",
-   "name": "Jesse W Reid",
-   "age": "41",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1798579401,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_PATTERSON_JEFFERY_397795",
+   "name": "Jeffery D Patterson",
+   "age": "65",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798662446,
+   "photo": null
+  },
+  {
+   "key": "MKE_HOLLINS_EMON_408236",
+   "name": "Emon V Hollins",
+   "age": "37",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798662444,
+   "photo": null
+  },
+  {
+   "key": "MAR_CAPDEVILLE_SHAWN_2026-12-30",
+   "name": "Shawn Robert Capdeville",
+   "age": "40",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Bail Jumping-Felony",
+   "more": 2,
+   "ts": 1798662176,
+   "photo": "photos/MAR_CAPDEVILLE_SHAWN_2026-12-30.jpg"
+  },
+  {
+   "key": "MAR_GANSKI_MICHELLE_2026-12-30",
+   "name": "Michelle L Ganski",
+   "age": "42",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 1,
+   "ts": 1798661974,
+   "photo": null
+  },
+  {
+   "key": "FDL_KREITLOW_NATHAN_2026-12-30",
+   "name": "Nathan Richard Kreitlow",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Warrant",
+   "more": 0,
+   "ts": 1798661777,
+   "photo": "photos/FDL_KREITLOW_NATHAN_2026-12-30.jpg"
+  },
+  {
+   "key": "FDL_KELLY_ELIJAH_2026-12-30",
+   "name": "Elijah F Kelly",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Warrant",
+   "more": 0,
+   "ts": 1798661776,
+   "photo": "photos/FDL_KELLY_ELIJAH_2026-12-30.jpg"
+  },
   {
    "key": "BALDWIN_PRESTON_2026-12-30",
    "name": "Preston P Baldwin",
@@ -592,7 +658,7 @@
    "age": "38",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "charge": "Resisting or Obstructing an Officer",
    "more": 4,
    "ts": 1798657054,
    "photo": null
