@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-30T10:38:43+00:00",
+ "updated": "2026-12-30T16:08:10+00:00",
  "items": [
+  {
+   "key": "RC_THOMAS_CRAIG_120011077602948",
+   "name": "Craig A Thomas",
+   "age": "54",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Operating While Under the Influence (3rd)",
+   "more": 3,
+   "ts": 1798646663,
+   "photo": "photos/RC_THOMAS_CRAIG_120011077602948.jpg"
+  },
+  {
+   "key": "RC_MEDINALOPEZ_CARLOS_120011077603718",
+   "name": "Carlos I Medina Lopez",
+   "age": "33",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Resisting or Obstructing an Officer",
+   "more": 3,
+   "ts": 1798646661,
+   "photo": "photos/RC_MEDINALOPEZ_CARLOS_120011077603718.jpg"
+  },
+  {
+   "key": "TREM_TYLER_JACOB_3784",
+   "name": "Jacob Timothy Tyler",
+   "age": "31",
+   "county": "Trempealeau County",
+   "region": "southwest",
+   "charge": "Failure to Support Child (<120 Days)",
+   "more": 0,
+   "ts": 1798646636,
+   "photo": "photos/TREM_TYLER_JACOB_3784.jpg"
+  },
+  {
+   "key": "TILLMAN_JUSTIN_2026-12-30",
+   "name": "Justin J Tillman",
+   "age": "36",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Felony",
+   "more": 1,
+   "ts": 1798646631,
+   "photo": null
+  },
+  {
+   "key": "RINGSTAD_NATHANIAL_2026-12-30",
+   "name": "Nathanial J Ringstad",
+   "age": "26",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Resist/Obstruct Officer Causing Injury",
+   "more": 6,
+   "ts": 1798646630,
+   "photo": null
+  },
   {
    "key": "MKE_HAWTHORNE_COREY_297164",
    "name": "Corey Damon Hawthorne",
@@ -167,17 +222,6 @@
    "photo": "photos/MKE_RUCKER_EDWINA_621609.jpg"
   },
   {
-   "key": "MKE_LEE_RICKY_363610",
-   "name": "Ricky Lee",
-   "age": "40",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 4,
-   "ts": 1798617447,
-   "photo": null
-  },
-  {
    "key": "MAR_STANLEY_NICHOLAS_2026-12-29_16778702",
    "name": "Nicholas Joseph Stanley",
    "age": "39",
@@ -198,17 +242,6 @@
    "more": 3,
    "ts": 1798614230,
    "photo": null
-  },
-  {
-   "key": "MKE_CUASCUT_EDWIN_188035",
-   "name": "Edwin Figueroa Cuascut",
-   "age": "61",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1798613851,
-   "photo": "photos/MKE_CUASCUT_EDWIN_188035.jpg"
   },
   {
    "key": "RIES_KAYDEN_2026-12-29",
@@ -495,42 +528,64 @@
    "more": 0,
    "ts": 1798571786,
    "photo": "photos/FDL_PAULIOT_ROBBY_2026-12-29.jpg"
-  },
-  {
-   "key": "CARTER_KAREN_2026-12-29",
-   "name": "Karen Lee Carter",
-   "age": "42",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Felony Retail Theft >$500-$5,000",
-   "more": 0,
-   "ts": 1798571031,
-   "photo": null
-  },
-  {
-   "key": "MIDDLEMAN_CARLOS_2026-12-29",
-   "name": "Carlos J Middleman",
-   "age": "19",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1798571029,
-   "photo": null
-  },
-  {
-   "key": "FDL_MCKINNIS_MIKEYA_2026-12-29",
-   "name": "Mikeya S Mckinnis",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798568185,
-   "photo": "photos/FDL_MCKINNIS_MIKEYA_2026-12-29.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "RC_THOMAS_CRAIG_120011077602948",
+   "name": "Craig A Thomas",
+   "age": "54",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Operating While Under the Influence (3rd)",
+   "more": 3,
+   "ts": 1798646663,
+   "photo": "photos/RC_THOMAS_CRAIG_120011077602948.jpg"
+  },
+  {
+   "key": "RC_MEDINALOPEZ_CARLOS_120011077603718",
+   "name": "Carlos I Medina Lopez",
+   "age": "33",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Resisting or Obstructing an Officer",
+   "more": 3,
+   "ts": 1798646661,
+   "photo": "photos/RC_MEDINALOPEZ_CARLOS_120011077603718.jpg"
+  },
+  {
+   "key": "TREM_TYLER_JACOB_3784",
+   "name": "Jacob Timothy Tyler",
+   "age": "31",
+   "county": "Trempealeau County",
+   "region": "southwest",
+   "charge": "Failure to Support Child (<120 Days)",
+   "more": 0,
+   "ts": 1798646636,
+   "photo": "photos/TREM_TYLER_JACOB_3784.jpg"
+  },
+  {
+   "key": "TILLMAN_JUSTIN_2026-12-30",
+   "name": "Justin J Tillman",
+   "age": "36",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Felony",
+   "more": 1,
+   "ts": 1798646631,
+   "photo": null
+  },
+  {
+   "key": "RINGSTAD_NATHANIAL_2026-12-30",
+   "name": "Nathanial J Ringstad",
+   "age": "26",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Resist/Obstruct Officer Causing Injury",
+   "more": 6,
+   "ts": 1798646630,
+   "photo": null
+  },
   {
    "key": "MKE_HAWTHORNE_COREY_297164",
    "name": "Corey Damon Hawthorne",
@@ -5117,17 +5172,6 @@
    "more": 6,
    "ts": 1798388190,
    "photo": "photos/KEN_GREGORY_MICHAEL_2026-00007097.jpg"
-  },
-  {
-   "key": "TREM_PEREZSANTIZ_CRISTOBOL_6109",
-   "name": "Cristobol Perez Santiz",
-   "age": "37",
-   "county": "Trempealeau County",
-   "region": "southwest",
-   "charge": "Failure to Appear Warrant",
-   "more": 0,
-   "ts": 1798387441,
-   "photo": "photos/TREM_PEREZSANTIZ_CRISTOBOL_6109.jpg"
   },
   {
    "key": "HEILMAN_DANIELLE_2026-12-27",
