@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-30T20:38:41+00:00",
+ "updated": "2026-12-30T21:10:44+00:00",
  "items": [
+  {
+   "key": "RC_WILLIAMS_KEYONTA_120011077616309",
+   "name": "Keyonta Tyrone Williams",
+   "age": "47",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Misdemeanor Battery",
+   "more": 1,
+   "ts": 1798664667,
+   "photo": null
+  },
+  {
+   "key": "RC_FOX_MORGAN_120011077616911",
+   "name": "Morgan Lee Fox",
+   "age": "40",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798664665,
+   "photo": "photos/RC_FOX_MORGAN_120011077616911.jpg"
+  },
+  {
+   "key": "MANGLER_TYLER_2026-12-30",
+   "name": "Tyler J Mangler",
+   "age": "31",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Exp: Hit and Run",
+   "more": 2,
+   "ts": 1798664632,
+   "photo": null
+  },
   {
    "key": "MKE_PATTERSON_JEFFERY_397795",
    "name": "Jeffery D Patterson",
@@ -231,28 +264,6 @@
    "more": 3,
    "ts": 1798655298,
    "photo": "photos/KEN_CRUZ_SAMUEL_2026-00007136.jpg"
-  },
-  {
-   "key": "MKE_ZACHOW_TERRY_177991",
-   "name": "Terry William Zachow",
-   "age": "65",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1798655255,
-   "photo": null
-  },
-  {
-   "key": "MKE_RODRIGUEZ_WILLIAM_351966",
-   "name": "William J Rodriguez",
-   "age": "37",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Possession of Cocaine/Coca",
-   "more": 0,
-   "ts": 1798655253,
-   "photo": "photos/MKE_RODRIGUEZ_WILLIAM_351966.jpg"
   },
   {
    "key": "MAR_ZWECK_RYAN_2026-12-30",
@@ -517,20 +528,42 @@
    "more": 3,
    "ts": 1798589032,
    "photo": null
-  },
-  {
-   "key": "FDL_KUBERA_SARAH_2026-12-29",
-   "name": "Sarah Lee Kubera",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Felony Bail Jumping",
-   "more": 2,
-   "ts": 1798582572,
-   "photo": "photos/FDL_KUBERA_SARAH_2026-12-29.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "RC_WILLIAMS_KEYONTA_120011077616309",
+   "name": "Keyonta Tyrone Williams",
+   "age": "47",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Misdemeanor Battery",
+   "more": 1,
+   "ts": 1798664667,
+   "photo": null
+  },
+  {
+   "key": "RC_FOX_MORGAN_120011077616911",
+   "name": "Morgan Lee Fox",
+   "age": "40",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798664665,
+   "photo": "photos/RC_FOX_MORGAN_120011077616911.jpg"
+  },
+  {
+   "key": "MANGLER_TYLER_2026-12-30",
+   "name": "Tyler J Mangler",
+   "age": "31",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Exp: Hit and Run",
+   "more": 2,
+   "ts": 1798664632,
+   "photo": null
+  },
   {
    "key": "MKE_PATTERSON_JEFFERY_397795",
    "name": "Jeffery D Patterson",
@@ -4200,8 +4233,8 @@
    "age": "23",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
+   "charge": "Possession of Firearm - Adjudicated Delinquent",
+   "more": 1,
    "ts": 1798504056,
    "photo": "photos/MKE_POPE_DESHUNTAY_649040.jpg"
   },
