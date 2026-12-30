@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-30T00:37:26+00:00",
+ "updated": "2026-12-30T01:38:43+00:00",
  "items": [
+  {
+   "key": "DOU_RENAUD_JAMIE_2026-12-29",
+   "name": "Jamie R Renaud",
+   "age": "55",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Warrant Arrest",
+   "more": 2,
+   "ts": 1798593400,
+   "photo": null
+  },
+  {
+   "key": "RC_WILLIAMS_JAMES_120011077593998",
+   "name": "James Henry Williams",
+   "age": "62",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798592659,
+   "photo": "photos/RC_WILLIAMS_JAMES_120011077593998.jpg"
+  },
+  {
+   "key": "RC_CAGLE_JASON_120011077594016",
+   "name": "Jason Earl Cagle",
+   "age": "45",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798592658,
+   "photo": "photos/RC_CAGLE_JASON_120011077594016.jpg"
+  },
+  {
+   "key": "MKE_HOWARD_MASON_622539",
+   "name": "Mason D Howard",
+   "age": "39",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (2nd)",
+   "more": 2,
+   "ts": 1798592247,
+   "photo": null
+  },
   {
    "key": "MKE_BRAND_LOVELL_298004",
    "name": "Lovell Brand",
@@ -29,8 +73,8 @@
    "age": "19",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 6,
    "ts": 1798590448,
    "photo": null
   },
@@ -84,8 +128,8 @@
    "age": "44",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 1,
    "ts": 1798589067,
    "photo": "photos/RC_RIVERA_RACHEL_120011077592492.jpg"
   },
@@ -183,21 +227,10 @@
    "age": "19",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 1,
    "ts": 1798585453,
    "photo": "photos/RC_KING_ENIYAH_120011077591302.jpg"
-  },
-  {
-   "key": "MKE_RUCKERETAL_EDWINA_621609",
-   "name": "Edwina Rucker ET AL",
-   "age": "49",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1798585048,
-   "photo": null
   },
   {
    "key": "FDL_KUBERA_SARAH_2026-12-29",
@@ -209,28 +242,6 @@
    "more": 2,
    "ts": 1798582572,
    "photo": "photos/FDL_KUBERA_SARAH_2026-12-29.jpg"
-  },
-  {
-   "key": "RC_KOTKE_JEFFREY_120011077589203",
-   "name": "Jeffrey Richard Kotke",
-   "age": "47",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798581857,
-   "photo": "photos/RC_KOTKE_JEFFREY_120011077589203.jpg"
-  },
-  {
-   "key": "RC_MCKINNIE_AUGUSTUS_120011077589308",
-   "name": "Augustus Gerald Mckinnie",
-   "age": "46",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798581856,
-   "photo": "photos/RC_MCKINNIE_AUGUSTUS_120011077589308.jpg"
   },
   {
    "key": "LEZINE_JAXERYUS_2026-12-29",
@@ -517,20 +528,53 @@
    "more": 0,
    "ts": 1798532208,
    "photo": "photos/DOU_MEYER_CHAD_2026-12-29.jpg"
-  },
-  {
-   "key": "FDL_HAMMES_TERESA_2026-12-29_26SO3264",
-   "name": "Teresa Marie Hammes",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Criminal Trespass - Dwelling",
-   "more": 3,
-   "ts": 1798528645,
-   "photo": "photos/FDL_HAMMES_TERESA_2026-12-29_26SO3264.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "DOU_RENAUD_JAMIE_2026-12-29",
+   "name": "Jamie R Renaud",
+   "age": "55",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Warrant Arrest",
+   "more": 2,
+   "ts": 1798593400,
+   "photo": null
+  },
+  {
+   "key": "RC_WILLIAMS_JAMES_120011077593998",
+   "name": "James Henry Williams",
+   "age": "62",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798592659,
+   "photo": "photos/RC_WILLIAMS_JAMES_120011077593998.jpg"
+  },
+  {
+   "key": "RC_CAGLE_JASON_120011077594016",
+   "name": "Jason Earl Cagle",
+   "age": "45",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798592658,
+   "photo": "photos/RC_CAGLE_JASON_120011077594016.jpg"
+  },
+  {
+   "key": "MKE_HOWARD_MASON_622539",
+   "name": "Mason D Howard",
+   "age": "39",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "OWI (2nd)",
+   "more": 2,
+   "ts": 1798592247,
+   "photo": null
+  },
   {
    "key": "MKE_BRAND_LOVELL_298004",
    "name": "Lovell Brand",
@@ -559,8 +603,8 @@
    "age": "19",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 6,
    "ts": 1798590448,
    "photo": null
   },
@@ -614,8 +658,8 @@
    "age": "44",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 1,
    "ts": 1798589067,
    "photo": "photos/RC_RIVERA_RACHEL_120011077592492.jpg"
   },
@@ -713,8 +757,8 @@
    "age": "19",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 1,
    "ts": 1798585453,
    "photo": "photos/RC_KING_ENIYAH_120011077591302.jpg"
   },
@@ -768,7 +812,7 @@
    "age": "26",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Intimidate Victim/Threaten Force, etc.",
+   "charge": "Strangulation and Suffocation",
    "more": 14,
    "ts": 1798581455,
    "photo": null
@@ -3672,7 +3716,7 @@
    "age": "21",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
+   "charge": "2nd-Degree Recklessly Endangering Safety",
    "more": 1,
    "ts": 1798475268,
    "photo": "photos/MKE_JOHNSON_KAREEM_649030.jpg"
@@ -4464,8 +4508,8 @@
    "age": "19",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 6,
+   "charge": "Intimidate Victim/Domestic Abuse Crime",
+   "more": 10,
    "ts": 1798396050,
    "photo": "photos/MKE_GIBBS_MALEEK_638759.jpg"
   },
@@ -4739,8 +4783,8 @@
    "age": "35",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
+   "charge": "Habitual Criminality",
+   "more": 3,
    "ts": 1798365462,
    "photo": "photos/MKE_SISONGKHAM_JOE_372567.jpg"
   },
