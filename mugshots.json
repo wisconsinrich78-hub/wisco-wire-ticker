@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-30T02:38:42+00:00",
+ "updated": "2026-12-30T03:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_ROSS_JAMES_253225",
+   "name": "James L Ross",
+   "age": "54",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1798601249,
+   "photo": null
+  },
+  {
+   "key": "MAR_STANLEY_NICHOLAS_2026-12-29",
+   "name": "Nicholas Joseph Stanley",
+   "age": "39",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Substantial Battery",
+   "more": 0,
+   "ts": 1798600451,
+   "photo": "photos/MAR_STANLEY_NICHOLAS_2026-12-29.jpg"
+  },
+  {
+   "key": "MAR_MOUA_ANGEL_2026-12-29_1213413",
+   "name": "Angel Xou Moua",
+   "age": "36",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798600387,
+   "photo": "photos/MAR_MOUA_ANGEL_2026-12-29_1213413.jpg"
+  },
+  {
+   "key": "MAR_CAPDEVILLE_SHAWN_2026-12-29",
+   "name": "Shawn Robert Capdeville",
+   "age": "40",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Bail Jumping-Felony",
+   "more": 0,
+   "ts": 1798600272,
+   "photo": "photos/MAR_CAPDEVILLE_SHAWN_2026-12-29.jpg"
+  },
+  {
+   "key": "KEN_CLYNE_NEIL_2026-00007132",
+   "name": "Neil Hamilton Clyne",
+   "age": "21",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798600101,
+   "photo": null
+  },
   {
    "key": "MKE_JOHNSON_JAEQUAN_649055",
    "name": "Jaequan D Johnson",
@@ -98,7 +153,7 @@
    "charge": "Failure to Support",
    "more": 0,
    "ts": 1798590453,
-   "photo": null
+   "photo": "photos/MKE_BRAND_LOVELL_298004.jpg"
   },
   {
    "key": "MKE_ROBINSON_DARLON_649053",
@@ -120,7 +175,7 @@
    "charge": "Charges Pending",
    "more": 6,
    "ts": 1798590448,
-   "photo": null
+   "photo": "photos/MKE_NEWMAN_TERRELL_649054.jpg"
   },
   {
    "key": "MAR_LAMPKIN_ADAM_2026-12-29",
@@ -231,28 +286,6 @@
    "more": 5,
    "ts": 1798585994,
    "photo": "photos/KEN_HERNANDEZJUAREZ_EDVIN_2026-00007121.jpg"
-  },
-  {
-   "key": "KEN_CATALAN_JESUS_2026-00007125",
-   "name": "Jesus Catalan",
-   "age": "34",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Warrant Other Agency - Out of County",
-   "more": 10,
-   "ts": 1798585890,
-   "photo": "photos/KEN_CATALAN_JESUS_2026-00007125.jpg"
-  },
-  {
-   "key": "RC_HARRIS_ANTHONY_120011077590699",
-   "name": "Anthony Montel Harris",
-   "age": "32",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Failure to Report to Jail",
-   "more": 0,
-   "ts": 1798585456,
-   "photo": "photos/RC_HARRIS_ANTHONY_120011077590699.jpg"
   },
   {
    "key": "FDL_KUBERA_SARAH_2026-12-29",
@@ -495,42 +528,64 @@
    "more": 1,
    "ts": 1798560966,
    "photo": "photos/FDL_GALLOWAY_ANDREA_2026-12-29.jpg"
-  },
-  {
-   "key": "TREM_HORTON_ROBERT_6253",
-   "name": "Robert Earl Horton",
-   "age": "26",
-   "county": "Trempealeau County",
-   "region": "southwest",
-   "charge": "Misdemeanor Battery",
-   "more": 6,
-   "ts": 1798560241,
-   "photo": "photos/TREM_HORTON_ROBERT_6253.jpg"
-  },
-  {
-   "key": "GRIFFIN_GARY_2026-12-29",
-   "name": "Gary M Griffin",
-   "age": "63",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 1,
-   "ts": 1798560236,
-   "photo": null
-  },
-  {
-   "key": "FELTEN_DEVIN_2026-12-29",
-   "name": "Devin D Felten",
-   "age": "40",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 1,
-   "ts": 1798560235,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_ROSS_JAMES_253225",
+   "name": "James L Ross",
+   "age": "54",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1798601249,
+   "photo": null
+  },
+  {
+   "key": "MAR_STANLEY_NICHOLAS_2026-12-29",
+   "name": "Nicholas Joseph Stanley",
+   "age": "39",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Substantial Battery",
+   "more": 0,
+   "ts": 1798600451,
+   "photo": "photos/MAR_STANLEY_NICHOLAS_2026-12-29.jpg"
+  },
+  {
+   "key": "MAR_MOUA_ANGEL_2026-12-29_1213413",
+   "name": "Angel Xou Moua",
+   "age": "36",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798600387,
+   "photo": "photos/MAR_MOUA_ANGEL_2026-12-29_1213413.jpg"
+  },
+  {
+   "key": "MAR_CAPDEVILLE_SHAWN_2026-12-29",
+   "name": "Shawn Robert Capdeville",
+   "age": "40",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Bail Jumping-Felony",
+   "more": 0,
+   "ts": 1798600272,
+   "photo": "photos/MAR_CAPDEVILLE_SHAWN_2026-12-29.jpg"
+  },
+  {
+   "key": "KEN_CLYNE_NEIL_2026-00007132",
+   "name": "Neil Hamilton Clyne",
+   "age": "21",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798600101,
+   "photo": null
+  },
   {
    "key": "MKE_JOHNSON_JAEQUAN_649055",
    "name": "Jaequan D Johnson",
@@ -628,7 +683,7 @@
    "charge": "Failure to Support",
    "more": 0,
    "ts": 1798590453,
-   "photo": null
+   "photo": "photos/MKE_BRAND_LOVELL_298004.jpg"
   },
   {
    "key": "MKE_ROBINSON_DARLON_649053",
@@ -650,7 +705,7 @@
    "charge": "Charges Pending",
    "more": 6,
    "ts": 1798590448,
-   "photo": null
+   "photo": "photos/MKE_NEWMAN_TERRELL_649054.jpg"
   },
   {
    "key": "MAR_LAMPKIN_ADAM_2026-12-29",
