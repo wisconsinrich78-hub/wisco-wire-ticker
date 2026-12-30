@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-30T08:38:42+00:00",
+ "updated": "2026-12-30T09:38:45+00:00",
  "items": [
+  {
+   "key": "MKE_GRAY_DEMARIO_511319",
+   "name": "Demario D Gray",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 5,
+   "ts": 1798622843,
+   "photo": null
+  },
+  {
+   "key": "DOU_PETERSON_MICHAEL_2026-12-30",
+   "name": "Michael B Peterson",
+   "age": "22",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Resisting/Obstructing",
+   "more": 0,
+   "ts": 1798622202,
+   "photo": "photos/DOU_PETERSON_MICHAEL_2026-12-30.jpg"
+  },
+  {
+   "key": "KEN_WILLIAMS_DEJUAN_2026-00007134",
+   "name": "DEJUAN Junior WILLIAMS",
+   "age": "30",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Stalking",
+   "more": 0,
+   "ts": 1798621864,
+   "photo": "photos/KEN_WILLIAMS_DEJUAN_2026-00007134.jpg"
+  },
+  {
+   "key": "KEN_STANKUS_KELLY_2026-00007137",
+   "name": "Kelly Marie Stankus",
+   "age": "51",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Possession of Drug Paraphernalia",
+   "more": 1,
+   "ts": 1798621534,
+   "photo": "photos/KEN_STANKUS_KELLY_2026-00007137.jpg"
+  },
+  {
+   "key": "KEN_SCOTT_EPSTEIN_2026-00007124",
+   "name": "Epstein Dejesus Scott",
+   "age": "51",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Return on Writ",
+   "more": 0,
+   "ts": 1798621187,
+   "photo": "photos/KEN_SCOTT_EPSTEIN_2026-00007124.jpg"
+  },
+  {
+   "key": "KEN_PAGANVELAZQUEZ_GEORGE_2026-00007140",
+   "name": "George Mark Pagan-Velazquez",
+   "age": "23",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Warrant Other Agency - Out of County",
+   "more": 1,
+   "ts": 1798620873,
+   "photo": "photos/KEN_PAGANVELAZQUEZ_GEORGE_2026-00007140.jpg"
+  },
+  {
+   "key": "KEN_LOPEZ_RICARDO_2026-00007141",
+   "name": "Ricardo Lopez",
+   "age": "40",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "OWI (2nd)",
+   "more": 0,
+   "ts": 1798620623,
+   "photo": "photos/KEN_LOPEZ_RICARDO_2026-00007141.jpg"
+  },
+  {
+   "key": "KEN_LAMOTHE_JAMES_2026-00007123",
+   "name": "James Michael Lamothe",
+   "age": "64",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Return on Writ",
+   "more": 0,
+   "ts": 1798620243,
+   "photo": "photos/KEN_LAMOTHE_JAMES_2026-00007123.jpg"
+  },
   {
    "key": "KEN_GARCIA_AMANDA_2026-00007127",
    "name": "Amanda Garcia",
@@ -156,17 +244,6 @@
    "photo": null
   },
   {
-   "key": "MKE_ROSS_JAMES_253225",
-   "name": "James L Ross",
-   "age": "54",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1798601249,
-   "photo": "photos/MKE_ROSS_JAMES_253225.jpg"
-  },
-  {
    "key": "MAR_STANLEY_NICHOLAS_2026-12-29",
    "name": "Nicholas Joseph Stanley",
    "age": "39",
@@ -200,28 +277,6 @@
    "photo": "photos/MAR_CAPDEVILLE_SHAWN_2026-12-29.jpg"
   },
   {
-   "key": "KEN_CLYNE_NEIL_2026-00007132",
-   "name": "Neil Hamilton Clyne",
-   "age": "21",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798600101,
-   "photo": null
-  },
-  {
-   "key": "MKE_JOHNSON_JAEQUAN_649055",
-   "name": "Jaequan D Johnson",
-   "age": "19",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1798597644,
-   "photo": "photos/MKE_JOHNSON_JAEQUAN_649055.jpg"
-  },
-  {
    "key": "FDL_ROBINSONI_DANIEL_2026-12-29",
    "name": "Daniel Jay Robinson I",
    "age": "",
@@ -231,17 +286,6 @@
    "more": 0,
    "ts": 1798596987,
    "photo": "photos/FDL_ROBINSONI_DANIEL_2026-12-29.jpg"
-  },
-  {
-   "key": "RC_BOWEN_ZIONAH_120011077595945",
-   "name": "Zionah A Bowen",
-   "age": "22",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 1,
-   "ts": 1798596261,
-   "photo": "photos/RC_BOWEN_ZIONAH_120011077595945.jpg"
   },
   {
    "key": "HOU_CRAWFORD_ISAACJAMES_6375",
@@ -264,39 +308,6 @@
    "more": 2,
    "ts": 1798593400,
    "photo": null
-  },
-  {
-   "key": "RC_WILLIAMS_JAMES_120011077593998",
-   "name": "James Henry Williams",
-   "age": "62",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct - Causing a Disturbance",
-   "more": 0,
-   "ts": 1798592659,
-   "photo": "photos/RC_WILLIAMS_JAMES_120011077593998.jpg"
-  },
-  {
-   "key": "RC_CAGLE_JASON_120011077594016",
-   "name": "Jason Earl Cagle",
-   "age": "45",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Keep Open Intoxicants in MV",
-   "more": 2,
-   "ts": 1798592658,
-   "photo": "photos/RC_CAGLE_JASON_120011077594016.jpg"
-  },
-  {
-   "key": "MKE_HOWARD_MASON_622539",
-   "name": "Mason D Howard",
-   "age": "39",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Operating While Revoked (Rev due to alc/contr subst/refusal)",
-   "more": 2,
-   "ts": 1798592247,
-   "photo": "photos/MKE_HOWARD_MASON_622539.jpg"
   },
   {
    "key": "MAR_LAMPKIN_ADAM_2026-12-29",
@@ -475,17 +486,6 @@
    "photo": "photos/MAR_PORATH_JENNY_2026-12-29.jpg"
   },
   {
-   "key": "MAR_PRUE_MICHAEL_2026-12-29",
-   "name": "Michael Joseph Prue",
-   "age": "53",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1798571984,
-   "photo": "photos/MAR_PRUE_MICHAEL_2026-12-29.jpg"
-  },
-  {
    "key": "FDL_PAULIOT_ROBBY_2026-12-29",
    "name": "Robby James Pauliot",
    "age": "",
@@ -531,6 +531,94 @@
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_GRAY_DEMARIO_511319",
+   "name": "Demario D Gray",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 5,
+   "ts": 1798622843,
+   "photo": null
+  },
+  {
+   "key": "DOU_PETERSON_MICHAEL_2026-12-30",
+   "name": "Michael B Peterson",
+   "age": "22",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Resisting/Obstructing",
+   "more": 0,
+   "ts": 1798622202,
+   "photo": "photos/DOU_PETERSON_MICHAEL_2026-12-30.jpg"
+  },
+  {
+   "key": "KEN_WILLIAMS_DEJUAN_2026-00007134",
+   "name": "DEJUAN Junior WILLIAMS",
+   "age": "30",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Stalking",
+   "more": 0,
+   "ts": 1798621864,
+   "photo": "photos/KEN_WILLIAMS_DEJUAN_2026-00007134.jpg"
+  },
+  {
+   "key": "KEN_STANKUS_KELLY_2026-00007137",
+   "name": "Kelly Marie Stankus",
+   "age": "51",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Possession of Drug Paraphernalia",
+   "more": 1,
+   "ts": 1798621534,
+   "photo": "photos/KEN_STANKUS_KELLY_2026-00007137.jpg"
+  },
+  {
+   "key": "KEN_SCOTT_EPSTEIN_2026-00007124",
+   "name": "Epstein Dejesus Scott",
+   "age": "51",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Return on Writ",
+   "more": 0,
+   "ts": 1798621187,
+   "photo": "photos/KEN_SCOTT_EPSTEIN_2026-00007124.jpg"
+  },
+  {
+   "key": "KEN_PAGANVELAZQUEZ_GEORGE_2026-00007140",
+   "name": "George Mark Pagan-Velazquez",
+   "age": "23",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Warrant Other Agency - Out of County",
+   "more": 1,
+   "ts": 1798620873,
+   "photo": "photos/KEN_PAGANVELAZQUEZ_GEORGE_2026-00007140.jpg"
+  },
+  {
+   "key": "KEN_LOPEZ_RICARDO_2026-00007141",
+   "name": "Ricardo Lopez",
+   "age": "40",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "OWI (2nd)",
+   "more": 0,
+   "ts": 1798620623,
+   "photo": "photos/KEN_LOPEZ_RICARDO_2026-00007141.jpg"
+  },
+  {
+   "key": "KEN_LAMOTHE_JAMES_2026-00007123",
+   "name": "James Michael Lamothe",
+   "age": "64",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Return on Writ",
+   "more": 0,
+   "ts": 1798620243,
+   "photo": "photos/KEN_LAMOTHE_JAMES_2026-00007123.jpg"
+  },
   {
    "key": "KEN_GARCIA_AMANDA_2026-00007127",
    "name": "Amanda Garcia",
@@ -5042,39 +5130,6 @@
    "photo": "photos/MKE_SISONGKHAM_JOE_372567.jpg"
   },
   {
-   "key": "MKE_SOWELL_LENIS_263155",
-   "name": "Lenis Leonard Sowell",
-   "age": "54",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1798363649,
-   "photo": "photos/MKE_SOWELL_LENIS_263155.jpg"
-  },
-  {
-   "key": "MKE_ELLIS_ROBERT_387047",
-   "name": "Robert Antonio Ellis",
-   "age": "36",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1798363647,
-   "photo": "photos/MKE_ELLIS_ROBERT_387047.jpg"
-  },
-  {
-   "key": "MKE_ELLIS_KENYATA_608422",
-   "name": "Kenyata D Ellis",
-   "age": "28",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1798363646,
-   "photo": "photos/MKE_ELLIS_KENYATA_608422.jpg"
-  },
-  {
    "key": "MAR_TUCKER_TAYLOR_2026-12-27",
    "name": "Taylor James Tucker",
    "age": "19",
@@ -5083,39 +5138,6 @@
    "charge": "Battery - Simple Assault",
    "more": 0,
    "ts": 1798363160,
-   "photo": null
-  },
-  {
-   "key": "FDL_WILSON_JOHN_2026-12-27",
-   "name": "John Charles Wilson",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1798363003,
-   "photo": "photos/FDL_WILSON_JOHN_2026-12-27.jpg"
-  },
-  {
-   "key": "DOU_LATSCHER_DOUGLAS_2026-12-27",
-   "name": "Douglas J Latscher",
-   "age": "23",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "OWI Alcohol or Drugs",
-   "more": 1,
-   "ts": 1798362966,
-   "photo": "photos/DOU_LATSCHER_DOUGLAS_2026-12-27.jpg"
-  },
-  {
-   "key": "KEN_COSEY_CHRISTOPHER_2026-00007096",
-   "name": "CHRISTOPHER A Junior COSEY",
-   "age": "27",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Bail Jumping-Felony",
-   "more": 1,
-   "ts": 1798362648,
    "photo": null
   },
   {
