@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-30T21:38:42+00:00",
+ "updated": "2026-12-30T22:14:33+00:00",
  "items": [
+  {
+   "key": "MKE_BROWN_KEVIONNA_649065",
+   "name": "Kevionna S Brown",
+   "age": "21",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798667864,
+   "photo": null
+  },
+  {
+   "key": "MKE_TORRE_ANGELA_2057215",
+   "name": "Angela Rose Torre",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798667861,
+   "photo": null
+  },
   {
    "key": "MKE_TATE_DENISHA_649064",
    "name": "Denisha D Tate",
@@ -51,8 +73,8 @@
    "age": "40",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Resisting or Obstructing an Officer",
+   "more": 1,
    "ts": 1798664665,
    "photo": "photos/RC_FOX_MORGAN_120011077616911.jpg"
   },
@@ -194,7 +216,7 @@
    "age": "38",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "charge": "Resisting or Obstructing an Officer",
    "more": 4,
    "ts": 1798657054,
    "photo": null
@@ -264,28 +286,6 @@
    "more": 0,
    "ts": 1798655512,
    "photo": "photos/KEN_LAMOTHE_JAMES_2026-00007123.jpg"
-  },
-  {
-   "key": "KEN_KIRBY_JAMES_2026-00007142",
-   "name": "James Robert Kirby",
-   "age": "47",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Failure to Stop for Flashing Red Signal",
-   "more": 5,
-   "ts": 1798655439,
-   "photo": "photos/KEN_KIRBY_JAMES_2026-00007142.jpg"
-  },
-  {
-   "key": "KEN_GARCIA_AMANDA_2026-00007127",
-   "name": "Amanda Garcia",
-   "age": "35",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Battery",
-   "more": 2,
-   "ts": 1798655367,
-   "photo": "photos/KEN_GARCIA_AMANDA_2026-00007127.jpg"
   },
   {
    "key": "MAR_ZWECK_RYAN_2026-12-30",
@@ -532,6 +532,28 @@
  ],
  "all_items": [
   {
+   "key": "MKE_BROWN_KEVIONNA_649065",
+   "name": "Kevionna S Brown",
+   "age": "21",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798667864,
+   "photo": null
+  },
+  {
+   "key": "MKE_TORRE_ANGELA_2057215",
+   "name": "Angela Rose Torre",
+   "age": "35",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798667861,
+   "photo": null
+  },
+  {
    "key": "MKE_TATE_DENISHA_649064",
    "name": "Denisha D Tate",
    "age": "42",
@@ -581,8 +603,8 @@
    "age": "40",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Resisting or Obstructing an Officer",
+   "more": 1,
    "ts": 1798664665,
    "photo": "photos/RC_FOX_MORGAN_120011077616911.jpg"
   },
@@ -724,7 +746,7 @@
    "age": "38",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Possession of Firearm - Convicted Felon in this State",
+   "charge": "Resisting or Obstructing an Officer",
    "more": 4,
    "ts": 1798657054,
    "photo": null
