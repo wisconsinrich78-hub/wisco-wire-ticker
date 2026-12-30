@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-30T01:38:43+00:00",
+ "updated": "2026-12-30T02:38:42+00:00",
  "items": [
+  {
+   "key": "MKE_JOHNSON_JAEQUAN_649055",
+   "name": "Jaequan D Johnson",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1798597644,
+   "photo": null
+  },
+  {
+   "key": "FDL_ROBINSONI_DANIEL_2026-12-29",
+   "name": "Daniel Jay Robinson I",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Writ",
+   "more": 0,
+   "ts": 1798596987,
+   "photo": "photos/FDL_ROBINSONI_DANIEL_2026-12-29.jpg"
+  },
+  {
+   "key": "RC_BOWEN_ZIONAH_120011077595945",
+   "name": "Zionah A Bowen",
+   "age": "22",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798596261,
+   "photo": "photos/RC_BOWEN_ZIONAH_120011077595945.jpg"
+  },
+  {
+   "key": "HOU_CRAWFORD_ISAACJAMES_6375",
+   "name": "Isaac James Crawford",
+   "age": "33",
+   "county": "Houston County, MN",
+   "region": "southwest",
+   "charge": "Domestic Assault-GM-Subsequent Violation (1-Court Pending)",
+   "more": 1,
+   "ts": 1798596237,
+   "photo": "photos/HOU_CRAWFORD_ISAACJAMES_6375.jpg"
+  },
   {
    "key": "DOU_RENAUD_JAMIE_2026-12-29",
    "name": "Jamie R Renaud",
@@ -40,10 +84,10 @@
    "age": "39",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "OWI (2nd)",
+   "charge": "Operating While Revoked (Rev due to alc/contr subst/refusal)",
    "more": 2,
    "ts": 1798592247,
-   "photo": null
+   "photo": "photos/MKE_HOWARD_MASON_622539.jpg"
   },
   {
    "key": "MKE_BRAND_LOVELL_298004",
@@ -209,28 +253,6 @@
    "more": 0,
    "ts": 1798585456,
    "photo": "photos/RC_HARRIS_ANTHONY_120011077590699.jpg"
-  },
-  {
-   "key": "RC_WASHINGTON_LENEYA_120011077591220",
-   "name": "Leneya Washington",
-   "age": "F",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798585454,
-   "photo": null
-  },
-  {
-   "key": "RC_KING_ENIYAH_120011077591302",
-   "name": "Eniyah Charne King",
-   "age": "19",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct - Causing a Disturbance",
-   "more": 1,
-   "ts": 1798585453,
-   "photo": "photos/RC_KING_ENIYAH_120011077591302.jpg"
   },
   {
    "key": "FDL_KUBERA_SARAH_2026-12-29",
@@ -506,31 +528,53 @@
    "more": 1,
    "ts": 1798560235,
    "photo": null
-  },
-  {
-   "key": "STACH_ROBERT_2026-12-29",
-   "name": "Robert F Stach",
-   "age": "54",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 1,
-   "ts": 1798560233,
-   "photo": "photos/STACH_ROBERT_2026-12-29.jpg"
-  },
-  {
-   "key": "DOU_MEYER_CHAD_2026-12-29",
-   "name": "Chad M Meyer",
-   "age": "53",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1798532208,
-   "photo": "photos/DOU_MEYER_CHAD_2026-12-29.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_JOHNSON_JAEQUAN_649055",
+   "name": "Jaequan D Johnson",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1798597644,
+   "photo": null
+  },
+  {
+   "key": "FDL_ROBINSONI_DANIEL_2026-12-29",
+   "name": "Daniel Jay Robinson I",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Writ",
+   "more": 0,
+   "ts": 1798596987,
+   "photo": "photos/FDL_ROBINSONI_DANIEL_2026-12-29.jpg"
+  },
+  {
+   "key": "RC_BOWEN_ZIONAH_120011077595945",
+   "name": "Zionah A Bowen",
+   "age": "22",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798596261,
+   "photo": "photos/RC_BOWEN_ZIONAH_120011077595945.jpg"
+  },
+  {
+   "key": "HOU_CRAWFORD_ISAACJAMES_6375",
+   "name": "Isaac James Crawford",
+   "age": "33",
+   "county": "Houston County, MN",
+   "region": "southwest",
+   "charge": "Domestic Assault-GM-Subsequent Violation (1-Court Pending)",
+   "more": 1,
+   "ts": 1798596237,
+   "photo": "photos/HOU_CRAWFORD_ISAACJAMES_6375.jpg"
+  },
   {
    "key": "DOU_RENAUD_JAMIE_2026-12-29",
    "name": "Jamie R Renaud",
@@ -570,10 +614,10 @@
    "age": "39",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "OWI (2nd)",
+   "charge": "Operating While Revoked (Rev due to alc/contr subst/refusal)",
    "more": 2,
    "ts": 1798592247,
-   "photo": null
+   "photo": "photos/MKE_HOWARD_MASON_622539.jpg"
   },
   {
    "key": "MKE_BRAND_LOVELL_298004",
@@ -771,7 +815,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798585048,
-   "photo": null
+   "photo": "photos/MKE_RUCKERETAL_EDWINA_621609.jpg"
   },
   {
    "key": "FDL_KUBERA_SARAH_2026-12-29",
@@ -815,7 +859,7 @@
    "charge": "Strangulation and Suffocation",
    "more": 14,
    "ts": 1798581455,
-   "photo": null
+   "photo": "photos/MKE_PARKER_LORENZO_612095.jpg"
   },
   {
    "key": "LEZINE_JAXERYUS_2026-12-29",
