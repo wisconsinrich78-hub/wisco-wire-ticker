@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-31T04:38:43+00:00",
+ "updated": "2026-12-31T05:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_HILL_KEVIN_353330",
+   "name": "Kevin Cortez Hill",
+   "age": "39",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Strangulation and Suffocation",
+   "more": 6,
+   "ts": 1798694853,
+   "photo": null
+  },
+  {
+   "key": "MKE_JONES_NAVARRIO_410455",
+   "name": "Navarrio Jones",
+   "age": "34",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798694850,
+   "photo": null
+  },
+  {
+   "key": "MKE_WILLIAMS_MAURESSE_642172",
+   "name": "Mauresse Lamar Williams",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1798694848,
+   "photo": null
+  },
+  {
+   "key": "FDL_HERNANDEZ_JUSTIN_2026-12-30",
+   "name": "Justin Xavier Hernandez",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798694170,
+   "photo": "photos/FDL_HERNANDEZ_JUSTIN_2026-12-30.jpg"
+  },
+  {
+   "key": "FDL_HODOFF_DUSTIN_2026-12-30",
+   "name": "Dustin Victor Hodoff",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798694170,
+   "photo": "photos/FDL_HODOFF_DUSTIN_2026-12-30.jpg"
+  },
   {
    "key": "DOU_LEVOS_MELISSA_2026-12-30",
    "name": "Melissa L Levos",
@@ -244,39 +299,6 @@
    "photo": "photos/MAR_DEVINE_MARY_2026-12-30_612114.jpg"
   },
   {
-   "key": "RC_ASHMORE_RANDY_120011077619980",
-   "name": "Randy Isaiah Ashmore",
-   "age": "30",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct - Causing a Disturbance",
-   "more": 1,
-   "ts": 1798675466,
-   "photo": null
-  },
-  {
-   "key": "RC_BOYLE_JENNIFER_120011077620266",
-   "name": "Jennifer Lynn Boyle",
-   "age": "42",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798675464,
-   "photo": "photos/RC_BOYLE_JENNIFER_120011077620266.jpg"
-  },
-  {
-   "key": "MKE_DETTMANN_TROY_647273",
-   "name": "Troy Steven Dettmann",
-   "age": "17",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 6,
-   "ts": 1798673248,
-   "photo": "photos/MKE_DETTMANN_TROY_647273.jpg"
-  },
-  {
    "key": "DOU_KAPTONAK_ALEXANDER_2026-12-30",
    "name": "Alexander R Kaptonak",
    "age": "31",
@@ -506,31 +528,64 @@
    "more": 3,
    "ts": 1798614230,
    "photo": null
-  },
-  {
-   "key": "RIES_KAYDEN_2026-12-29",
-   "name": "Kayden J Ries",
-   "age": "22",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "2nd Degree Recklessly Endangering Safety",
-   "more": 2,
-   "ts": 1798608202,
-   "photo": null
-  },
-  {
-   "key": "UPCHURCH_DARIUS_2026-12-29",
-   "name": "Darius M Upchurch",
-   "age": "47",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Out of State Warrant",
-   "more": 1,
-   "ts": 1798603431,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_HILL_KEVIN_353330",
+   "name": "Kevin Cortez Hill",
+   "age": "39",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Strangulation and Suffocation",
+   "more": 6,
+   "ts": 1798694853,
+   "photo": null
+  },
+  {
+   "key": "MKE_JONES_NAVARRIO_410455",
+   "name": "Navarrio Jones",
+   "age": "34",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798694850,
+   "photo": null
+  },
+  {
+   "key": "MKE_WILLIAMS_MAURESSE_642172",
+   "name": "Mauresse Lamar Williams",
+   "age": "18",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1798694848,
+   "photo": null
+  },
+  {
+   "key": "FDL_HERNANDEZ_JUSTIN_2026-12-30",
+   "name": "Justin Xavier Hernandez",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798694170,
+   "photo": "photos/FDL_HERNANDEZ_JUSTIN_2026-12-30.jpg"
+  },
+  {
+   "key": "FDL_HODOFF_DUSTIN_2026-12-30",
+   "name": "Dustin Victor Hodoff",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798694170,
+   "photo": "photos/FDL_HODOFF_DUSTIN_2026-12-30.jpg"
+  },
   {
    "key": "DOU_LEVOS_MELISSA_2026-12-30",
    "name": "Melissa L Levos",
