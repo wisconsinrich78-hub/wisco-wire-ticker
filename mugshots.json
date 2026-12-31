@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-31T00:38:44+00:00",
+ "updated": "2026-12-31T01:38:43+00:00",
  "items": [
+  {
+   "key": "DOU_BOTHUN_PAUL_2026-12-30",
+   "name": "Paul T Bothun",
+   "age": "39",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Child Abuse or Neglect",
+   "more": 1,
+   "ts": 1798679805,
+   "photo": "photos/DOU_BOTHUN_PAUL_2026-12-30.jpg"
+  },
+  {
+   "key": "FDL_HAMMER_ZACHARY_2026-12-30",
+   "name": "Zachary Michael Hammer",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798679771,
+   "photo": "photos/FDL_HAMMER_ZACHARY_2026-12-30.jpg"
+  },
+  {
+   "key": "RC_GONZALEZMARRERO_RODOLFO_120011077621416",
+   "name": "Rodolfo Gonzalez marrero",
+   "age": "70",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798679055,
+   "photo": null
+  },
+  {
+   "key": "RC_MARRERO_RODOLFO_120011077621543",
+   "name": "Rodolfo G Marrero",
+   "age": "70",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798679054,
+   "photo": "photos/RC_MARRERO_RODOLFO_120011077621543.jpg"
+  },
+  {
+   "key": "MKE_GLASSBRENNER_ELBE_649067",
+   "name": "Elbe Glassbrenner",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798678649,
+   "photo": null
+  },
   {
    "key": "MKE_SHORTER_JARVIS_290720",
    "name": "Jarvis Roman Shorter",
@@ -84,7 +139,7 @@
    "age": "42",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Criminal Damage to Property",
+   "charge": "Domestic Abuse Surcharges",
    "more": 3,
    "ts": 1798671452,
    "photo": null
@@ -98,7 +153,7 @@
    "charge": "",
    "more": 0,
    "ts": 1798671450,
-   "photo": null
+   "photo": "photos/MKE_BURCH_NEVAEH_649066.jpg"
   },
   {
    "key": "BLUM_WILLIAM_2026-12-30",
@@ -128,8 +183,8 @@
    "age": "35",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Resisting or Obstructing an Officer (Forfeiture)",
+   "more": 2,
    "ts": 1798667861,
    "photo": null
   },
@@ -142,7 +197,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798666050,
-   "photo": null
+   "photo": "photos/MKE_TATE_DENISHA_649064.jpg"
   },
   {
    "key": "MAR_WILLIAMS_NICHOLAS_2026-12-30",
@@ -208,18 +263,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798662446,
-   "photo": null
-  },
-  {
-   "key": "MKE_HOLLINS_EMON_408236",
-   "name": "Emon V Hollins",
-   "age": "37",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1798662444,
-   "photo": null
+   "photo": "photos/MKE_PATTERSON_JEFFERY_397795.jpg"
   },
   {
    "key": "MAR_CAPDEVILLE_SHAWN_2026-12-30",
@@ -277,17 +321,6 @@
    "photo": null
   },
   {
-   "key": "MKE_LOGGIN_GREGORY_342777",
-   "name": "Gregory Kenneth Loggin",
-   "age": "40",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1798660667,
-   "photo": null
-  },
-  {
    "key": "MAR_MOUA_ANGEL_2026-12-30",
    "name": "Angel Xou Moua",
    "age": "36",
@@ -308,17 +341,6 @@
    "more": 0,
    "ts": 1798658169,
    "photo": "photos/FDL_GARCIAGARCIA_JOSE_2026-12-30.jpg"
-  },
-  {
-   "key": "RC_PEET_DARTAYIOUS_120011077613929",
-   "name": "Dartayious Katrail Peet",
-   "age": "36",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798657456,
-   "photo": "photos/RC_PEET_DARTAYIOUS_120011077613929.jpg"
   },
   {
    "key": "MAR_ZWECK_RYAN_2026-12-30",
@@ -453,17 +475,6 @@
    "photo": null
   },
   {
-   "key": "DOU_PETERSON_MICHAEL_2026-12-30",
-   "name": "Michael B Peterson",
-   "age": "22",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Resisting/Obstructing",
-   "more": 0,
-   "ts": 1798622202,
-   "photo": "photos/DOU_PETERSON_MICHAEL_2026-12-30.jpg"
-  },
-  {
    "key": "WINCHEL_BENJAMIN_2026-12-30",
    "name": "Benjamin G Winchel",
    "age": "47",
@@ -517,20 +528,64 @@
    "more": 0,
    "ts": 1798596987,
    "photo": "photos/FDL_ROBINSONI_DANIEL_2026-12-29.jpg"
-  },
-  {
-   "key": "HOU_CRAWFORD_ISAACJAMES_6375",
-   "name": "Isaac James Crawford",
-   "age": "33",
-   "county": "Houston County, MN",
-   "region": "southwest",
-   "charge": "Domestic Assault-GM-Subsequent Violation (1-Court Pending)",
-   "more": 1,
-   "ts": 1798596237,
-   "photo": "photos/HOU_CRAWFORD_ISAACJAMES_6375.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "DOU_BOTHUN_PAUL_2026-12-30",
+   "name": "Paul T Bothun",
+   "age": "39",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Child Abuse or Neglect",
+   "more": 1,
+   "ts": 1798679805,
+   "photo": "photos/DOU_BOTHUN_PAUL_2026-12-30.jpg"
+  },
+  {
+   "key": "FDL_HAMMER_ZACHARY_2026-12-30",
+   "name": "Zachary Michael Hammer",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798679771,
+   "photo": "photos/FDL_HAMMER_ZACHARY_2026-12-30.jpg"
+  },
+  {
+   "key": "RC_GONZALEZMARRERO_RODOLFO_120011077621416",
+   "name": "Rodolfo Gonzalez marrero",
+   "age": "70",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798679055,
+   "photo": null
+  },
+  {
+   "key": "RC_MARRERO_RODOLFO_120011077621543",
+   "name": "Rodolfo G Marrero",
+   "age": "70",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798679054,
+   "photo": "photos/RC_MARRERO_RODOLFO_120011077621543.jpg"
+  },
+  {
+   "key": "MKE_GLASSBRENNER_ELBE_649067",
+   "name": "Elbe Glassbrenner",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798678649,
+   "photo": null
+  },
   {
    "key": "MKE_SHORTER_JARVIS_290720",
    "name": "Jarvis Roman Shorter",
@@ -614,7 +669,7 @@
    "age": "42",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "Criminal Damage to Property",
+   "charge": "Domestic Abuse Surcharges",
    "more": 3,
    "ts": 1798671452,
    "photo": null
@@ -628,7 +683,7 @@
    "charge": "",
    "more": 0,
    "ts": 1798671450,
-   "photo": null
+   "photo": "photos/MKE_BURCH_NEVAEH_649066.jpg"
   },
   {
    "key": "BLUM_WILLIAM_2026-12-30",
@@ -658,8 +713,8 @@
    "age": "35",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Resisting or Obstructing an Officer (Forfeiture)",
+   "more": 2,
    "ts": 1798667861,
    "photo": null
   },
@@ -672,7 +727,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798666050,
-   "photo": null
+   "photo": "photos/MKE_TATE_DENISHA_649064.jpg"
   },
   {
    "key": "MAR_WILLIAMS_NICHOLAS_2026-12-30",
@@ -738,7 +793,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798662446,
-   "photo": null
+   "photo": "photos/MKE_PATTERSON_JEFFERY_397795.jpg"
   },
   {
    "key": "MKE_HOLLINS_EMON_408236",
