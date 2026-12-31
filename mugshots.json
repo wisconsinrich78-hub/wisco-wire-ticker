@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-31T18:38:43+00:00",
+ "updated": "2026-12-31T19:20:14+00:00",
  "items": [
+  {
+   "key": "DOU_WITZKE_NICHOLAS_2026-12-31",
+   "name": "Nicholas J Witzke",
+   "age": "45",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Burglary, Resid, Forcible Ent",
+   "more": 3,
+   "ts": 1798744603,
+   "photo": "photos/DOU_WITZKE_NICHOLAS_2026-12-31.jpg"
+  },
+  {
+   "key": "HANKEL_MALACHI_2026-12-31",
+   "name": "Malachi C Hankel",
+   "age": "41",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Lewd, Lascivious Behavior-Exposure",
+   "more": 1,
+   "ts": 1798743831,
+   "photo": null
+  },
+  {
+   "key": "MKE_THOMAS_CHRISTOPHER_503464",
+   "name": "Christopher D Thomas",
+   "age": "46",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798743452,
+   "photo": null
+  },
   {
    "key": "MKE_GALLION_STELLA_649076",
    "name": "Stella Gallion",
@@ -164,7 +197,7 @@
    "charge": "Operate w/o Valid License (2nd w/in 3 Yrs)",
    "more": 0,
    "ts": 1798738069,
-   "photo": null
+   "photo": "photos/MKE_UNDERWOOD_FANTASIA_601113.jpg"
   },
   {
    "key": "KEN_GHOLSTON_EMANUEL_2026-00007165",
@@ -187,17 +220,6 @@
    "more": 0,
    "ts": 1798737403,
    "photo": "photos/FDL_WILSON_JODECI_2026-12-31.jpg"
-  },
-  {
-   "key": "RC_LACYPARR_DAMONTE_120011077635287",
-   "name": "Damonte Lacy-Parr",
-   "age": "29",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798736688,
-   "photo": "photos/RC_LACYPARR_DAMONTE_120011077635287.jpg"
   },
   {
    "key": "FDL_SINGLETON_HANNIYAH_2026-12-31",
@@ -506,31 +528,42 @@
    "more": 1,
    "ts": 1798658363,
    "photo": "photos/MAR_MOUA_ANGEL_2026-12-30.jpg"
-  },
-  {
-   "key": "FDL_GARCIAGARCIA_JOSE_2026-12-30",
-   "name": "Jose Mario Garcia Garcia",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798658169,
-   "photo": "photos/FDL_GARCIAGARCIA_JOSE_2026-12-30.jpg"
-  },
-  {
-   "key": "MAR_ZWECK_RYAN_2026-12-30",
-   "name": "Ryan Bradley Zweck",
-   "age": "33",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Operating While Under the Influence 2nd",
-   "more": 0,
-   "ts": 1798655186,
-   "photo": "photos/MAR_ZWECK_RYAN_2026-12-30.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "DOU_WITZKE_NICHOLAS_2026-12-31",
+   "name": "Nicholas J Witzke",
+   "age": "45",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Burglary, Resid, Forcible Ent",
+   "more": 3,
+   "ts": 1798744603,
+   "photo": "photos/DOU_WITZKE_NICHOLAS_2026-12-31.jpg"
+  },
+  {
+   "key": "HANKEL_MALACHI_2026-12-31",
+   "name": "Malachi C Hankel",
+   "age": "41",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Lewd, Lascivious Behavior-Exposure",
+   "more": 1,
+   "ts": 1798743831,
+   "photo": null
+  },
+  {
+   "key": "MKE_THOMAS_CHRISTOPHER_503464",
+   "name": "Christopher D Thomas",
+   "age": "46",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798743452,
+   "photo": null
+  },
   {
    "key": "MKE_GALLION_STELLA_649076",
    "name": "Stella Gallion",
@@ -694,7 +727,7 @@
    "charge": "Operate w/o Valid License (2nd w/in 3 Yrs)",
    "more": 0,
    "ts": 1798738069,
-   "photo": null
+   "photo": "photos/MKE_UNDERWOOD_FANTASIA_601113.jpg"
   },
   {
    "key": "KEN_GHOLSTON_EMANUEL_2026-00007165",
@@ -724,7 +757,7 @@
    "age": "29",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
    "more": 0,
    "ts": 1798736688,
    "photo": "photos/RC_LACYPARR_DAMONTE_120011077635287.jpg"
@@ -738,7 +771,7 @@
    "charge": "",
    "more": 0,
    "ts": 1798736262,
-   "photo": null
+   "photo": "photos/MKE_FARMER_TALISHA_606979.jpg"
   },
   {
    "key": "MKE_WOOD_ROGER_128953",
@@ -5535,50 +5568,6 @@
    "more": 0,
    "ts": 1798487856,
    "photo": "photos/MKE_GONZALEZ_JAIME_649037.jpg"
-  },
-  {
-   "key": "REED_LYNSEY_2026-12-28",
-   "name": "Lynsey A Reed",
-   "age": "42",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Disorderly Conduct",
-   "more": 3,
-   "ts": 1798484629,
-   "photo": "photos/REED_LYNSEY_2026-12-28.jpg"
-  },
-  {
-   "key": "MKE_MCINTYRE_TONY_243662",
-   "name": "Tony Orlando Mcintyre",
-   "age": "56",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1798484255,
-   "photo": "photos/MKE_MCINTYRE_TONY_243662.jpg"
-  },
-  {
-   "key": "MKE_ASHFORD_JAMES_415448",
-   "name": "James Edward Ashford",
-   "age": "32",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1798484253,
-   "photo": "photos/MKE_ASHFORD_JAMES_415448.jpg"
-  },
-  {
-   "key": "MKE_WISNIEWSKI_DANIEL_649036",
-   "name": "Daniel T Wisniewski",
-   "age": "40",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798484251,
-   "photo": "photos/MKE_WISNIEWSKI_DANIEL_649036.jpg"
   },
   {
    "key": "ERICKSON_WYLIE_2026-12-28",
