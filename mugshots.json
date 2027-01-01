@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-01T09:38:43+00:00",
+ "updated": "2027-01-01T10:38:44+00:00",
  "items": [
+  {
+   "key": "MKE_CRAIG_DERRICK_285151",
+   "name": "Derrick Gerard Craig",
+   "age": "45",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798797449,
+   "photo": null
+  },
   {
    "key": "MKE_ROMERONAVARRETE_OSMAR_649083",
    "name": "Osmar Romero-Navarrete",
@@ -131,7 +142,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1798790245,
-   "photo": null
+   "photo": "photos/MKE_CRUZ_JOSE_649082.jpg"
   },
   {
    "key": "FDL_WEINKAUF_ANTHONY_2027-01-01",
@@ -409,17 +420,6 @@
    "photo": "photos/DOU_WALKER_JOSEPH_2026-12-31.jpg"
   },
   {
-   "key": "RC_WALLER_LEE_120011077645703",
-   "name": "Lee Arthur Waller",
-   "age": "48",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798772661,
-   "photo": "photos/RC_WALLER_LEE_120011077645703.jpg"
-  },
-  {
    "key": "ADDISON_ANDRE_2026-12-31",
    "name": "Andre C Addison",
    "age": "21",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_CRAIG_DERRICK_285151",
+   "name": "Derrick Gerard Craig",
+   "age": "45",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798797449,
+   "photo": null
+  },
   {
    "key": "MKE_ROMERONAVARRETE_OSMAR_649083",
    "name": "Osmar Romero-Navarrete",
@@ -661,7 +672,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1798790245,
-   "photo": null
+   "photo": "photos/MKE_CRUZ_JOSE_649082.jpg"
   },
   {
    "key": "FDL_WEINKAUF_ANTHONY_2027-01-01",
