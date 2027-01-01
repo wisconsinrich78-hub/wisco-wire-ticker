@@ -1,13 +1,68 @@
 {
- "updated": "2027-01-01T19:38:44+00:00",
+ "updated": "2027-01-01T20:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_VELAZQUEZ_ERICK_649091",
+   "name": "Erick Velazquez",
+   "age": "31",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1798835248,
+   "photo": null
+  },
+  {
+   "key": "RC_REYESLOPEZ_JUAN_120011077658657",
+   "name": "Juan Reyes-lopez",
+   "age": "27",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "4th Degree Sexual Assault",
+   "more": 0,
+   "ts": 1798833852,
+   "photo": null
+  },
+  {
+   "key": "MKE_BUSH_ERIC_290553",
+   "name": "Eric Extrada Bush",
+   "age": "45",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798833454,
+   "photo": null
+  },
+  {
+   "key": "MKE_BOLDEN_RAY_416650",
+   "name": "Ray Charles Bolden",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Domestic Abuse-Act to Create Fear",
+   "more": 1,
+   "ts": 1798833452,
+   "photo": null
+  },
+  {
+   "key": "MKE_HARRIS_DEANGELO_638697",
+   "name": "Deangelo K Harris",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operating While Suspended",
+   "more": 3,
+   "ts": 1798833450,
+   "photo": null
+  },
   {
    "key": "MKE_HUGHES_JOSEPH_285584",
    "name": "Joseph Lee Hughes",
    "age": "49",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Charges Pending",
    "more": 0,
    "ts": 1798829851,
    "photo": null
@@ -142,7 +197,7 @@
    "charge": "",
    "more": 0,
    "ts": 1798824444,
-   "photo": null
+   "photo": "photos/MKE_TOMAW_ZACHARY_649089.jpg"
   },
   {
    "key": "RC_GORDIANOBUENO_JOSE_120011077657066",
@@ -220,61 +275,6 @@
    "more": 0,
    "ts": 1798820860,
    "photo": "photos/MKE_CERVANTES_ERNESTO_399252.jpg"
-  },
-  {
-   "key": "MKE_BROOKS_ZHANE_608597",
-   "name": "Zhane Aaliyah Brooks",
-   "age": "26",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 4,
-   "ts": 1798820858,
-   "photo": "photos/MKE_BROOKS_ZHANE_608597.jpg"
-  },
-  {
-   "key": "MKE_MCCOY_JACOB_618262",
-   "name": "Jacob Merrill McCoy",
-   "age": "30",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1798820856,
-   "photo": "photos/MKE_MCCOY_JACOB_618262.jpg"
-  },
-  {
-   "key": "MKE_FUENTESVALDIVIA_JUAN_639493",
-   "name": "Juan Carlos Fuentes-Valdivia",
-   "age": "49",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798820854,
-   "photo": "photos/MKE_FUENTESVALDIVIA_JUAN_639493.jpg"
-  },
-  {
-   "key": "MKE_LAUMER_CADEN_649084",
-   "name": "Caden Laumer",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 0,
-   "ts": 1798820853,
-   "photo": "photos/MKE_LAUMER_CADEN_649084.jpg"
-  },
-  {
-   "key": "MKE_GARCIAMARTINEZ_CRISTOPHER_649085",
-   "name": "Cristopher A Garcia Martinez",
-   "age": "18",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1798820851,
-   "photo": "photos/MKE_GARCIAMARTINEZ_CRISTOPHER_649085.jpg"
   },
   {
    "key": "FDL_SCHMIDT_ALEXANDER_2027-01-01",
@@ -532,12 +532,67 @@
  ],
  "all_items": [
   {
+   "key": "MKE_VELAZQUEZ_ERICK_649091",
+   "name": "Erick Velazquez",
+   "age": "31",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1798835248,
+   "photo": null
+  },
+  {
+   "key": "RC_REYESLOPEZ_JUAN_120011077658657",
+   "name": "Juan Reyes-lopez",
+   "age": "27",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "4th Degree Sexual Assault",
+   "more": 0,
+   "ts": 1798833852,
+   "photo": null
+  },
+  {
+   "key": "MKE_BUSH_ERIC_290553",
+   "name": "Eric Extrada Bush",
+   "age": "45",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798833454,
+   "photo": null
+  },
+  {
+   "key": "MKE_BOLDEN_RAY_416650",
+   "name": "Ray Charles Bolden",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Domestic Abuse-Act to Create Fear",
+   "more": 1,
+   "ts": 1798833452,
+   "photo": null
+  },
+  {
+   "key": "MKE_HARRIS_DEANGELO_638697",
+   "name": "Deangelo K Harris",
+   "age": "29",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operating While Suspended",
+   "more": 3,
+   "ts": 1798833450,
+   "photo": null
+  },
+  {
    "key": "MKE_HUGHES_JOSEPH_285584",
    "name": "Joseph Lee Hughes",
    "age": "49",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Charges Pending",
    "more": 0,
    "ts": 1798829851,
    "photo": null
@@ -672,7 +727,7 @@
    "charge": "",
    "more": 0,
    "ts": 1798824444,
-   "photo": null
+   "photo": "photos/MKE_TOMAW_ZACHARY_649089.jpg"
   },
   {
    "key": "RC_GORDIANOBUENO_JOSE_120011077657066",
@@ -4292,259 +4347,6 @@
    "more": 1,
    "ts": 1798576055,
    "photo": "photos/MKE_DELVALLEROMAN_GABRIEL_649052.jpg"
-  },
-  {
-   "key": "MAR_PRUE_MICHAEL_2026-12-29_4120309",
-   "name": "Michael Joseph Prue",
-   "age": "53",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1798575573,
-   "photo": "photos/MAR_PRUE_MICHAEL_2026-12-29_4120309.jpg"
-  },
-  {
-   "key": "FDL_RIVERA_PABLO_2026-12-29",
-   "name": "Pablo Gabino Rivera",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1798575391,
-   "photo": null
-  },
-  {
-   "key": "FDL_MEISENBURG_TAYLOR_2026-12-29",
-   "name": "Taylor J Meisenburg",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Battery",
-   "more": 1,
-   "ts": 1798575382,
-   "photo": "photos/FDL_MEISENBURG_TAYLOR_2026-12-29.jpg"
-  },
-  {
-   "key": "RC_VANDENHEUVEL_COLLIN_120011077092933",
-   "name": "Collin Vanden Heuvel",
-   "age": "46",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Possession of Child Pornography",
-   "more": 7,
-   "ts": 1798574694,
-   "photo": "photos/RC_VANDENHEUVEL_COLLIN_120011077092933.jpg"
-  },
-  {
-   "key": "RC_BALDUKAS_CHRISTOPHER_120011077094693",
-   "name": "Christopher Matthew Baldukas",
-   "age": "39",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "OWI (5th or 6th)",
-   "more": 0,
-   "ts": 1798574693,
-   "photo": "photos/RC_BALDUKAS_CHRISTOPHER_120011077094693.jpg"
-  },
-  {
-   "key": "RC_WEST_KAMERON_120011077096107",
-   "name": "Kameron Da'shione West",
-   "age": "22",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Physical Abuse of a Child - Intentionally Cause Bodily Harm",
-   "more": 37,
-   "ts": 1798574691,
-   "photo": "photos/RC_WEST_KAMERON_120011077096107.jpg"
-  },
-  {
-   "key": "RC_SERRANO_JOSEPH_120011077107815",
-   "name": "Joseph Louis-James Serrano",
-   "age": "35",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Possession of THC (Tetrahydrocannabinols) - (2nd and subsequent)",
-   "more": 1,
-   "ts": 1798574688,
-   "photo": "photos/RC_SERRANO_JOSEPH_120011077107815.jpg"
-  },
-  {
-   "key": "RC_DOLL_BRYANT_120011077117219",
-   "name": "Bryant Nicholas Doll",
-   "age": "40",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Bail Jumping-felony",
-   "more": 2,
-   "ts": 1798574687,
-   "photo": "photos/RC_DOLL_BRYANT_120011077117219.jpg"
-  },
-  {
-   "key": "RC_LUDWIG_ANDREW_120011077118513",
-   "name": "Andrew A Ludwig",
-   "age": "41",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Possession of THC (Tetrahydrocannabinols) - (2nd and subsequent)",
-   "more": 3,
-   "ts": 1798574685,
-   "photo": "photos/RC_LUDWIG_ANDREW_120011077118513.jpg"
-  },
-  {
-   "key": "RC_PHILLIPS_MARGIE_120011077118970",
-   "name": "Margie Jean Phillips",
-   "age": "63",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Possess Drug Paraphernalia",
-   "more": 0,
-   "ts": 1798574683,
-   "photo": "photos/RC_PHILLIPS_MARGIE_120011077118970.jpg"
-  },
-  {
-   "key": "RC_WOODLEY_KIJUAN_120011077119559",
-   "name": "Kijuan M Woodley",
-   "age": "21",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Maintain Drug Trafficking Place",
-   "more": 7,
-   "ts": 1798574681,
-   "photo": "photos/RC_WOODLEY_KIJUAN_120011077119559.jpg"
-  },
-  {
-   "key": "RC_CLAYPOOL_ERIK_120011077127249",
-   "name": "Erik Randall Claypool",
-   "age": "39",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Bail Jumping-felony",
-   "more": 5,
-   "ts": 1798574679,
-   "photo": "photos/RC_CLAYPOOL_ERIK_120011077127249.jpg"
-  },
-  {
-   "key": "RC_HALL_RICKY_120011077144124",
-   "name": "Ricky D Hall",
-   "age": "43",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "ES Violation-Release After 8AM",
-   "more": 0,
-   "ts": 1798574677,
-   "photo": "photos/RC_HALL_RICKY_120011077144124.jpg"
-  },
-  {
-   "key": "RC_SMITH_TIMOTHY_120011077151834",
-   "name": "Timothy Smith",
-   "age": "50",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "ES Violation-Release After 8AM",
-   "more": 0,
-   "ts": 1798574676,
-   "photo": "photos/RC_SMITH_TIMOTHY_120011077151834.jpg"
-  },
-  {
-   "key": "RC_STILES_MATTHEW_120011077162918",
-   "name": "Matthew William Stiles",
-   "age": "35",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Possess Drug Paraphernalia",
-   "more": 3,
-   "ts": 1798574674,
-   "photo": "photos/RC_STILES_MATTHEW_120011077162918.jpg"
-  },
-  {
-   "key": "RC_CHAMBLISS_TREVON_120011077170238",
-   "name": "Trevon Hakeem Chambliss",
-   "age": "34",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798574672,
-   "photo": "photos/RC_CHAMBLISS_TREVON_120011077170238.jpg"
-  },
-  {
-   "key": "RC_HINES_HOLLAND_120011077178892",
-   "name": "Holland Hines",
-   "age": "25",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Bail Jumping-felony",
-   "more": 3,
-   "ts": 1798574670,
-   "photo": "photos/RC_HINES_HOLLAND_120011077178892.jpg"
-  },
-  {
-   "key": "RC_KENNAMER_BRIAN_120011077180131",
-   "name": "Brian Michael Kennamer",
-   "age": "27",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Unlawful Phone Use-Threatens Harm",
-   "more": 2,
-   "ts": 1798574668,
-   "photo": "photos/RC_KENNAMER_BRIAN_120011077180131.jpg"
-  },
-  {
-   "key": "RC_SANCHEZ_JOSHUA_120011077186634",
-   "name": "Joshua Sanchez",
-   "age": "22",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "ES Violation-Release After 8AM",
-   "more": 0,
-   "ts": 1798574666,
-   "photo": "photos/RC_SANCHEZ_JOSHUA_120011077186634.jpg"
-  },
-  {
-   "key": "RC_KOWALCZUK_MICHAEL_120011077194559",
-   "name": "Michael A Kowalczuk",
-   "age": "38",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 0,
-   "ts": 1798574664,
-   "photo": "photos/RC_KOWALCZUK_MICHAEL_120011077194559.jpg"
-  },
-  {
-   "key": "RC_JOHNSON_TENEIRYON_120011077200466",
-   "name": "Teneiryon Johnson",
-   "age": "20",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Robbery with Threat of Force",
-   "more": 6,
-   "ts": 1798574662,
-   "photo": "photos/RC_JOHNSON_TENEIRYON_120011077200466.jpg"
-  },
-  {
-   "key": "RC_ZAVALA_ALEX_120011077584922",
-   "name": "Alex Apolinar Zavala",
-   "age": "19",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct - Causing a Disturbance",
-   "more": 0,
-   "ts": 1798574661,
-   "photo": "photos/RC_ZAVALA_ALEX_120011077584922.jpg"
-  },
-  {
-   "key": "RC_TAPIAGONZALEZ_LUIS_120011077586039",
-   "name": "Luis A Tapia Gonzalez",
-   "age": "53",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798574659,
-   "photo": "photos/RC_TAPIAGONZALEZ_LUIS_120011077586039.jpg"
   },
   {
    "key": "MKE_HERMANN_WILLIAM_233000",
