@@ -1,6 +1,72 @@
 {
- "updated": "2027-01-01T08:38:43+00:00",
+ "updated": "2027-01-01T09:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_ROMERONAVARRETE_OSMAR_649083",
+   "name": "Osmar Romero-Navarrete",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798795653,
+   "photo": null
+  },
+  {
+   "key": "DOU_BLAIR_CHAUVEIA_2027-01-01",
+   "name": "Chauveia C Blair",
+   "age": "38",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Assault No Weapon, Agg Injury",
+   "more": 0,
+   "ts": 1798795006,
+   "photo": "photos/DOU_BLAIR_CHAUVEIA_2027-01-01.jpg"
+  },
+  {
+   "key": "DOU_HOTCHKISS_KEVIN_2027-01-01",
+   "name": "Kevin O Hotchkiss",
+   "age": "35",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1798795003,
+   "photo": "photos/DOU_HOTCHKISS_KEVIN_2027-01-01.jpg"
+  },
+  {
+   "key": "FDL_SANFORD_MIKE_2027-01-01",
+   "name": "Mike A Sanford",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Battery",
+   "more": 3,
+   "ts": 1798794989,
+   "photo": null
+  },
+  {
+   "key": "KEN_KAUCIC_NOLAN_2027-00000003",
+   "name": "Nolan A Kaucic",
+   "age": "21",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Possession of Marijuana (THC)",
+   "more": 2,
+   "ts": 1798793023,
+   "photo": null
+  },
+  {
+   "key": "KEN_GRASSNICKLE_SARAH_2026-00007174",
+   "name": "Sarah Nicole Grassnickle",
+   "age": "35",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Battery - Domestic Abuse Repeater",
+   "more": 0,
+   "ts": 1798792942,
+   "photo": "photos/KEN_GRASSNICKLE_SARAH_2026-00007174.jpg"
+  },
   {
    "key": "MKE_POWELL_CORNELIUS_543543",
    "name": "Cornelius T Powell",
@@ -354,28 +420,6 @@
    "photo": "photos/RC_WALLER_LEE_120011077645703.jpg"
   },
   {
-   "key": "RC_SEAY_THOMASION_120011077645819",
-   "name": "Thomasion Caron Seay",
-   "age": "23",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798772660,
-   "photo": "photos/RC_SEAY_THOMASION_120011077645819.jpg"
-  },
-  {
-   "key": "MKE_DYE_KYEANDRE_632202",
-   "name": "Kyeandre Q Dye",
-   "age": "21",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1798770447,
-   "photo": "photos/MKE_DYE_KYEANDRE_632202.jpg"
-  },
-  {
    "key": "ADDISON_ANDRE_2026-12-31",
    "name": "Andre C Addison",
    "age": "21",
@@ -387,17 +431,6 @@
    "photo": null
   },
   {
-   "key": "RC_ELLIS_DAMIEN_120011077645306",
-   "name": "Damien L Ellis",
-   "age": "44",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct - Causing a Disturbance",
-   "more": 0,
-   "ts": 1798769059,
-   "photo": null
-  },
-  {
    "key": "RODRIGUEZ_APRINA_2026-12-31",
    "name": "Aprina C Rodriguez",
    "age": "33",
@@ -406,28 +439,6 @@
    "charge": "Lacrosse County Arrest/Bench Warrant",
    "more": 1,
    "ts": 1798761837,
-   "photo": null
-  },
-  {
-   "key": "DOU_LEGARDE_JOSEPH_2026-12-31",
-   "name": "Joseph M Legarde",
-   "age": "53",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Assault, Simple",
-   "more": 2,
-   "ts": 1798759007,
-   "photo": null
-  },
-  {
-   "key": "MAR_INGHAM_LUKE_2026-12-31",
-   "name": "Luke Scott Ingham",
-   "age": "43",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Retail Theft-Intentionally Take",
-   "more": 2,
-   "ts": 1798757073,
    "photo": null
   },
   {
@@ -517,20 +528,75 @@
    "more": 0,
    "ts": 1798733036,
    "photo": "photos/TREM_DOWDY_CAMERON_6254.jpg"
-  },
-  {
-   "key": "CHA_NIKKI_2026-12-31",
-   "name": "Nikki C Cha",
-   "age": "34",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Lacrosse County Arrest/Bench Warrant",
-   "more": 0,
-   "ts": 1798733030,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_ROMERONAVARRETE_OSMAR_649083",
+   "name": "Osmar Romero-Navarrete",
+   "age": "19",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798795653,
+   "photo": null
+  },
+  {
+   "key": "DOU_BLAIR_CHAUVEIA_2027-01-01",
+   "name": "Chauveia C Blair",
+   "age": "38",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Assault No Weapon, Agg Injury",
+   "more": 0,
+   "ts": 1798795006,
+   "photo": "photos/DOU_BLAIR_CHAUVEIA_2027-01-01.jpg"
+  },
+  {
+   "key": "DOU_HOTCHKISS_KEVIN_2027-01-01",
+   "name": "Kevin O Hotchkiss",
+   "age": "35",
+   "county": "Douglas County",
+   "region": "northwest",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1798795003,
+   "photo": "photos/DOU_HOTCHKISS_KEVIN_2027-01-01.jpg"
+  },
+  {
+   "key": "FDL_SANFORD_MIKE_2027-01-01",
+   "name": "Mike A Sanford",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Battery",
+   "more": 3,
+   "ts": 1798794989,
+   "photo": null
+  },
+  {
+   "key": "KEN_KAUCIC_NOLAN_2027-00000003",
+   "name": "Nolan A Kaucic",
+   "age": "21",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Possession of Marijuana (THC)",
+   "more": 2,
+   "ts": 1798793023,
+   "photo": null
+  },
+  {
+   "key": "KEN_GRASSNICKLE_SARAH_2026-00007174",
+   "name": "Sarah Nicole Grassnickle",
+   "age": "35",
+   "county": "Kenosha County",
+   "region": "southeast",
+   "charge": "Battery - Domestic Abuse Repeater",
+   "more": 0,
+   "ts": 1798792942,
+   "photo": "photos/KEN_GRASSNICKLE_SARAH_2026-00007174.jpg"
+  },
   {
    "key": "MKE_POWELL_CORNELIUS_543543",
    "name": "Cornelius T Powell",
@@ -5656,17 +5722,6 @@
    "more": 1,
    "ts": 1798536446,
    "photo": "photos/MKE_PETTIGRUE_JEREMIAH_414767.jpg"
-  },
-  {
-   "key": "MKE_FLORES_DEVVIN_649044",
-   "name": "Devvin Rodney Flores",
-   "age": "17",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1798536444,
-   "photo": "photos/MKE_FLORES_DEVVIN_649044.jpg"
   },
   {
    "key": "KEN_TOMASZEWSKI_JODI_2026-00007116",
