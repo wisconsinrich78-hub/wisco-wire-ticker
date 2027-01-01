@@ -1,6 +1,28 @@
 {
- "updated": "2027-01-01T03:38:44+00:00",
+ "updated": "2027-01-01T04:09:59+00:00",
  "items": [
+  {
+   "key": "MAR_AGUILARAGUILAR_ALFREDO_2026-12-30",
+   "name": "Alfredo Aguilar Aguilar",
+   "age": "31",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Operating While Under the Influence 3rd",
+   "more": 0,
+   "ts": 1798774932,
+   "photo": "photos/MAR_AGUILARAGUILAR_ALFREDO_2026-12-30.jpg"
+  },
+  {
+   "key": "MAR_WILLIAMS_NICHOLAS_2026-12-30_16890703",
+   "name": "Nicholas Lee Williams",
+   "age": "32",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Resisting or Obstructing an Officer",
+   "more": 1,
+   "ts": 1798774694,
+   "photo": "photos/MAR_WILLIAMS_NICHOLAS_2026-12-30_16890703.jpg"
+  },
   {
    "key": "MAR_HINOJOSA_MILES_2026-12-30_5590501",
    "name": "Miles Walker Hinojosa",
@@ -172,7 +194,7 @@
    "age": "44",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
    "more": 0,
    "ts": 1798769059,
    "photo": null
@@ -183,7 +205,7 @@
    "age": "37",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
    "more": 0,
    "ts": 1798769058,
    "photo": null
@@ -197,7 +219,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1798768647,
-   "photo": null
+   "photo": "photos/MKE_BRYANT_SHABARI_636725.jpg"
   },
   {
    "key": "MKE_FITZWATER_DAVID_649079",
@@ -362,18 +384,7 @@
    "charge": "OWI (2nd W/Pass < 16 Yrs Old)",
    "more": 1,
    "ts": 1798754630,
-   "photo": null
-  },
-  {
-   "key": "DOU_BURM_RYAN_2026-12-31",
-   "name": "Ryan M Burm",
-   "age": "43",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Resisting/Obstructing",
-   "more": 4,
-   "ts": 1798751803,
-   "photo": "photos/DOU_BURM_RYAN_2026-12-31.jpg"
+   "photo": "photos/STEVENS_KENNEDY_2026-12-31.jpg"
   },
   {
    "key": "FDL_MAYR_RYAN_2026-12-31",
@@ -387,17 +398,6 @@
    "photo": "photos/FDL_MAYR_RYAN_2026-12-31.jpg"
   },
   {
-   "key": "DOU_WITZKE_NICHOLAS_2026-12-31",
-   "name": "Nicholas J Witzke",
-   "age": "45",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Burglary, Resid, Forcible Ent",
-   "more": 3,
-   "ts": 1798744603,
-   "photo": "photos/DOU_WITZKE_NICHOLAS_2026-12-31.jpg"
-  },
-  {
    "key": "HANKEL_MALACHI_2026-12-31",
    "name": "Malachi C Hankel",
    "age": "41",
@@ -406,7 +406,7 @@
    "charge": "Lewd, Lascivious Behavior-Exposure",
    "more": 1,
    "ts": 1798743831,
-   "photo": null
+   "photo": "photos/HANKEL_MALACHI_2026-12-31.jpg"
   },
   {
    "key": "FDL_THORPE_JEREMY_2026-12-31",
@@ -532,6 +532,28 @@
  ],
  "all_items": [
   {
+   "key": "MAR_AGUILARAGUILAR_ALFREDO_2026-12-30",
+   "name": "Alfredo Aguilar Aguilar",
+   "age": "31",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Operating While Under the Influence 3rd",
+   "more": 0,
+   "ts": 1798774932,
+   "photo": "photos/MAR_AGUILARAGUILAR_ALFREDO_2026-12-30.jpg"
+  },
+  {
+   "key": "MAR_WILLIAMS_NICHOLAS_2026-12-30_16890703",
+   "name": "Nicholas Lee Williams",
+   "age": "32",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Resisting or Obstructing an Officer",
+   "more": 1,
+   "ts": 1798774694,
+   "photo": "photos/MAR_WILLIAMS_NICHOLAS_2026-12-30_16890703.jpg"
+  },
+  {
    "key": "MAR_HINOJOSA_MILES_2026-12-30_5590501",
    "name": "Miles Walker Hinojosa",
    "age": "41",
@@ -702,7 +724,7 @@
    "age": "44",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
    "more": 0,
    "ts": 1798769059,
    "photo": null
@@ -713,7 +735,7 @@
    "age": "37",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Disorderly Conduct - Causing a Disturbance",
    "more": 0,
    "ts": 1798769058,
    "photo": null
@@ -727,7 +749,7 @@
    "charge": "Charges Pending",
    "more": 0,
    "ts": 1798768647,
-   "photo": null
+   "photo": "photos/MKE_BRYANT_SHABARI_636725.jpg"
   },
   {
    "key": "MKE_FITZWATER_DAVID_649079",
@@ -892,7 +914,7 @@
    "charge": "OWI (2nd W/Pass < 16 Yrs Old)",
    "more": 1,
    "ts": 1798754630,
-   "photo": null
+   "photo": "photos/STEVENS_KENNEDY_2026-12-31.jpg"
   },
   {
    "key": "MKE_HARRIS_REGINALD_412684",
@@ -1046,7 +1068,7 @@
    "charge": "Lewd, Lascivious Behavior-Exposure",
    "more": 1,
    "ts": 1798743831,
-   "photo": null
+   "photo": "photos/HANKEL_MALACHI_2026-12-31.jpg"
   },
   {
    "key": "MKE_THOMAS_CHRISTOPHER_503464",
