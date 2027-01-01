@@ -1,13 +1,35 @@
 {
- "updated": "2027-01-01T05:38:44+00:00",
+ "updated": "2027-01-01T06:38:42+00:00",
  "items": [
+  {
+   "key": "MKE_JOHNSON_QUNDRELO_643153",
+   "name": "Qundrelo Johnson",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 7,
+   "ts": 1798784853,
+   "photo": null
+  },
+  {
+   "key": "MKE_ABDULJALIL_RUBA_649081",
+   "name": "Ruba J Abdul Jalil",
+   "age": "49",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1798784851,
+   "photo": null
+  },
   {
    "key": "MKE_ROBLES_KELVIN_649080",
    "name": "Kelvin Robles",
-   "age": "24",
+   "age": "25",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Charges Pending",
    "more": 0,
    "ts": 1798781250,
    "photo": null
@@ -37,11 +59,11 @@
   {
    "key": "RC_JOHNSON_ANTOINE_120011077647628",
    "name": "Antoine Cornelius Johnson",
-   "age": "54",
+   "age": "55",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 2,
    "ts": 1798779862,
    "photo": "photos/RC_JOHNSON_ANTOINE_120011077647628.jpg"
   },
@@ -70,7 +92,7 @@
   {
    "key": "MKE_MARINSANDOVAL_LUIS_2058420",
    "name": "Luis Abel Marin-Sandoval",
-   "age": "37",
+   "age": "38",
    "county": "Milwaukee County",
    "region": "southeast",
    "charge": "Child Abuse-Recklessly Cause Harm",
@@ -343,17 +365,6 @@
    "photo": "photos/MKE_HOOD_MONTRICE_2064567.jpg"
   },
   {
-   "key": "RC_DAVIS_LATRISHA_120011077642956",
-   "name": "Latrisha R Davis",
-   "age": "35",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Resisting or Obstructing an Officer",
-   "more": 0,
-   "ts": 1798761862,
-   "photo": "photos/RC_DAVIS_LATRISHA_120011077642956.jpg"
-  },
-  {
    "key": "RODRIGUEZ_APRINA_2026-12-31",
    "name": "Aprina C Rodriguez",
    "age": "33",
@@ -363,17 +374,6 @@
    "more": 1,
    "ts": 1798761837,
    "photo": null
-  },
-  {
-   "key": "MKE_MCATTEE_COREY_350926",
-   "name": "Corey Mcattee",
-   "age": "48",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 2,
-   "ts": 1798759654,
-   "photo": "photos/MKE_MCATTEE_COREY_350926.jpg"
   },
   {
    "key": "DOU_LEGARDE_JOSEPH_2026-12-31",
@@ -532,12 +532,34 @@
  ],
  "all_items": [
   {
-   "key": "MKE_ROBLES_KELVIN_649080",
-   "name": "Kelvin Robles",
-   "age": "24",
+   "key": "MKE_JOHNSON_QUNDRELO_643153",
+   "name": "Qundrelo Johnson",
+   "age": "25",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
+   "charge": "Charges Pending",
+   "more": 7,
+   "ts": 1798784853,
+   "photo": null
+  },
+  {
+   "key": "MKE_ABDULJALIL_RUBA_649081",
+   "name": "Ruba J Abdul Jalil",
+   "age": "49",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1798784851,
+   "photo": null
+  },
+  {
+   "key": "MKE_ROBLES_KELVIN_649080",
+   "name": "Kelvin Robles",
+   "age": "25",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
    "more": 0,
    "ts": 1798781250,
    "photo": null
@@ -567,11 +589,11 @@
   {
    "key": "RC_JOHNSON_ANTOINE_120011077647628",
    "name": "Antoine Cornelius Johnson",
-   "age": "54",
+   "age": "55",
    "county": "Racine County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Disorderly Conduct - Causing a Disturbance",
+   "more": 2,
    "ts": 1798779862,
    "photo": "photos/RC_JOHNSON_ANTOINE_120011077647628.jpg"
   },
@@ -600,7 +622,7 @@
   {
    "key": "MKE_MARINSANDOVAL_LUIS_2058420",
    "name": "Luis Abel Marin-Sandoval",
-   "age": "37",
+   "age": "38",
    "county": "Milwaukee County",
    "region": "southeast",
    "charge": "Child Abuse-Recklessly Cause Harm",
