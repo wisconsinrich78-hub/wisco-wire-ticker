@@ -1,6 +1,50 @@
 {
- "updated": "2027-01-01T16:38:42+00:00",
+ "updated": "2027-01-01T17:38:45+00:00",
  "items": [
+  {
+   "key": "MKE_TOMAW_ZACHARY_649089",
+   "name": "Zachary Tomaw",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798824444,
+   "photo": null
+  },
+  {
+   "key": "RC_GORDIANOBUENO_JOSE_120011077657066",
+   "name": "Jose S Gordiano-Bueno",
+   "age": "56",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Operating While Under the Influence (2nd)",
+   "more": 0,
+   "ts": 1798823065,
+   "photo": null
+  },
+  {
+   "key": "LINDSAY_THOMAS_2027-01-01",
+   "name": "Thomas L Lindsay",
+   "age": "47",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 2,
+   "ts": 1798823030,
+   "photo": null
+  },
+  {
+   "key": "MKE_BRIONES_HUERTA_649088",
+   "name": "Huerta L Briones",
+   "age": "44",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operate w/o Valid License (2nd w/in 3 Yrs)",
+   "more": 0,
+   "ts": 1798822665,
+   "photo": null
+  },
   {
    "key": "MKE_PEARSON_JERRY_171606",
    "name": "Jerry Gable Pearson",
@@ -10,7 +54,7 @@
    "charge": "Charges Pending",
    "more": 6,
    "ts": 1798820865,
-   "photo": null
+   "photo": "photos/MKE_PEARSON_JERRY_171606.jpg"
   },
   {
    "key": "MKE_STEPHENS_PAMELA_267200",
@@ -65,7 +109,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798820856,
-   "photo": null
+   "photo": "photos/MKE_MCCOY_JACOB_618262.jpg"
   },
   {
    "key": "MKE_FUENTESVALDIVIA_JUAN_639493",
@@ -178,28 +222,6 @@
    "photo": null
   },
   {
-   "key": "RC_QUINTOBARCOS_ANTHONY_120011077653217",
-   "name": "Anthony Quinto-Barcos",
-   "age": "29",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798819479,
-   "photo": "photos/RC_QUINTOBARCOS_ANTHONY_120011077653217.jpg"
-  },
-  {
-   "key": "RC_GRANDY_CONWAY_120011077655208",
-   "name": "Conway Juneyell Grandy",
-   "age": "59",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct",
-   "more": 0,
-   "ts": 1798819477,
-   "photo": "photos/RC_GRANDY_CONWAY_120011077655208.jpg"
-  },
-  {
    "key": "HOU_OLSEN_DANEARTHUR_6379",
    "name": "Dane Arthur Olsen",
    "age": "20",
@@ -285,17 +307,6 @@
    "charge": "Obstructing an Officer",
    "more": 1,
    "ts": 1798819433,
-   "photo": null
-  },
-  {
-   "key": "MKE_CRAIG_DERRICK_285151",
-   "name": "Derrick Gerard Craig",
-   "age": "45",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1798797449,
    "photo": null
   },
   {
@@ -517,20 +528,53 @@
    "more": 1,
    "ts": 1798773599,
    "photo": "photos/MAR_CAPDEVILLE_SHAWN_2026-12-31.jpg"
-  },
-  {
-   "key": "MAR_MCDUFFY_DWIGHT_2026-12-31",
-   "name": "Dwight Dion Mcduffy",
-   "age": "51",
-   "county": "Marathon County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1798773565,
-   "photo": "photos/MAR_MCDUFFY_DWIGHT_2026-12-31.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_TOMAW_ZACHARY_649089",
+   "name": "Zachary Tomaw",
+   "age": "33",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798824444,
+   "photo": null
+  },
+  {
+   "key": "RC_GORDIANOBUENO_JOSE_120011077657066",
+   "name": "Jose S Gordiano-Bueno",
+   "age": "56",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "Operating While Under the Influence (2nd)",
+   "more": 0,
+   "ts": 1798823065,
+   "photo": null
+  },
+  {
+   "key": "LINDSAY_THOMAS_2027-01-01",
+   "name": "Thomas L Lindsay",
+   "age": "47",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Bail Jumping-Misdemeanor",
+   "more": 2,
+   "ts": 1798823030,
+   "photo": null
+  },
+  {
+   "key": "MKE_BRIONES_HUERTA_649088",
+   "name": "Huerta L Briones",
+   "age": "44",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operate w/o Valid License (2nd w/in 3 Yrs)",
+   "more": 0,
+   "ts": 1798822665,
+   "photo": null
+  },
   {
    "key": "MKE_PEARSON_JERRY_171606",
    "name": "Jerry Gable Pearson",
@@ -540,7 +584,7 @@
    "charge": "Charges Pending",
    "more": 6,
    "ts": 1798820865,
-   "photo": null
+   "photo": "photos/MKE_PEARSON_JERRY_171606.jpg"
   },
   {
    "key": "MKE_STEPHENS_PAMELA_267200",
@@ -595,7 +639,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798820856,
-   "photo": null
+   "photo": "photos/MKE_MCCOY_JACOB_618262.jpg"
   },
   {
    "key": "MKE_FUENTESVALDIVIA_JUAN_639493",
@@ -5051,237 +5095,6 @@
    "more": 0,
    "ts": 1798565250,
    "photo": "photos/MKE_HENRY_DAKOTA_649049.jpg"
-  },
-  {
-   "key": "RC_BOERGER_NATHAN_120011077324311",
-   "name": "Nathan Irwin Boerger",
-   "age": "35",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Bail Jumping-felony",
-   "more": 5,
-   "ts": 1798563888,
-   "photo": "photos/RC_BOERGER_NATHAN_120011077324311.jpg"
-  },
-  {
-   "key": "RC_GRIFFIN_GERRON_120011077327918",
-   "name": "Gerron Griffin",
-   "age": "24",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Bail Jumping-Misdemeanor",
-   "more": 0,
-   "ts": 1798563886,
-   "photo": "photos/RC_GRIFFIN_GERRON_120011077327918.jpg"
-  },
-  {
-   "key": "RC_MUELLER_JOSEPH_120011077330193",
-   "name": "Joseph Francis Mueller",
-   "age": "49",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct - Causing a Disturbance",
-   "more": 2,
-   "ts": 1798563884,
-   "photo": "photos/RC_MUELLER_JOSEPH_120011077330193.jpg"
-  },
-  {
-   "key": "RC_STREGE_JOHN_120011077342839",
-   "name": "John M Strege",
-   "age": "45",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Operate/Go Armed w/ Firearm-Intoxicated",
-   "more": 0,
-   "ts": 1798563882,
-   "photo": "photos/RC_STREGE_JOHN_120011077342839.jpg"
-  },
-  {
-   "key": "RC_JOHNSON_CHRISTOPHER_120011077343890",
-   "name": "Christopher Cortez Johnson",
-   "age": "35",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Enforce The Duty Of Child Support Or Maintenance",
-   "more": 2,
-   "ts": 1798563881,
-   "photo": "photos/RC_JOHNSON_CHRISTOPHER_120011077343890.jpg"
-  },
-  {
-   "key": "RC_HERNANDEZ_ANGELINE_120011077348256",
-   "name": "Angeline Megan Hernandez",
-   "age": "51",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Lewd, Lascivious Behavior-Exposure",
-   "more": 6,
-   "ts": 1798563879,
-   "photo": "photos/RC_HERNANDEZ_ANGELINE_120011077348256.jpg"
-  },
-  {
-   "key": "RC_MUNZ_MAXWELL_120011077383710",
-   "name": "Maxwell Munz",
-   "age": "25",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798563877,
-   "photo": "photos/RC_MUNZ_MAXWELL_120011077383710.jpg"
-  },
-  {
-   "key": "RC_SAXTON_LAURA_120011077388687",
-   "name": "Laura Lee Saxton",
-   "age": "59",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798563876,
-   "photo": "photos/RC_SAXTON_LAURA_120011077388687.jpg"
-  },
-  {
-   "key": "RC_BASS_LATISHA_120011077391497",
-   "name": "Latisha M Bass",
-   "age": "45",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798563875,
-   "photo": "photos/RC_BASS_LATISHA_120011077391497.jpg"
-  },
-  {
-   "key": "RC_COLLINS_KENNETH_120011077393786",
-   "name": "Kenneth D C Collins",
-   "age": "37",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Stalking",
-   "more": 4,
-   "ts": 1798563873,
-   "photo": "photos/RC_COLLINS_KENNETH_120011077393786.jpg"
-  },
-  {
-   "key": "RC_BOYD_JOSEPH_120011077401004",
-   "name": "Joseph Lee Boyd",
-   "age": "36",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct - Causing a Disturbance",
-   "more": 9,
-   "ts": 1798563871,
-   "photo": "photos/RC_BOYD_JOSEPH_120011077401004.jpg"
-  },
-  {
-   "key": "RC_HERNANDEZ_PATRICK_120011077407937",
-   "name": "Patrick Hernandez",
-   "age": "44",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct - Causing a Disturbance",
-   "more": 1,
-   "ts": 1798563869,
-   "photo": "photos/RC_HERNANDEZ_PATRICK_120011077407937.jpg"
-  },
-  {
-   "key": "RC_POTE_CHARLI_120011077415993",
-   "name": "Charli Pote",
-   "age": "42",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798563868,
-   "photo": "photos/RC_POTE_CHARLI_120011077415993.jpg"
-  },
-  {
-   "key": "RC_CHISM_MARSHALL_120011077418545",
-   "name": "Marshall L Chism",
-   "age": "45",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Department Of Corrections Hold",
-   "more": 0,
-   "ts": 1798563866,
-   "photo": "photos/RC_CHISM_MARSHALL_120011077418545.jpg"
-  },
-  {
-   "key": "RC_NEAL_KESHAUN_120011077418792",
-   "name": "Keshaun A Neal",
-   "age": "21",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Criminal Damage To Property",
-   "more": 3,
-   "ts": 1798563864,
-   "photo": "photos/RC_NEAL_KESHAUN_120011077418792.jpg"
-  },
-  {
-   "key": "RC_GRANSBERRY_LEONDRE_120011077418984",
-   "name": "Leondre D Gransberry",
-   "age": "23",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Department Of Corrections Hold",
-   "more": 0,
-   "ts": 1798563863,
-   "photo": "photos/RC_GRANSBERRY_LEONDRE_120011077418984.jpg"
-  },
-  {
-   "key": "RC_TAYLOR_BRANDON_120011077419479",
-   "name": "Brandon Taylor",
-   "age": "31",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Department Of Corrections Hold",
-   "more": 0,
-   "ts": 1798563861,
-   "photo": "photos/RC_TAYLOR_BRANDON_120011077419479.jpg"
-  },
-  {
-   "key": "RC_FAANES_DVONTAE_120011077419610",
-   "name": "Dvontae Faanes",
-   "age": "20",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Department Of Corrections Hold",
-   "more": 0,
-   "ts": 1798563858,
-   "photo": "photos/RC_FAANES_DVONTAE_120011077419610.jpg"
-  },
-  {
-   "key": "RC_CUTWRIGHT_JAMES_120011077422361",
-   "name": "James Cutwright",
-   "age": "28",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Department Of Corrections Hold",
-   "more": 0,
-   "ts": 1798563857,
-   "photo": "photos/RC_CUTWRIGHT_JAMES_120011077422361.jpg"
-  },
-  {
-   "key": "RC_STIRGUS_EVERTON_120011077422515",
-   "name": "Everton Stirgus",
-   "age": "33",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Department Of Corrections Hold",
-   "more": 0,
-   "ts": 1798563855,
-   "photo": "photos/RC_STIRGUS_EVERTON_120011077422515.jpg"
-  },
-  {
-   "key": "HILL_JUSTICE_2026-12-29",
-   "name": "Justice Lee Hill",
-   "age": "30",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1798563828,
-   "photo": null
   },
   {
    "key": "MKE_FRANKLIN_MARCUS_289108",
