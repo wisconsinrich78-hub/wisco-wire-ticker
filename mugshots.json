@@ -1,6 +1,72 @@
 {
- "updated": "2027-01-01T01:38:43+00:00",
+ "updated": "2027-01-01T02:38:45+00:00",
  "items": [
+  {
+   "key": "MKE_DYE_KYEANDRE_632202",
+   "name": "Kyeandre Q Dye",
+   "age": "21",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798770447,
+   "photo": null
+  },
+  {
+   "key": "ADDISON_ANDRE_2026-12-31",
+   "name": "Andre C Addison",
+   "age": "21",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1798770198,
+   "photo": null
+  },
+  {
+   "key": "RC_ELLIS_DAMIEN_120011077645306",
+   "name": "Damien L Ellis",
+   "age": "44",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798769059,
+   "photo": null
+  },
+  {
+   "key": "RC_PRICE_ARNISHA_120011077645323",
+   "name": "Arnisha Christina Price",
+   "age": "37",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798769058,
+   "photo": null
+  },
+  {
+   "key": "MKE_BRYANT_SHABARI_636725",
+   "name": "Shabari Verdale Bryant",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1798768647,
+   "photo": null
+  },
+  {
+   "key": "MKE_FITZWATER_DAVID_649079",
+   "name": "David Allen Fitzwater",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operate w/o Valid License (2nd w/in 3 Yrs)",
+   "more": 0,
+   "ts": 1798768645,
+   "photo": "photos/MKE_FITZWATER_DAVID_649079.jpg"
+  },
   {
    "key": "MKE_WINSTON_TERMARKUS_420084",
    "name": "Termarkus Dominque Winston",
@@ -32,7 +98,7 @@
    "charge": "1st-Degree Recklessly Endangering Safety",
    "more": 1,
    "ts": 1798763245,
-   "photo": null
+   "photo": "photos/MKE_HOOD_MONTRICE_2064567.jpg"
   },
   {
    "key": "RC_DAVIS_LATRISHA_120011077642956",
@@ -266,28 +332,6 @@
    "photo": "photos/KEN_WILLIAMS_DEJUAN_2026-00007134.jpg"
   },
   {
-   "key": "KEN_GORDON_ANTHONY_2026-00007172",
-   "name": "Anthony Gordon",
-   "age": "28",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798753376,
-   "photo": null
-  },
-  {
-   "key": "KEN_CORREA_ETHAN_2026-00007171",
-   "name": "Ethan Isaiah Correa",
-   "age": "23",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Violation of Individual at Risk Restraining Order or Injunction",
-   "more": 0,
-   "ts": 1798753115,
-   "photo": "photos/KEN_CORREA_ETHAN_2026-00007171.jpg"
-  },
-  {
    "key": "DOU_BURM_RYAN_2026-12-31",
    "name": "Ryan M Burm",
    "age": "43",
@@ -308,39 +352,6 @@
    "more": 0,
    "ts": 1798751779,
    "photo": "photos/FDL_MAYR_RYAN_2026-12-31.jpg"
-  },
-  {
-   "key": "RC_CARTWRIGHT_MEGAN_120011077639925",
-   "name": "Megan Lm Cartwright",
-   "age": "33",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "Disorderly Conduct - Causing a Disturbance",
-   "more": 1,
-   "ts": 1798751056,
-   "photo": null
-  },
-  {
-   "key": "MKE_DICKERSON_MYRON_508335",
-   "name": "Myron Antonio Dickerson",
-   "age": "28",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Battery by Prisoners",
-   "more": 0,
-   "ts": 1798748855,
-   "photo": "photos/MKE_DICKERSON_MYRON_508335.jpg"
-  },
-  {
-   "key": "MKE_WOODLEY_ALONTRE_621040",
-   "name": "Alontre Dakwon Woodley",
-   "age": "25",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Domestic Abuse Assessments (TRO/IN JCT)",
-   "more": 5,
-   "ts": 1798747071,
-   "photo": "photos/MKE_WOODLEY_ALONTRE_621040.jpg"
   },
   {
    "key": "DOU_WITZKE_NICHOLAS_2026-12-31",
@@ -517,20 +528,75 @@
    "more": 0,
    "ts": 1798682635,
    "photo": "photos/HOU_WRIGHT_LAURAANN_6376.jpg"
-  },
-  {
-   "key": "FDL_HAMMER_ZACHARY_2026-12-30",
-   "name": "Zachary Michael Hammer",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1798679771,
-   "photo": "photos/FDL_HAMMER_ZACHARY_2026-12-30.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_DYE_KYEANDRE_632202",
+   "name": "Kyeandre Q Dye",
+   "age": "21",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798770447,
+   "photo": null
+  },
+  {
+   "key": "ADDISON_ANDRE_2026-12-31",
+   "name": "Andre C Addison",
+   "age": "21",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1798770198,
+   "photo": null
+  },
+  {
+   "key": "RC_ELLIS_DAMIEN_120011077645306",
+   "name": "Damien L Ellis",
+   "age": "44",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798769059,
+   "photo": null
+  },
+  {
+   "key": "RC_PRICE_ARNISHA_120011077645323",
+   "name": "Arnisha Christina Price",
+   "age": "37",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798769058,
+   "photo": null
+  },
+  {
+   "key": "MKE_BRYANT_SHABARI_636725",
+   "name": "Shabari Verdale Bryant",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 0,
+   "ts": 1798768647,
+   "photo": null
+  },
+  {
+   "key": "MKE_FITZWATER_DAVID_649079",
+   "name": "David Allen Fitzwater",
+   "age": "32",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Operate w/o Valid License (2nd w/in 3 Yrs)",
+   "more": 0,
+   "ts": 1798768645,
+   "photo": "photos/MKE_FITZWATER_DAVID_649079.jpg"
+  },
   {
    "key": "MKE_WINSTON_TERMARKUS_420084",
    "name": "Termarkus Dominque Winston",
@@ -562,7 +628,7 @@
    "charge": "1st-Degree Recklessly Endangering Safety",
    "more": 1,
    "ts": 1798763245,
-   "photo": null
+   "photo": "photos/MKE_HOOD_MONTRICE_2064567.jpg"
   },
   {
    "key": "RC_DAVIS_LATRISHA_120011077642956",
