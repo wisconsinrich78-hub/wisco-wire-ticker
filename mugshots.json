@@ -1,6 +1,72 @@
 {
- "updated": "2027-01-02T01:38:43+00:00",
+ "updated": "2027-01-02T02:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_NASH_ROBERT_602073",
+   "name": "Robert E Nash",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798856845,
+   "photo": null
+  },
+  {
+   "key": "MKE_MYLES_JAQUEL_604651",
+   "name": "Jaquel K Myles",
+   "age": "27",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Domestic Abuse Assessments (TRO/IN JCT)",
+   "more": 7,
+   "ts": 1798856843,
+   "photo": null
+  },
+  {
+   "key": "MKE_SMITH_TIARA_649099",
+   "name": "Tiara L Smith",
+   "age": "34",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798856842,
+   "photo": null
+  },
+  {
+   "key": "SIEMON_ROBERT_2027-01-01",
+   "name": "Robert P Siemon",
+   "age": "17",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Criminal Damage to Property",
+   "more": 3,
+   "ts": 1798856596,
+   "photo": null
+  },
+  {
+   "key": "MKE_JEFFERSON_JELANI_369621",
+   "name": "Jelani Fred Jefferson",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Trafficking of a Child",
+   "more": 0,
+   "ts": 1798855048,
+   "photo": null
+  },
+  {
+   "key": "MKE_ROBERTS_KEISHANA_649098",
+   "name": "Keishana D Roberts",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798855047,
+   "photo": null
+  },
   {
    "key": "BOSWORTH_DANIELLE_2027-01-01",
    "name": "Danielle Ann Bosworth",
@@ -165,61 +231,6 @@
    "more": 2,
    "ts": 1798838847,
    "photo": "photos/MKE_HERNANDEZ_MELENA_649093.jpg"
-  },
-  {
-   "key": "MKE_VELAZQUEZ_ERICK_649091",
-   "name": "Erick Velazquez",
-   "age": "31",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 3,
-   "ts": 1798835248,
-   "photo": null
-  },
-  {
-   "key": "RC_REYESLOPEZ_JUAN_120011077658657",
-   "name": "Juan Reyes-lopez",
-   "age": "27",
-   "county": "Racine County",
-   "region": "southeast",
-   "charge": "4th Degree Sexual Assault",
-   "more": 0,
-   "ts": 1798833852,
-   "photo": null
-  },
-  {
-   "key": "MKE_BUSH_ERIC_290553",
-   "name": "Eric Extrada Bush",
-   "age": "45",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1798833454,
-   "photo": null
-  },
-  {
-   "key": "MKE_BOLDEN_RAY_416650",
-   "name": "Ray Charles Bolden",
-   "age": "32",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Domestic Abuse-Act to Create Fear",
-   "more": 1,
-   "ts": 1798833452,
-   "photo": null
-  },
-  {
-   "key": "MKE_HARRIS_DEANGELO_638697",
-   "name": "Deangelo K Harris",
-   "age": "29",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Operating While Suspended",
-   "more": 3,
-   "ts": 1798833450,
-   "photo": "photos/MKE_HARRIS_DEANGELO_638697.jpg"
   },
   {
    "key": "MAR_MEHAN_ALEXANDRA_2026-12-30_12249302",
@@ -517,20 +528,75 @@
    "more": 0,
    "ts": 1798780999,
    "photo": null
-  },
-  {
-   "key": "FDL_HERNANDEZ_JAMES_2026-12-31",
-   "name": "James Arturo Hernandez",
-   "age": "",
-   "county": "Fond du Lac County",
-   "region": "northeast",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1798780575,
-   "photo": "photos/FDL_HERNANDEZ_JAMES_2026-12-31.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_NASH_ROBERT_602073",
+   "name": "Robert E Nash",
+   "age": "28",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798856845,
+   "photo": null
+  },
+  {
+   "key": "MKE_MYLES_JAQUEL_604651",
+   "name": "Jaquel K Myles",
+   "age": "27",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Domestic Abuse Assessments (TRO/IN JCT)",
+   "more": 7,
+   "ts": 1798856843,
+   "photo": null
+  },
+  {
+   "key": "MKE_SMITH_TIARA_649099",
+   "name": "Tiara L Smith",
+   "age": "34",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798856842,
+   "photo": null
+  },
+  {
+   "key": "SIEMON_ROBERT_2027-01-01",
+   "name": "Robert P Siemon",
+   "age": "17",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Criminal Damage to Property",
+   "more": 3,
+   "ts": 1798856596,
+   "photo": null
+  },
+  {
+   "key": "MKE_JEFFERSON_JELANI_369621",
+   "name": "Jelani Fred Jefferson",
+   "age": "43",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Trafficking of a Child",
+   "more": 0,
+   "ts": 1798855048,
+   "photo": null
+  },
+  {
+   "key": "MKE_ROBERTS_KEISHANA_649098",
+   "name": "Keishana D Roberts",
+   "age": "24",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798855047,
+   "photo": null
+  },
   {
    "key": "BOSWORTH_DANIELLE_2027-01-01",
    "name": "Danielle Ann Bosworth",
