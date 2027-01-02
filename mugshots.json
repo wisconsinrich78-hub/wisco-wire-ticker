@@ -1,6 +1,83 @@
 {
- "updated": "2027-01-02T04:38:44+00:00",
+ "updated": "2027-01-02T05:38:43+00:00",
  "items": [
+  {
+   "key": "MKE_LEAVY_DEMETRIS_291079",
+   "name": "Demetris Dewan Leavy",
+   "age": "45",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798867656,
+   "photo": null
+  },
+  {
+   "key": "MKE_GRANSBERRY_DORIAN_539924",
+   "name": "Dorian Edward Gransberry",
+   "age": "27",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1798867654,
+   "photo": null
+  },
+  {
+   "key": "FDL_LOVETT_WILLIE_2027-01-01",
+   "name": "Willie Albert Lovett",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Warrant",
+   "more": 0,
+   "ts": 1798866983,
+   "photo": null
+  },
+  {
+   "key": "RC_STUCKEY_MALIK_120011077666075",
+   "name": "Malik Markelle Stuckey",
+   "age": "32",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798866256,
+   "photo": "photos/RC_STUCKEY_MALIK_120011077666075.jpg"
+  },
+  {
+   "key": "TRAUTSCH_DEREK_2027-01-01",
+   "name": "Derek L Trautsch",
+   "age": "20",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Operating While Under the Influence (2nd)",
+   "more": 1,
+   "ts": 1798866232,
+   "photo": null
+  },
+  {
+   "key": "MKE_AVILASOTELO_EDUARDO_649100",
+   "name": "Eduardo I Avila Sotelo",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1798865854,
+   "photo": null
+  },
+  {
+   "key": "MAR_LOBORIVERA_TONI_2027-01-01",
+   "name": "Toni Loborivera",
+   "age": "38",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Operating While Under the Influence 2nd",
+   "more": 0,
+   "ts": 1798864636,
+   "photo": null
+  },
   {
    "key": "MAR_MEHAN_ALEXANDRA_2027-01-01",
    "name": "Alexandra Christina Mehan",
@@ -231,50 +308,6 @@
    "more": 5,
    "ts": 1798851443,
    "photo": null
-  },
-  {
-   "key": "MKE_MENDEZ_DIEGO_615957",
-   "name": "Diego Mendez",
-   "age": "28",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1798849650,
-   "photo": null
-  },
-  {
-   "key": "MKE_PHILLIPS_PAVION_294277",
-   "name": "Pavion Deangelo Phillips",
-   "age": "42",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Battery",
-   "more": 5,
-   "ts": 1798846049,
-   "photo": null
-  },
-  {
-   "key": "MKE_FENA_KYLE_649094",
-   "name": "Kyle William Fena",
-   "age": "31",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "OWI (2nd)",
-   "more": 0,
-   "ts": 1798846047,
-   "photo": "photos/MKE_FENA_KYLE_649094.jpg"
-  },
-  {
-   "key": "MKE_ZACARIASMENDEZ_LUIS_649095",
-   "name": "Luis Zacarias Mendez",
-   "age": "18",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798846046,
-   "photo": "photos/MKE_ZACARIASMENDEZ_LUIS_649095.jpg"
   },
   {
    "key": "FDL_MARTIN_DELLA_2027-01-01",
@@ -495,42 +528,86 @@
    "more": 0,
    "ts": 1798819439,
    "photo": "photos/TREM_ROSMAN_CHAD_6257.jpg"
-  },
-  {
-   "key": "INGRAM_CASSANDRA_2027-01-01",
-   "name": "Cassandra D Ingram",
-   "age": "43",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Lacrosse Municipal Warrant",
-   "more": 0,
-   "ts": 1798819434,
-   "photo": null
-  },
-  {
-   "key": "VERMEUL_NICHOLAS_2027-01-01",
-   "name": "Nicholas G Vermeul",
-   "age": "35",
-   "county": "La Crosse County",
-   "region": "southwest",
-   "charge": "Obstructing an Officer",
-   "more": 1,
-   "ts": 1798819433,
-   "photo": null
-  },
-  {
-   "key": "DOU_BLAIR_CHAUVEIA_2027-01-01",
-   "name": "Chauveia C Blair",
-   "age": "38",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Assault No Weapon, Agg Injury",
-   "more": 0,
-   "ts": 1798795006,
-   "photo": "photos/DOU_BLAIR_CHAUVEIA_2027-01-01.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_LEAVY_DEMETRIS_291079",
+   "name": "Demetris Dewan Leavy",
+   "age": "45",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 1,
+   "ts": 1798867656,
+   "photo": null
+  },
+  {
+   "key": "MKE_GRANSBERRY_DORIAN_539924",
+   "name": "Dorian Edward Gransberry",
+   "age": "27",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 3,
+   "ts": 1798867654,
+   "photo": null
+  },
+  {
+   "key": "FDL_LOVETT_WILLIE_2027-01-01",
+   "name": "Willie Albert Lovett",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Transport - Warrant",
+   "more": 0,
+   "ts": 1798866983,
+   "photo": null
+  },
+  {
+   "key": "RC_STUCKEY_MALIK_120011077666075",
+   "name": "Malik Markelle Stuckey",
+   "age": "32",
+   "county": "Racine County",
+   "region": "southeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798866256,
+   "photo": "photos/RC_STUCKEY_MALIK_120011077666075.jpg"
+  },
+  {
+   "key": "TRAUTSCH_DEREK_2027-01-01",
+   "name": "Derek L Trautsch",
+   "age": "20",
+   "county": "La Crosse County",
+   "region": "southwest",
+   "charge": "Operating While Under the Influence (2nd)",
+   "more": 1,
+   "ts": 1798866232,
+   "photo": null
+  },
+  {
+   "key": "MKE_AVILASOTELO_EDUARDO_649100",
+   "name": "Eduardo I Avila Sotelo",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1798865854,
+   "photo": null
+  },
+  {
+   "key": "MAR_LOBORIVERA_TONI_2027-01-01",
+   "name": "Toni Loborivera",
+   "age": "38",
+   "county": "Marathon County",
+   "region": "northwest",
+   "charge": "Operating While Under the Influence 2nd",
+   "more": 0,
+   "ts": 1798864636,
+   "photo": null
+  },
   {
    "key": "MAR_MEHAN_ALEXANDRA_2027-01-01",
    "name": "Alexandra Christina Mehan",
@@ -771,7 +848,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798849650,
-   "photo": null
+   "photo": "photos/MKE_MENDEZ_DIEGO_615957.jpg"
   },
   {
    "key": "MKE_PHILLIPS_PAVION_294277",
@@ -782,7 +859,7 @@
    "charge": "Battery",
    "more": 5,
    "ts": 1798846049,
-   "photo": null
+   "photo": "photos/MKE_PHILLIPS_PAVION_294277.jpg"
   },
   {
    "key": "MKE_FENA_KYLE_649094",
@@ -892,7 +969,7 @@
    "charge": "Charges Pending",
    "more": 1,
    "ts": 1798833454,
-   "photo": null
+   "photo": "photos/MKE_BUSH_ERIC_290553.jpg"
   },
   {
    "key": "MKE_BOLDEN_RAY_416650",
