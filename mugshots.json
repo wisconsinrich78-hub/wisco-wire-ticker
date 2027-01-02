@@ -1,6 +1,39 @@
 {
- "updated": "2027-01-02T08:38:42+00:00",
+ "updated": "2027-01-02T09:38:42+00:00",
  "items": [
+  {
+   "key": "MKE_BROOKS_JORDON_369682",
+   "name": "Jordon C Brooks",
+   "age": "38",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1798882050,
+   "photo": null
+  },
+  {
+   "key": "MKE_SAMPTON_DEMETRIONNA_649101",
+   "name": "Demetrionna Yvon Emily Sampton",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1798882048,
+   "photo": null
+  },
+  {
+   "key": "FDL_SPANG_JOSEPH_2027-01-02",
+   "name": "Joseph David Spang",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Veh Operator Flee/Elude Officer",
+   "more": 1,
+   "ts": 1798881397,
+   "photo": "photos/FDL_SPANG_JOSEPH_2027-01-02.jpg"
+  },
   {
    "key": "MKE_BROWN_DELORES_251440",
    "name": "Delores Brown",
@@ -18,8 +51,8 @@
    "age": "21",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 1,
    "ts": 1798878445,
    "photo": null
   },
@@ -277,28 +310,6 @@
    "photo": "photos/MKE_HARPER_FRED_603293.jpg"
   },
   {
-   "key": "MKE_MCKINNIE_JASMINE_634605",
-   "name": "Jasmine Mckinnie",
-   "age": "29",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1798860446,
-   "photo": "photos/MKE_MCKINNIE_JASMINE_634605.jpg"
-  },
-  {
-   "key": "MKE_NASH_ROBERT_602073",
-   "name": "Robert E Nash",
-   "age": "28",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 1,
-   "ts": 1798856845,
-   "photo": "photos/MKE_NASH_ROBERT_602073.jpg"
-  },
-  {
    "key": "SIEMON_ROBERT_2027-01-01",
    "name": "Robert P Siemon",
    "age": "17",
@@ -517,20 +528,42 @@
    "more": 0,
    "ts": 1798819446,
    "photo": "photos/TREM_PEREZLOPEZ_RICARDO_5749.jpg"
-  },
-  {
-   "key": "TREM_FERNANDEZCUERVO_ELBERT_6255",
-   "name": "Elbert Alfonso Fernandez Cuervo",
-   "age": "37",
-   "county": "Trempealeau County",
-   "region": "southwest",
-   "charge": "Misdemeanor Battery",
-   "more": 2,
-   "ts": 1798819444,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MKE_BROOKS_JORDON_369682",
+   "name": "Jordon C Brooks",
+   "age": "38",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1798882050,
+   "photo": null
+  },
+  {
+   "key": "MKE_SAMPTON_DEMETRIONNA_649101",
+   "name": "Demetrionna Yvon Emily Sampton",
+   "age": "26",
+   "county": "Milwaukee County",
+   "region": "southeast",
+   "charge": "Charges Pending",
+   "more": 2,
+   "ts": 1798882048,
+   "photo": null
+  },
+  {
+   "key": "FDL_SPANG_JOSEPH_2027-01-02",
+   "name": "Joseph David Spang",
+   "age": "",
+   "county": "Fond du Lac County",
+   "region": "northeast",
+   "charge": "Veh Operator Flee/Elude Officer",
+   "more": 1,
+   "ts": 1798881397,
+   "photo": "photos/FDL_SPANG_JOSEPH_2027-01-02.jpg"
+  },
   {
    "key": "MKE_BROWN_DELORES_251440",
    "name": "Delores Brown",
@@ -548,8 +581,8 @@
    "age": "21",
    "county": "Milwaukee County",
    "region": "southeast",
-   "charge": "",
-   "more": 0,
+   "charge": "Charges Pending",
+   "more": 1,
    "ts": 1798878445,
    "photo": null
   },
@@ -4138,39 +4171,6 @@
    "more": 0,
    "ts": 1798624650,
    "photo": "photos/MKE_WEARE_JOSHUA_639594.jpg"
-  },
-  {
-   "key": "MKE_GRAY_DEMARIO_511319",
-   "name": "Demario D Gray",
-   "age": "33",
-   "county": "Milwaukee County",
-   "region": "southeast",
-   "charge": "Charges Pending",
-   "more": 5,
-   "ts": 1798622843,
-   "photo": "photos/MKE_GRAY_DEMARIO_511319.jpg"
-  },
-  {
-   "key": "DOU_PETERSON_MICHAEL_2026-12-30",
-   "name": "Michael B Peterson",
-   "age": "22",
-   "county": "Douglas County",
-   "region": "northwest",
-   "charge": "Resisting/Obstructing",
-   "more": 0,
-   "ts": 1798622202,
-   "photo": "photos/DOU_PETERSON_MICHAEL_2026-12-30.jpg"
-  },
-  {
-   "key": "KEN_SCOTT_EPSTEIN_2026-00007124",
-   "name": "Epstein Dejesus Scott",
-   "age": "51",
-   "county": "Kenosha County",
-   "region": "southeast",
-   "charge": "Return on Writ",
-   "more": 0,
-   "ts": 1798621187,
-   "photo": "photos/KEN_SCOTT_EPSTEIN_2026-00007124.jpg"
   },
   {
    "key": "WINCHEL_BENJAMIN_2026-12-30",
